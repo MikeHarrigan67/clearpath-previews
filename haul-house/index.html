@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Haul House Records · West Reading, PA</title>
+<meta name="description" content="Records, CDs, cassettes, movies and collectibles at 611 Penn Ave, West Reading. (484) 269-9262.">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="motion.css">
+<style>
+:root{--wall:#35383d;--dk:#1d1f22;--pine:#c79a62;--pine2:#8b5e30;--paper:#efe9dc;--ye:#e8f23a;--or:#ff7a1f;--d:"Bagel Fat One",system-ui,sans-serif;--h:"Permanent Marker",cursive;--s:"Archivo",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:clip}
+body{margin:0;background:var(--wall);color:var(--paper);font:400 18px/1.55 var(--s)}
+img{max-width:100%;height:auto;display:block}a{color:inherit}:focus-visible{outline:3px solid var(--ye);outline-offset:3px}
+.m-progress{background:var(--or)}
+h1,h2,h3{font-family:var(--d);font-weight:400;margin:0;line-height:.86;letter-spacing:-.01em}
+h2{font-size:clamp(48px,8vw,120px)}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;min-height:54px;padding:0 24px;border-radius:99px;background:var(--or);color:#1d0d00;font:800 17px/1 var(--s);text-decoration:none;border:0;cursor:pointer;transition:transform .16s cubic-bezier(.2,.8,.2,1)}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.97)}.btn.g{background:none;box-shadow:inset 0 0 0 2px currentColor;color:inherit}.acts{display:flex;gap:10px;flex-wrap:wrap}
+/* hero: giant record you can spin */
+.hero{position:relative;min-height:100svh;overflow:hidden;background:radial-gradient(80% 90% at 72% 40%,#50545b,var(--wall) 60%,#24262a)}
+.lp{position:absolute;right:-12vw;top:50%;width:min(92vw,112vh);aspect-ratio:1;translate:0 -50%;cursor:grab;touch-action:pan-y;border-radius:50%}.lp:active{cursor:grabbing}
+.disc{width:100%;height:100%;border-radius:50%;background:radial-gradient(circle,#0000 0 17.5%,#111 17.6% 18.5%,#0000 18.6%),repeating-radial-gradient(circle,#131313 0 2px,#1f1f1f 2px 4px);position:relative;box-shadow:0 40px 90px #000a}
+.disc:before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 20deg,#fff0 0 8%,#ffffff2b 12%,#fff0 17% 56%,#ffffff22 61%,#fff0 67%)}
+.lab{position:absolute;inset:32.5%;border-radius:50%;background:var(--or);color:#2a1000;text-align:center}
+.lab svg{width:100%;height:100%}
+.sheen{position:absolute;inset:0;border-radius:50%;pointer-events:none;background:conic-gradient(from 80deg,#fff0 0 6%,#ffffff1f 10%,#fff0 14% 54%,#ffffff1a 59%,#fff0 64%)}
+.hero .wrap{position:relative;z-index:2;min-height:100svh;display:flex;flex-direction:column;justify-content:center;pointer-events:none;padding:60px 0}.hero .wrap a{pointer-events:auto}
+.hero h1{font-size:clamp(92px,18.5vw,300px);line-height:.74;color:var(--paper);mix-blend-mode:normal;text-shadow:0 10px 40px #0006}
+.hero h1 span{display:block}.hero p{font-size:21px;max-width:21em;margin:40px 0 26px;font-weight:600}
+/* crate */
+.dig{background:linear-gradient(#24262a,#1d1f22);padding:120px 0 0;overflow:hidden}
+.dig .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}.dig .top p{max-width:22em;margin:0}
+.crate{position:relative;height:640px;margin-top:100px;perspective:1500px;perspective-origin:50% 0;touch-action:pan-y;cursor:pointer}
+.rec{position:absolute;left:50%;bottom:120px;width:min(500px,78vw);height:min(500px,78vw);margin-left:calc(min(500px,78vw)/-2);transform-origin:50% 100%;transition:transform .55s cubic-bezier(.2,.8,.2,1),opacity .4s;border-radius:4px;overflow:hidden;box-shadow:0 -6px 24px #0009;background:var(--bg,#222);color:var(--fg,#fff)}
+.rec img{width:100%;height:100%;object-fit:cover}
+.rec .c{position:absolute;inset:0;padding:26px;display:flex;flex-direction:column;justify-content:space-between}
+.rec .c b{font:400 clamp(48px,11vw,104px)/.84 var(--d)}.rec .c span{font-size:19px;font-weight:600;max-width:17em;line-height:1.4}
+.rec .tab{position:absolute;top:0;right:22px;font:400 20px/1 var(--h);background:var(--paper);color:#111;padding:10px 14px 8px}
+.front{position:absolute;left:0;right:0;bottom:0;height:200px;z-index:50;pointer-events:none}
+.front .bd{position:absolute;left:50%;translate:-50% 0;bottom:0;width:min(820px,100vw);height:200px;background:repeating-linear-gradient(1deg,#0000 0 17px,#7c512655 18px 19px,#0000 20px 33px),linear-gradient(var(--pine),var(--pine2));box-shadow:0 -10px 30px #0008,inset 0 4px 0 #ffffff50;display:flex;align-items:center;justify-content:center;font:400 clamp(28px,5vw,46px)/1 var(--h);color:#2b1807}
+.nav{display:flex;gap:10px;justify-content:center;padding:26px;background:var(--dk)}
+/* wall */
+.wallp{padding:130px 0;background:var(--wall)}
+.wallp .g{display:grid;grid-template-columns:1.35fr 1fr;gap:28px}.wallp figure{margin:0}.wallp img{width:100%;height:100%;object-fit:cover}
+.wallp .g>div:first-child{grid-row:span 2}.wallp h2{margin-bottom:50px}
+.chalk{display:flex;flex-direction:column;justify-content:center;background:var(--or);color:#200d00;padding:34px}.chalk h3{font-size:clamp(38px,4.6vw,66px)}.chalk p{margin:16px 0 0;font-weight:600}
+.bin{background:var(--ye);color:#15160a;padding:110px 0;position:relative}.bin .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.bin img{rotate:-3deg;box-shadow:0 24px 50px #0006}.bin p{font-size:21px;max-width:23em;font-weight:600}
+.rv{padding:140px 0}.rv blockquote{margin:0;font:400 clamp(38px,6.4vw,94px)/.98 var(--d)}.rv small{display:block;margin-top:30px;font-size:16px;color:#c9c7c0}
+.vis{background:var(--paper);color:#1d1f22}.vis>.g{display:grid;grid-template-columns:1fr 1fr;min-height:760px}.vis img{width:100%;height:100%;object-fit:cover}.vis .x{padding:90px max(20px,calc((100vw - 1240px)/2)) 90px 60px}
+.vis ul{list-style:none;padding:0;margin:22px 0}.vis li{display:flex;justify-content:space-between;padding:9px 0;border-bottom:2px solid #1d1f2222}.vis li.off{color:#77746c}.vis li.today{font-weight:800;background:var(--ye);margin:0 -12px;padding:9px 12px;color:#111}
+footer{padding:26px 20px 80px;text-align:center;font-size:14px;background:var(--dk);color:#aeaca5}
+@media(max-width:820px){.lp{width:135vw;right:-55vw;top:36%}.hero .wrap{justify-content:flex-end;padding-bottom:46px}.hero h1{font-size:25vw}.hero p{margin:28px 0 22px}.crate{height:500px}.rec{bottom:110px}.front,.front .bd{height:160px}.wallp .g,.bin .wrap,.vis>.g{grid-template-columns:1fr}.wallp,.bin,.rv{padding:90px 0}.vis .x{padding:70px 20px}.vis img{height:320px}}
+</style>
+</head>
+<body>
+<div class="m-progress" aria-hidden="true"></div>
+<main>
+<section class="hero">
+  <div class="lp" id="lp" aria-hidden="true"><div class="disc" id="disc"><div class="lab"><svg viewBox="0 0 200 200"><defs><path id="ci" d="M100 100m-78 0a78 78 0 1 1 156 0a78 78 0 1 1-156 0"/></defs><text font-family="Archivo" font-weight="800" font-size="13" fill="#2a1000" letter-spacing="1.5"><textPath href="#ci">611 Penn Avenue, West Reading, Pennsylvania. Side one.</textPath></text><text x="100" y="72" text-anchor="middle" font-family="Bagel Fat One" font-size="28" fill="#2a1000">Haul</text><text x="100" y="146" text-anchor="middle" font-family="Bagel Fat One" font-size="28" fill="#2a1000">House</text><circle cx="100" cy="100" r="7" fill="#24262a"/></svg></div></div><div class="sheen"></div></div>
+  <div class="wrap"><h1><span>Haul</span><span>House</span><span>Records</span></h1><p>Vinyl, CDs, tapes, movies and odd things worth taking home. Spin the record, then come dig.</p><div class="acts"><a class="btn" href="#dig">Start digging</a><a class="btn g" href="tel:+14842699262">(484) 269-9262</a></div></div>
+</section>
+
+<section class="dig" id="dig"><div class="wrap top"><h2>Flip through</h2><p>Click the crate, swipe, or use the arrow keys. The real one is a lot deeper.</p></div>
+  <div class="crate" id="crate" tabindex="0" role="group" aria-label="Record crate, use arrow keys to flip">
+    <div class="rec" style="--bg:#111"><img src="img/p3.jpg" alt="Records on the wall above the metal and rock crates"><span class="tab">METAL</span></div>
+    <div class="rec" style="--bg:#d8322b"><div class="c"><b>Rock</b><span>Two dividers and still not enough room for it.</span></div><span class="tab">ROCK</span></div>
+    <div class="rec" style="--bg:#111"><img src="img/p2.jpg" alt="Crates labeled new arrivals, 80s pop and soundtrack"><span class="tab">NEW ARRIVALS</span></div>
+    <div class="rec" style="--bg:#ff4fa0;--fg:#25001a"><div class="c"><b>80s Pop</b><span>Gated drums live here.</span></div><span class="tab">80s POP</span></div>
+    <div class="rec" style="--bg:#0f6b63"><div class="c"><b>Sound&shy;tracks</b><span>For people who stay through the credits.</span></div><span class="tab">SOUNDTRACK</span></div>
+    <div class="rec" style="--bg:#111"><img src="img/p4.jpg" alt="A spread of records, tapes and CDs taken home from the shop"><span class="tab">A GOOD HAUL</span></div>
+    <div class="rec" style="--bg:#e8f23a;--fg:#15160a"><div class="c"><b>Can't find it?</b><span>Ask. Tracking down the hard ones is part of the job.</span></div><span class="tab">ASK CHAD</span></div>
+    <div class="front" aria-hidden="true"><div class="bd" id="cnt">1 of 7</div></div>
+  </div>
+  <div class="nav"><button class="btn" id="nx" type="button">Next record</button><button class="btn g" id="pv" type="button">Back one</button></div>
+</section>
+
+<section class="wallp"><div class="wrap"><h2 data-m="rise">Small shop,<br>deep shelves</h2><div class="g"><div data-m="reveal"><img src="img/p1.jpg" alt="Record bins under a wall of albums by a sunny window" loading="lazy"></div><div class="chalk"><h3>Every kind of media</h3><p>Records first, then CDs, cassettes, movies and collectibles filling the gaps.</p></div><div data-m="reveal"><img src="img/p2.jpg" alt="New arrivals rack" loading="lazy"></div></div></div></section>
+
+<section class="bin"><div class="wrap"><img src="img/p6.jpg" alt="A bin of DVDs with a handwritten blowout sticker" loading="lazy"><div><h2>Check the blowout bin</h2><p>Movies by the handful. Deals change, so look for the yellow sticker.</p></div></div></section>
+
+<section class="wrap rv"><blockquote data-m="words">My go-to little shop. The owner knows records inside out and shows up for Record Store Day.</blockquote><small>Google review, paraphrased. Rated 4.8 from 39 reviews.</small></section>
+
+<section class="vis" id="visit"><div class="g"><img src="img/p5.jpg" alt="Tree-lined porch row on Penn Avenue" loading="lazy"><div class="x"><h2 style="font-size:clamp(44px,6vw,88px)">Up the porch steps</h2><p data-now style="font-weight:800"></p><ul data-hours></ul><p>611 Penn Ave, West Reading, PA 19611. Holiday hours can change.</p><div class="acts"><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=611+Penn+Ave+West+Reading+PA+19611" target="_blank" rel="noopener">Directions</a><a class="btn g" href="tel:+14842699262">Call the shop</a></div></div></div></section>
+</main>
+<footer>Preview concept by Clearpath Web Design. Not the official Haul House Records site yet. Photos were posted on Google Maps.</footer>
+<script>window.HOURS=[[[12,16]],null,null,[[13,18]],'Call for hours','Call for hours',[[12,19]]];</script>
+<script src="hours.js"></script><script src="motion.js"></script>
+<script>
+(function(){
+  // record: spins at 33, drag to scratch
+  var lp=document.getElementById('lp'),disc=document.getElementById('disc'),a=0,v=0,drag=null,still=matchMedia('(prefers-reduced-motion:reduce)').matches,base=still?0:.2;
+  function ang(e){var r=lp.getBoundingClientRect();return Math.atan2(e.clientY-r.top-r.height/2,e.clientX-r.left-r.width/2)*57.2958}
+  lp.addEventListener('pointerdown',function(e){drag=ang(e);lp.setPointerCapture(e.pointerId)});
+  lp.addEventListener('pointermove',function(e){if(drag===null)return;var n=ang(e),d=((n-drag+540)%360)-180;a+=d;v=d;drag=n});
+  ['pointerup','pointercancel'].forEach(function(n){lp.addEventListener(n,function(){drag=null})});
+  (function f(){if(drag===null){v+=(base-v)*.03;a+=v}disc.style.transform='rotate('+a+'deg)';requestAnimationFrame(f)})();
+  // crate
+  var cr=document.getElementById('crate'),R=[].slice.call(cr.querySelectorAll('.rec')),i=0,n=R.length;
+  function lay(){R.forEach(function(r,k){var d=(k-i+n)%n;r.style.zIndex=n-d;r.setAttribute('aria-hidden',d!==0);
+      if(d===n-1&&n>1){r.style.transform='translateY(74%) rotateX(-62deg)';r.style.opacity=0;r.style.zIndex=n+1}
+      else{r.style.opacity=d>4?0:1;r.style.transform='translate3d(0,'+(-d*15)+'px,'+(-d*74)+'px) rotateX('+(d?7:-3)+'deg)'}});
+    document.getElementById('cnt').textContent=(i+1)+' of '+n}
+  function go(s){i=(i+s+n)%n;lay()}
+  document.getElementById('nx').onclick=function(){go(1)};document.getElementById('pv').onclick=function(){go(-1)};
+  cr.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowDown'){e.preventDefault();go(1)}if(e.key==='ArrowLeft'||e.key==='ArrowUp'){e.preventDefault();go(-1)}});
+  var sx=null;cr.addEventListener('pointerdown',function(e){sx=e.clientX});cr.addEventListener('pointerup',function(e){if(sx===null)return;var d=e.clientX-sx;sx=null;go(d>40?-1:1)});
+  lay();
+})();
+</script>
+</body></html>
