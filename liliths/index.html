@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Lilith's Conservatory · Rare plants · Montgomery Mall, North Wales, PA</title>
+<meta name="description" content="Lilith's Conservatory is a rare plant shop inside Montgomery Mall in North Wales, PA. Carnivorous plants, aroids, orchids and friendly plant help. 5 stars on Google. Call (215) 783-3249.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+:root{--night:#0f1a14;--moss:#1d3326;--leaf:#5f9e5a;--lime:#c6e27a;--orchid:#d9457f;--bone:#efe9dc;--mute:#9aa894;--ink:#0b120e;
+--disp:"Bodoni Moda",Didot,serif;--sans:"Manrope",system-ui,sans-serif}
+*{box-sizing:border-box}img{max-width:100%;height:auto}html{scroll-behavior:smooth}html,body{overflow-x:clip}
+body{margin:0;background:var(--night);color:var(--bone);font:400 18px/1.7 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+.m-progress{background:var(--orchid)}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1;margin:0}
+h2{font-size:clamp(40px,5.6vw,78px);letter-spacing:-.01em}
+h2 i{color:var(--lime)}
+.kick{font:600 12px/1.4 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--lime);margin:0 0 16px}
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 15px/1 var(--sans);letter-spacing:.04em;text-decoration:none;padding:17px 26px;border-radius:999px;background:var(--lime);color:var(--ink);border:0;cursor:pointer;white-space:nowrap;transition:transform .2s cubic-bezier(.2,.8,.2,1),background .2s}
+.btn:hover{transform:translateY(-3px);background:#d8ef93}.btn:active{transform:scale(.96)}
+.btn.o{background:transparent;color:var(--bone);box-shadow:inset 0 0 0 1.5px rgba(239,233,220,.5)}
+.btn.o:hover{box-shadow:inset 0 0 0 1.5px var(--lime);color:var(--lime)}
+
+.bar{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s}
+.bar.solid{background:rgba(15,26,20,.9);backdrop-filter:blur(10px)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:12px}
+.logo{font:italic 400 24px/1 var(--disp);text-decoration:none;white-space:nowrap}
+.bar nav{display:flex;gap:26px;align-items:center;font:600 14px/1 var(--sans);letter-spacing:.04em}
+.bar nav a{text-decoration:none}.bar nav a:not(.btn):hover{color:var(--lime)}
+.bar nav .btn{padding:11px 18px;font-size:13px}
+@media (max-width:820px){.bar nav a:not(.btn){display:none}}
+
+.hero{position:relative;min-height:100svh;display:grid;align-items:center;padding:110px 0 70px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:50px;align-items:center}
+.hero h1{font-size:clamp(56px,7.2vw,108px);line-height:.88;letter-spacing:-.02em}
+.hero h1 i{display:block;color:var(--lime)}
+.lede{font-size:19px;max-width:28em;color:#c9cfc2;margin:28px 0 32px}
+.ctas{display:flex;gap:14px;flex-wrap:wrap}
+.arch{position:relative;aspect-ratio:3/4;border-radius:999px 999px 18px 18px;overflow:hidden;box-shadow:0 0 0 1px rgba(198,226,122,.3),0 0 0 14px var(--night),0 0 0 15px rgba(198,226,122,.25)}
+.arch img{width:100%;height:100%;object-fit:cover;display:block}
+.glow{position:absolute;width:60vw;height:60vw;right:-20vw;top:-10vw;background:radial-gradient(circle,rgba(95,158,90,.25),transparent 60%);pointer-events:none}
+@media (max-width:860px){.hero .wrap{grid-template-columns:1fr}.arch{max-width:360px;width:100%;margin:20px auto 0}}
+
+/* flytrap */
+.trap{padding:110px 0;background:var(--moss);position:relative;overflow:hidden}
+.trap .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px;align-items:center}
+.pot{position:relative;max-width:440px;margin-inline:auto;width:100%;cursor:pointer;touch-action:manipulation}
+.pot svg{width:100%;height:auto;display:block;overflow:visible}
+.jaw{transition:transform .18s cubic-bezier(.6,0,.4,1.6);transform-box:fill-box}
+.jaw.l{transform-origin:100% 100%}.jaw.r{transform-origin:0% 100%}
+.jaw.l{transform:rotate(34deg)}.jaw.r{transform:rotate(-34deg)}.pot.open .jaw.l{transform:rotate(-14deg)}.pot.open .jaw.r{transform:rotate(14deg)}
+.pot.open .jaw{transition-duration:1.2s;transition-timing-function:cubic-bezier(.2,.8,.2,1)}
+.fly{transition:opacity .2s}
+.pot:not(.open) .fly{opacity:0}
+.count{margin-top:16px;font:600 14px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);text-align:center}
+@media (max-width:860px){.trap .wrap{grid-template-columns:1fr}}
+
+/* gallery */
+.green{padding:110px 0}
+.green .head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:40px}
+.green .head p{max-width:26em;margin:0;color:#c9cfc2}
+.mason{columns:4 220px;column-gap:16px}
+.mason figure{margin:0 0 16px;break-inside:avoid;border-radius:16px;overflow:hidden;position:relative}
+.mason img{width:100%;display:block;transition:transform .8s cubic-bezier(.2,.8,.2,1),filter .4s;filter:saturate(.9)}
+.mason figure:hover img{transform:scale(1.05);filter:saturate(1.15)}
+.mason figcaption{position:absolute;left:12px;bottom:12px;font:italic 400 18px/1 var(--disp);background:rgba(15,26,20,.75);padding:7px 11px;border-radius:999px;backdrop-filter:blur(4px)}
+
+/* light quiz */
+.er{padding:110px 0;background:var(--bone);color:var(--ink)}
+.er .kick{color:#3c6b38}
+.er h2 i{color:var(--orchid)}
+.er .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.window{position:relative;aspect-ratio:1;border-radius:24px;overflow:hidden;background:#cfd8c6;transition:background .6s}
+.window .sun{position:absolute;width:40%;aspect-ratio:1;border-radius:50%;right:8%;top:8%;background:radial-gradient(circle,#fff6c9,rgba(255,240,170,0) 70%);transition:opacity .6s,transform .6s}
+.window .pane{position:absolute;inset:10%;border:10px solid #fff;border-radius:8px;background:linear-gradient(transparent 49%,#fff 49% 51%,transparent 51%),linear-gradient(90deg,transparent 49%,#fff 49% 51%,transparent 51%)}
+.window .rx{position:absolute;left:8%;right:8%;bottom:8%;background:#fff;border-radius:16px;padding:18px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.4)}
+.window .rx b{display:block;font:400 26px/1.1 var(--disp)}
+.window .rx span{font-size:15px;color:#4a564a}
+.lights{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0}
+.lights button{font:600 15px/1 var(--sans);padding:12px 18px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;cursor:pointer}
+.lights button[aria-pressed="true"]{background:var(--ink);color:var(--bone)}
+@media (max-width:860px){.er .wrap{grid-template-columns:1fr}}
+
+.bingo{padding:100px 0;background:var(--orchid);color:#fff}
+.bingo .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:50px;align-items:center}
+.bingo img{width:100%;max-width:380px;border-radius:20px;display:block;transform:rotate(-3deg);box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.bingo .kick{color:#ffe0ec}
+.bingo h2 i{color:var(--ink)}
+@media (max-width:860px){.bingo .wrap{grid-template-columns:1fr}}
+
+.visit{padding:110px 0}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}
+.hours{list-style:none;padding:0;margin:22px 0}
+.hours li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid rgba(239,233,220,.15)}
+.hours li.off{color:#6f7d6c}
+form{align-self:start;background:var(--moss);border-radius:24px;padding:30px;display:grid;gap:14px;box-shadow:inset 0 0 0 1px rgba(198,226,122,.2)}
+label{font:600 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--lime)}
+form input,form textarea{width:100%;margin-top:6px;font:400 17px/1.4 var(--sans);padding:13px 15px;border-radius:12px;border:1px solid rgba(239,233,220,.2);background:var(--night);color:var(--bone)}
+form input:focus,form textarea:focus{border-color:var(--lime);outline:none}
+form textarea{min-height:110px;resize:vertical}
+form .small{font-size:14px;color:var(--mute);margin:0}
+@media (max-width:860px){.visit .wrap{grid-template-columns:1fr}}
+
+footer{border-top:1px solid rgba(239,233,220,.15);padding:40px 0;font-size:15px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{font:italic 400 22px/1 var(--disp);color:var(--bone)}
+</style>
+</head>
+<body>
+<div class="m-progress"></div>
+<header class="bar" id="bar"><div class="wrap">
+ <a class="logo" href="#top">Lilith's Conservatory</a>
+ <nav><a href="#trap">Carnivores</a><a href="#green">The plants</a><a href="#er">Plant help</a><a class="btn" href="#visit">Visit</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero">
+ <div class="glow"></div>
+ <div class="wrap">
+  <div data-m="hero-copy">
+   <p class="kick">Rare plants · Montgomery Mall, North Wales</p>
+   <h1>Lilith's<i>Conservatory</i></h1>
+   <p class="lede">A beautifully curated rare plant shop. Carnivorous plants, variegated aroids, orchids and odd little succulents, plus help from people who will happily talk you through a plant crisis.</p>
+   <div class="ctas"><a class="btn" href="#green">See the plants</a><a class="btn o" href="#er">Get plant help</a></div>
+  </div>
+  <div class="arch" data-m="rise"><img src="img/p2.jpg" alt="The shop's Rare Plants open sign surrounded by plants" width="1522" height="1600"></div>
+ </div>
+</section>
+
+<section class="trap" id="trap">
+ <div class="wrap">
+  <div data-m="rise">
+   <p class="kick">Mind your fingers</p>
+   <h2>Feed the <i>flytrap</i></h2>
+   <p style="color:#c9cfc2;max-width:28em">One customer's family came home with a Venus flytrap from Lilith's and couldn't stop raving about the store. Go on, tap the trap. It's hungry, and it resets.</p>
+  </div>
+  <div>
+   <div class="pot open" id="pot" role="button" tabindex="0" aria-label="Tap the Venus flytrap to make it snap">
+    <svg viewBox="0 0 400 420" aria-hidden="true">
+     <path d="M200 400 V250" stroke="#5f9e5a" stroke-width="10"/>
+     <path d="M200 330 Q120 320 90 270 Q150 270 200 320" fill="#4d8a49"/>
+     <path d="M200 300 Q290 300 320 250 Q250 250 200 290" fill="#4d8a49"/>
+     <g transform="translate(200 250)">
+      <g class="jaw l"><path d="M0 0 Q-110 -20 -120 -110 Q-40 -110 0 0Z" fill="#c6e27a"/><path d="M0 0 Q-100 -30 -110 -100 Q-40 -96 0 0Z" fill="#b83a52"/><g stroke="#c6e27a" stroke-width="3"><path d="M-120 -110 l-12 -14 M-100 -112 l-6 -18 M-80 -108 l0 -18 M-60 -98 l6 -16 M-40 -82 l10 -12"/></g></g>
+      <g class="jaw r"><path d="M0 0 Q110 -20 120 -110 Q40 -110 0 0Z" fill="#c6e27a"/><path d="M0 0 Q100 -30 110 -100 Q40 -96 0 0Z" fill="#d9457f"/><g stroke="#c6e27a" stroke-width="3"><path d="M120 -110 l12 -14 M100 -112 l6 -18 M80 -108 l0 -18 M60 -98 l-6 -16 M40 -82 l-10 -12"/></g></g>
+     </g>
+     <g class="fly" transform="translate(200 120)"><ellipse cx="-6" cy="-6" rx="7" ry="4" fill="#fff" opacity=".7"/><ellipse cx="6" cy="-6" rx="7" ry="4" fill="#fff" opacity=".7"/><ellipse cx="0" cy="2" rx="7" ry="9" fill="#111"/></g>
+     <path d="M110 400 H290 L276 420 H124Z" fill="#7a4a32"/><rect x="100" y="388" width="200" height="16" rx="4" fill="#8f5a3e"/>
+    </svg>
+   </div>
+   <p class="count" id="count" aria-live="polite">Snaps so far: 0</p>
+  </div>
+ </div>
+</section>
+
+<section class="green" id="green">
+ <div class="wrap">
+  <div class="head" data-m="rise"><div><p class="kick">In the shop now (and lately)</p><h2>Strange &amp; <i>lovely</i></h2></div><p>A look at what's been on the shelves, from customer photos. Stock changes all the time, so call ahead if you're hunting something specific.</p></div>
+  <div class="mason">
+   <figure data-m="rise"><img src="img/p4.jpg" alt="An orange anthurium" loading="lazy" width="1200" height="1600"><figcaption>Anthurium</figcaption></figure>
+   <figure data-m="rise"><img src="img/p10.jpg" alt="A carnivorous plant with green pitchers" loading="lazy" width="1200" height="1600"><figcaption>Carnivorous</figcaption></figure>
+   <figure data-m="rise"><img src="img/p3.jpg" alt="Inside the conservatory, shelves of plants under the mall skylight" loading="lazy" width="1200" height="1600"><figcaption>The conservatory</figcaption></figure>
+   <figure data-m="rise"><img src="img/p5.jpg" alt="A cream and green variegated leaf" loading="lazy" width="1200" height="1600"><figcaption>Variegated</figcaption></figure>
+   <figure data-m="rise"><img src="img/p6.jpg" alt="A spotted yellow and red orchid" loading="lazy" width="1200" height="1600"><figcaption>Orchids</figcaption></figure>
+   <figure data-m="rise"><img src="img/p7.jpg" alt="Small succulents in terracotta pots" loading="lazy" width="1200" height="1600"><figcaption>Succulents</figcaption></figure>
+   <figure data-m="rise"><img src="img/p8.jpg" alt="A dark ruffled begonia leaf" loading="lazy" width="1200" height="1600"><figcaption>Dark leaves</figcaption></figure>
+   <figure data-m="rise"><img src="img/p1.jpg" alt="The shop entrance with an Open sign and hanging plants" loading="lazy" width="1200" height="1600"><figcaption>Come on in</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="er" id="er">
+ <div class="wrap">
+  <div data-m="rise">
+   <p class="kick">Plant ER</p>
+   <h2>What light do <i>you</i> have?</h2>
+   <p>One customer brought in an inherited monstera that had gotten out of hand, and left with a plan and a lot more confidence. Start here: pick the light by your window.</p>
+   <div class="lights" role="group" aria-label="Your light">
+    <button type="button" data-l="0" aria-pressed="false">Low light</button>
+    <button type="button" data-l="1" aria-pressed="true">Bright, indirect</button>
+    <button type="button" data-l="2" aria-pressed="false">Full sun</button>
+   </div>
+   <p style="font-size:15px;color:#4a564a">General tips only. Bring a photo or the plant itself and the shop can give you real advice.</p>
+  </div>
+  <div class="window" id="win" data-m="rise">
+   <div class="sun" id="sun"></div><div class="pane"></div>
+   <div class="rx" aria-live="polite"><b id="rxb">Aroids &amp; orchids</b><span id="rxs">Monsteras, anthuriums and most orchids love bright light that doesn't hit the leaves directly.</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="bingo">
+ <div class="wrap">
+  <img data-m="rise" src="img/p9.jpg" alt="A Plant Bingo card held up in the shop" loading="lazy" width="1200" height="1600">
+  <div data-m="rise">
+   <p class="kick">Events</p>
+   <h2>Yes, there's <i>plant bingo</i></h2>
+   <p>Keep an eye out for Plant Bingo nights and other events at the shop. Message or call to ask when the next one is.</p>
+   <a class="btn" href="tel:+12157833249" style="background:#fff">Ask about the next one</a>
+  </div>
+ </div>
+</section>
+
+<section class="visit" id="visit">
+ <div class="wrap">
+  <div data-m="rise">
+   <p class="kick">Find the conservatory</p>
+   <h2>Inside Montgomery Mall</h2>
+   <p style="margin-top:16px">Montgomery Mall, North Wales, PA 19454<br><a href="tel:+12157833249">(215) 783-3249</a></p>
+   <ul class="hours" aria-label="Opening hours">
+    <li class="off"><span>Monday &amp; Tuesday</span><span>Closed</span></li>
+    <li><span>Wednesday &amp; Thursday</span><span>12 to 5 PM</span></li>
+    <li><span>Friday &amp; Saturday</span><span>12 to 6 PM</span></li>
+    <li><span>Sunday</span><span>12 to 5 PM</span></li>
+   </ul>
+   <p style="font-size:15px;color:var(--mute)">Holiday hours may differ. Friendly pups have been welcomed in before, but ask first.</p>
+   <a class="btn o" href="https://www.google.com/maps/search/?api=1&amp;query=Lilith%27s+Conservatory+Montgomery+Mall+North+Wales+PA" target="_blank" rel="noopener">Get directions</a>
+  </div>
+  <form id="f" data-m="rise">
+   <h3 style="font-size:30px">Looking for a plant?</h3>
+   <div><label for="nm">Name</label><input id="nm" required autocomplete="name"></div>
+   <div><label for="ms">What are you after (or what's dying)?</label><textarea id="ms" required placeholder="A Nepenthes, a variegated monstera, help with yellow leaves..."></textarea></div>
+   <button class="btn" type="submit">Open the email</button>
+   <p class="small">This opens your email app with your message filled in. Nothing sends until you press send.</p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+ <div><b>Lilith's Conservatory</b><br>Montgomery Mall, North Wales, PA · (215) 783-3249</div>
+ <div style="max-width:30em">Preview concept by Clearpath Web Design. Not the official Lilith's Conservatory site yet. Photos were posted on Google Maps by visitors.</div>
+</div></footer>
+
+<script src="motion.js"></script>
+<script>
+(function(){
+ var bar=document.getElementById('bar');addEventListener('scroll',function(){bar.classList.toggle('solid',scrollY>30)},{passive:true});
+ var pot=document.getElementById('pot'),cnt=document.getElementById('count'),n=0,busy=false;
+ function snap(){if(busy)return;busy=true;pot.classList.remove('open');n++;cnt.textContent='Snaps so far: '+n;setTimeout(function(){pot.classList.add('open');busy=false},1600)}
+ pot.addEventListener('click',snap);pot.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();snap()}});
+ var R=[['Snake plants &amp; ZZs','Tough, slow and happy in a dim corner. Water rarely.','#9fae98',.15],
+        ['Aroids &amp; orchids','Monsteras, anthuriums and most orchids love bright light that doesn\'t hit the leaves directly.','#cfd8c6',.7],
+        ['Carnivores &amp; succulents','Flytraps, pitcher plants and succulents want real sun. Flytraps also like rain or distilled water.','#f2e7b8',1]];
+ var bs=document.querySelectorAll('.lights button'),win=document.getElementById('win'),sun=document.getElementById('sun');
+ bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(o){o.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');
+  var r=R[+b.dataset.l];document.getElementById('rxb').innerHTML=r[0];document.getElementById('rxs').textContent=r[1];win.style.background=r[2];sun.style.opacity=r[3];sun.style.transform='scale('+(0.6+r[3]*.6)+')'})});
+ document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();
+  location.href='mailto:lilithsconservatory@gmail.com?subject='+encodeURIComponent('Plant question from '+document.getElementById('nm').value)+'&body='+encodeURIComponent(document.getElementById('ms').value+'\n')});
+})();
+</script>
+</body>
+</html>

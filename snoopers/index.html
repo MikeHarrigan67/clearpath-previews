@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Snoopers Antiques &amp; Uniques · Quakertown, PA</title>
+<meta name="description" content="Snoopers Antiques &amp; Uniques at 201 Station Road in Quakertown. Organized booths, great prices and something new to discover every weekend. Open Friday to Sunday. Call (484) 426-1173.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+:root{--velvet:#1f3a32;--velvet2:#152a24;--brass:#c9a45c;--brass2:#e7cf93;--cream:#f4ede0;--wine:#7a2a35;--ink:#1a1614;--mute:#6d6358;
+--disp:"Limelight",Georgia,serif;--serif:"Spectral",Georgia,serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:clip}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 19px/1.65 var(--serif);-webkit-font-smoothing:antialiased}
+a{color:inherit}:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.m-progress{background:var(--brass)}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1.05;margin:0}
+h2{font-size:clamp(38px,5.4vw,72px)}
+.kick{font:600 13px/1.4 var(--serif);letter-spacing:.3em;text-transform:uppercase;color:var(--wine);margin:0 0 14px}
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 17px/1 var(--serif);text-decoration:none;padding:16px 26px;background:var(--brass);color:var(--velvet2);border:0;cursor:pointer;white-space:nowrap;clip-path:polygon(10px 0,calc(100% - 10px) 0,100% 50%,calc(100% - 10px) 100%,10px 100%,0 50%);transition:background .2s,transform .2s}
+.btn:hover{background:var(--brass2);transform:translateY(-2px)}.btn:active{transform:scale(.97)}
+.btn.dark{background:var(--velvet);color:var(--brass2)}
+.btn.dark:hover{background:var(--wine)}
+
+.bar{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s;color:var(--brass2)}
+.bar.solid{background:rgba(21,42,36,.96);backdrop-filter:blur(8px)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:12px}
+.logo{font:400 24px/1 var(--disp);text-decoration:none;white-space:nowrap;letter-spacing:.04em}
+.bar nav{display:flex;gap:26px;align-items:center;font:600 16px/1 var(--serif)}
+.bar nav a{text-decoration:none}.bar nav a:not(.btn):hover{color:#fff}
+.bar nav .btn{padding:11px 18px;font-size:15px}
+@media (max-width:820px){.bar nav a:not(.btn){display:none}}
+
+.hero{background:radial-gradient(ellipse at 70% 30%,#2c5246,var(--velvet2) 70%);color:var(--cream);padding:130px 0 90px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(201,164,92,.06) 0 1px,transparent 1px 60px)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:50px;align-items:center}
+.hero h1{font-size:clamp(60px,9vw,128px);color:var(--brass2);line-height:.92}
+.hero h1 span{display:block;font:italic 400 clamp(22px,2.6vw,34px)/1.2 var(--serif);color:var(--cream);margin-top:18px;letter-spacing:.02em}
+.lede{font-size:20px;max-width:28em;margin:24px 0 30px;color:#d8d2c4}
+.ctas{display:flex;gap:16px;flex-wrap:wrap}
+.sign{position:relative;transform:rotate(2deg)}
+.sign img{display:block;width:100%;height:auto;border:10px solid #2a2018;box-shadow:0 40px 70px -30px #000}
+.sign:after{content:"";position:absolute;left:50%;top:-60px;width:2px;height:60px;background:var(--brass);box-shadow:-80px 0 0 var(--brass)}
+.ornament{display:flex;align-items:center;gap:16px;color:var(--brass);margin:0 0 24px}
+.ornament:before,.ornament:after{content:"";height:1px;flex:1;background:currentColor;max-width:80px}
+@media (max-width:860px){.hero .wrap{grid-template-columns:1fr}.sign{max-width:420px;margin-top:30px}}
+
+/* loupe */
+.snoop{padding:110px 0;background:var(--cream)}
+.snoop .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end;margin-bottom:40px}
+.snoop .head p{margin:0}
+.room{position:relative;border:12px solid #2a2018;box-shadow:0 30px 60px -30px rgba(0,0,0,.6);cursor:none;touch-action:none;overflow:hidden;aspect-ratio:16/9;background:#000}
+.room img{width:100%;height:100%;object-fit:cover;display:block;filter:sepia(.35) brightness(.7);transition:filter .4s}
+.lens{position:absolute;width:220px;height:220px;border-radius:50%;left:0;top:0;transform:translate(-50%,-50%);pointer-events:none;border:8px solid var(--brass);box-shadow:0 0 0 3px #2a2018,0 20px 40px rgba(0,0,0,.6),inset 0 0 30px rgba(0,0,0,.3);background-repeat:no-repeat;opacity:0;transition:opacity .25s}
+.lens:after{content:"";position:absolute;right:-74px;bottom:-62px;width:90px;height:22px;background:#2a2018;border:3px solid var(--brass);border-radius:6px;transform:rotate(40deg);transform-origin:left center}
+.room.on .lens{opacity:1}
+.room .hint{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:rgba(21,42,36,.88);color:var(--brass2);padding:14px 20px;font:400 20px/1.2 var(--disp);letter-spacing:.04em;pointer-events:none;transition:opacity .3s;text-align:center}
+.room.on .hint{opacity:0}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.tab{font:600 15px/1 var(--serif);padding:11px 16px;border:2px solid var(--velvet);background:transparent;cursor:pointer;transition:background .2s,color .2s}
+.tab[aria-pressed="true"],.tab:hover{background:var(--velvet);color:var(--brass2)}
+@media (max-width:860px){.snoop .head{grid-template-columns:1fr}.lens{width:150px;height:150px}.room{aspect-ratio:4/3}}
+
+/* booths */
+.booths{padding:110px 0;background:var(--velvet);color:var(--cream)}
+.booths .kick{color:var(--brass)}
+.bgrid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:18px;margin-top:44px}
+.bgrid figure{margin:0;position:relative;overflow:hidden;border:6px solid #2a2018}
+.bgrid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.bgrid figure:hover img{transform:scale(1.06)}
+.bgrid figcaption{position:absolute;left:0;bottom:0;background:var(--brass);color:var(--velvet2);font:600 14px/1 var(--serif);padding:8px 12px;letter-spacing:.08em}
+.g1{grid-column:span 7;height:420px}.g2{grid-column:span 5;height:420px}.g3{grid-column:span 4;height:300px}.g4{grid-column:span 8;height:300px}
+@media (max-width:760px){.g1,.g2,.g3,.g4{grid-column:span 12;height:260px}}
+
+.words{padding:120px 0;text-align:center;background:var(--cream)}
+.words p{font:400 clamp(30px,4.4vw,56px)/1.2 var(--disp);max-width:18em;margin:0 auto;color:var(--velvet)}
+.words .stars{color:var(--brass);letter-spacing:.3em;margin-bottom:20px;font-size:22px}
+.words small{display:block;margin-top:22px;color:var(--mute);font-size:16px}
+
+.visit{padding:110px 0;background:#ebe2d0}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}
+.ticket{background:var(--cream);border:2px dashed var(--velvet);padding:28px 30px;position:relative;margin-top:22px}
+.ticket:before,.ticket:after{content:"";position:absolute;top:50%;width:26px;height:26px;border-radius:50%;background:#ebe2d0;transform:translateY(-50%)}
+.ticket:before{left:-14px}.ticket:after{right:-14px}
+.ticket dl{display:grid;grid-template-columns:auto 1fr;gap:10px 20px;margin:0}
+.ticket dt{font:600 14px/1.6 var(--serif);letter-spacing:.14em;text-transform:uppercase;color:var(--wine)}
+.ticket dd{margin:0}
+form{align-self:start;background:var(--velvet);color:var(--cream);padding:30px;display:grid;gap:14px}
+label{font:600 13px/1 var(--serif);letter-spacing:.18em;text-transform:uppercase;color:var(--brass2)}
+form input,form textarea{width:100%;margin-top:6px;font:400 18px/1.4 var(--serif);padding:12px 14px;border:1px solid var(--brass);background:var(--velvet2);color:var(--cream)}
+form input:focus,form textarea:focus{outline:2px solid var(--brass2)}
+form textarea{min-height:110px;resize:vertical}
+form .small{font-size:15px;color:#bdb4a2;margin:0}
+@media (max-width:860px){.visit .wrap{grid-template-columns:1fr}}
+
+footer{background:var(--velvet2);color:#bdb4a2;padding:40px 0;font-size:16px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{font:400 22px/1 var(--disp);color:var(--brass2)}
+</style>
+</head>
+<body>
+<div class="m-progress"></div>
+<header class="bar solid" id="bar"><div class="wrap">
+ <a class="logo" href="#top">Snoopers</a>
+ <nav><a href="#snoop">Snoop around</a><a href="#booths">Booths</a><a href="#visit">Hours</a><a class="btn" href="tel:+14844261173">Call</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap">
+  <div data-m="hero-copy">
+   <p class="ornament">Est. in Quakertown</p>
+   <h1>Snoopers<span>antiques &amp; uniques on Station Road</span></h1>
+   <p class="lede">An antique shop that's organized, fairly priced and different every weekend. Come in for one thing and leave with the thing you didn't know you were looking for.</p>
+   <div class="ctas"><a class="btn" href="#snoop">Start snooping</a><a class="btn dark" href="#visit" style="box-shadow:inset 0 0 0 2px var(--brass)">Weekend hours</a></div>
+  </div>
+  <div class="sign" data-m="rise"><img src="img/p1.jpg" alt="The carved wooden Snoopers Antiques and Uniques sign" width="1600" height="1318"></div>
+ </div>
+</section>
+
+<section class="snoop" id="snoop">
+ <div class="wrap">
+  <div class="head" data-m="rise">
+   <div><p class="kick">Have a look</p><h2>Snoop around</h2></div>
+   <p>Move the magnifying glass over the shop floor (drag with a finger on your phone). Pick a different aisle below. The real thing is better, and it's open Friday through Sunday.</p>
+  </div>
+  <div class="room" id="room" data-m="rise">
+   <img id="rimg" src="img/p6.jpg" alt="A wide view of the shop floor filled with antiques, furniture and decor" width="1600" height="1200">
+   <div class="lens" id="lens" aria-hidden="true"></div>
+   <div class="hint">Hover or drag to snoop</div>
+  </div>
+  <div class="tabs" role="group" aria-label="Choose an aisle">
+   <button class="tab" type="button" data-src="img/p6.jpg" aria-pressed="true">Main floor</button>
+   <button class="tab" type="button" data-src="img/p3.jpg" aria-pressed="false">The fountain aisle</button>
+   <button class="tab" type="button" data-src="img/p5.jpg" aria-pressed="false">Shelves &amp; cupboards</button>
+   <button class="tab" type="button" data-src="img/p2.jpg" aria-pressed="false">Jewelry table</button>
+  </div>
+ </div>
+</section>
+
+<section class="booths" id="booths">
+ <div class="wrap">
+  <p class="kick" data-m="rise">Booth by booth</p>
+  <h2 data-m="rise">Every corner<br>is a little different</h2>
+  <div class="bgrid">
+   <figure class="g1" data-m="reveal"><img src="img/p4.jpg" alt="Booths with vintage furniture and signs" loading="lazy" width="1600" height="900"><figcaption>Furniture &amp; signs</figcaption></figure>
+   <figure class="g2" data-m="reveal"><img src="img/p2.jpg" alt="A table of jewelry, trinkets and collectibles" loading="lazy" width="1600" height="1200"><figcaption>Trinkets</figcaption></figure>
+   <figure class="g3" data-m="reveal"><img src="img/p5.jpg" alt="A booth with cupboards and decor" loading="lazy" width="1600" height="900"><figcaption>Cupboards</figcaption></figure>
+   <figure class="g4" data-m="reveal"><img src="img/p3.jpg" alt="An aisle with a garden fountain and home decor" loading="lazy" width="1600" height="900"><figcaption>Home &amp; garden</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="words">
+ <div class="wrap">
+  <div class="stars" aria-hidden="true">★★★★★</div>
+  <p data-m="words">Super cool place to stop by. You never know what you might discover.</p>
+  <small>From a Google review · 4.7 stars overall. Another reviewer adds: great prices, and organized.</small>
+ </div>
+</section>
+
+<section class="visit" id="visit">
+ <div class="wrap">
+  <div data-m="rise">
+   <p class="kick">Weekends only</p>
+   <h2>Come snoop in person</h2>
+   <div class="ticket">
+    <dl>
+     <dt>Where</dt><dd>201 Station Rd, Suite 370<br>Quakertown, PA 18951</dd>
+     <dt>Fri</dt><dd>9 AM to 9 PM</dd>
+     <dt>Sat</dt><dd>9 AM to 9 PM</dd>
+     <dt>Sun</dt><dd>10 AM to 5 PM</dd>
+     <dt>Mon–Thu</dt><dd>Closed</dd>
+     <dt>Call</dt><dd><a href="tel:+14844261173">(484) 426-1173</a></dd>
+    </dl>
+   </div>
+   <p style="font-size:15px;color:var(--mute)">Holiday hours may differ.</p>
+   <a class="btn dark" href="https://www.google.com/maps/search/?api=1&amp;query=Snoopers+Antiques+201+Station+Rd+Quakertown+PA" target="_blank" rel="noopener">Get directions</a>
+  </div>
+  <form id="f" data-m="rise">
+   <h3 style="font-size:30px;color:var(--brass2)">Hunting for something?</h3>
+   <div><label for="nm">Your name</label><input id="nm" required autocomplete="name"></div>
+   <div><label for="ms">What should we keep an eye out for?</label><textarea id="ms" required placeholder="A mantel clock, Pyrex in a certain pattern, a dresser..."></textarea></div>
+   <button class="btn" type="submit">Open the email</button>
+   <p class="small">This opens your email app with your note filled in. Nothing sends until you press send.</p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+ <div><b>Snoopers Antiques &amp; Uniques</b><br>201 Station Rd, Suite 370, Quakertown, PA · (484) 426-1173</div>
+ <div style="max-width:30em">Preview concept by Clearpath Web Design. Not the official Snoopers site yet. Photos were posted on Google Maps by visitors.</div>
+</div></footer>
+
+<script src="motion.js"></script>
+<script>
+(function(){
+ var room=document.getElementById('room'),lens=document.getElementById('lens'),img=document.getElementById('rimg'),Z=2.6;
+ function set(){lens.style.backgroundImage='url('+img.getAttribute('src')+')'}
+ function move(x,y){var r=room.getBoundingClientRect(),px=x-r.left,py=y-r.top;
+  if(px<0||py<0||px>r.width||py>r.height){room.classList.remove('on');return}
+  room.classList.add('on');lens.style.left=px+'px';lens.style.top=py+'px';
+  var lw=lens.offsetWidth/2;lens.style.backgroundSize=(r.width*Z)+'px '+(r.height*Z)+'px';
+  lens.style.backgroundPosition=(-(px*Z-lw))+'px '+(-(py*Z-lw))+'px'}
+ room.addEventListener('pointermove',function(e){move(e.clientX,e.clientY)});
+ room.addEventListener('pointerdown',function(e){move(e.clientX,e.clientY)});
+ room.addEventListener('pointerleave',function(){room.classList.remove('on')});
+ set();
+ document.querySelectorAll('.tab').forEach(function(t){t.addEventListener('click',function(){
+  document.querySelectorAll('.tab').forEach(function(o){o.setAttribute('aria-pressed','false')});t.setAttribute('aria-pressed','true');
+  img.src=t.dataset.src;img.alt=t.textContent+' at Snoopers';set()})});
+ document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();
+  location.href='mailto:snoopersquakertown@gmail.com?subject='+encodeURIComponent('Looking for something: '+document.getElementById('nm').value)+'&body='+encodeURIComponent(document.getElementById('ms').value+'\n')});
+})();
+</script>
+</body>
+</html>
