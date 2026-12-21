@@ -307,7 +307,7 @@ function land() {
   if (Math.abs(dx) > lim) { loose.push({...fall, x: fall.x, y: fall.y, vx: Math.sign(dx) * r * 2.2, vy: -r * 1.2, a: 0, va: Math.sign(dx) * 3}); fall = null; tell('Off the side', n ? 'That one missed. The rest are still standing.' : 'The cone is still empty. Wait until the scoop is right over it.'); busy = 1.6; return; }
   stack.push({k: fall.k, seed: fall.seed, x: n ? under + dx : dx * .4, sq: 1}); fall = null; busy = 1.6; tally();
   // does any level now carry more weight to one side than it can hold?
-  for (let i = -1; i < stack.length - 1; i++) { const above = stack.slice(i + 1), c = above.reduce((s, q) => s + q.x, 0) / above.length, foot = i < 0 ? 0 : stack[i].x; if (Math.abs(c - foot) > (i < 0 ? .86 : .8)) return topple(i + 1, Math.sign(c - foot)); }
+  for (let i = -1; i < stack.length - 1; i++) { const above = stack.slice(i + 1), c = above.reduce((s, q) => s + q.x, 0) / above.length, foot = i < 0 ? 0 : stack[i].x; if (Math.abs(c - foot) > (i < 0 ? .72 : .6) - Math.min(.2, stack.length * .014)) return topple(i + 1, Math.sign(c - foot)); }
 }
 function topple(from, dir) { const count = stack.length; best = Math.max(best, count - 1); setTimeout(() => {
   stack.splice(from).forEach((s, i) => loose.push({k: s.k, seed: s.seed, x: s.x * r, y: topY(from + i), vx: dir * r * (1.2 + i * .75), vy: -r * (1.4 + i * .3), a: 0, va: dir * (1.5 + i * .4)}));
