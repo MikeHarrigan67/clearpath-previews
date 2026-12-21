@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Downtown Records &amp; Tapes, Pottstown, PA</title>
+<meta name="description" content="Vinyl, cassettes, CDs, guitars and band tees at 51 N Charlotte St in Pottstown, Pennsylvania. The shop buys, sells and trades. Call (610) 323-8457.">
+<meta name="theme-color" content="#7d1424">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{
+  --paint:#8a1628;   /* the storefront */
+  --shade:#520a17;
+  --lime:#d3ee3a;    /* the window lettering */
+  --glass:#14110f;   /* the black board behind it */
+  --cubby:#e9dfc6;   /* the cassette shelves */
+  --card:#fbf8ef;
+  --ink:#1d2a55;     /* ballpoint */
+  --script:'Yellowtail',cursive;
+  --text:'Familjen Grotesk',sans-serif;
+  --hand:'Nanum Pen Script',cursive;
+  --out:cubic-bezier(.23,1,.32,1);
+  --pad:clamp(20px,4.4vw,72px);
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+main{overflow-x:clip}
+body{font:400 19px/1.5 var(--text);color:var(--cubby);background:var(--glass);overflow-x:hidden}
+img{display:block;width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em}
+h2{font:400 clamp(58px,8.6vw,142px)/.86 var(--script);text-wrap:balance}
+p{text-wrap:pretty}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid var(--lime);outline-offset:4px;border-radius:4px}
+::selection{background:var(--lime);color:var(--glass)}
+
+/* ---------- the painted shopfront ---------- */
+.front{position:relative;min-height:100svh;padding:26px var(--pad) 54px;display:grid;grid-template-rows:auto 1fr;background:
+  radial-gradient(90% 70% at 36% 30%,rgba(255,150,130,.24),transparent 70%),
+  repeating-linear-gradient(92deg,rgba(255,255,255,.018) 0 2px,transparent 2px 7px,rgba(0,0,0,.05) 7px 8px,transparent 8px 17px),
+  linear-gradient(#94182c,#6d0f1f)}
+/* raised moulding, like the panels under the windows */
+.front::before{content:"";position:absolute;inset:84px calc(var(--pad) - 26px) 26px;pointer-events:none;border-radius:2px;
+  box-shadow:inset 0 0 0 1px rgba(255,190,180,.22),inset 5px 6px 0 -1px rgba(60,4,14,.55),inset -4px -5px 0 -1px rgba(255,150,140,.2),inset 16px 18px 26px -14px rgba(50,2,12,.6)}
+.top{position:relative;display:flex;justify-content:space-between;gap:20px;font-weight:700;font-size:17px;padding-bottom:26px}
+.top nav{display:flex;gap:26px}
+.top a{white-space:nowrap;padding:5px 0;margin:-5px 0}
+.deck{position:relative;display:grid;grid-template-columns:minmax(0,1.72fr) minmax(300px,1fr);gap:clamp(26px,4vw,66px);align-items:center;max-width:1500px;width:100%;margin:0 auto;padding:22px 0 10px}
+
+/* ---------- the cassette. 1u = a thousandth of its width ---------- */
+.tape{container-type:inline-size;perspective:1800px;position:relative;width:100%;max-width:calc((100svh - 270px)*1.55);margin:0 auto;filter:drop-shadow(0 34px 26px rgba(40,0,8,.55))}
+.turner{position:relative;aspect-ratio:1000/640;transform-style:preserve-3d;transition:transform .85s var(--out)}
+.tape.b .turner{transform:rotateY(180deg)}
+.side{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.back{transform:rotateY(180deg)}
+.tape:not(.b) .back,.tape.b .face{pointer-events:none}
+.side>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.pack{position:absolute;top:47%;width:49cqw;aspect-ratio:1;margin:-24.5cqw 0 0 -24.5cqw;border-radius:50%;background:
+  conic-gradient(from 40deg,transparent 0 6%,rgba(255,214,180,.4) 11%,transparent 17% 48%,rgba(255,214,180,.26) 56%,transparent 63%),
+  repeating-radial-gradient(circle,rgba(0,0,0,.34) 0 .7px,transparent .9px 2.6px),
+  #4a2b1f;box-shadow:0 0 0 1px #20100a}
+.pack.l{left:28.8%}.pack.r{left:71.2%}
+.clip{position:absolute;inset:2.2cqw;border-radius:2cqw;overflow:hidden}
+.clip .pack{margin-top:-24.5cqw}
+.sticker{position:absolute;left:6%;right:6%;top:6.5%;height:32.5%;background:var(--glass);border-radius:1cqw;color:var(--lime);display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 .3cqw .5cqw rgba(0,0,0,.5),inset 0 0 0 .35cqw var(--glass),inset 0 0 0 .55cqw var(--lime)}
+h1{font:400 13.2cqw/.82 var(--script);color:var(--lime);transform:rotate(-2deg);margin-top:.5cqw}
+.sticker p{font-weight:700;font-size:3.1cqw;line-height:1;margin-top:1.5cqw}
+.side-mark{position:absolute;left:46%;width:8%;top:41.4%;text-align:center;font:700 5cqw/1 var(--text);color:var(--lime)}
+/* the pencil turns about the right hub */
+.pencil{position:absolute;left:71.2%;top:47%;width:0;height:0;z-index:3;touch-action:none;cursor:grab}
+.pencil:focus-visible{outline:0}.face:has(.pencil:focus-visible) .hit{outline:3px solid var(--lime);outline-offset:-9cqw}
+.pencil:active{cursor:grabbing}
+.pencil svg{position:absolute;left:0;top:-4cqw;width:46cqw;height:8cqw;overflow:visible;filter:drop-shadow(1cqw 2.2cqw 1cqw rgba(0,0,0,.5))}
+.hit{position:absolute;left:71.2%;top:47%;width:56cqw;aspect-ratio:1;margin:-28cqw 0 0 -28cqw;border-radius:50%;touch-action:none;cursor:grab;z-index:2}
+.hit:active{cursor:grabbing}
+
+.hint{position:absolute;right:23%;top:66.5%;color:var(--lime);font:400 max(4.2cqw,20px)/1 var(--hand);white-space:nowrap;display:flex;gap:1.4cqw;transform:rotate(-3deg);transition:opacity .3s;pointer-events:none}
+.hint svg{width:max(4.4cqw,20px);margin-top:-1.8cqw;transform:scaleX(-1)}
+
+/* side B: write on it */
+.lines{position:absolute;left:6%;right:6%;top:6.5%;height:42%;background:var(--card);border-radius:1cqw;padding:2.2cqw 3.4cqw 2.6cqw;color:var(--ink);display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 .3cqw .5cqw rgba(0,0,0,.5)}
+.lines b{font-size:max(2.5cqw,14px);line-height:1.1;color:var(--paint)}
+.lines input{width:100%;border:0;border-bottom:1.5px solid #9fb0d6;background:none;font:400 max(4.6cqw,20px)/1 var(--hand);padding:0 .2em;height:5.4cqw;border-radius:0}
+.lines input::placeholder{color:#6572a0;opacity:1}
+
+/* buttons, as on a tape deck */
+.keys{position:relative;display:flex;gap:5px;margin:clamp(18px,3vh,34px) auto 0;width:max-content;max-width:100%;padding:7px;background:#1b1715;border-radius:7px;box-shadow:0 10px 18px -8px rgba(30,0,6,.8),inset 0 1px 0 #453c37}
+.key{min-height:50px;padding:0 20px;font-weight:700;font-size:17px;color:#1b1715;background:linear-gradient(#f3ead4,#cfc3a6);border-radius:3px;box-shadow:0 4px 0 #8c8168;transition:transform .12s var(--out),box-shadow .12s,background .15s;white-space:nowrap}
+.key:active,.key[aria-pressed=true]{transform:translateY(3px);box-shadow:0 1px 0 #8c8168}
+.key[aria-pressed=true]{background:var(--lime)}
+@media (hover:hover){.key:hover{background:var(--lime)}}
+
+/* ---------- the paper insert ---------- */
+.insert{position:relative;background:var(--card);color:var(--ink);padding:24px 26px 22px 30px;transform:rotate(1.6deg);box-shadow:0 24px 30px -16px rgba(40,0,8,.7),0 2px 0 #d8d0ba;border-left:9px solid var(--lime)}
+.insert h2{font:700 19px/1.25 var(--text);color:var(--paint);padding-bottom:10px;border-bottom:2px solid var(--paint)}
+.insert ol{list-style:none;padding:0}
+.insert li{border-bottom:1.5px solid #bcc8e4}
+.insert li button{position:relative;display:flex;width:100%;gap:.55em;align-items:center;text-align:left;font:400 clamp(27px,2.3vw,34px)/1 var(--hand);padding:.24em 0 .16em;color:var(--ink);min-height:46px}
+.insert li button::before{content:"";position:absolute;inset:18% -8px 14% -6px;background:var(--lime);transform:scaleX(0) skewX(-8deg);transform-origin:0 50%;transition:transform .35s var(--out);z-index:0}
+.insert li.on button::before{transform:scaleX(1) skewX(-8deg)}
+.insert li span{position:relative}
+.insert .say{min-height:3em;margin-top:14px;font-size:18px;line-height:1.45;color:#2a2523}
+
+/* ---------- the run of tape between sections ---------- */
+.ribbon{display:block;width:100%;height:clamp(60px,9vw,130px);position:relative;z-index:2;margin:calc(clamp(60px,9vw,130px)/-2) 0;pointer-events:none}
+
+/* ---------- shop floor ---------- */
+.floor{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);background:var(--glass)}
+.floor .pic{overflow:hidden}
+.floor .pic img{height:100%;max-height:1150px;object-fit:cover;object-position:50% 70%}
+.floor .txt{padding:clamp(80px,11vw,180px) var(--pad) clamp(70px,8vw,130px) clamp(26px,5vw,84px);align-self:center}
+.floor h2{color:var(--lime)}
+.floor p{margin-top:28px;max-width:29em}
+
+/* ---------- cassettes ---------- */
+.wall{position:relative;background:var(--cubby);color:var(--glass);padding:clamp(96px,12vw,190px) 0 0}
+.wall .txt{padding:0 var(--pad);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px clamp(30px,6vw,100px);align-items:end}
+.wall h2{color:var(--paint)}
+.az{display:flex;justify-content:space-between;padding:clamp(30px,4vw,56px) var(--pad) 12px;font-weight:700;font-size:clamp(15px,2.1vw,32px);line-height:1}
+.wall img{height:min(74vw,1000px);object-fit:cover;object-position:50% 40%}
+
+/* ---------- buy, sell, trade ---------- */
+.deal{background:var(--paint);padding:clamp(100px,11vw,170px) 0 clamp(80px,9vw,140px) var(--pad);display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 clamp(34px,6vw,110px);align-items:center}
+.deal h2{color:var(--lime);font-size:clamp(84px,15.6vw,262px);line-height:.8}
+.deal h2 span{display:block}.deal h2 span:nth-child(2){padding-left:.42em}.deal h2 span:nth-child(3){padding-left:.1em}
+.deal p{max-width:27em}.deal img{aspect-ratio:1.9;object-fit:cover;margin-bottom:34px}
+.deal p+p{margin-top:16px}
+
+/* ---------- guitars ---------- */
+.gtr{background:var(--glass);padding-top:clamp(70px,8vw,120px);padding-bottom:clamp(70px,9vw,140px)}
+.gtr img{aspect-ratio:1040/410}
+.gtr .txt{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px clamp(30px,6vw,100px);padding:clamp(34px,4.4vw,64px) var(--pad) 0;align-items:end}
+.gtr h2{color:var(--lime)}
+
+/* ---------- visit: the week is a stack of tapes in a cubby ---------- */
+.visit{position:relative;background:var(--cubby);color:var(--glass)}
+.visit .pic img{height:min(62vw,900px);object-fit:cover;object-position:50% 88%}
+.visit .txt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:40px clamp(30px,6vw,100px);padding:clamp(56px,7vw,110px) var(--pad) clamp(60px,8vw,120px);align-items:start}
+.visit h2{color:var(--paint);font-size:clamp(60px,7.4vw,122px)}
+address{font-style:normal;margin-top:24px;font-size:22px;line-height:1.35}
+.links{margin-top:14px;font-weight:700;font-size:20px;line-height:2}
+.links a{display:block;width:max-content;max-width:100%}
+.cubby{padding:16px 16px 0;background:linear-gradient(#a5987a,#cdbf9c 30%,#b8aa88);box-shadow:inset 0 0 0 9px #f3ead2,inset 0 0 0 10px #a89a7a,inset 14px 18px 26px rgba(50,38,14,.55),0 14px 24px -12px rgba(60,44,14,.6)}
+.cubby ul{list-style:none;padding:9px 10px 9px;display:grid;gap:3px}
+.cubby li{--c:#1b1714;--k:#f6f0df;position:relative;display:flex;justify-content:space-between;align-items:center;gap:14px;height:clamp(50px,4.3vw,62px);padding:0 clamp(14px,1.6vw,24px) 0 clamp(34px,3vw,46px);background:linear-gradient(rgba(255,255,255,.3),transparent 16% 80%,rgba(0,0,0,.35)),var(--c);color:var(--k);border-radius:3px;box-shadow:0 2px 2px rgba(40,28,8,.6)}
+.cubby li::before{content:"";position:absolute;left:0;top:0;bottom:0;width:clamp(20px,1.8vw,28px);background:var(--k);opacity:.9;border-radius:3px 0 0 3px;box-shadow:inset -3px 0 0 rgba(0,0,0,.25)}
+.cubby li:nth-child(2){--c:#e8e2d2;--k:#8a1628;margin-right:9px}.cubby li:nth-child(3){--c:#8a1628;--k:#f6f0df;margin-left:7px}.cubby li:nth-child(4){--c:#25366e;--k:#f0e7cf}.cubby li:nth-child(5){--c:#f1ead8;--k:#1b1714;margin-right:5px}.cubby li:nth-child(6){--c:#14110f;--k:#d3ee3a;margin-left:4px}.cubby li:nth-child(7){--c:#b5431f;--k:#fff4dc}
+.cubby li b{font:700 clamp(18px,1.6vw,24px)/1 var(--text);letter-spacing:.01em}.cubby li span{font:400 clamp(25px,2.1vw,32px)/1 var(--hand);white-space:nowrap}
+.cubby li.today{transform:translateX(-22px);box-shadow:0 5px 8px rgba(40,28,8,.6)}
+.now{font-weight:700;font-size:21px;margin-bottom:16px}
+.ahead{margin-top:18px}
+footer{background:var(--glass);color:#c9bfa8;padding:26px var(--pad);font-size:15px}
+
+@media (max-width:900px){
+  body{font-size:18px}
+  .front{padding:18px 18px 44px;min-height:0}.front::before{inset:94px 6px 14px}
+  .top{font-size:16px;padding-bottom:18px;flex-direction:column-reverse;gap:6px}.top nav a:first-child{display:none}
+  .deck{grid-template-columns:minmax(0,1fr);gap:26px;padding-top:26px}
+  .tape{max-width:640px}
+  .key{padding:0 15px}
+  .insert{padding:18px 18px 16px 20px;transform:rotate(.8deg)}
+  .insert li button{font-size:29px;min-height:44px}
+  .lines{height:66%;padding:2.4cqw 3.4cqw}.lines input{height:12.4cqw}
+  .floor,.wall .txt,.deal,.gtr .txt,.visit .txt{grid-template-columns:minmax(0,1fr)}
+  .floor .txt{padding:46px var(--pad) 90px}.floor .pic img{max-height:120vw}
+  h2{font-size:19vw}
+  .az{flex-wrap:wrap;justify-content:flex-start;gap:9px 0}.az span{width:11.1%;font-size:20px}
+  .wall img{height:118vw}
+  .deal h2{font-size:31vw}.deal{padding-left:0}.deal h2,.deal p{margin-left:var(--pad);margin-right:var(--pad)}.deal div{margin-top:44px}
+  .gtr .pic{overflow:hidden}.gtr img{width:170%;max-width:none;margin-left:-8%}
+  .visit .pic img{height:96vw;object-position:24% 100%}.cubby{margin:0 -8px}.cubby li.today{transform:translateX(-12px)}
+  .visit h2{font-size:17vw}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="front" aria-label="Downtown Records and Tapes">
+  <div class="top"><span data-now></span><nav aria-label="Contact"><a href="#visit">Hours and address</a><a href="tel:+16103238457">(610) 323-8457</a></nav></div>
+  <div class="deck">
+    <div>
+      <div class="tape" id="tape">
+        <div class="turner">
+          <div class="side face">
+            <svg viewBox="0 0 1000 640" aria-hidden="true">
+              <defs>
+                <linearGradient id="sh" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5b4a48"/><stop offset=".35" stop-color="#2b2220"/><stop offset="1" stop-color="#171210"/></linearGradient>
+                <radialGradient id="sc"><stop stop-color="#e8e4da"/><stop offset="1" stop-color="#77736b"/></radialGradient>
+              </defs>
+              <rect width="1000" height="640" rx="30" fill="url(#sh)"/>
+              <rect x="22" y="22" width="956" height="596" rx="20" fill="#241b18"/>
+            </svg>
+            <div class="clip"><i class="pack l" id="pl"></i><i class="pack r" id="pr"></i></div>
+            <svg viewBox="0 0 1000 640" aria-hidden="true">
+              <defs>
+                <g id="hub"><circle r="112" fill="#efe9da"/><circle r="112" fill="none" stroke="#b9b09a" stroke-width="3"/><circle r="84" fill="none" stroke="#cfc6b0" stroke-width="8"/><circle r="55" fill="#120d0b"/>
+                  <g fill="#efe9da"><path id="th" d="M-9-56h18v24q-9 7-18 0z"/><use href="#th" transform="rotate(60)"/><use href="#th" transform="rotate(120)"/><use href="#th" transform="rotate(180)"/><use href="#th" transform="rotate(240)"/><use href="#th" transform="rotate(300)"/></g>
+                  <path d="M-4-108h8v22h-8z" fill="#8a1628"/></g>
+                <linearGradient id="gl" x1="0" y1="0" x2="1" y2=".7"><stop stop-color="#fff" stop-opacity=".26"/><stop offset=".3" stop-color="#fff" stop-opacity=".03"/><stop offset=".52" stop-color="#fff" stop-opacity=".12"/><stop offset=".56" stop-color="#fff" stop-opacity="0"/></linearGradient>
+              </defs>
+              <g transform="translate(288 301)"><g id="hl"><use href="#hub"/></g></g>
+              <g transform="translate(712 301)"><g id="hr"><use href="#hub"/></g></g>
+              <!-- tape across the heads -->
+              <path id="run" fill="none" stroke="#6b4030" stroke-width="5"/>
+              <path d="M168 640 192 520H808l24 120z" fill="#1c1513" stroke="#5b4a48" stroke-width="3"/>
+              <circle cx="300" cy="588" r="17" fill="#0c0807"/><circle cx="700" cy="588" r="17" fill="#0c0807"/><rect x="386" y="574" width="30" height="30" rx="4" fill="#0c0807"/><rect x="584" y="574" width="30" height="30" rx="4" fill="#0c0807"/>
+              <g fill="url(#sc)" stroke="#2a2320"><circle cx="44" cy="44" r="13"/><circle cx="956" cy="44" r="13"/><circle cx="44" cy="596" r="13"/><circle cx="956" cy="596" r="13"/><circle cx="500" cy="556" r="11"/></g>
+              <g stroke="#2a2320" stroke-width="3"><path d="M36 38 52 50M948 50 964 38M36 602 52 590M950 588 962 604M492 556h16"/></g>
+              <path d="M30 0H970Q1000 0 1000 30V610Q1000 640 970 640H30Q0 640 0 610V30Q0 0 30 0Z" fill="url(#gl)"/>
+            </svg>
+            <div class="sticker"><h1>Downtown</h1><p>Records &amp; Tapes, Pottstown</p></div>
+            <span class="side-mark" aria-hidden="true">A</span>
+            <p class="hint" id="hint">Turn the pencil to wind it<svg viewBox="0 0 60 44" aria-hidden="true"><path d="M54 38C30 42 10 30 12 6M3 17 12 5l11 9" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></p>
+            <div class="hit" id="hit"></div>
+            <div class="pencil" id="pencil" role="slider" tabindex="0" aria-label="Pencil in the reel. Wind the tape through side A" aria-valuemin="1" aria-valuemax="7" aria-valuenow="1" aria-valuetext="Vinyl">
+              <svg viewBox="0 0 460 80" aria-hidden="true">
+                <path d="M0 40 62 17v46z" fill="#e7c08d"/><path d="M0 40 20 32.500v15z" fill="#26211f"/>
+                <path d="M62 17q12 6 0 15 12 8 0 16 12 8 0 15H372V17z" fill="#f2b51d"/><path d="M60 32H372V17H62z" fill="#ffd35a"/><path d="M60 48H372V63H62z" fill="#c98a0c"/>
+                <text x="190" y="46" font-family="Familjen Grotesk" font-weight="700" font-size="16" fill="#7a4d00">No. 2</text>
+                <path d="M372 15h42v50h-42z" fill="#b8bcae"/><path d="M380 15v50M390 15v50M400 15v50" stroke="#7f8475" stroke-width="3"/><path d="M414 16h24q18 0 18 24t-18 24h-24z" fill="#e58f8b"/><path d="M414 16h24q14 0 17 12h-41z" fill="#f4b0ab"/>
+              </svg>
+            </div>
+          </div>
+          <div class="side back" id="back" inert>
+            <svg viewBox="0 0 1000 640" aria-hidden="true"><rect width="1000" height="640" rx="30" fill="url(#sh)"/><rect x="22" y="22" width="956" height="596" rx="20" fill="#241b18"/>
+              <circle cx="288" cy="301" r="236" fill="#4a2b1f"/><circle cx="288" cy="301" r="190" fill="none" stroke="#5d3a2b" stroke-width="3"/><circle cx="288" cy="301" r="214" fill="none" stroke="#38201a" stroke-width="3"/>
+              <use href="#hub" x="288" y="301"/><use href="#hub" x="712" y="301"/>
+              <path d="M168 640 192 520H808l24 120z" fill="#1c1513" stroke="#5b4a48" stroke-width="3"/><circle cx="300" cy="588" r="17" fill="#0c0807"/><circle cx="700" cy="588" r="17" fill="#0c0807"/>
+              <path d="M30 0H970Q1000 0 1000 30V610Q1000 640 970 640H30Q0 640 0 610V30Q0 0 30 0Z" fill="url(#gl)"/></svg>
+            <form class="lines" id="want"><b>Side B: what are you hunting for?</b>
+              <input aria-label="First thing you are looking for" placeholder="An album, a band, a guitar" autocomplete="off"><input aria-label="Second thing" autocomplete="off"><input aria-label="Third thing" autocomplete="off">
+            </form>
+          </div>
+        </div>
+      </div>
+      <div class="keys" role="group" aria-label="Tape controls">
+        <button class="key" id="rew" type="button">Rewind</button><button class="key" id="play" type="button" aria-pressed="false">Play</button><button class="key" id="flip" type="button">Flip to side B</button>
+      </div>
+    </div>
+    <div class="insert">
+      <h2 id="card-h">Side A: what's in the shop</h2>
+      <ol id="tracks"></ol>
+      <p class="say" id="say" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<svg class="ribbon" viewBox="0 0 1440 130" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 60C200 10 330 118 560 70S900 8 1090 66s260 40 370-10" fill="none" stroke="#2c1710" stroke-width="26"/><path d="M-10 56C200 6 330 114 560 66S900 4 1090 62s260 40 370-10" fill="none" stroke="#7a4b38" stroke-width="16"/><path d="M-10 52C200 2 330 110 560 62S900 0 1090 58s260 40 370-10" fill="none" stroke="#b98068" stroke-width="2.500"/></svg>
+
+<section class="floor">
+  <div class="pic"><img src="img/floor.jpg" width="1350" height="1800" alt="The shop floor: rows of records and CDs, a line of guitars on the pegboard, band tees hanging under string lights" loading="lazy"></div>
+  <div class="txt"><h2>Start at any bin</h2><p>Records face out in the middle, CDs run edge to edge up front, and the 7-inch singles sit in their own boxes. Guitars and shirts hang over all of it.</p><p>There's street parking outside. Give yourself longer than you think you need.</p></div>
+</section>
+
+<section class="wall">
+  <div class="txt"><h2>Tapes, filed by band</h2><p>The cassettes have their own wall of cubbies. They're in alphabetical order by band, so go straight to your letter.</p></div>
+  <div class="az" aria-hidden="true" id="az"></div>
+  <img src="img/tapes.jpg" width="1350" height="1240" alt="Cream shelves packed with cassettes, spines out, sorted into cubbies" loading="lazy">
+</section>
+
+<section class="deal">
+  <h2><span>Buy,</span><span>sell,</span><span>trade</span></h2>
+  <div><img src="img/cds.jpg" width="1350" height="620" alt="Long rows of CDs, spines up, filling the front tables" loading="lazy"><p>It works in both directions here. The shop buys, sells and trades vinyl, cassettes, CDs and guitars.</p><p>If you have a collection to bring in, <a style="white-space:nowrap" href="tel:+16103238457">call (610) 323-8457</a> first and say what's in it.</p></div>
+</section>
+
+<svg class="ribbon" style="transform:scaleX(-1)" viewBox="0 0 1440 130" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 60C200 10 330 118 560 70S900 8 1090 66s260 40 370-10" fill="none" stroke="#2c1710" stroke-width="26"/><path d="M-10 56C200 6 330 114 560 66S900 4 1090 62s260 40 370-10" fill="none" stroke="#7a4b38" stroke-width="16"/><path d="M-10 52C200 2 330 110 560 62S900 0 1090 58s260 40 370-10" fill="none" stroke="#b98068" stroke-width="2.500"/></svg>
+
+<section class="gtr">
+  <div class="pic"><img src="img/guitars.jpg" width="1040" height="410" alt="Electric and acoustic guitars hanging on white pegboard between band tees" loading="lazy"></div>
+  <div class="txt"><h2>Guitars on the back wall</h2><p>Electric, acoustic and bass, with amps and parts to go with them. The vintage band tees hang in the gaps.</p></div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="pic"><img src="img/front.jpg" width="1800" height="1547" alt="The shop's dark red storefront on North Charlotte Street, with Downtown CDs Tapes Records lettered in lime in the window" loading="lazy"></div>
+  <div class="txt">
+    <div>
+      <h2>The red front on Charlotte</h2>
+      <address>51 N Charlotte St<br>Pottstown, PA 19464</address>
+      <p class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Downtown+Records+%26+Tapes%2C+51+N+Charlotte+St%2C+Pottstown%2C+PA+19464">Get directions</a><a href="tel:+16103238457">(610) 323-8457</a></p>
+    </div>
+    <div>
+      <p class="now" data-now></p>
+      <div class="cubby"><ul data-hours></ul></div>
+      <p class="ahead">Hours can shift, so call ahead before you make a trip of it.</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Downtown Records &amp; Tapes site yet. Photos were posted on Google Maps.</p></footer>
+<script>window.HOURS=[[[12,17]],null,null,[[12,18]],'Call for hours','Call for hours',[[11,19]]] /* Sunday first */</script>
+<script src="hours.js"></script>
+<script>
+/* The tape. `pos` runs 0 to 1 through side A. Both packs are sized so the amount of tape never changes,
+   and each reel turns at the speed its own size calls for, as in a real cassette. */
+(() => {
+const $ = id => document.getElementById(id);
+const TRACKS = [
+  ['Vinyl', 'Rows of records, sorted and facing out so you can flip.'],
+  ['Cassettes', 'A whole wall of them, in alphabetical order by band.'],
+  ['CDs', 'Spines up, packed tight, right by the front.'],
+  ['7-inch singles', 'In their own boxes, near the records.'],
+  ['Guitars', 'Hung on the back wall. The shop buys and trades these too.'],
+  ['Amps and parts', 'Guitar and bass amps, and the bits you broke.'],
+  ['Vintage band tees', 'Up by the string lights. Look before you leave.']
+];
+const HUB = 112, FULL = 236, TURNS = 9, calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const area = FULL * FULL - HUB * HUB;
+let pos = 0, aL = 0, aR = 0, hand = -.62, vel = 0, held = null, playing = false, now = -1, goal = null;
+const list = $('tracks');
+TRACKS.forEach(([name], i) => {
+  const li = document.createElement('li'), b = document.createElement('button');
+  b.type = 'button'; b.innerHTML = `<span>${i + 1}.</span><span>${name}</span>`;
+  b.onclick = () => { if (sideB) turn(false); stop(); goal = (i + .5) / TRACKS.length; wake(); };
+  li.append(b); list.append(li);
+});
+function paint() {
+  const rR = Math.sqrt(HUB * HUB + area * pos), rL = Math.sqrt(HUB * HUB + area * (1 - pos));
+  $('pl').style.transform = `scale(${rL / 245})`; $('pr').style.transform = `scale(${rR / 245})`;
+  $('hl').setAttribute('transform', `rotate(${aL * 57.296})`); $('hr').setAttribute('transform', `rotate(${aR * 57.296})`);
+  $('pencil').style.transform = `rotate(${hand}rad)`;
+  $('run').setAttribute('d', `M${288 - rL * .96} ${301 + rL * .28}L70 566Q74 604 110 606H890Q926 604 930 566L${712 + rR * .96} ${301 + rR * .28}`);
+  $('hint').style.opacity = pos > .3 ? 0 : 1;
+  const k = Math.min(TRACKS.length - 1, Math.floor(pos * TRACKS.length));
+  if (k !== now) {
+    now = k; [...list.children].forEach((li, i) => { li.classList.toggle('on', i === k); li.firstChild.setAttribute('aria-current', i === k); });
+    $('say').textContent = TRACKS[k][1];
+    $('pencil').setAttribute('aria-valuenow', k + 1); $('pencil').setAttribute('aria-valuetext', TRACKS[k][0]);
+  }
+}
+/* wind the right reel by d radians; returns false at either end of the tape */
+function wind(d) {
+  const next = Math.min(1, Math.max(0, pos + d / (TURNS * 6.2832))), real = (next - pos) * TURNS * 6.2832;
+  const rR = Math.sqrt(HUB * HUB + area * pos), rL = Math.sqrt(HUB * HUB + area * (1 - pos));
+  pos = next; aR += real; aL += real * rR / rL; hand += real;
+  return Math.abs(real - d) < 1e-6;
+}
+let raf = 0, last = 0;
+function wake() { if (!raf) { last = performance.now(); raf = requestAnimationFrame(tick); } }
+function tick(t) {
+  const dt = Math.min(.04, (t - last) / 1000); last = t; raf = 0;
+  if (goal !== null) {
+    const left = goal - pos; vel = Math.sign(left) * Math.min(24, Math.abs(left) * 260 + 1.2);
+    if (calm || Math.abs(left) * TURNS * 6.2832 <= Math.abs(vel * dt)) { wind(left * TURNS * 6.2832); goal = null; vel = 0; }
+  } else if (playing) vel += (2.4 - vel) * Math.min(1, dt * 5);
+  else if (held === null) vel *= Math.exp(-dt * 3.4);
+  if (held === null && Math.abs(vel) > .02 && !wind(vel * dt)) { vel = 0; if (playing) { stop(); $('say').textContent = "That's the end of side A. Flip it and write your own list."; } }
+  paint();
+  if (goal !== null || playing || (held === null && Math.abs(vel) > .02)) wake();
+}
+function stop() { playing = false; $('play').setAttribute('aria-pressed', false); $('play').textContent = 'Play'; }
+
+/* pencil: follow the pointer around the hub */
+const angle = e => { const r = $('tape').getBoundingClientRect(); return Math.atan2(e.clientY - r.top - r.height * .47, e.clientX - r.left - r.width * .712); };
+let lastT = 0;
+[$('hit'), $('pencil')].forEach(el => {
+  el.addEventListener('pointerdown', e => { e.preventDefault(); $('pencil').focus({preventScroll: true}); el.setPointerCapture(e.pointerId); stop(); goal = null; vel = 0; held = angle(e); lastT = e.timeStamp; });
+  el.addEventListener('pointermove', e => {
+    if (held === null) return;
+    const a = angle(e); let d = a - held; if (d > Math.PI) d -= 6.2832; if (d < -Math.PI) d += 6.2832; held = a;
+    const dt = Math.max(.004, (e.timeStamp - lastT) / 1000); lastT = e.timeStamp;
+    vel = vel * .6 + Math.max(-22, Math.min(22, d / dt)) * .4; wind(d); paint();
+  });
+  const up = () => { if (held !== null) { held = null; if (calm) vel = 0; wake(); } };
+  el.addEventListener('pointerup', up); el.addEventListener('pointercancel', up);
+});
+$('pencil').addEventListener('keydown', e => {
+  const step = {ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1}[e.key]; if (!step) return;
+  e.preventDefault(); stop(); goal = (Math.min(6, Math.max(0, now + step)) + .5) / TRACKS.length; wake();
+});
+
+/* buttons */
+let sideB = false;
+function turn(b) {
+  sideB = b; $('tape').classList.toggle('b', b); $('back').inert = !b; $('pencil').tabIndex = b ? -1 : 0;
+  $('flip').textContent = b ? 'Flip to side A' : 'Flip to side B'; $('rew').textContent = b ? 'Erase' : 'Rewind'; $('play').textContent = b ? 'Email my list' : 'Play';
+  $('say').textContent = b ? 'Write it on the label. Emailing opens your own mail app, and nothing goes out until you press send there.' : TRACKS[now][1];
+}
+const inputs = [...document.querySelectorAll('#want input')];
+$('flip').onclick = () => { stop(); goal = null; vel = 0; turn(!sideB); };
+$('rew').onclick = () => { if (sideB) { inputs.forEach(i => i.value = ''); inputs[0].focus(); return; } stop(); goal = 0; wake(); };
+function send() {
+  const w = inputs.map(i => i.value.trim()).filter(Boolean);
+  if (!w.length) { $('say').textContent = 'Write at least one thing on the label first.'; inputs[0].focus(); return; }
+  $('say').textContent = 'Opening your mail app with your list.';
+  location.href = 'mailto:downtownrecordspottstown@gmail.com?subject=' + encodeURIComponent('Do you have any of these?') + '&body=' + encodeURIComponent("Hi, I'm looking for:\n\n" + w.map(x => '- ' + x).join('\n') + '\n\nDo you have any of them in the shop?\n');
+}
+$('want').onsubmit = e => { e.preventDefault(); send(); };
+$('play').onclick = () => { if (sideB) return send(); if (playing) return stop(); goal = null; if (pos > .995) goal = 0; playing = true; $('play').setAttribute('aria-pressed', true); $('play').textContent = 'Stop'; wake(); };
+$('az').innerHTML = [...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].map(c => `<span>${c}</span>`).join('');
+
+/* a few turns on arrival, so it's clear the pencil moves */
+pos = calm ? 1 / TURNS : 0; paint();
+if (!calm) setTimeout(() => { if (held === null && !playing) { goal = 1 / TURNS; wake(); } }, 500);
+})();
+</script>
+</body>
+</html>
