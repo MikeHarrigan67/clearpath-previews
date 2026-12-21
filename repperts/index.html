@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Reppert's Garage · 1934 Lincoln Ave, Northampton, PA</title>
+<meta name="description" content="Reppert's Garage, a family-owned auto repair shop on Lincoln Avenue in Northampton, PA. Honest, affordable repairs from a father and his sons. Call (610) 262-2278.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+:root{--dash:#0f1113;--dash-2:#1a1d21;--amber:#ffb000;--red:#ff3b30;--green:#36d07a;--paper:#f1ede4;--ink:#16181b;--mute:#6b6e73;
+--disp:"Barlow Condensed",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace;--sans:"IBM Plex Sans",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}a{color:inherit}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:8px 12px}
+.m-progress{background:var(--amber)}
+.wrap{width:min(1200px,92vw);margin-inline:auto}
+.eyebrow{font:600 12px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#a36b00}
+h2{font:800 clamp(44px,6vw,88px)/.9 var(--disp);text-transform:uppercase;margin:.2em 0 .3em;letter-spacing:-.01em}
+
+.top{position:fixed;inset:0 0 auto;z-index:40;padding:12px 0;background:rgba(15,17,19,.9);backdrop-filter:blur(8px);border-bottom:1px solid #2a2e33}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font:800 26px/1 var(--disp);color:#fff;text-decoration:none;text-transform:uppercase;letter-spacing:.02em}
+.brand span{color:var(--amber)}
+nav{display:flex;gap:24px;align-items:center}
+nav a{color:#c9cdd2;text-decoration:none;font:500 13px/1 var(--mono);text-transform:uppercase;letter-spacing:.08em}
+nav a.cta{background:var(--amber);color:var(--ink);padding:11px 16px;border-radius:4px;font-weight:600;transition:background .2s,transform .2s}
+nav a.cta:hover{background:#ffc840}nav a.cta:active{transform:scale(.97)}
+@media (max-width:760px){nav a:not(.cta){display:none}nav a.cta{padding:10px 12px;font-size:12px}.brand{font-size:22px}}
+
+/* hero: instrument cluster */
+.hero{background:radial-gradient(120% 80% at 50% 0%,#24282d,var(--dash) 60%);color:#fff;padding:110px 0 80px;min-height:100svh;display:flex;align-items:center}
+.hero h1{margin:0;font:800 clamp(64px,10vw,150px)/.84 var(--disp);text-transform:uppercase;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero .sub{font:500 clamp(14px,1.2vw,16px)/1.4 var(--mono);color:#9ca3ab;letter-spacing:.06em;text-transform:uppercase;margin:20px 0 0}
+.hgrid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(30px,5vw,70px);align-items:center}
+.lede{color:#c9cdd2;max-width:40ch;margin:26px 0 28px;font-size:clamp(17px,1.4vw,19px)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 22px;border-radius:4px;font:600 14px/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;text-decoration:none;border:1.5px solid currentColor;transition:transform .2s cubic-bezier(.2,.8,.2,1),background .2s,color .2s}
+.btn.amb{background:var(--amber);border-color:var(--amber);color:var(--ink)}.btn.amb:hover{background:#ffc840}
+.btn.line:hover{background:#fff;color:var(--ink)}
+.btn:active{transform:scale(.97)}
+.cluster{background:linear-gradient(180deg,#191c20,#0b0c0e);border-radius:28px;padding:clamp(18px,3vw,30px);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 40px 80px rgba(0,0,0,.6);border:1px solid #2a2e33}
+.cluster .lab{display:flex;justify-content:space-between;font:500 11px/1 var(--mono);color:#6f767e;letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px}
+.lights{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.lt{aspect-ratio:1;border-radius:12px;border:1px solid #2a2e33;background:#121417;display:grid;place-items:center;cursor:pointer;padding:0;transition:background .25s,border-color .25s,transform .15s}
+.lt svg{width:62%;height:62%;fill:none;stroke:#3b4047;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:stroke .25s,filter .25s}
+.lt:hover svg{stroke:#6f767e}
+.lt:active{transform:scale(.94)}
+.lt[aria-pressed="true"]{border-color:currentColor;background:#17130a}
+.lt[aria-pressed="true"] svg{stroke:currentColor;filter:drop-shadow(0 0 6px currentColor)}
+.lt.a{color:var(--amber)}.lt.r{color:var(--red)}
+.lcd{margin-top:16px;background:#0a1a10;border:1px solid #173822;border-radius:12px;padding:18px 20px;font-family:var(--mono);color:#7cf0a6;min-height:172px}
+.lcd .nm{font:600 13px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#bff7d1;margin:0 0 10px}
+.lcd p{margin:0 0 8px;font-size:14px;line-height:1.55}
+.lcd .go{color:#ffd36b}
+@media (max-width:900px){.hgrid{grid-template-columns:1fr}.lights{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* family */
+.fam{padding:clamp(90px,12vw,150px) 0}
+.fgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(30px,6vw,80px);align-items:center}
+.fam p.big{font:500 clamp(22px,2.2vw,28px)/1.4 var(--sans);margin:0}
+.plates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.plate{background:#fff;border:3px solid var(--ink);border-radius:12px;padding:22px 14px;text-align:center;position:relative;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.plate:hover{transform:translateY(-6px) rotate(-1deg)}
+.plate::before,.plate::after{content:"";position:absolute;top:10px;width:8px;height:8px;border-radius:50%;background:#bbb}
+.plate::before{left:12px}.plate::after{right:12px}
+.plate small{display:block;font:600 11px/1 var(--mono);letter-spacing:.16em;color:var(--mute)}
+.plate b{display:block;font:800 clamp(22px,3.2vw,44px)/1 var(--disp);margin:10px 0 6px;letter-spacing:.04em}
+.plate span{font:500 12px/1.3 var(--mono);color:#a36b00;text-transform:uppercase}
+@media (max-width:860px){.fgrid{grid-template-columns:1fr}}
+
+/* courtesy ride */
+.ride{background:var(--ink);color:#fff;padding:clamp(90px,12vw,140px) 0;overflow:hidden}
+.ride .eyebrow{color:var(--amber)}
+.rgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,80px);align-items:center}
+.ride p{color:#c9cdd2;max-width:42ch}
+.route{width:100%;height:auto}
+.route .road{fill:none;stroke:#2c3036;stroke-width:16;stroke-linecap:round}
+.route .dash{fill:none;stroke:var(--amber);stroke-width:3;stroke-dasharray:10 12;stroke-linecap:round}
+.route .car{display:none}
+.route text{font:600 13px/1 var(--mono);fill:#c9cdd2;letter-spacing:.08em;text-transform:uppercase}
+@media (prefers-reduced-motion:no-preference){.route .car{display:block;offset-path:path("M60 210 C 180 210, 200 70, 330 80 S 470 170, 540 60");animation:drive 6s cubic-bezier(.45,0,.55,1) infinite alternate;offset-rotate:auto}}
+@keyframes drive{from{offset-distance:0%}to{offset-distance:100%}}
+@media (max-width:860px){.rgrid{grid-template-columns:1fr}}
+
+.visit{padding:clamp(90px,12vw,140px) 0}
+.ticket{background:#fff;border:2px solid var(--ink);border-radius:14px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);overflow:hidden}
+.ticket > div{padding:clamp(26px,4vw,48px)}
+.ticket > div + div{border-left:2px dashed var(--ink);background:#fbf8f1}
+.addr{font:800 clamp(36px,4.4vw,60px)/.92 var(--disp);text-transform:uppercase;margin:12px 0 18px}
+.kv{list-style:none;margin:0;padding:0;font-family:var(--mono);font-size:14px}
+.kv li{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid #e4dfd3;flex-wrap:wrap}
+.kv li span:first-child{color:var(--mute);text-transform:uppercase;letter-spacing:.08em;font-size:12px}
+.visit .btn{color:var(--ink)}.visit .btn.line:hover{background:var(--ink);color:#fff}
+@media (max-width:860px){.ticket{grid-template-columns:1fr}.ticket > div + div{border-left:0;border-top:2px dashed var(--ink)}}
+footer{background:var(--dash);color:#8a9097;padding:34px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="m-progress" aria-hidden="true"></div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top">Reppert's <span>Garage</span></a>
+  <nav aria-label="Main"><a href="#lights">Warning lights</a><a href="#family">The family</a><a href="#visit">Visit</a><a class="cta" href="tel:+16102622278">(610) 262-2278</a></nav>
+</div></header>
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hgrid">
+    <div data-m="hero-copy">
+      <h1>Something <em>light up?</em></h1>
+      <p class="sub">Reppert's Garage · Lincoln Ave · Northampton, PA</p>
+      <p class="lede">A family-owned garage where a father and his sons fix cars the honest way, at prices that make sense. Tap a light on the dash to see what it usually means.</p>
+      <div class="btns"><a class="btn amb" href="tel:+16102622278">Call the garage</a><a class="btn line" href="mailto:reppert@enter.net">Email Reppert's</a></div>
+    </div>
+    <div class="cluster" id="lights" data-m="reveal">
+      <div class="lab"><span>Dash check</span><span id="cnt">Tap a light</span></div>
+      <div class="lights" id="lg">
+        <button class="lt a" type="button" data-k="0" aria-pressed="false" aria-label="Check engine light"><svg viewBox="0 0 48 48"><path d="M8 20h4v-4h6v-4h12v4h4l4 4h4v12h-4l-4 4H18l-4-4h-2v4H8z"/><path d="M24 12V8M20 8h8"/></svg></button>
+        <button class="lt r" type="button" data-k="1" aria-pressed="false" aria-label="Oil pressure light"><svg viewBox="0 0 48 48"><path d="M6 22l6-2 4 4h16l10-6-10 14H14l-4-6H6z"/><path d="M42 28c0 2-1 4-2 4s-2-2-2-4 2-4 2-4 2 2 2 4z"/></svg></button>
+        <button class="lt r" type="button" data-k="2" aria-pressed="false" aria-label="Battery light"><svg viewBox="0 0 48 48"><rect x="6" y="14" width="36" height="24" rx="2"/><path d="M12 14v-4h6v4M30 14v-4h6v4M12 26h6M33 23v6M30 26h6"/></svg></button>
+        <button class="lt r" type="button" data-k="3" aria-pressed="false" aria-label="Brake warning light"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="12"/><path d="M10 12a18 18 0 0 0 0 24M38 12a18 18 0 0 1 0 24M24 17v9M24 30v1"/></svg></button>
+        <button class="lt a" type="button" data-k="4" aria-pressed="false" aria-label="Tire pressure light"><svg viewBox="0 0 48 48"><path d="M14 10c-6 8-6 20 0 28h20c6-8 6-20 0-28M10 38h28M24 17v9M24 30v1"/></svg></button>
+        <button class="lt r" type="button" data-k="5" aria-pressed="false" aria-label="Engine temperature light"><svg viewBox="0 0 48 48"><path d="M24 8v20M24 14h6M24 20h6"/><circle cx="24" cy="32" r="4"/><path d="M8 40c3-2 5-2 8 0s5 2 8 0 5-2 8 0 5 2 8 0"/></svg></button>
+      </div>
+      <div class="lcd" aria-live="polite"><p class="nm" id="lnm">Ready</p><p id="lt1">Six common lights. Pick the one on your dash.</p><p class="go" id="lt2">Not sure? Call (610) 262-2278 and describe it.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="fam" id="family">
+  <div class="wrap fgrid">
+    <div data-m="rise">
+      <p class="eyebrow">Family owned</p>
+      <h2>A father<br>& his sons.</h2>
+      <p class="big">Reppert's is the kind of garage people keep for years: straight answers, fair prices, and the same family under the hood every time.</p>
+    </div>
+    <div class="plates" data-m="rise">
+      <div class="plate"><small>RATING</small><b>4.7★</b><span>29 Google reviews</span></div>
+      <div class="plate"><small>OWNED BY</small><b>FAMILY</b><span>Father & sons</span></div>
+      <div class="plate"><small>KNOWN FOR</small><b>HONEST</b><span>& affordable</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="ride">
+  <div class="wrap rgrid">
+    <div data-m="rise">
+      <p class="eyebrow">Courtesy rides</p>
+      <h2>Drop it off.<br>We'll get you home.</h2>
+      <p>Customers mention the courtesy rides: leave the car at the shop and get a lift so your day isn't on hold. Ask about it when you call to book.</p>
+    </div>
+    <svg class="route" viewBox="0 0 600 260" role="img" aria-label="A dotted route from the garage to home">
+      <path class="road" d="M60 210 C 180 210, 200 70, 330 80 S 470 170, 540 60"/>
+      <path class="dash" d="M60 210 C 180 210, 200 70, 330 80 S 470 170, 540 60"/>
+      <circle cx="60" cy="210" r="12" fill="#ffb000"/><text x="40" y="246">Garage</text>
+      <circle cx="540" cy="60" r="12" fill="#fff"/><text x="505" y="30">Home</text>
+      <g class="car"><rect x="-16" y="-9" width="32" height="18" rx="5" fill="#ffb000"/><rect x="-6" y="-7" width="12" height="14" rx="2" fill="#16181b"/></g>
+    </svg>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="ticket" data-m="rise">
+      <div>
+        <p class="eyebrow">Visit the garage</p>
+        <p class="addr">1934 Lincoln Ave<br>Northampton, PA 18067</p>
+        <div class="btns"><a class="btn amb" href="tel:+16102622278">Call (610) 262-2278</a><a class="btn line" href="https://www.google.com/maps/search/?api=1&query=Reppert%27s+Garage+1934+Lincoln+Ave+Northampton+PA" target="_blank" rel="noopener">Directions</a></div>
+      </div>
+      <div>
+        <ul class="kv">
+          <li><span>Phone</span><a href="tel:+16102622278">(610) 262-2278</a></li>
+          <li><span>Email</span><a href="mailto:reppert@enter.net">reppert@enter.net</a></li>
+          <li><span>Hours</span><span>Call to book a time</span></li>
+          <li><span>Rides</span><span>Ask about a courtesy ride</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>Reppert's Garage · 1934 Lincoln Ave, Northampton, PA</span><span>Preview concept by Clearpath Web Design. Light guide is general info, not a diagnosis.</span></div></footer>
+<script src="motion.js"></script>
+<script>
+(function(){
+  var L=[['Check engine','Solid: something in the engine or emissions system needs a look. Usually safe to drive to the shop soon.','Flashing: ease off and get it in right away. Call Reppert\'s.'],
+  ['Oil pressure','Oil pressure is low. Running the engine like this can damage it fast.','Pull over safely, shut it off, and call the garage.'],
+  ['Battery / charging','The charging system isn\'t keeping up. It could be the battery, the alternator or a belt.','Head to the shop before the car stops starting.'],
+  ['Brake warning','Check the parking brake first. If it stays on, the brake fluid or system needs attention.','Brakes aren\'t worth gambling on. Call before you drive far.'],
+  ['Tire pressure','One or more tires is low. Cold mornings can set it off too.','Check pressures. If it keeps coming back, let Reppert\'s look for a leak.'],
+  ['Engine temperature','The engine is running hot. Often coolant, a leak, or the cooling fan.','Pull over and let it cool. Don\'t open a hot radiator cap.']];
+  var bs=document.querySelectorAll('.lt');
+  bs.forEach(function(b){b.addEventListener('click',function(){var k=+b.dataset.k;bs.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+    document.getElementById('lnm').textContent=L[k][0];document.getElementById('lt1').textContent=L[k][1];document.getElementById('lt2').textContent=L[k][2];document.getElementById('cnt').textContent=(k+1)+' of 6'})});
+  // light-check sweep on load
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){bs.forEach(function(b,i){setTimeout(function(){b.setAttribute('aria-pressed','true')},300+i*120);setTimeout(function(){b.setAttribute('aria-pressed','false')},1300+i*60)});setTimeout(function(){bs[0].click()},1900)}else bs[0].click();
+})();
+</script>
+</body>
+</html>

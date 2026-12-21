@@ -1,0 +1,65 @@
+/* Scroll-linked motion. Native CSS scroll-driven animations (Baseline Oct 2026), compositor-only (transform, opacity, clip-path).
+   Everything is off for prefers-reduced-motion and for browsers without animation-timeline. */
+@media (prefers-reduced-motion:no-preference){
+@supports (animation-timeline: view()){
+  /* hero: photo drifts and zooms as you leave, copy lifts away */
+  [data-m="hero-img"]{animation:m-hero-img linear both;animation-timeline:scroll(root);animation-range:0 100vh}
+  [data-m="hero-copy"]{animation:m-hero-copy linear both;animation-timeline:scroll(root);animation-range:0 70vh}
+  @keyframes m-hero-img{to{transform:translateY(10%) scale(1.2)}}
+  @keyframes m-hero-copy{to{transform:translateY(-14vh);opacity:0}}
+
+  /* photo reveal: frame opens and the picture settles */
+  [data-m="reveal"]{overflow:hidden;animation:m-clip linear both;animation-timeline:view();animation-range:entry 0% cover 40%}
+  [data-m="reveal"] img{animation:m-settle linear both;animation-timeline:view();animation-range:entry 0% cover 60%}
+  @keyframes m-clip{from{clip-path:inset(14% 10% 14% 10% round 18px)}to{clip-path:inset(0 0 0 0 round 0)}}
+  @keyframes m-settle{from{transform:scale(1.22)}to{transform:scale(1)}}
+
+  /* parallax inside full-bleed photo sections */
+  [data-m="parallax"]{animation:m-par linear both;animation-timeline:view();animation-range:cover 0% cover 100%}
+  @keyframes m-par{from{transform:translateY(-8%) scale(1.16)}to{transform:translateY(8%) scale(1.16)}}
+
+  /* text rises in as it enters */
+  [data-m="rise"]{animation:m-rise linear both;animation-timeline:view();animation-range:entry 10% cover 30%}
+  @keyframes m-rise{from{opacity:0;transform:translateY(48px)}to{opacity:1;transform:none}}
+
+  /* statement lights up word by word (words wrapped by motion.js) */
+  [data-m="words"] .w{opacity:.14;animation:m-word linear both;animation-timeline:--words;animation-range:var(--a) var(--b)}
+  [data-m="words"]{view-timeline:--words block}
+  @keyframes m-word{to{opacity:1}}
+
+  /* pinned scene: a framed photo grows to full-bleed while captions change */
+  .scene{height:280vh;position:relative;view-timeline:--scene block}
+  .scene .stage{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center}
+  .scene .frame{position:absolute;inset:0;animation:m-grow linear both;animation-timeline:--scene;animation-range:contain 0% contain 45%}
+  .scene .frame img{width:100%;height:100%;object-fit:cover;animation:m-push linear both;animation-timeline:--scene;animation-range:contain 0% contain 100%}
+  .scene .shade{position:absolute;inset:0;animation:m-shade linear both;animation-timeline:--scene;animation-range:contain 20% contain 42%}
+  .scene .cap{position:absolute;opacity:0;animation:m-cap linear both;animation-timeline:--scene}
+  .scene .cap.c1{animation-range:contain 28% contain 54%}
+  .scene .cap.c2{animation-range:contain 54% contain 78%}
+  .scene .cap.c3{animation-name:m-cap-last;animation-range:contain 78% contain 96%}
+  @keyframes m-grow{from{clip-path:inset(22% 30% 22% 30% round 24px)}to{clip-path:inset(0 0 0 0 round 0)}}
+  @keyframes m-push{from{transform:scale(1.25)}to{transform:scale(1)}}
+  @keyframes m-cap-last{0%{opacity:0;transform:translateY(40px)}30%,100%{opacity:1;transform:none}}
+  @keyframes m-shade{from{opacity:0}to{opacity:1}}
+  @keyframes m-cap{0%{opacity:0;transform:translateY(40px)}18%,82%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-40px)}}
+  @media (max-width:820px){@keyframes m-grow{from{clip-path:inset(26% 12% 26% 12% round 18px)}to{clip-path:inset(0 0 0 0 round 0)}}}
+
+  /* progress line across the top */
+  .m-progress{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;z-index:50;animation:m-prog linear both;animation-timeline:scroll(root)}
+  @keyframes m-prog{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+}}
+/* without scroll timelines (or with reduced motion) the scene is a plain full-bleed photo with its captions stacked */
+@supports not (animation-timeline: view()){
+  .scene .stage{position:relative;min-height:80svh;display:grid;place-items:center;overflow:hidden}
+  .scene .frame{position:absolute;inset:0}.scene .frame img{width:100%;height:100%;object-fit:cover}
+  .scene .shade{position:absolute;inset:0}
+  .scene .cap{position:relative;display:none}.scene .cap.c3{display:block}
+  .m-progress{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  .scene .stage{position:relative;min-height:80svh;display:grid;place-items:center;overflow:hidden}
+  .scene .frame{position:absolute;inset:0}.scene .frame img{width:100%;height:100%;object-fit:cover}
+  .scene .shade{position:absolute;inset:0}
+  .scene .cap{position:relative;display:none}.scene .cap.c3{display:block}
+  .m-progress{display:none}
+}

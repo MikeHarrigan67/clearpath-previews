@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Elizabethtown Car Wash · Self-serve, open 24 hours · 66 E Willow St</title>
+<meta name="description" content="Elizabethtown Car Wash on East Willow Street: self-serve bays open 24 hours, card readers in every bay, and equipment that works. Call (717) 725-1947.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+:root{--night:#0b1622;--night-2:#13263a;--steel:#c9cfd6;--steel-2:#8e98a3;--yel:#ffd21f;--led:#ff4630;--cyan:#41d1ff;--white:#f5f7f9;--ink:#0b1622;--mute:#5f6b78;
+--disp:"Teko",Impact,sans-serif;--sans:"Barlow",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:clip}
+body{margin:0;background:var(--white);color:var(--ink);font:400 18px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:8px 12px}
+.m-progress{background:var(--yel)}
+.wrap{width:min(1200px,92vw);margin-inline:auto}
+.eyebrow{font:800 12px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:#1a7fb0}
+h2{font:600 clamp(48px,6.4vw,96px)/.86 var(--disp);text-transform:uppercase;margin:.2em 0 .3em}
+
+.top{position:fixed;inset:0 0 auto;z-index:40;padding:10px 0;background:rgba(11,22,34,.9);backdrop-filter:blur(8px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font:600 30px/1 var(--disp);color:#fff;text-decoration:none;text-transform:uppercase;letter-spacing:.02em}
+.brand span{color:var(--yel)}
+nav{display:flex;gap:24px;align-items:center}
+nav a{color:#cfd8e2;text-decoration:none;font:600 14px/1 var(--sans);text-transform:uppercase;letter-spacing:.06em}
+nav a.cta{background:var(--yel);color:var(--ink);padding:11px 16px;border-radius:4px;transition:transform .2s,background .2s}
+nav a.cta:hover{background:#ffe066}nav a.cta:active{transform:scale(.97)}
+@media (max-width:760px){nav a:not(.cta){display:none}.brand{font-size:24px}nav a.cta{font-size:12px;padding:10px 12px}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;background:linear-gradient(180deg,var(--night),var(--night-2));color:#fff;overflow:hidden;padding:100px 0 60px;display:flex;align-items:center}
+.hero::before{content:"";position:absolute;inset:auto 0 0;height:38%;background:repeating-linear-gradient(90deg,transparent 0 calc(25% - 6px),var(--yel) calc(25% - 6px) 25%);opacity:.18;-webkit-mask:linear-gradient(180deg,transparent,#000);mask:linear-gradient(180deg,transparent,#000)}
+.hgrid{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);align-items:center}
+.badge{display:inline-flex;align-items:center;gap:10px;border:2px solid var(--yel);color:var(--yel);font:600 22px/1 var(--disp);letter-spacing:.08em;padding:8px 14px 4px;text-transform:uppercase}
+.badge i{width:10px;height:10px;border-radius:50%;background:var(--yel);box-shadow:0 0 12px var(--yel);margin-top:-4px}
+.hero h1{margin:18px 0 0;font:600 clamp(80px,12vw,190px)/.78 var(--disp);text-transform:uppercase;letter-spacing:-.01em}
+.hero h1 span{display:block;color:var(--yel)}
+.hero p.lede{max-width:38ch;color:#b8c6d4;margin:26px 0 30px;font-size:clamp(17px,1.4vw,20px)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;padding:15px 22px;border-radius:4px;font:800 15px/1 var(--sans);text-transform:uppercase;letter-spacing:.06em;text-decoration:none;border:2px solid currentColor;transition:transform .2s cubic-bezier(.2,.8,.2,1),background .2s,color .2s}
+.btn.y{background:var(--yel);border-color:var(--yel);color:var(--ink)}.btn.y:hover{background:#ffe066}
+.btn.line:hover{background:#fff;color:var(--ink)}.btn:active{transform:scale(.97)}
+
+/* the bay panel */
+.panel{background:linear-gradient(135deg,#e9edf1,#aeb7c0 40%,#dfe4e9 60%,#9aa4ae);border-radius:18px;padding:clamp(18px,3vw,30px);color:var(--ink);box-shadow:inset 0 2px 0 rgba(255,255,255,.7),0 40px 80px rgba(0,0,0,.5);position:relative}
+.panel::before{content:"";position:absolute;inset:0;border-radius:18px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.12) 0 1px,transparent 1px 3px);pointer-events:none}
+.ledbox{background:#120607;border-radius:8px;padding:14px 18px;border:3px solid #444c55;box-shadow:inset 0 0 20px rgba(0,0,0,.9);margin-bottom:18px;position:relative}
+.led{font:600 clamp(32px,3.6vw,46px)/1 var(--disp);color:var(--led);text-shadow:0 0 10px rgba(255,70,48,.7);letter-spacing:.08em;text-transform:uppercase;margin:0;min-height:1em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ledsub{font:500 13px/1.3 var(--sans);color:#ff9d8f;letter-spacing:.06em;margin:6px 0 0;opacity:.85}
+.dialrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:18px;align-items:center;position:relative}
+.knobwrap{position:relative;aspect-ratio:1}
+.knobwrap svg{width:100%;height:100%}
+.knob{transition:transform .5s cubic-bezier(.3,1.4,.5,1);transform-origin:150px 150px}
+.knobwrap text{font:600 15px/1 var(--disp);letter-spacing:.06em;fill:#1c2630;text-transform:uppercase}
+.knobwrap .lbl{cursor:pointer}
+.knobwrap .lbl.on{fill:#c22410}
+.opts{display:grid;gap:6px;list-style:none;margin:0;padding:0}
+.opts button{width:100%;text-align:left;display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.55);border:1px solid rgba(0,0,0,.15);border-radius:6px;padding:9px 12px;font:700 14px/1.1 var(--sans);text-transform:uppercase;letter-spacing:.04em;color:var(--ink);cursor:pointer;transition:background .2s,transform .15s}
+.opts button:hover{background:rgba(255,255,255,.85)}
+.opts button:active{transform:scale(.98)}
+.opts button[aria-pressed="true"]{background:var(--ink);color:var(--yel)}
+.opts b{font:600 18px/1 var(--disp);width:20px;color:inherit;opacity:.6}
+.tip{margin-top:16px;background:rgba(11,22,34,.88);color:#e6edf3;border-radius:8px;padding:14px 16px;font-size:15px;min-height:4.6em;position:relative}
+.tip b{color:var(--yel)}
+@media (max-width:900px){.hgrid{grid-template-columns:1fr}.dialrow{grid-template-columns:1fr}.knobwrap{max-width:260px;margin:0 auto}}
+
+/* why */
+.why{padding:clamp(90px,12vw,140px) 0}
+.wgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px}
+.w{border-top:6px solid var(--ink);padding-top:22px}
+.w .big{font:600 clamp(64px,7vw,104px)/.8 var(--disp);color:var(--ink)}
+.w .big small{font-size:.4em;color:#1a7fb0;margin-left:6px}
+.w h3{font:800 16px/1.2 var(--sans);text-transform:uppercase;letter-spacing:.08em;margin:14px 0 6px}
+.w p{margin:0;color:var(--mute)}
+@media (max-width:820px){.wgrid{grid-template-columns:1fr}}
+
+/* order */
+.order{background:var(--yel);padding:clamp(90px,12vw,140px) 0}
+.order .eyebrow{color:var(--ink)}
+.seq{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:40px;counter-reset:q}
+.seq div{border-left:3px solid var(--ink);padding:0 18px 10px;counter-increment:q}
+.seq div::before{content:counter(q,decimal-leading-zero);display:block;font:600 56px/1 var(--disp)}
+.seq h3{font:800 17px/1.2 var(--sans);text-transform:uppercase;margin:8px 0 6px}
+.seq p{margin:0;font-size:15px}
+@media (max-width:900px){.seq{grid-template-columns:1fr 1fr;row-gap:30px}}
+
+.visit{background:var(--night);color:#fff;padding:clamp(90px,12vw,140px) 0}
+.vgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(30px,6vw,80px);align-items:end}
+.visit .eyebrow{color:var(--cyan)}
+.addr{font:600 clamp(56px,7vw,104px)/.84 var(--disp);text-transform:uppercase;margin:14px 0 0}
+.kv{list-style:none;margin:0;padding:0}
+.kv li{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid #26384b;flex-wrap:wrap}
+.kv li span:first-child{color:#8ea2b6}
+@media (max-width:860px){.vgrid{grid-template-columns:1fr}}
+footer{background:#060d15;color:#7f91a3;padding:34px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.knob{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="m-progress" aria-hidden="true"></div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top">E-town <span>Car Wash</span></a>
+  <nav aria-label="Main"><a href="#bay">The bay</a><a href="#order">Wash order</a><a href="#visit">Find us</a><a class="cta" href="https://www.google.com/maps/search/?api=1&query=Elizabethtown+Car+Wash+66+E+Willow+St" target="_blank" rel="noopener">Directions</a></nav>
+</div></header>
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hgrid">
+    <div data-m="hero-copy">
+      <span class="badge"><i></i>Open 24 hours</span>
+      <h1>Wash it<span>yourself.</span></h1>
+      <p class="lede">Self-serve bays on East Willow Street in Elizabethtown. Card readers in the bays, equipment that actually works, and usually a stall open when you pull in.</p>
+      <div class="btns"><a class="btn y" href="#bay">Try the dial</a><a class="btn line" href="https://www.google.com/maps/search/?api=1&query=Elizabethtown+Car+Wash+66+E+Willow+St" target="_blank" rel="noopener">Get directions</a></div>
+    </div>
+    <div class="panel" id="bay" data-m="reveal">
+      <div class="ledbox" aria-live="polite"><p class="led" id="led">PRE-SOAK</p><p class="ledsub" id="ledsub">Turn the dial to pick a cycle</p></div>
+      <div class="dialrow">
+        <div class="knobwrap">
+          <svg viewBox="0 0 300 300" aria-hidden="true">
+            <defs><radialGradient id="kg" cx=".4" cy=".35"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#c9cfd6"/><stop offset="1" stop-color="#6d7781"/></radialGradient></defs>
+            <g id="labels"></g>
+            <circle cx="150" cy="150" r="78" fill="#2a323a"/>
+            <g class="knob" id="knob"><circle cx="150" cy="150" r="70" fill="url(#kg)" stroke="#59636d" stroke-width="2"/><rect x="144" y="86" width="12" height="54" rx="6" fill="#0b1622"/><circle cx="150" cy="96" r="5" fill="#ffd21f"/></g>
+          </svg>
+        </div>
+        <ul class="opts" id="opts"></ul>
+      </div>
+      <p class="tip" id="tip"></p>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <p class="eyebrow">Why people pull in</p>
+    <h2>No line. No cash needed.<br>No broken wand.</h2>
+    <div class="wgrid">
+      <div class="w" data-m="rise"><div class="big">24<small>/7</small></div><h3>Always open</h3><p>Midnight after a snowstorm or 6 AM before work. The bays don't close.</p></div>
+      <div class="w" data-m="rise"><div class="big">CARD</div><h3>Readers in the bays</h3><p>Pay with a card right at the bay. No hunting for quarters.</p></div>
+      <div class="w" data-m="rise"><div class="big">4.4<small>★</small></div><h3>Equipment that works</h3><p>Owner Steve keeps it running. Reviewers say it, and say a stall is usually free.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="order" id="order">
+  <div class="wrap">
+    <p class="eyebrow">The wash order that works</p>
+    <h2>Five steps.<br>Clean truck.</h2>
+    <div class="seq">
+      <div data-m="rise"><h3>Pre-soak</h3><p>Let it sit a minute to loosen road grime and salt.</p></div>
+      <div data-m="rise"><h3>Tires</h3><p>Hit the wheels before the body so the dirt rinses off last.</p></div>
+      <div data-m="rise"><h3>Soap</h3><p>Top down, high pressure, a foot from the paint.</p></div>
+      <div data-m="rise"><h3>Rinse</h3><p>Top down again. Chase every bit of soap.</p></div>
+      <div data-m="rise"><h3>Finish</h3><p>Wax or spot-free rinse, then roll out and air dry.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap vgrid">
+    <div data-m="rise"><p class="eyebrow">Find the bays</p><p class="addr">66 E Willow St<br>Elizabethtown</p></div>
+    <div data-m="rise">
+      <ul class="kv">
+        <li><span>Hours</span><span>Open 24 hours, every day</span></li>
+        <li><span>Phone</span><a href="tel:+17177251947">(717) 725-1947</a></li>
+        <li><span>Email</span><a href="mailto:etowncarwash@comcast.net">etowncarwash@comcast.net</a></li>
+        <li><span>Pay</span><span>Card readers in the bays</span></li>
+      </ul>
+      <div class="btns" style="margin-top:24px"><a class="btn y" href="https://www.google.com/maps/search/?api=1&query=Elizabethtown+Car+Wash+66+E+Willow+St" target="_blank" rel="noopener">Get directions</a><a class="btn line" href="tel:+17177251947">Call</a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>Elizabethtown Car Wash · 66 E Willow St, Elizabethtown, PA</span><span>Preview concept by Clearpath Web Design. Cycle names are typical self-serve settings; the bay's own dial may differ.</span></div></footer>
+<script src="motion.js"></script>
+<script>
+(function(){
+  var S=[['Pre-soak','Loosens dirt','Spray it on and give it a minute. Salt and bugs come off way easier after.'],
+  ['Tire cleaner','Wheels & tires','Do the wheels first so brake dust doesn\'t splash onto clean paint.'],
+  ['High-pressure soap','The main wash','Work top to bottom and keep the wand about a foot from the paint.'],
+  ['Foam brush','Scrub','Rinse the brush first in case the last person used it on a muddy truck.'],
+  ['Rinse','Chase the soap','Top down, overlap your passes, and get the door jambs.'],
+  ['Wax','Shine & protect','A light coat helps water bead off until next time.'],
+  ['Spot-free rinse','Finish','Filtered water dries without spots. Last step, then drive off.']];
+  var n=S.length,lab=document.getElementById('labels'),ul=document.getElementById('opts'),i0=0;
+  function ang(i){return -120+i*(240/(n-1))}
+  S.forEach(function(s,i){var a=(ang(i)-90)*Math.PI/180,x=150+118*Math.cos(a),y=150+118*Math.sin(a);
+    var t=document.createElementNS('http://www.w3.org/2000/svg','text');t.setAttribute('x',x);t.setAttribute('y',y+5);t.setAttribute('text-anchor','middle');t.setAttribute('class','lbl');t.textContent=String(i+1);t.addEventListener('click',function(){set(i)});lab.appendChild(t);
+    var tick=document.createElementNS('http://www.w3.org/2000/svg','line'),a2=a;tick.setAttribute('x1',150+86*Math.cos(a2));tick.setAttribute('y1',150+86*Math.sin(a2));tick.setAttribute('x2',150+100*Math.cos(a2));tick.setAttribute('y2',150+100*Math.sin(a2));tick.setAttribute('stroke','#1c2630');tick.setAttribute('stroke-width','3');lab.appendChild(tick);
+    var li=document.createElement('li'),b=document.createElement('button');b.type='button';b.innerHTML='<b>'+(i+1)+'</b>'+s[0];b.addEventListener('click',function(){set(i)});li.appendChild(b);ul.appendChild(li)});
+  function set(i){i0=(i+n)%n;var s=S[i0];document.getElementById('knob').style.transform='rotate('+ang(i0)+'deg)';
+    document.getElementById('led').textContent=s[0].toUpperCase();document.getElementById('ledsub').textContent=s[1];
+    document.getElementById('tip').innerHTML='<b>Tip:</b> ';document.getElementById('tip').appendChild(document.createTextNode(s[2]));
+    ul.querySelectorAll('button').forEach(function(b,j){b.setAttribute('aria-pressed',j===i0)});lab.querySelectorAll('.lbl').forEach(function(t,j){t.classList.toggle('on',j===i0)})}
+  ul.addEventListener('keydown',function(e){if(e.key==='ArrowDown'){set(i0+1);ul.querySelectorAll('button')[i0].focus();e.preventDefault()}if(e.key==='ArrowUp'){set(i0-1);ul.querySelectorAll('button')[i0].focus();e.preventDefault()}});
+  set(0);
+})();
+</script>
+</body>
+</html>

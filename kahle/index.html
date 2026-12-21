@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ruud Kahle, Master Goldsmith · Huntingdon Valley, PA</title>
+<meta name="description" content="Ruud Kahle, master goldsmith on Huntingdon Pike in Huntingdon Valley. Custom jewelry design, gemstones and geodes. Open Monday to Saturday, 11 to 5. Call (215) 947-5050.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+:root{--velvet:#120d10;--velvet-2:#1e151a;--wine:#3a1622;--gold:#d8b46a;--gold-2:#f3dca3;--bone:#f4efe6;--ink:#17120f;--mute:#7b7068;
+--serif:"Cormorant Garamond",Georgia,serif;--sans:"Jost",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:clip}
+body{margin:0;background:var(--bone);color:var(--ink);font:300 18px/1.7 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}:focus-visible{outline:1.5px solid var(--gold);outline-offset:4px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:8px 12px}
+.m-progress{background:var(--gold)}
+.wrap{width:min(1180px,90vw);margin-inline:auto}
+.eyebrow{font:400 12px/1 var(--sans);letter-spacing:.34em;text-transform:uppercase;color:#9a7a3a}
+h2{font:400 clamp(40px,5.4vw,76px)/1.02 var(--serif);margin:.3em 0 .4em}
+h2 i{color:#9a7a3a}
+
+.top{position:fixed;inset:0 0 auto;z-index:40;padding:18px 0;transition:background .3s}
+.top.solid{background:rgba(18,13,16,.92);backdrop-filter:blur(8px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font:400 24px/1 var(--serif);color:var(--bone);text-decoration:none;letter-spacing:.06em}
+.brand small{font:400 10px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-left:10px}
+nav{display:flex;gap:26px;align-items:center}
+nav a{color:#d8d0c4;text-decoration:none;font:400 13px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase}
+nav a.cta{border:1px solid var(--gold);color:var(--gold-2);padding:11px 16px;transition:background .25s,color .25s}
+nav a.cta:hover{background:var(--gold);color:var(--ink)}
+@media (max-width:760px){nav a:not(.cta){display:none}.brand small{display:none}nav a.cta{font-size:11px;padding:10px 12px}}
+
+/* hero: the display case */
+.hero{position:relative;min-height:100svh;background:radial-gradient(70% 60% at 50% 40%,var(--wine),var(--velvet) 70%);color:var(--bone);overflow:hidden;display:grid;place-items:center;text-align:center;padding:120px 5vw 80px;--x:50%;--y:45%}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(260px 260px at var(--x) var(--y),transparent 0,rgba(10,7,9,.78) 100%);pointer-events:none;z-index:2;transition:background .1s}
+.gems{position:absolute;inset:0;z-index:1}
+.gem{position:absolute;width:clamp(60px,8vw,120px);filter:drop-shadow(0 18px 24px rgba(0,0,0,.6))}
+.gem polygon{stroke:rgba(255,255,255,.35);stroke-width:.6}
+.copy{position:relative;z-index:3;max-width:820px}
+.hero h1{margin:0;font:300 clamp(54px,8.4vw,128px)/.95 var(--serif);letter-spacing:-.01em}
+.hero h1 i{color:var(--gold-2)}
+.hero .role{font:400 13px/1 var(--sans);letter-spacing:.42em;text-transform:uppercase;color:var(--gold);margin:0 0 26px}
+.hero p.lede{max-width:46ch;margin:26px auto 32px;color:#d8d0c4}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{display:inline-flex;align-items:center;padding:16px 26px;font:400 13px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;border:1px solid currentColor;transition:background .25s,color .25s,transform .2s;cursor:pointer;background:transparent;color:inherit}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:var(--ink)}.btn.gold:hover{background:var(--gold-2)}
+.btn.line:hover{background:var(--bone);color:var(--ink)}
+.btn:active{transform:scale(.97)}
+.hint{position:absolute;bottom:26px;left:0;right:0;z-index:3;font:400 11px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:#8d8077}
+
+/* craft */
+.craft{padding:clamp(100px,13vw,170px) 0}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,7vw,110px);align-items:start}
+.craft p.big{font:400 clamp(26px,2.6vw,36px)/1.35 var(--serif);margin:0}
+.pillars{display:grid;gap:0;margin-top:10px}
+.pillar{display:grid;grid-template-columns:64px minmax(0,1fr);gap:18px;padding:24px 0;border-top:1px solid #d9cfbf}
+.pillar .n{font:300 40px/1 var(--serif);color:#9a7a3a}
+.pillar h3{font:500 15px/1.2 var(--sans);letter-spacing:.18em;text-transform:uppercase;margin:4px 0 6px}
+.pillar p{margin:0;color:var(--mute)}
+@media (max-width:860px){.cgrid{grid-template-columns:1fr}}
+
+/* ring sizer */
+.sizer{background:var(--velvet);color:var(--bone);padding:clamp(100px,13vw,160px) 0}
+.sizer .eyebrow{color:var(--gold)}.sizer h2 i{color:var(--gold-2)}
+.sgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,7vw,100px);align-items:center}
+.ringwrap{display:grid;place-items:center;aspect-ratio:1;max-width:420px;width:100%;justify-self:center}
+.ringwrap svg{width:100%;height:100%}
+.sizer label{display:block;font:400 12px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:#a89c90;margin:28px 0 14px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:2px;background:linear-gradient(90deg,var(--gold) var(--p,40%),#4a3c42 var(--p,40%));cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:var(--gold-2);border:6px solid var(--velvet);box-shadow:0 0 0 1px var(--gold)}
+input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--gold-2);border:5px solid var(--velvet)}
+.readout{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#3a2e33;margin-top:30px;border:1px solid #3a2e33}
+.readout div{background:var(--velvet);padding:18px 14px;text-align:center}
+.readout b{display:block;font:300 clamp(32px,3.6vw,46px)/1 var(--serif);color:var(--gold-2)}
+.readout span{font:400 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:#a89c90}
+.sizer small{display:block;color:#8d8077;margin-top:18px;font-size:14px}
+@media (max-width:860px){.sgrid{grid-template-columns:1fr}.ringwrap{max-width:300px}}
+
+/* clients */
+.years{padding:clamp(100px,13vw,160px) 0;text-align:center}
+.years .num{font:300 clamp(110px,18vw,260px)/1 var(--serif);color:#9a7a3a;margin:10px 0 0}
+.years p.desc{max-width:44ch;margin:20px auto 0;font:400 clamp(22px,2.2vw,30px)/1.4 var(--serif)}
+
+.visit{background:var(--bone);padding:0 0 clamp(100px,12vw,150px)}
+.vbox{border:1px solid #d9cfbf;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.vbox > div{padding:clamp(28px,5vw,60px)}
+.vbox > div + div{border-left:1px solid #d9cfbf}
+.addr{font:400 clamp(30px,3.4vw,46px)/1.1 var(--serif);margin:12px 0 24px}
+.hrs{list-style:none;margin:0;padding:0}
+.hrs li{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #e6dece}
+.hrs li.off{color:var(--mute)}.hrs li.today{color:#9a7a3a;font-weight:500}
+.visit .btn{color:var(--ink)}.visit .btn.line:hover{background:var(--ink);color:var(--bone)}
+.visit .btns{justify-content:flex-start}
+@media (max-width:860px){.vbox{grid-template-columns:1fr}.vbox > div + div{border-left:0;border-top:1px solid #d9cfbf}}
+footer{background:var(--velvet);color:#8d8077;padding:34px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="m-progress" aria-hidden="true"></div>
+<header class="top" id="bar"><div class="wrap">
+  <a class="brand" href="#top">Ruud Kahle<small>Master Goldsmith</small></a>
+  <nav aria-label="Main"><a href="#craft">The craft</a><a href="#sizer">Ring size</a><a href="#visit">Visit</a><a class="cta" href="tel:+12159475050">Call the studio</a></nav>
+</div></header>
+<main id="main">
+<section class="hero" id="top">
+  <div class="gems" id="gems" aria-hidden="true"></div>
+  <div class="copy" data-m="hero-copy">
+    <p class="role">Master goldsmith · Huntingdon Valley</p>
+    <h1>Jewelry made<br>by <i>one pair</i><br>of hands.</h1>
+    <p class="lede">Ruud Kahle designs and makes custom pieces at his studio on Huntingdon Pike. Visitors call the display cases of gems and geodes a museum experience.</p>
+    <div class="btns"><a class="btn gold" href="tel:+12159475050">Call (215) 947-5050</a><a class="btn line" href="#sizer">Find your ring size</a></div>
+  </div>
+  <p class="hint" aria-hidden="true">Move the light across the case</p>
+</section>
+
+<section class="craft" id="craft">
+  <div class="wrap cgrid">
+    <div data-m="rise">
+      <p class="eyebrow">The craft</p>
+      <h2>Designed with you, <i>made by him.</i></h2>
+      <p class="big">Bring an idea, a sketch, a stone from your grandmother's ring. Ruud turns it into something that's yours alone.</p>
+    </div>
+    <div class="pillars" data-m="rise">
+      <div class="pillar"><span class="n">I</span><div><h3>Custom design</h3><p>One-of-a-kind rings, pendants and pieces drawn up for you.</p></div></div>
+      <div class="pillar"><span class="n">II</span><div><h3>Gems & geodes</h3><p>Cases full of stones and natural geodes worth a slow look.</p></div></div>
+      <div class="pillar"><span class="n">III</span><div><h3>A goldsmith's bench</h3><p>Pieces made by a master goldsmith, start to finish.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sizer" id="sizer">
+  <div class="wrap sgrid">
+    <div class="ringwrap" aria-hidden="true">
+      <svg viewBox="0 0 300 300"><defs><linearGradient id="au" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1c8"/><stop offset=".35" stop-color="#d8b46a"/><stop offset=".7" stop-color="#8a6a2a"/><stop offset="1" stop-color="#f3dca3"/></linearGradient></defs>
+        <circle cx="150" cy="150" r="128" fill="none" stroke="#2a2025" stroke-dasharray="2 6"/>
+        <circle id="band" cx="150" cy="150" r="80" fill="none" stroke="url(#au)" stroke-width="18"/>
+        <line x1="150" y1="150" x2="150" y2="150" id="dia" stroke="#f3dca3" stroke-width="1" stroke-dasharray="3 4"/>
+        <text x="150" y="156" text-anchor="middle" fill="#a89c90" font-family="Jost" font-size="12" letter-spacing="2" id="dlab">17.3 MM</text>
+      </svg>
+    </div>
+    <div data-m="rise">
+      <p class="eyebrow">Ring size finder</p>
+      <h2>Measure a ring <i>you already love.</i></h2>
+      <p style="color:#c9bfb4;margin:0">Lay a ring that fits on a ruler and measure straight across the inside. Slide to match it.</p>
+      <label for="mm">Inside diameter</label>
+      <input type="range" id="mm" min="14" max="23" step=".1" value="17.3">
+      <div class="readout" aria-live="polite"><div><b id="us">7</b><span>US size</span></div><div><b id="dm">17.3</b><span>mm across</span></div><div><b id="cm">54.4</b><span>mm around</span></div></div>
+      <small>An estimate to start the conversation. Ruud will size you properly at the studio.</small>
+    </div>
+  </div>
+</section>
+
+<section class="years">
+  <div class="wrap" data-m="rise">
+    <p class="eyebrow">Clients for decades</p>
+    <p class="num">35+</p>
+    <p class="desc">Reviewers mention coming back to Ruud for 20 and 35 years. Engagement rings, then anniversaries, then the next generation.</p>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="vbox" data-m="rise">
+      <div>
+        <p class="eyebrow">Visit the studio</p>
+        <p class="addr">2541 Huntingdon Pike<br>Huntingdon Valley, PA 19006</p>
+        <div class="btns"><a class="btn gold" href="tel:+12159475050">Call (215) 947-5050</a><a class="btn line" href="mailto:kahle2@comcast.net">Email Ruud</a></div>
+      </div>
+      <div><ul class="hrs" id="hrs"></ul><p style="color:var(--mute);font-size:15px;margin:16px 0 0">5.0 on Google · <a href="https://www.google.com/maps/search/?api=1&query=Ruud+Kahle+Master+Goldsmith+2541+Huntingdon+Pike" target="_blank" rel="noopener">Directions</a></p></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>Ruud Kahle, Master Goldsmith · 2541 Huntingdon Pike, Huntingdon Valley, PA</span><span>Preview concept by Clearpath Web Design. Gem illustrations are placeholders for photos of Ruud's own work.</span></div></footer>
+<script src="motion.js"></script>
+<script>
+(function(){
+  var bar=document.getElementById('bar');function sc(){bar.classList.toggle('solid',scrollY>innerHeight*.6)}addEventListener('scroll',sc,{passive:true});sc();
+  // gems
+  var C=[['#9b1b30','#e04a5f','#5a0b18'],['#0f5c8c','#47a6e0','#08324d'],['#0d7a4e','#3fd08f','#064228'],['#6a2b8c','#b27ad8','#3a1050'],['#c98a12','#f4c95a','#7a4f05'],['#d8d6d0','#ffffff','#8d8a83']];
+  var P=[[12,24],[80,20],[22,70],[74,68],[90,46],[6,46],[36,14]],g=document.getElementById('gems');
+  P.forEach(function(p,i){var c=C[i%C.length],w=document.createElement('div');w.className='gem';w.style.left=p[0]+'%';w.style.top=p[1]+'%';w.style.transform='translate(-50%,-50%) rotate('+((i*37)%40-20)+'deg)';
+    w.innerHTML='<svg viewBox="0 0 100 80"><polygon points="20,0 80,0 100,25 50,80 0,25" fill="'+c[0]+'"/><polygon points="20,0 50,25 0,25" fill="'+c[1]+'"/><polygon points="80,0 100,25 50,25" fill="'+c[2]+'"/><polygon points="20,0 80,0 50,25" fill="'+c[1]+'" opacity=".7"/><polygon points="0,25 50,25 50,80" fill="'+c[2]+'" opacity=".8"/><polygon points="50,25 100,25 50,80" fill="'+c[0]+'"/></svg>';g.appendChild(w)});
+  var hero=document.querySelector('.hero');
+  hero.addEventListener('pointermove',function(e){var r=hero.getBoundingClientRect();hero.style.setProperty('--x',(e.clientX-r.left)+'px');hero.style.setProperty('--y',(e.clientY-r.top)+'px')});
+  // sizer
+  var mm=document.getElementById('mm');
+  function sz(){var d=+mm.value,c=d*Math.PI,us=(c-36.5)/2.55;us=Math.max(0,Math.round(us*2)/2);
+    document.getElementById('us').textContent=us;document.getElementById('dm').textContent=d.toFixed(1);document.getElementById('cm').textContent=c.toFixed(1);
+    var r=50+(d-14)/9*70;var band=document.getElementById('band');band.setAttribute('r',r);var dl=document.getElementById('dia');dl.setAttribute('x1',150-r+9);dl.setAttribute('x2',150+r-9);
+    document.getElementById('dlab').textContent=d.toFixed(1)+' MM';document.getElementById('dlab').setAttribute('y',150-8);
+    mm.style.setProperty('--p',((d-14)/9*100)+'%');mm.setAttribute('aria-valuetext',d.toFixed(1)+' millimeters, about US size '+us)}
+  mm.addEventListener('input',sz);sz();
+  // hours
+  var N=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],d=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'})).getDay(),ul=document.getElementById('hrs');
+  [1,2,3,4,5,6,0].forEach(function(k){var li=document.createElement('li'),on=k>=1;li.className=(on?'':'off')+(k===d?' today':'');li.innerHTML='<span>'+N[k]+'</span><span>'+(on?'11 AM – 5 PM':'Closed')+'</span>';ul.appendChild(li)});
+})();
+</script>
+</body>
+</html>
