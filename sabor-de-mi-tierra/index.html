@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sabor de mi Tierra · Puerto Rican food in Quakertown</title>
+<meta name="description" content="Sabor de mi Tierra, Puerto Rican food at the Quakertown Farmers Market, 201 Station Rd. Frituras, pinchos, pernil and party trays. (267) 377-6216.">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="motion.css">
+<style>
+:root{--ad:#2c4a86;--ad2:#1c3263;--sun:#ffc93c;--cor:#f4664a;--mint:#8fd6b4;--lil:#c3a8e6;--sky:#bfe3f5;--w:#fffaf2;--ink:#14213d;--d:"Bowlby One",Impact,sans-serif;--s:"Outfit",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:clip}
+body{margin:0;background:var(--sky);color:var(--ink);font:400 19px/1.55 var(--s);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}a{color:inherit}:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.m-progress{background:var(--cor)}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--d);font-weight:400;line-height:1;margin:0;text-wrap:balance}
+h2{font-size:clamp(38px,5.4vw,78px)}
+.btn{display:inline-flex;align-items:center;min-height:56px;padding:0 26px;background:var(--cor);color:#1a0b06;font:800 18px/1 var(--s);text-decoration:none;border-radius:999px;transition:transform .15s}.btn:hover{transform:translateY(-3px)}.btn:active{transform:scale(.97)}.btn.o{background:var(--w)}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.lang{position:fixed;right:18px;top:18px;z-index:40;display:flex;background:var(--ink);border-radius:99px;padding:5px;box-shadow:0 8px 24px #14213d55}
+.lang button{border:0;background:none;color:#fff;font:600 16px/1 var(--s);padding:12px 17px;border-radius:99px;cursor:pointer}.lang button[aria-pressed=true]{background:var(--sun);color:var(--ink)}
+/* street */
+.street{padding:96px 0 0;position:relative;overflow:hidden}
+.street .top{display:grid;grid-template-columns:1.35fr .65fr;gap:40px;align-items:end;margin-bottom:56px}
+.street h1{font-size:clamp(58px,9vw,140px);line-height:.92;letter-spacing:-.02em}
+.street .top p{font-size:21px;margin:0 0 22px}
+.row{display:grid;grid-template-columns:1.1fr .95fr 1.1fr .95fr 1.05fr;align-items:end;margin:0 -10px}
+.casa{position:relative;padding:58px 9% 0;background:var(--c);height:var(--h);display:flex;flex-direction:column;justify-content:flex-end}
+.casa:before{content:"";position:absolute;left:-7px;right:-7px;top:0;height:26px;background:var(--w);box-shadow:0 14px 0 -5px var(--c2),0 20px 0 -5px var(--w)}
+.casa .lbl{font:400 clamp(18px,1.75vw,26px)/1.05 var(--d);margin-bottom:16px;min-height:2.1em;display:flex;align-items:flex-end}
+.door{position:relative;border:0;padding:0;background:#0b1226;border-radius:120px 120px 0 0;overflow:hidden;cursor:pointer;width:100%;aspect-ratio:.68;box-shadow:0 0 0 11px var(--w);perspective:900px;display:block}
+.door img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lf{position:absolute;top:0;bottom:0;width:50.5%;background:repeating-linear-gradient(180deg,#0002 0 3px,transparent 3px 15px),var(--c2);border:7px solid var(--c2);box-shadow:inset 0 0 0 2px #0002;transition:transform .7s cubic-bezier(.3,.7,.2,1);backface-visibility:hidden}
+.lf.i{left:0;transform-origin:0 50%}.lf.d{right:0;transform-origin:100% 50%}
+.lf.i:after,.lf.d:after{content:"";position:absolute;top:56%;width:11px;height:11px;border-radius:50%;background:var(--sun)}.lf.i:after{right:3px}.lf.d:after{left:3px}
+.door[aria-expanded=true] .i{transform:rotateY(-112deg)}.door[aria-expanded=true] .d{transform:rotateY(112deg)}
+.door:hover .i{transform:rotateY(-24deg)}.door:hover .d{transform:rotateY(24deg)}.door[aria-expanded=true]:hover .i{transform:rotateY(-112deg)}.door[aria-expanded=true]:hover .d{transform:rotateY(112deg)}
+.stones{height:150px;background:var(--ad);position:relative;overflow:hidden}
+.stones svg{position:absolute;inset:0;width:100%;height:100%}
+.hint{background:var(--ad2);color:#fff;text-align:center;padding:16px 20px;font-weight:600}
+/* about */
+.say{background:var(--ad2);color:#fff;padding:120px 0}.say p{font:400 clamp(30px,4.4vw,62px)/1.14 var(--d);margin:0;max-width:18em}.say em{font-style:normal;color:var(--sun)}
+/* dishes */
+.di{padding:120px 0;background:var(--w)}
+.di .r{display:grid;grid-template-columns:110px 1fr 1.2fr;gap:30px;align-items:center;padding:26px 0;border-top:3px solid var(--ink)}
+.di .r:last-child{border-bottom:3px solid var(--ink)}
+.di .r img{width:110px;height:110px;object-fit:cover;border-radius:50%}
+.di h3{font-size:clamp(24px,2.8vw,40px)}.di .r p{margin:0;max-width:30em}
+.di .l{margin:0 0 44px;font-size:21px;max-width:28em}
+/* catering */
+.cat{background:var(--sun);padding:120px 0;overflow:hidden}
+.cat .g{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.cat .im{display:grid;grid-template-columns:1.1fr .9fr;gap:16px;align-items:end}.cat .im img{width:100%;object-fit:cover;border-radius:160px 160px 0 0}.cat .im img:first-child{aspect-ratio:.7}.cat .im img:last-child{aspect-ratio:.8}
+.cat p{font-size:21px}
+.cat .q{border-left:0;font-weight:600;margin:28px 0}.cat cite{font-style:normal;font-weight:400;font-size:16px;display:block;margin-top:6px}
+.visit{background:var(--cor);padding:120px 0;color:#1a0b06}.visit .g{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end}
+.hrs{font-size:23px;font-weight:600;margin-bottom:28px}.hrs div{display:flex;justify-content:space-between;gap:16px;border-bottom:3px solid #1a0b06;padding:13px 0}
+footer{background:var(--ink);color:#c3cbe0;padding:40px 0;font-size:16px}footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+@media(max-width:860px){.street .top,.cat .g,.visit .g{grid-template-columns:1fr}.row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0;scrollbar-width:none}.casa{flex:0 0 64vw;scroll-snap-align:center;padding-inline:30px}.casa .lbl{font-size:23px}.di .r{grid-template-columns:84px 1fr;gap:14px 20px}.di .r img{width:84px;height:84px}.di .r p{grid-column:1/-1}.say,.di,.cat,.visit{padding:84px 0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
+<body><div class="m-progress"></div>
+<div class="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="true">English</button><button data-l="es" aria-pressed="false">Español</button></div>
+<header class="street"><div class="wrap top"><h1>Sabor de<br>mi Tierra</h1><div><p data-en="Puerto Rican cooking inside the Quakertown Farmers Market, Friday to Sunday." data-es="Cocina puertorriqueña dentro del Quakertown Farmers Market, de viernes a domingo."></p><div class="acts"><a class="btn" href="tel:+12673776216" data-en="Call (267) 377-6216" data-es="Llama al (267) 377-6216"></a></div></div></div>
+ <div class="row" id="row"></div>
+ <div class="stones"><svg id="st" aria-hidden="true"></svg></div>
+ <div class="hint" data-en="Knock on a door to see what's cooking." data-es="Toca una puerta para ver qué se está cocinando."></div>
+</header>
+
+<section class="say"><div class="wrap"><p data-en="The <em>flavor of my land.</em> That's the name, and that's the whole idea." data-es="El <em>sabor de mi tierra.</em> Así se llama, y esa es toda la idea."></p></div></section>
+
+<section class="di"><div class="wrap"><h2 data-en="At the counter" data-es="En el mostrador"></h2><p class="l" style="margin-top:18px" data-en="What people have been photographing on their plates. Ask what's fresh when you get here." data-es="Lo que la gente ha fotografiado en su plato. Pregunta qué hay fresco cuando llegues."></p><div id="dl"></div></div></section>
+
+<section class="cat"><div class="wrap g"><div class="im"><img src="img/p7.jpg" alt="Full tray of yellow rice" width="1170" height="1579" loading="lazy"><img src="img/p6.jpg" alt="Rows of pork skewers on the grill" width="583" height="583" loading="lazy"></div>
+ <div><h2 data-en="Bring the whole tray." data-es="Llévate la bandeja entera."></h2><p data-en="Party platters for birthdays, baptisms, office lunches and Sundays with too many cousins. Call with a date and a headcount." data-es="Bandejas para cumpleaños, bautizos, almuerzos de oficina y domingos con demasiados primos. Llama con la fecha y cuántos son."></p>
+ <p class="q"><span data-en="An amazing catering service for party platters, worth every penny." data-es="Un servicio de catering increíble, vale cada centavo."></span><cite data-en="Google review, paraphrased" data-es="Reseña de Google, parafraseada"></cite></p>
+ <a class="btn" style="background:var(--ink);color:#fff" href="tel:+12673776216" data-en="Plan a party" data-es="Planea tu fiesta"></a></div></div></section>
+
+<section class="visit"><div class="wrap g"><div><h2>Quakertown Farmers Market</h2><p style="font-size:21px">201 Station Rd, Quakertown, PA 18951</p></div><div><div class="hrs"><div><span data-en="Friday" data-es="Viernes"></span><span>9 AM – 9 PM</span></div><div><span data-en="Saturday" data-es="Sábado"></span><span>9 AM – 9 PM</span></div><div><span data-en="Sunday" data-es="Domingo"></span><span>10 AM – 5 PM</span></div></div><div class="acts"><a class="btn o" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Sabor+de+mi+Tierra+201+Station+Rd+Quakertown+PA" data-en="Get directions" data-es="Cómo llegar"></a></div><p style="font-size:16px" data-en="Holiday hours can change." data-es="El horario puede cambiar en días feriados."></p></div></div></section>
+<footer><div class="wrap"><div>Sabor de mi Tierra · (267) 377-6216</div><div style="max-width:30em">Preview concept by Clearpath Web Design. Not the official Sabor de mi Tierra site yet. Photos were posted on Google Maps.</div></div></footer>
+<script>
+(function(){
+var H=[['#ffc93c','#1f7a6d','470px',1,'Frituras','Frituras','Fried turnovers and a stuffed potato ball'],['#f4664a','#1c3263','430px',6,'Pinchos','Pinchos','Pork skewers on the grill'],['#8fd6b4','#a3402c','500px',2,'Rice, chicken & beans','Arroz, pollo y habichuelas','Rice with chicken and a bowl of stewed beans'],['#c3a8e6','#2c4a86','440px',5,'Pork & yellow rice','Cerdo con arroz','Roast pork with yellow rice'],['#fffaf2','#d14a30','480px',3,'A little of everything','Un poco de todo','Rice, tostones, a turnover and pulled pork']];
+var row=document.getElementById('row');
+H.forEach(function(h,i){var c=document.createElement('div');c.className='casa';c.style.cssText='--c:'+h[0]+';--c2:'+h[1]+';--h:auto;margin-top:'+[30,70,0,60,20][i]+'px;padding-top:'+[90,60,110,70,95][i]+'px';
+ c.innerHTML='<div class="lbl"><span data-en="'+h[4]+'" data-es="'+h[5]+'"></span></div><button class="door" aria-expanded="'+(i==0||i==2)+'"><img src="img/p'+h[3]+'.jpg" alt="'+h[6]+'"><i class="lf i"></i><i class="lf d"></i></button>';
+ var b=c.querySelector('.door');b.setAttribute('aria-label',h[4]);b.onclick=function(){b.setAttribute('aria-expanded',b.getAttribute('aria-expanded')!='true')};row.appendChild(c)});
+var s='',cs=['#3a5c9e','#6484c0','#4a6cab','#40639f','#5677b4'];for(var y=0;y<5;y++)for(var x=0;x<34;x++){var k=((x*x*3+y*7+x*y*5+(x>>1))%11)%5;s+='<rect x="'+(x*62-(y%2)*31)+'" y="'+(y*32+3)+'" width="57" height="27" rx="7" fill="'+cs[k]+'"/>'}document.getElementById('st').innerHTML=s;
+var D=[[1,'Empanadillas & relleno de papa','Empanadillas y relleno de papa','Folded, stuffed and fried until the edges crackle. Good with one hand while you shop.','Dobladas, rellenas y fritas hasta que crujen. Se comen con una mano mientras compras.'],[6,'Pinchos','Pinchos','Seasoned skewers, charred at the edges, straight off the grill.','Carne sazonada en palito, doradita por fuera, directo de la parrilla.'],[2,'Rice & beans','Arroz con habichuelas','Rice cooked with chicken and olives, with stewed red beans and potato on the side.','Arroz con pollo y aceitunas, con habichuelas coloradas guisadas con papa.'],[5,'Pork & yellow rice','Cerdo con arroz amarillo','Pulled soft on one side, dark and glazed on the other.','Desmenuzado y tierno por un lado, dorado por el otro.'],[3,'The full box','La caja completa','Rice, tostones, a turnover and shredded pork with sauce. Lunch, and probably dinner.','Arroz, tostones, empanadilla y cerdo con salsa. Almuerzo, y quizás cena.']];
+document.getElementById('dl').innerHTML=D.map(function(d){return '<div class="r"><img loading="lazy" src="img/p'+d[0]+'.jpg" alt=""><h3 data-en="'+d[1]+'" data-es="'+d[2]+'"></h3><p data-en="'+d[3]+'" data-es="'+d[4]+'"></p></div>'}).join('');
+function lang(l){document.documentElement.lang=l;document.querySelectorAll('[data-en]').forEach(function(e){e.innerHTML=e.dataset[l].replace(/&(?!\w+;)/g,'&amp;')});document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l==l)})}
+document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){lang(b.dataset.l);try{localStorage.setItem('sabor-l',b.dataset.l)}catch(e){}}});
+var s0=null;try{s0=localStorage.getItem('sabor-l')}catch(e){}lang(s0||((navigator.language||'').slice(0,2)=='es'?'es':'en'));
+})();
+</script><script src="motion.js"></script></body></html>

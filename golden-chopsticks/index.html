@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Golden Chopsticks · Chinese takeout in Lansdale</title>
+<meta name="description" content="Golden Chopsticks in Hillcrest Shopping Center, 612 E Main St, Lansdale. Chinese takeout and eat-in, cooked to order. Call (215) 855-8151.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+:root{--red:#b3123f;--deep:#6d0a27;--paper:#f4f3f1;--ink:#231418;--gold:#f0b323;--line:#d9cfd1;--f:"Bricolage Grotesque",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 var(--f);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.m-progress{background:var(--gold)}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-weight:800;margin:0;line-height:.95;letter-spacing:-.035em}
+h2{font-size:clamp(38px,5.4vw,76px);text-wrap:balance}
+.btn{display:inline-flex;align-items:center;min-height:54px;padding:0 26px;border-radius:8px;font:600 18px/1 var(--f);text-decoration:none;background:var(--gold);color:var(--ink);transition:transform .16s cubic-bezier(.2,.8,.2,1)}
+.btn:hover{transform:translateY(-3px)}.btn:active{transform:scale(.97)}
+.btn.o{background:none;box-shadow:inset 0 0 0 2px currentColor;color:#fff}
+/* hero */
+.hero{background:var(--red);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;min-height:92vh;align-items:center;gap:20px;position:relative}
+.hero h1{font-size:clamp(62px,9.6vw,158px);line-height:.84;letter-spacing:-.055em;color:var(--gold)}
+.hero p{font-size:21px;max-width:27em;margin:28px 0 30px}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.dish{position:relative;aspect-ratio:1;display:grid;place-items:center}
+.bowl{width:88%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:14px solid #fff;box-shadow:0 40px 70px #3d0215aa;position:relative}
+.bowl img{width:100%;height:100%;object-fit:cover;transform:scale(1.12)}
+.sticks{position:absolute;right:-14%;top:-16%;width:86%;z-index:2;transform-origin:92% 8%;animation:pinch 3.6s ease-in-out infinite;filter:drop-shadow(-10px 22px 10px #3d021588)}
+.sticks .b{transform-origin:560px 40px;animation:pb 3.6s ease-in-out infinite}
+@keyframes pinch{0%,100%{transform:rotate(0)}50%{transform:rotate(-3deg)}}
+@keyframes pb{0%,100%{transform:rotate(0)}40%,60%{transform:rotate(-4deg)}}
+/* number pad */
+.pad{padding:120px 0;background:var(--deep);color:#fff}
+.pad .g{display:grid;grid-template-columns:1fr 1.15fr;gap:70px;align-items:center}
+.pad p.l{font-size:20px;max-width:26em;color:#f3d8df}
+.phone{background:#fff;color:var(--ink);border-radius:26px;padding:26px;display:grid;grid-template-columns:240px 1fr;gap:26px;box-shadow:0 40px 80px #0006}
+.keys{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.keys button{appearance:none;border:0;border-radius:14px;height:66px;font:800 26px/1 var(--f);background:#f1e9ea;color:var(--ink);cursor:pointer;box-shadow:0 4px 0 #cdbfc2;transition:transform .08s,box-shadow .08s}
+.keys button:hover{background:#ffe9b3}.keys button:active{transform:translateY(4px);box-shadow:0 0 0 #cdbfc2}
+.keys .s{background:var(--red);color:#fff;box-shadow:0 4px 0 #6d0a27}.keys .s:hover{background:#cc1a4c}
+.scr{display:flex;flex-direction:column;min-height:304px}
+.num{font-weight:800;font-size:92px;line-height:.9;letter-spacing:-.06em;color:var(--red);min-height:84px}
+.num i{font-style:normal;color:#d9cfd1}
+.scr h3{font-size:29px;letter-spacing:-.02em;line-height:1.05;margin-top:14px}
+.scr .d{margin:8px 0 0;font-size:16px;color:#5a484d}
+.scr .p{margin-top:auto;padding-top:14px;font-weight:600;font-size:19px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.scr .hot{background:var(--red);color:#fff;border-radius:6px;font-size:14px;padding:4px 10px}
+/* photos */
+.food{padding:120px 0 90px}
+.food .hd{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap;margin-bottom:44px}
+.food .hd p{max-width:24em;margin:0;font-size:19px}
+.plates{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+.plates figure{margin:0}.plates .r{border-radius:50%;overflow:hidden;aspect-ratio:1;border:9px solid #fff;box-shadow:0 14px 30px #6d0a2733;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.plates img{width:100%;height:100%;object-fit:cover}
+.plates figure:hover .r{transform:rotate(-7deg) scale(1.03)}
+.plates figcaption{text-align:center;margin-top:16px;font-weight:600;font-size:18px}
+/* menu */
+.menu{padding:80px 0 120px}
+.sheet{background:#fff;border:6px solid var(--red);padding:clamp(22px,4vw,60px)}
+.sheet .top{display:flex;flex-wrap:wrap;gap:22px;justify-content:space-between;align-items:center;margin-bottom:34px}
+.sheet .top h2{color:var(--red)}
+.find{display:flex;gap:10px;flex-wrap:wrap}
+.find input{font:400 17px var(--f);height:50px;padding:0 18px;border:2px solid var(--ink);border-radius:8px;background:#fff;width:230px;color:var(--ink)}
+.find input::placeholder{color:#6d5a5f}
+.find button{height:50px;padding:0 18px;border-radius:8px;border:2px solid var(--red);background:#fff;color:var(--red);font:600 16px var(--f);cursor:pointer}
+.find button[aria-pressed=true]{background:var(--red);color:#fff}
+.cols{columns:3 300px;column-gap:48px}
+.cat{break-inside:avoid;margin-bottom:34px}
+.cat.long{break-inside:auto}
+.cat h3{font-size:25px;color:var(--red);padding-bottom:8px;border-bottom:3px double var(--red);margin-bottom:8px;letter-spacing:-.02em}
+.it{display:grid;grid-template-columns:44px 1fr auto;gap:4px;padding:5px 0;font-size:16px;line-height:1.3;break-inside:avoid;border-bottom:1px dotted var(--line)}
+.it b{font-weight:600;color:#7a666b}.it .pr{font-weight:600;white-space:nowrap}
+.it.h,.it.h b{color:var(--red)}
+.none{display:none;font-size:19px}
+.note{font-size:15px;color:#5a484d;margin:24px 0 0}
+/* visit */
+.visit{background:var(--gold);padding:110px 0}
+.visit .g{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.visit .ph{overflow:hidden;border-radius:10px}.visit .ph img{width:100%}
+.hrs{margin:28px 0;font-size:19px;max-width:420px}.hrs div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:2px solid #23141822}.hrs .on{font-weight:800}
+.visit .btn{background:var(--ink);color:#fff}
+blockquote{margin:0;padding:110px 0;font-weight:600;font-size:clamp(28px,4vw,54px);line-height:1.12;letter-spacing:-.03em}
+blockquote cite{display:block;font:400 16px/1.5 var(--f);letter-spacing:0;margin-top:20px;color:#5a484d}
+footer{background:var(--ink);color:#d8cacd;padding:44px 0;font-size:15px}footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+@media(max-width:900px){.hero .wrap,.pad .g,.visit .g{grid-template-columns:1fr}.hero .wrap{padding:60px 0 40px}.plates{grid-template-columns:1fr 1fr}.pad,.food,.visit{padding:80px 0}.dish{width:92%;margin:auto}}
+@media(max-width:560px){.phone{grid-template-columns:1fr;padding:20px}.scr{min-height:230px;order:-1}.keys button{height:58px}.find input{width:100%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="m-progress"></div>
+<header class="hero"><div class="wrap">
+ <div data-m="hero-copy">
+  <h1>Golden<br>Chop&shy;sticks</h1>
+  <p>Chinese takeout and eat-in at Hillcrest Shopping Center in Lansdale. A family kitchen where a wok goes on when you order.</p>
+  <div class="acts"><a class="btn" href="tel:+12158558151">Call (215) 855-8151</a><a class="btn o" href="#menu">See the menu</a></div>
+ </div>
+ <div class="dish">
+  <div class="bowl"><img src="img/p5.jpg" alt="Glazed chicken with broccoli and lo mein in a takeout tray" width="1600" height="1200"></div>
+  <svg class="sticks" viewBox="0 0 600 600" aria-hidden="true"><path d="M590 6 L236 330 l10 11 L600 22z" fill="#ffd66b"/><path d="M590 6 L500 88 l14 14 L600 22z" fill="#231418"/><g class="b"><path d="M560 0 L196 300 l9 11 L572 14z" fill="#f0b323"/><path d="M560 0 L468 76 l12 15 L572 14z" fill="#231418"/></g></svg>
+ </div>
+</div></header>
+
+<section class="pad"><div class="wrap g">
+ <div data-m="rise"><h2>You know your number.</h2><p class="l">Everybody has one. Punch it in and see the dish. S is for the chef's specialties, S1 to S24.</p><a class="btn" href="tel:+12158558151">Then call it in</a></div>
+ <div class="phone">
+  <div class="keys" id="keys"></div>
+  <div class="scr" aria-live="polite"><div class="num" id="num"></div><h3 id="nm"></h3><p class="d" id="ds"></p><div class="p"><span id="pr"></span><span class="hot" id="hot">Hot</span></div></div>
+ </div>
+</div></section>
+
+<section class="food"><div class="wrap">
+ <div class="hd"><h2>From the wok<br>to the lid.</h2><p>These are plates customers photographed and shared. Same trays, same portions you'd carry home.</p></div>
+ <div class="plates">
+  <figure><div class="r"><img src="img/p3.jpg" alt="Chicken in brown sauce with broccoli and fried rice" width="1200" height="1600" loading="lazy"></div><figcaption>Chicken, broccoli, fried rice</figcaption></figure>
+  <figure><div class="r"><img src="img/p6.jpg" alt="Hot and sour soup with mushrooms" width="1600" height="1200" loading="lazy"></div><figcaption>Hot and sour soup</figcaption></figure>
+  <figure><div class="r"><img src="img/p7.jpg" alt="Wonton soup in a white cup" width="1600" height="1200" loading="lazy"></div><figcaption>Wonton soup</figcaption></figure>
+  <figure><div class="r"><img src="img/p5.jpg" alt="Glazed chicken with lo mein" width="1600" height="1200" loading="lazy"></div><figcaption>Glazed chicken, lo mein</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="menu" id="menu"><div class="wrap"><div class="sheet">
+ <div class="top"><h2>The menu</h2><div class="find"><input id="q" type="search" placeholder="Shrimp, lo mein, 23…" aria-label="Search the menu"><button id="hb" aria-pressed="false">Hot &amp; spicy only</button></div></div>
+ <div class="cols" id="cols"></div><p class="none" id="none">Nothing by that name on this part of the menu. Call and ask, (215) 855-8151.</p>
+ <p class="note">Copied from a menu photo on Google Maps, so prices and dishes may have changed. More chicken, beef and seafood dishes are on the full menu at the counter.</p>
+</div></div></section>
+
+<div class="wrap"><blockquote data-m="words">They order the Triple Delight Thai style and the Dragon Meet Phoenix, both spicy. Everything made fresh, by an awesome family.<cite>Google review, paraphrased</cite></blockquote></div>
+
+<section class="visit"><div class="wrap g">
+ <div class="ph" data-m="reveal"><img src="img/p1.jpg" alt="The Golden Chopsticks storefront under a blue roof" width="1600" height="1200" loading="lazy"></div>
+ <div><h2>Hillcrest Shopping Center</h2>
+ <div class="hrs" id="hrs"><div data-d="1"><span>Monday</span><span>11 AM – 10 PM</span></div><div data-d="2"><span>Tuesday</span><span>Closed</span></div><div data-d="3"><span>Wednesday</span><span>11 AM – 10 PM</span></div><div data-d="4"><span>Thursday</span><span>11 AM – 10 PM</span></div><div data-d="5"><span>Friday</span><span>11 AM – 11 PM</span></div><div data-d="6"><span>Saturday</span><span>11 AM – 11 PM</span></div><div data-d="0"><span>Sunday</span><span>12 – 10 PM</span></div></div>
+ <p>612 E Main St, Lansdale, PA 19446. Holiday hours can change.</p>
+ <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Golden+Chopsticks+612+E+Main+St+Lansdale+PA">Get directions</a></div>
+</div></section>
+<footer><div class="wrap"><div>Golden Chopsticks · 612 E Main St, Lansdale, PA 19446 · (215) 855-8151</div><div style="max-width:30em">Preview concept by Clearpath Web Design. Not the official Golden Chopsticks site yet. Photos were posted on Google Maps by visitors.</div></div></footer>
+<script>
+(function(){
+// "*" marks hot & spicy dishes, prices are small/large where two are listed
+var M=[
+["Appetizers",["1|Dim Sum (4)|4.35","2|Fried or Steamed Dumpling (8)|5.95","3|Egg Roll|1.50","4|Shrimp Roll|1.75","5|Spring Roll|1.95","6|Vegetable Roll|1.75","7|Shrimp Toast (1)|4.25","8|Marinated Beef on Stick (4)|6.95","8a|Marinated Chicken on Stick (4)|6.50","9|Chicken Wings (4)|6.35","9a*|General Tso's Wing (8)|6.50","10|Pan Fried Wonton w. Oyster Sauce (12)|4.50","11|Fried Crab Sticks (2)|2.25","12|Fried Wonton (12)|4.50","13|Fried Scallops (12)|4.50","14|Fried Shrimps, 6 or 12|6.95 / 12.00","15|B-B-Q Spare Ribs|8.25 / 14.95","16|Boneless B-B-Q Spare Ribs|6.95 / 13.50","17|Pu Pu Platter (minimum 2)|12.50|Fried shrimp, fried wonton, shrimp toast, chicken wings, ribs and marinated beef.","18b|Golden Sugar Donut|3.99","18c|Crab Rangoon (8)|5.50"]],
+["Soup",["19|Wonton Soup|2.50 / 4.25","20|Egg Drop Soup|2.50 / 4.25","21|Chicken Noodle Soup|2.50 / 4.25","22|Chicken Rice Soup|2.50 / 4.25","23*|Hot & Sour Soup|2.75 / 4.95","24|Wonton Egg Drop Mixed Soup|2.75 / 4.75","25|Vegetables Soup|5.25","26|Seafood Soup|8.25","27|House's Shrimp, Chicken, Beef, Noodles, Vegetables Soup|6.95"]],
+["Fried Rice",["28|Vegetable Fried Rice|4.75 / 8.25","29|Roast Pork Fried Rice|4.95 / 8.25","30|Chicken Fried Rice|4.95 / 8.25","31|Beef Fried Rice|5.50 / 9.50","32|Shrimp Fried Rice|5.50 / 9.50","32a|House Fried Rice|5.50 / 9.50","33|Yang Chow Fried Rice|5.50 / 9.50","33a|Lobster Fried Rice|11.50","34|Lobster, Shrimp, Chicken Fried Rice|11.50"]],
+["Egg Foo Young",["35|Roast Pork Egg Foo Young|8.75","36|Vegetable Egg Foo Young|8.75","37|Chicken Egg Foo Young|8.75","38|House Egg Foo Young|9.95","39|Shrimp Egg Foo Young|9.95","40|Lobster, Shrimp, Chicken Egg Foo Young|11.95"]],
+["Chow Mein or Chop Suey",["41|Roast Pork Chow Mein or Chop Suey|5.75 / 9.25","42|Chicken Chow Mein or Chop Suey|5.75 / 9.25","43|Beef Chow Mein or Chop Suey|6.25 / 9.95","44|Shrimp Chow Mein or Chop Suey|6.25 / 9.95","45|House Special Chow Mein or Chop Suey|6.50 / 9.95"]],
+["Lo Mein",["46|Roast Pork Lo Mein|5.25 / 9.25","47|Vegetable Lo Mein|5.25 / 9.25","48|Chicken Lo Mein|5.25 / 9.25","49|Beef Lo Mein|5.95 / 10.25","50|Shrimp Lo Mein|5.95 / 10.25","52|House Special Lo Mein|10.25","52a|Lobster, Shrimp & Chicken Lo Mein|11.95"]],
+["Mei Fun",["51*|Singapore Rice Noodles|10.25","51a|House Mei Fun|10.25"]],
+["Vegetable",["53|Broccoli|5.25 / 8.75","54*|Broccoli w. Garlic Sauce|5.25 / 8.75","55*|Hot & Spicy Broccoli w. Mushroom|5.25 / 8.75","56|Mixed Chinese Vegetables|5.25 / 8.75","57*|Hot & Spicy Bean Curd|8.75","58|Moo Shu Vegetables (w. 4 Pancakes)|8.50","58a*|Eggplant w. Garlic Sauce|8.75","58b*|String Bean Garlic Sauce|8.75","58c|Home Style Bean Curd|8.75"]],
+["Pork",["59|Roast Pork with Broccoli|6.50 / 9.95","60|Roast Pork w. Chinese Vegetables|6.50 / 9.95","61|Roast Pork with Mushrooms|6.50 / 9.95","62|Sweet and Sour Pork|6.50 / 9.95","63|Moo Shu Pork (with 4 Pancakes)|9.95","64*|Pork with Garlic Sauce|9.95","65*|Roast Pork w. Hunan Style|9.95","66|Roast Pork with Snow Peas|9.95"]],
+["Chef's Specialties",["S1|Happy Family|14.95|Lobster, jumbo shrimp, chicken, beef and pork with Chinese vegetables in brown sauce.","S2|Seafood Combination|14.95|Lobster, shrimp, scallops and imitation crab with mushrooms, water chestnuts and snow peas.","S3|Four Seasons|13.50|Beef, shrimp, chicken and roast pork with vegetables in the chef's own brown sauce.","S4|Beef with Scallops|14.95|Tender beef stir fried with scallops and Chinese vegetables.","S5*|Seafood Combination in Garlic Sauce|14.95|Scallops, lobster and shrimp with seasonal vegetables.","S6*|Shrimp & Scallop Hunan Style|14.95|In hot brown Hunan sauce with seasonal vegetables.","S7|Sesame Chicken|11.75|High flame, sesame sauce, crispy broccoli around the edge.","S8|Sesame Beef|12.75|Sliced beef in sesame sauce with crispy broccoli.","S9|Sesame Shrimp (Mild or Hot)|13.75|Shrimp in sesame sauce with crispy broccoli.","S10*|Orange Beef|12.75|Beef steak in a special orange flavored sauce.","S11*|Orange Chicken|11.75|Chunks of chicken in the orange flavored sauce.","S12*|General Tso's Chicken|11.75|Boneless chicken in a hot and spicy sweet brown sauce.","S13*|General Tso's Shrimp|13.75|Jumbo shrimp in the same sweet, spicy brown sauce.","S14|Seafood & Beef Combination|14.95|Shrimp, scallops and beef with fresh Chinese vegetables.","S15*|Chicken & Shrimp Szechuan Style|12.50|Straw mushrooms, bamboo shoots, baby corn and peppers in a spicy brown sauce.","S16|House Special Duck|16.95|Crispy duck with shrimp, chicken, pork, beef, snow peas and baby corn.","S17|The Three Delicious Delight|12.50|Jumbo shrimp, beef and chicken with vegetables in brown sauce.","S18*|Two Flavor Shrimp Combination|12.50|Half fried shrimp, half sauteed with Chinese vegetables.","S19|Sweet & Sour Triple Delight|12.50|Shrimp, chicken and pork, battered golden, with honey sweet and sour sauce.","S20*|Shrimp & Chicken, Hunan Style|12.50|With a variety of Chinese vegetables in hot Hunan sauce.","S21|Lobster & Scallop with Mixed Vegetables|15.75|Snow peas, broccoli and mixed vegetables in white sauce.","S22*|Triple Delight Thai Style|13.75|Chicken, beef and shrimp with Chinese vegetables in a Thai flavor sauce.","S23*|General Tso's Bean Curd|9.75","S24*|Dragon Meet Phoenix|13.75|Half lightly fried chicken in hot special sauce, half hot spicy shrimp."]]
+];
+var by={},cols=document.getElementById('cols'),$=function(i){return document.getElementById(i)};
+function price(p){return p.split(' / ').map(function(x){return '$'+x}).join(' / ')}
+M.forEach(function(c){var s=document.createElement('section');s.className='cat'+(c[1].length>12?' long':'');var h=document.createElement('h3');h.textContent=c[0];s.appendChild(h);
+ c[1].forEach(function(r){var a=r.split('|'),hot=/\*/.test(a[0]),n=a[0].replace('*','');by[n.toUpperCase()]={n:n,t:a[1],p:price(a[2]),d:a[3]||c[0],hot:hot};
+  var e=document.createElement('div');e.className='it'+(hot?' h':'');e.dataset.s=(n+' '+a[1]+' '+c[0]).toLowerCase();e.dataset.h=hot?1:'';
+  [['b',n],['span',a[1]],['span',price(a[2])]].forEach(function(x,i){var k=document.createElement(x[0]);k.textContent=x[1];if(i==2)k.className='pr';e.appendChild(k)});s.appendChild(e)});cols.appendChild(s)});
+function filt(){var q=$('q').value.trim().toLowerCase(),h=$('hb').getAttribute('aria-pressed')=='true',any=0;
+ cols.querySelectorAll('.cat').forEach(function(c){var n=0;c.querySelectorAll('.it').forEach(function(e){var ok=(!q||e.dataset.s.indexOf(q)>-1)&&(!h||e.dataset.h);e.style.display=ok?'':'none';if(ok)n++});c.style.display=n?'':'none';any+=n});$('none').style.display=any?'none':'block'}
+$('q').oninput=filt;$('hb').onclick=function(){this.setAttribute('aria-pressed',this.getAttribute('aria-pressed')!='true');filt()};
+var v='',fresh=true;
+function show(){var o=by[v];$('num').innerHTML='';if(v)$('num').textContent=v;else{var i=document.createElement('i');i.textContent='––';$('num').appendChild(i)}
+ $('nm').textContent=o?o.t:v?(v=='S'?'Chef’s specialty…':'No '+v+' on this menu'):'Punch in a number';$('ds').textContent=o?o.d:v&&v!='S'?'Try 1 to 66, or S1 to S24.':'';$('pr').textContent=o?o.p:'';$('hot').style.visibility=o&&o.hot?'visible':'hidden'}
+['1','2','3','4','5','6','7','8','9','S','0','⌫'].forEach(function(k){var b=document.createElement('button');b.type='button';b.textContent=k;b.id='k'+(k=='⌫'?'x':k);if(k=='S')b.className='s';if(k=='⌫')b.setAttribute('aria-label','Clear');
+ b.onclick=function(){if(k=='⌫')v='';else if(k=='S')v='S';else{if(fresh||v.replace('S','').length>=2)v=(v=='S'&&!fresh)?'S':'';v+=k}fresh=false;show()};$('keys').appendChild(b)});
+v='S12';show();
+var d=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'})).getDay();document.querySelector('#hrs [data-d="'+d+'"]').classList.add('on');
+})();
+</script>
+<script src="motion.js"></script>
+</body></html>
