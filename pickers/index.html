@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Pickers Junction · Antiques &amp; Collectibles · Quakertown, PA</title>
+<meta name="description" content="The Pickers Junction on East Broad Street in Quakertown. Antiques and collectibles at low prices from many vendors, with new arrivals every day. 4.5 stars from 103 Google reviews. Call (215) 257-5008.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+:root{--rust:#b5532c;--mustard:#e2a73b;--teal:#2f6b6b;--cream:#f5ecd9;--brown:#3a2a20;--ink:#241a13;--mute:#7c6a58;
+--disp:"Shrikhand",Cooper,serif;--sans:"Karla",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:clip}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 18px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.m-progress{background:var(--rust)}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1.02;margin:0}
+h2{font-size:clamp(36px,5vw,64px)}
+.kick{font:700 13px/1.6 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--teal);margin:0 0 14px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:700 16px/1 var(--sans);text-decoration:none;padding:16px 22px;border-radius:999px;border:3px solid var(--ink);background:var(--mustard);color:var(--ink);cursor:pointer;white-space:nowrap;transition:transform .15s cubic-bezier(.2,.8,.2,1),background .2s}
+.btn:hover{transform:rotate(-2deg) translateY(-2px);background:#ebb553}.btn:active{transform:scale(.96)}
+.btn.ghost{background:transparent}
+.btn.ghost:hover{background:rgba(36,26,19,.06)}
+
+.bar{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s,box-shadow .3s}
+.bar.solid{background:rgba(245,236,217,.95);backdrop-filter:blur(8px);box-shadow:0 3px 0 var(--ink)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:14px}
+.logo{text-decoration:none;font:400 22px/1 var(--disp);color:var(--rust);white-space:nowrap}
+.bar nav{display:flex;gap:24px;align-items:center;font:700 15px/1 var(--sans)}
+.bar nav a{text-decoration:none}.bar nav a:not(.btn):hover{color:var(--rust)}
+.bar nav .btn{padding:10px 14px;font-size:14px;border-width:2px}
+@media (max-width:820px){.bar nav a:not(.btn){display:none}}
+@media (max-width:400px){.logo{font-size:18px}.bar nav .btn{padding:9px 11px;font-size:13px}}
+
+.hero{position:relative;padding:120px 0 90px;overflow:hidden;background:
+ radial-gradient(circle at 15% 20%,rgba(226,167,59,.25),transparent 30%),radial-gradient(circle at 85% 80%,rgba(47,107,107,.18),transparent 35%),var(--cream)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(56px,8vw,118px);color:var(--rust);text-shadow:4px 4px 0 var(--ink);-webkit-text-stroke:2px var(--ink);transform:rotate(-3deg);transform-origin:left;line-height:.95}
+.hero h1 span{display:block;font-size:.42em;color:var(--teal);text-shadow:2px 2px 0 var(--ink);-webkit-text-stroke:1px var(--ink)}
+.hero .lede{max-width:28em;margin:34px 0 30px;color:#4a3a2c;font-size:19px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.rating{display:inline-flex;align-items:center;gap:12px;margin-top:28px;font-weight:700}
+.rating b{font:400 36px/1 var(--disp);color:var(--rust)}
+.rating .st{color:var(--mustard);font-size:20px;letter-spacing:2px;-webkit-text-stroke:1px var(--ink)}
+.xing{justify-self:center;width:min(100%,380px)}
+.xing svg{width:100%;display:block;overflow:visible}
+.lamp{animation:blink 1.2s steps(1) infinite}
+.lamp.b{animation-delay:.6s}
+@keyframes blink{50%{fill:#5a1a10}}
+@media (prefers-reduced-motion:reduce){.lamp{animation:none}}
+@media (max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.xing{width:min(66%,260px)}}
+
+/* ticker */
+.tick{background:var(--ink);color:var(--cream);overflow:hidden;border-block:4px solid var(--mustard)}
+.tick .row{display:flex;gap:40px;white-space:nowrap;padding:16px 0;font:400 22px/1 var(--disp);animation:roll 30s linear infinite}
+.tick .row span::after{content:"✦";margin-left:40px;color:var(--mustard)}
+@keyframes roll{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.tick .row{animation:none}}
+
+/* crate */
+.dig{padding:120px 0}
+.dig .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:56px;align-items:center}
+.dig p{color:#4a3a2c}
+.pile{position:relative;aspect-ratio:5/4;background:#e8dcc2;border:3px solid var(--ink);border-radius:16px;overflow:hidden;box-shadow:8px 8px 0 var(--ink)}
+.pile .floor{position:absolute;inset:auto 0 0;height:22%;background:repeating-linear-gradient(90deg,#9a6a44 0 60px,#8a5c3a 60px 120px);border-top:3px solid var(--ink)}
+.box{position:absolute;left:50%;bottom:8%;width:46%;transform:translateX(-50%);z-index:3}
+.box svg{width:100%;display:block}
+.box.shake{animation:shake .6s cubic-bezier(.36,.07,.19,.97)}
+@keyframes shake{20%,60%{transform:translateX(-52%) rotate(-4deg)}40%,80%{transform:translateX(-48%) rotate(4deg)}}
+.find{position:absolute;z-index:2;width:22%;left:39%;bottom:30%;transition:transform 1s cubic-bezier(.2,1.2,.4,1),opacity .4s;opacity:0}
+.find svg{width:100%;display:block;filter:drop-shadow(3px 3px 0 rgba(36,26,19,.6))}
+.find.out{opacity:1}
+.deco{position:absolute;z-index:1;width:18%;bottom:20%}.deco svg{width:100%;display:block}
+.found{margin-top:24px;min-height:110px;background:#fff8e8;border:3px solid var(--ink);border-radius:12px;padding:18px 20px;position:relative}
+.found::before{content:"";position:absolute;left:-12px;top:50%;width:18px;height:18px;border-radius:50%;background:var(--cream);border:3px solid var(--ink);transform:translateY(-50%)}
+.found b{display:block;font:400 26px/1.1 var(--disp);color:var(--rust)}
+.found span{font-size:16px;color:#4a3a2c}
+@media (max-width:860px){.dig .wrap{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.find{transition:opacity .3s}.box.shake{animation:none}}
+
+/* aisles */
+.aisles{background:var(--teal);color:var(--cream);padding:110px 0}
+.aisles .kick{color:var(--mustard)}
+.cats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+.cat{background:var(--cream);color:var(--ink);border:3px solid var(--ink);border-radius:14px;padding:26px 24px;box-shadow:6px 6px 0 var(--ink);transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+.cat:nth-child(odd){transform:rotate(-1deg)}.cat:nth-child(even){transform:rotate(1deg)}
+.cat:hover{transform:rotate(0) translateY(-6px)}
+.cat h3{font-size:28px;color:var(--rust);margin-bottom:6px}
+.cat p{margin:0;font-size:16px;color:#4a3a2c}
+@media (max-width:900px){.cats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.cats{grid-template-columns:minmax(0,1fr)}}
+
+/* booth */
+.booth{padding:110px 0}
+.booth .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px;align-items:center}
+.sign{background:var(--rust);color:var(--cream);border:4px solid var(--ink);border-radius:18px;padding:40px 36px;box-shadow:10px 10px 0 var(--ink);transform:rotate(-1.5deg)}
+.sign h2{color:var(--mustard);-webkit-text-stroke:1px var(--ink)}
+.sign p{color:#fbe7d6}
+.sign .btn{background:var(--cream)}
+.story .big{font:400 clamp(28px,3.4vw,44px)/1.15 var(--disp);color:var(--teal);margin:0 0 16px}
+.story p{color:#4a3a2c}
+@media (max-width:860px){.booth .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* visit */
+.visit{background:var(--ink);color:var(--cream);padding:110px 0}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start}
+.visit .kick{color:var(--mustard)}
+.visit .addr{font:400 clamp(30px,3.4vw,44px)/1.1 var(--disp);color:var(--mustard);margin:14px 0 18px}
+.visit p{color:#e6d9c2}
+.visit .btn.ghost{color:var(--cream);border-color:var(--cream)}
+form{background:var(--cream);color:var(--ink);border:3px solid var(--mustard);border-radius:16px;padding:30px}
+form h3{font-size:30px;color:var(--rust)}
+label{display:block;font:700 12px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;margin:16px 0 6px;color:var(--mute)}
+input,textarea,select{width:100%;font:400 17px/1.4 var(--sans);padding:12px 14px;border:2px solid rgba(36,26,19,.25);border-radius:10px;background:#fff;color:var(--ink)}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--teal)}
+form .btn{margin-top:20px}
+form .small{font-size:15px;color:var(--mute)}
+@media (max-width:860px){.visit .wrap{grid-template-columns:minmax(0,1fr)}}
+footer{background:#140e0a;color:#b8a78f;font-size:14px;padding:28px 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 30px}
+</style>
+</head>
+<body>
+<div class="m-progress" aria-hidden="true"></div>
+<header class="bar" id="bar"><div class="wrap">
+  <a class="logo" href="#top">The Pickers Junction</a>
+  <nav aria-label="Main"><a href="#dig">Dig in</a><a href="#aisles">What you'll find</a><a href="#booth">Rent a booth</a><a class="btn" href="#visit">Visit</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div data-m="rise">
+      <p class="kick">Antiques &amp; collectibles · Quakertown, PA</p>
+      <h1><span>All aboard for</span>The Pickers Junction</h1>
+      <p class="lede">Antiques and collectibles at low prices, from lots of vendors under one roof on East Broad Street. New arrivals every day, so there's always something new to dig through.</p>
+      <div class="ctas"><a class="btn" href="#visit">Plan a visit</a><a class="btn ghost" href="tel:+12152575008">(215) 257-5008</a></div>
+      <div class="rating"><b>4.5</b><span><span class="st" aria-hidden="true">★★★★★</span><br>from 103 Google reviews</span></div>
+    </div>
+    <div class="xing" aria-hidden="true">
+      <svg viewBox="0 0 300 380">
+        <rect x="140" y="60" width="20" height="320" fill="#d9d0c0" stroke="#241a13" stroke-width="3"/>
+        <g transform="rotate(35 150 90)"><rect x="20" y="70" width="260" height="40" fill="#f5ecd9" stroke="#241a13" stroke-width="4"/><text x="78" y="98" text-anchor="middle" font-family="Shrikhand" font-size="20" fill="#241a13">PICKERS</text></g>
+        <g transform="rotate(-35 150 90)"><rect x="20" y="70" width="260" height="40" fill="#f5ecd9" stroke="#241a13" stroke-width="4"/><text x="222" y="98" text-anchor="middle" font-family="Shrikhand" font-size="20" fill="#241a13">JUNCTION</text></g>
+        <rect x="60" y="190" width="180" height="16" fill="#241a13"/>
+        <circle cx="90" cy="236" r="32" fill="#241a13"/><circle cx="210" cy="236" r="32" fill="#241a13"/>
+        <circle class="lamp" cx="90" cy="236" r="22" fill="#e2402a"/><circle class="lamp b" cx="210" cy="236" r="22" fill="#e2402a"/>
+        <rect x="98" y="290" width="104" height="44" rx="6" fill="#e2a73b" stroke="#241a13" stroke-width="3"/><text x="150" y="318" text-anchor="middle" font-family="Karla" font-weight="700" font-size="14" fill="#241a13">LOW PRICES</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<div class="tick" aria-hidden="true"><div class="row"><span>New arrivals every day</span><span>Antiques</span><span>Collectibles</span><span>Furniture</span><span>Folk art</span><span>Vintage</span><span>New arrivals every day</span><span>Antiques</span><span>Collectibles</span><span>Furniture</span><span>Folk art</span><span>Vintage</span></div></div>
+
+<section class="dig" id="dig">
+  <div class="wrap">
+    <div data-m="rise">
+      <p class="kick">Come ready to dig</p>
+      <h2>Shake the crate. See what turns up.</h2>
+      <p>That's what a day at the Junction feels like. Every booth is a little different, and the stock changes daily. Give the crate a shake for a taste of what you might find.</p>
+      <button class="btn" type="button" id="shake">Shake the crate</button>
+      <div class="found" id="found" aria-live="polite"><b>What's in the box?</b><span>Shake it and find out.</span></div>
+    </div>
+    <div class="pile" aria-hidden="true">
+      <div class="floor"></div>
+      <div class="deco" id="d1" style="left:7%;transform:rotate(-8deg)"></div><div class="deco" id="d2" style="right:7%;transform:rotate(10deg)"></div><div class="find" id="item"></div>
+      <div class="box" id="box"><svg viewBox="0 0 200 140"><path d="M10 40 L190 40 L180 136 L20 136Z" fill="#c98a4a" stroke="#241a13" stroke-width="4"/><path d="M24 60h152M26 86h148M28 112h144" stroke="#8a5c3a" stroke-width="4"/><path d="M10 40 L-10 16 L60 20 L80 40" fill="#d99a5a" stroke="#241a13" stroke-width="4"/><path d="M190 40 L210 16 L140 20 L120 40" fill="#d99a5a" stroke="#241a13" stroke-width="4"/><text x="100" y="80" text-anchor="middle" font-family="Shrikhand" font-size="22" fill="#241a13">FRAGILE?</text></svg></div>
+    </div>
+  </div>
+</section>
+
+<section class="aisles" id="aisles">
+  <div class="wrap">
+    <p class="kick" data-m="rise">Up and down the aisles</p>
+    <h2 data-m="rise">What pickers find here.</h2>
+    <div class="cats">
+      <article class="cat" data-m="rise"><h3>Antiques</h3><p>Pieces with some years on them, at prices that don't hurt.</p></article>
+      <article class="cat" data-m="rise"><h3>Collectibles</h3><p>Odds and ends worth adding to the shelf at home.</p></article>
+      <article class="cat" data-m="rise"><h3>Furniture</h3><p>Tables, chairs and the piece you didn't know you needed.</p></article>
+      <article class="cat" data-m="rise"><h3>Folk art</h3><p>Handmade, one-of-a-kind and full of character.</p></article>
+      <article class="cat" data-m="rise"><h3>Victorian decor</h3><p>Ornate details for a room with some history.</p></article>
+      <article class="cat" data-m="rise"><h3>Rustic &amp; handcrafted</h3><p>Rustic decor and handcrafted pieces from the vendors.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="booth" id="booth">
+  <div class="wrap">
+    <div class="story" data-m="rise">
+      <p class="kick">Since 2013</p>
+      <p class="big">A pickers' spot, run by people who love the hunt.</p>
+      <p>The Pickers Junction has been in business since 2013 and is part of downtown Quakertown's antiquing loop on East Broad Street. Lots of vendors means lots of variety, and lots of reasons to come back.</p>
+    </div>
+    <div class="sign" data-m="rise">
+      <h2>Rent a booth.</h2>
+      <p>Collectors and makers can rent booth space and sell to the people who come in looking. Ask about what's open.</p>
+      <a class="btn" href="mailto:leslieob6@gmail.com?subject=Booth%20rental%20question">Ask about a booth</a>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div data-m="rise">
+      <p class="kick">Visit the Junction</p>
+      <h2>Come pick with us.</h2>
+      <p class="addr">141 E Broad Street<br>Quakertown, PA 18951</p>
+      <p>Call ahead for today's hours.</p>
+      <div class="ctas"><a class="btn" href="tel:+12152575008">Call (215) 257-5008</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=141+E+Broad+St+Quakertown+PA+18951" target="_blank" rel="noopener">Directions</a></div>
+    </div>
+    <form id="ask" data-m="rise">
+      <h3>Looking for something?</h3>
+      <p class="small">Tell the shop what you're hunting for. This writes an email, and nothing sends until you press send.</p>
+      <label for="nm">Your name</label><input id="nm" autocomplete="name" required>
+      <label for="ab">I'm looking for</label><select id="ab"><option>A specific item</option><option>Furniture</option><option>Collectibles</option><option>Booth rental</option><option>Something else</option></select>
+      <label for="ms">Details</label><textarea id="ms" rows="3"></textarea>
+      <button class="btn" type="submit">Write the email</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>The Pickers Junction · 141 E Broad St, Quakertown, PA 18951 · (215) 257-5008</span><span>Preview concept by Clearpath Web Design. Not the shop's official site yet. Illustrations stand in for photos.</span></div></footer>
+
+<script src="motion.js"></script>
+<script>
+(function(){
+  var bar=document.getElementById('bar');addEventListener('scroll',function(){bar.classList.toggle('solid',scrollY>40)},{passive:true});
+  var S='stroke="#241a13" stroke-width="4"';
+  var I=[{n:'A rotary phone',d:'Bright, heavy and still the best desk accessory.',s:'<svg viewBox="0 0 100 100"><path d="M10 70 Q10 40 50 40 Q90 40 90 70 L90 86 L10 86Z" fill="#b5532c" '+S+'/><circle cx="50" cy="66" r="16" fill="#f5ecd9" '+S+'/><path d="M14 36 Q50 10 86 36 L80 44 Q50 26 20 44Z" fill="#241a13"/></svg>'},
+    {n:'A brass lantern',d:'Rustic decor with a story behind it.',s:'<svg viewBox="0 0 100 100"><path d="M40 10 h20 v10 h-20z" fill="#e2a73b" '+S+'/><path d="M30 20 h40 l-4 60 h-32z" fill="#f2d48a" '+S+'/><circle cx="50" cy="50" r="10" fill="#e2402a"/><rect x="26" y="80" width="48" height="10" fill="#e2a73b" '+S+'/></svg>'},
+    {n:'A stack of old records',d:'Collectibles for the shelf or the turntable.',s:'<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="#241a13"/><circle cx="50" cy="50" r="28" fill="none" stroke="#3d3028" stroke-width="2"/><circle cx="50" cy="50" r="12" fill="#e2a73b" '+S+'/></svg>'},
+    {n:'A painted folk-art rooster',d:'Handmade and one of a kind.',s:'<svg viewBox="0 0 100 100"><path d="M24 80 Q20 46 46 40 Q42 20 58 18 Q72 22 66 36 L78 40 L66 46 Q80 66 64 80Z" fill="#2f6b6b" '+S+'/><path d="M56 12 q4 -8 10 0 q4 -6 8 2" fill="#e2402a" '+S+'/><circle cx="60" cy="28" r="3" fill="#241a13"/></svg>'},
+    {n:'A Victorian mirror',d:'Ornate details for a room with some history.',s:'<svg viewBox="0 0 100 100"><ellipse cx="50" cy="48" rx="32" ry="40" fill="#e2a73b" '+S+'/><ellipse cx="50" cy="48" rx="22" ry="30" fill="#cfe3e0" '+S+'/><path d="M40 34 l10 -6" stroke="#fff" stroke-width="4"/></svg>'},
+    {n:'A little wooden chair',d:'Furniture with character, priced to move.',s:'<svg viewBox="0 0 100 100"><rect x="28" y="12" width="44" height="40" rx="4" fill="#c98a4a" '+S+'/><rect x="22" y="50" width="56" height="10" fill="#9a6a44" '+S+'/><path d="M28 60 v30 M72 60 v30" '+S+'/></svg>'},
+    {n:'A guitar',d:'Musical instruments turn up here too.',s:'<svg viewBox="0 0 100 100"><path d="M62 8 l8 6 -22 30" stroke="#241a13" stroke-width="6"/><circle cx="40" cy="64" r="20" fill="#b5532c" '+S+'/><circle cx="50" cy="48" r="13" fill="#b5532c" '+S+'/><circle cx="42" cy="60" r="5" fill="#241a13"/></svg>'}];
+  document.getElementById('d1').innerHTML=I[1].s;document.getElementById('d2').innerHTML=I[5].s;
+  var box=document.getElementById('box'),it=document.getElementById('item'),fd=document.getElementById('found'),last=-1,busy=false;
+  document.getElementById('shake').addEventListener('click',function(){if(busy)return;busy=true;
+    var k;do{k=Math.floor(Math.random()*I.length)}while(k===last);last=k;
+    it.classList.remove('out');it.style.transform='translate(0,0) rotate(0)';box.classList.remove('shake');void box.offsetWidth;box.classList.add('shake');
+    setTimeout(function(){it.innerHTML=I[k].s;var dx=(Math.random()<.5?-1:1)*(60+Math.random()*60),r=(Math.random()-.5)*40;it.classList.add('out');it.style.transform='translate('+dx+'%,-90%) rotate('+r+'deg)';
+      fd.innerHTML='<b></b><span></span>';fd.querySelector('b').textContent=I[k].n+'!';fd.querySelector('span').textContent=I[k].d+' (An example. Stock changes daily.)';busy=false},550)});
+  document.getElementById('ask').addEventListener('submit',function(e){e.preventDefault();var g=function(id){return document.getElementById(id).value};
+    location.href='mailto:leslieob6@gmail.com?subject='+encodeURIComponent('Looking for: '+g('ab'))+'&body='+encodeURIComponent('Hi, this is '+g('nm')+'.\n\n'+g('ms')+'\n')});
+})();
+</script>
+</body>
+</html>

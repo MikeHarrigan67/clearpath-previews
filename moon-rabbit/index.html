@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Moon Gazing Rabbit · Lansdale, PA</title>
+<meta name="description" content="The Moon Gazing Rabbit on West Main Street in Lansdale. A woman-owned shop of curated crystals, jewelry, artisan-crafted gifts, incense and vintage, with tarot and workshops. Call (215) 692-3360.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+:root{--night:#13112a;--night2:#1f1b44;--lav:#b9a7e6;--moon:#f4ecd8;--gold:#d8b46a;--rose:#e6a6b8;--ink:#13112a;--mute:#9d97c2;
+--disp:"Italiana",Didot,serif;--sans:"Jost",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:clip}
+body{margin:0;background:var(--night);color:var(--moon);font:300 18px/1.75 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.m-progress{background:var(--gold)}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1;margin:0;letter-spacing:.01em}
+h2{font-size:clamp(42px,5.6vw,80px)}
+.kick{font:600 12px/1.6 var(--sans);letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin:0 0 18px}
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 14px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:17px 26px;border-radius:999px;border:0;background:var(--moon);color:var(--night);cursor:pointer;white-space:nowrap;transition:transform .2s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 34px rgba(244,236,216,.35)}.btn:active{transform:scale(.97)}
+.btn.ghost{background:transparent;color:var(--moon);box-shadow:inset 0 0 0 1px rgba(244,236,216,.5)}
+.stars{position:absolute;inset:0;pointer-events:none;background-image:
+ radial-gradient(1.5px 1.5px at 10% 20%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 30% 70%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 55% 15%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 80% 40%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 90% 80%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 65% 85%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 20% 90%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 45% 45%,#fff 50%,transparent 51%);
+ background-size:420px 420px;opacity:.6;animation:tw 6s ease-in-out infinite alternate}
+@keyframes tw{to{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.stars{animation:none}}
+
+.bar{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s}
+.bar.solid{background:rgba(19,17,42,.9);backdrop-filter:blur(10px)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:14px}
+.logo{text-decoration:none;font:400 26px/1 var(--disp);white-space:nowrap;display:flex;align-items:center;gap:10px}
+.logo i{width:18px;height:18px;border-radius:50%;box-shadow:inset -5px 0 0 var(--moon)}
+.bar nav{display:flex;gap:28px;align-items:center;font:400 15px/1 var(--sans);letter-spacing:.06em}
+.bar nav a{text-decoration:none}.bar nav a:not(.btn):hover{color:var(--gold)}
+.bar nav .btn{padding:12px 16px;font-size:12px}
+@media (max-width:820px){.bar nav a:not(.btn){display:none}}
+@media (max-width:420px){.logo{font-size:20px}.bar nav .btn{padding:11px 12px;letter-spacing:.08em}}
+
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;overflow:hidden;background:radial-gradient(70% 60% at 72% 30%,var(--night2),var(--night) 70%);padding:110px 0 60px}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(60px,9vw,138px);line-height:.9}
+.hero h1 small{display:block;font:300 .22em/1.4 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--lav);margin-bottom:18px}
+.hero .lede{max-width:27em;color:#d8d3ee;margin:24px 0 32px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.sky{position:relative;justify-self:center;width:min(100%,480px);aspect-ratio:1}
+.sky .moonglow{position:absolute;left:18%;top:6%;width:62%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(244,236,216,.25),transparent 70%);filter:blur(10px)}
+.sky svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.hill{position:absolute;inset:auto -10% -1px;height:12%;background:#0c0a1d;border-radius:50% 50% 0 0}
+@media (max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.sky{width:min(80%,340px)}}
+
+/* phase dial */
+.phases{position:relative;padding:130px 0;background:linear-gradient(var(--night),#191637)}
+.phases .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:70px;align-items:center}
+.dial{position:relative;justify-self:center;width:min(100%,420px);aspect-ratio:1}
+.dial svg{width:100%;height:100%;display:block;overflow:visible}
+.range{width:100%;margin-top:24px;accent-color:var(--gold)}
+input[type=range]{-webkit-appearance:none;appearance:none;height:3px;border:0;padding:0;background:rgba(244,236,216,.3);border-radius:2px}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:var(--moon);box-shadow:0 0 20px rgba(244,236,216,.6);cursor:grab}
+input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:var(--moon);border:0;cursor:grab}
+.ticks{display:flex;justify-content:space-between;font:600 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-top:12px}
+.shelf{min-height:230px;margin-top:34px}
+.shelf .name{font:400 clamp(40px,4.4vw,60px)/1 var(--disp);color:var(--moon)}
+.shelf .phase{font:600 12px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--lav);margin-bottom:14px}
+.shelf p{color:#d8d3ee;max-width:28em}
+.fade{animation:fd .6s cubic-bezier(.2,.8,.2,1)}
+@keyframes fd{from{opacity:0;filter:blur(6px);transform:translateY(8px)}}
+@media (max-width:860px){.phases .wrap{grid-template-columns:minmax(0,1fr)}.dial{width:min(80%,320px)}}
+
+/* offerings */
+.offer{padding:120px 0;background:var(--moon);color:var(--ink)}
+.offer .kick{color:#8a6a2a}
+.offer header{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:50px}
+.offer header p{max-width:26em;margin:0;color:#4a4566}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border-top:1px solid rgba(19,17,42,.2)}
+.it{padding:34px 22px 30px;border-right:1px solid rgba(19,17,42,.15);border-bottom:1px solid rgba(19,17,42,.2);transition:background .35s}
+.it:last-child{border-right:0}
+.it:hover{background:#ebe1c8}
+.it svg{width:54px;height:54px;display:block;margin-bottom:20px;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.it:hover svg{transform:rotate(-8deg) scale(1.08)}
+.it h3{font-size:30px;margin-bottom:8px}
+.it p{margin:0;font-size:15px;line-height:1.6;color:#4a4566}
+@media (max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.it{border-right:1px solid rgba(19,17,42,.15)}.it:nth-child(2n){border-right:0}}
+@media (max-width:520px){.grid{grid-template-columns:minmax(0,1fr)}.it{border-right:0}}
+
+/* events */
+.events{position:relative;padding:130px 0;overflow:hidden;text-align:center}
+.events .big{font:400 clamp(38px,5.4vw,78px)/1.05 var(--disp);max-width:15em;margin:0 auto}
+.events .big em{font-style:normal;color:var(--rose)}
+.events p.sub{color:#d8d3ee;max-width:34em;margin:24px auto 34px}
+.card3{display:flex;justify-content:center;gap:18px;margin:46px 0 40px;perspective:900px}
+.tcard{width:120px;aspect-ratio:3/5;border-radius:10px;background:linear-gradient(160deg,#2c2660,#1a1640);border:1px solid rgba(216,180,106,.6);display:grid;place-items:center;transition:transform .6s cubic-bezier(.2,.8,.2,1);cursor:pointer;position:relative;color:var(--gold);font:400 15px/1.2 var(--disp)}
+.tcard::before{content:"";position:absolute;inset:8px;border:1px solid rgba(216,180,106,.35);border-radius:6px}
+.tcard:nth-child(1){transform:rotate(-8deg) translateY(10px)}.tcard:nth-child(3){transform:rotate(8deg) translateY(10px)}
+.tcard:hover,.tcard:focus-visible{transform:translateY(-14px) rotate(0)}
+.tcard b{font:400 34px/1 var(--disp);display:block;text-align:center}
+.tcard span{display:block;padding:0 10px;text-align:center}
+.tcard.on{background:linear-gradient(160deg,#f4ecd8,#e7dcbf);color:var(--ink)}
+
+/* visit */
+.visit{background:#0c0a1d;padding:110px 0;position:relative}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px;align-items:start}
+.visit .addr{font:400 clamp(34px,3.6vw,48px)/1.1 var(--disp);margin:14px 0 20px}
+.visit p{color:#d8d3ee}
+form{border:1px solid rgba(244,236,216,.2);border-radius:20px;padding:32px;background:rgba(255,255,255,.03)}
+form h3{font-size:34px}
+label{display:block;font:600 11px/1.4 var(--sans);letter-spacing:.2em;text-transform:uppercase;margin:18px 0 6px;color:var(--mute)}
+form input,form textarea,form select{width:100%;font:400 16px/1.4 var(--sans);padding:12px 14px;border:1px solid rgba(244,236,216,.25);border-radius:10px;background:rgba(255,255,255,.04);color:var(--moon)}
+select option{color:#13112a}
+form input:focus,form textarea:focus,form select:focus{outline:none;border-color:var(--gold)}
+form .btn{margin-top:22px}
+.small{font-size:14px;color:var(--mute)}
+@media (max-width:860px){.visit .wrap{grid-template-columns:minmax(0,1fr)}}
+footer{background:#08071a;color:#8f8ab0;font-size:14px;padding:28px 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 30px}
+</style>
+</head>
+<body>
+<div class="m-progress" aria-hidden="true"></div>
+<header class="bar" id="bar"><div class="wrap">
+  <a class="logo" href="#top"><i aria-hidden="true"></i>The Moon Gazing Rabbit</a>
+  <nav aria-label="Main"><a href="#phases">Moon shelf</a><a href="#shop">The shop</a><a href="#events">Tarot &amp; events</a><a class="btn" href="#visit">Visit</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="stars" aria-hidden="true"></div>
+  <div class="wrap">
+    <div data-m="rise">
+      <h1><small>Lansdale · West Main Street</small>The Moon Gazing Rabbit</h1>
+      <p class="lede">A woman-owned shop of curated crystals, jewelry, artisan-crafted gifts, incense and vintage finds. Come in to browse, stay for a tarot night or a workshop.</p>
+      <div class="ctas"><a class="btn" href="#visit">Plan a visit</a><a class="btn ghost" href="tel:+12156923360">(215) 692-3360</a></div>
+    </div>
+    <div class="sky" aria-hidden="true">
+      <div class="moonglow"></div>
+      <svg viewBox="0 0 400 400">
+        <circle cx="200" cy="140" r="96" fill="#f4ecd8"/>
+        <g fill="#e3d8bd"><circle cx="170" cy="120" r="16"/><circle cx="230" cy="160" r="22"/><circle cx="210" cy="96" r="9"/><circle cx="160" cy="176" r="8"/></g>
+        <g id="rabbit" fill="#0c0a1d" transform="translate(-60 -90) scale(1.3)">
+          <path d="M150 352 C120 352 104 330 112 304 C118 284 140 270 164 270 C176 270 186 262 190 250 C194 236 200 222 212 220 C226 218 232 232 228 246 C226 254 222 262 222 270 C240 286 248 312 238 334 C230 350 210 356 190 354Z"/>
+          <path d="M214 224 C206 196 202 168 210 150 C214 142 222 146 224 156 C228 176 226 200 222 222Z"/>
+          <path d="M224 226 C226 198 236 172 248 160 C254 154 260 160 258 170 C254 190 244 210 230 228Z"/>
+          <circle cx="114" cy="330" r="14"/>
+        </g>
+      </svg>
+      <div class="hill"></div>
+    </div>
+  </div>
+</section>
+
+<section class="phases" id="phases">
+  <div class="wrap">
+    <div class="dial" aria-hidden="true">
+      <svg viewBox="0 0 300 300">
+        <defs><clipPath id="mc"><circle cx="150" cy="150" r="110"/></clipPath></defs>
+        <circle cx="150" cy="150" r="140" fill="none" stroke="rgba(216,180,106,.35)" stroke-dasharray="2 8"/>
+        <circle cx="150" cy="150" r="110" fill="#2a2556"/>
+        <g clip-path="url(#mc)"><path id="lit" fill="#f4ecd8"/></g>
+        <circle cx="150" cy="150" r="110" fill="none" stroke="rgba(244,236,216,.4)"/>
+      </svg>
+    </div>
+    <div>
+      <p class="kick">The moon shelf</p>
+      <h2>Slide the moon. Find a shelf.</h2>
+      <div class="shelf" id="shelf" aria-live="polite"></div>
+      <label class="small" for="ph" style="margin:0;letter-spacing:.2em">Moon phase</label>
+      <input class="range" id="ph" type="range" min="0" max="100" value="50">
+      <div class="ticks" aria-hidden="true"><span>New</span><span>Full</span><span>New</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="offer" id="shop">
+  <div class="wrap">
+    <header data-m="rise"><div><p class="kick">In the shop</p><h2>Curated, crafted, a little magic.</h2></div><p>Stock is hand-picked and changes often. Follow the shop on Facebook and Instagram for new arrivals and sales.</p></header>
+    <div class="grid">
+      <article class="it" data-m="rise"><svg viewBox="0 0 54 54"><path d="M27 4 L44 20 L27 50 L10 20Z" fill="#b9a7e6" stroke="#13112a" stroke-width="2"/><path d="M10 20 H44 M27 4 L20 20 L27 50 L34 20Z" fill="none" stroke="#13112a" stroke-width="1.5"/></svg><h3>Crystals</h3><p>A curated range of stones and crystals.</p></article>
+      <article class="it" data-m="rise"><svg viewBox="0 0 54 54"><circle cx="27" cy="30" r="16" fill="none" stroke="#13112a" stroke-width="3"/><path d="M20 12 L27 4 L34 12 L27 18Z" fill="#d8b46a" stroke="#13112a" stroke-width="2"/></svg><h3>Jewelry</h3><p>Pieces to wear every day or gift to someone.</p></article>
+      <article class="it" data-m="rise"><svg viewBox="0 0 54 54"><rect x="10" y="22" width="34" height="26" rx="2" fill="#e6a6b8" stroke="#13112a" stroke-width="2"/><path d="M8 16 H46 V24 H8Z M27 16 V48" fill="#f4ecd8" stroke="#13112a" stroke-width="2"/><path d="M27 16 C20 6 12 10 18 16 M27 16 C34 6 42 10 36 16" fill="none" stroke="#13112a" stroke-width="2"/></svg><h3>Artisan gifts</h3><p>Handcrafted gifts with a story behind them.</p></article>
+      <article class="it" data-m="rise"><svg viewBox="0 0 54 54"><path d="M27 50 V20" stroke="#13112a" stroke-width="3"/><path d="M27 18 C22 12 32 8 27 2 M30 14 C36 10 30 6 34 2" fill="none" stroke="#9d97c2" stroke-width="2"/><ellipse cx="27" cy="50" rx="12" ry="3" fill="#d8b46a" stroke="#13112a" stroke-width="2"/></svg><h3>Incense</h3><p>Scents for the home and for slowing down.</p></article>
+      <article class="it" data-m="rise"><svg viewBox="0 0 54 54"><path d="M14 48 V22 C14 12 40 12 40 22 V48Z" fill="#f4ecd8" stroke="#13112a" stroke-width="2"/><rect x="18" y="26" width="18" height="16" fill="#b9a7e6" stroke="#13112a" stroke-width="2"/><circle cx="27" cy="18" r="3" fill="#13112a"/></svg><h3>Vintage</h3><p>One-of-a-kind finds that won't be there long.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="events" id="events">
+  <div class="stars" aria-hidden="true"></div>
+  <div class="wrap" data-m="rise">
+    <p class="kick">Tarot &amp; workshops</p>
+    <p class="big">Come for a gift. Stay for <em>tarot night.</em></p>
+    <div class="card3" id="cards">
+      <button class="tcard" type="button"><span><b>I</b>Tap a card</span></button>
+      <button class="tcard" type="button"><span><b>II</b>Tap a card</span></button>
+      <button class="tcard" type="button"><span><b>III</b>Tap a card</span></button>
+    </div>
+    <p class="sub">The shop hosts tarot and other events, plus hands-on workshops like terrarium building. Dates change, so check the shop's Facebook and Instagram for what's coming up.</p>
+    <a class="btn" href="https://www.facebook.com/TheMoonGazingRabbit/" target="_blank" rel="noopener">See upcoming events</a>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div data-m="rise">
+      <p class="kick">Visit the shop</p>
+      <h2>Under the same moon, on Main Street.</h2>
+      <p class="addr">811 W Main Street<br>Lansdale, PA 19446</p>
+      <p>Call ahead for today's hours.</p>
+      <div class="ctas"><a class="btn" href="tel:+12156923360">Call (215) 692-3360</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=811+W+Main+St+Lansdale+PA+19446" target="_blank" rel="noopener">Directions</a></div>
+    </div>
+    <form id="ask" data-m="rise">
+      <h3>Send a note</h3>
+      <p class="small">Looking for a stone, a gift or an event spot? This writes an email to the shop. Nothing sends until you press send.</p>
+      <label for="nm">Your name</label><input id="nm" autocomplete="name" required>
+      <label for="ab">About</label><select id="ab"><option>A gift idea</option><option>A crystal or stone</option><option>Tarot or an event</option><option>A workshop</option><option>Something else</option></select>
+      <label for="ms">Message</label><textarea id="ms" rows="3"></textarea>
+      <button class="btn" type="submit">Write the email</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>The Moon Gazing Rabbit · 811 W Main St, Lansdale, PA 19446 · (215) 692-3360</span><span>Preview concept by Clearpath Web Design. Not the shop's official site yet. Illustrations stand in for photos.</span></div></footer>
+
+<script src="motion.js"></script>
+<script>
+(function(){
+  var bar=document.getElementById('bar');addEventListener('scroll',function(){bar.classList.toggle('solid',scrollY>40)},{passive:true});
+  var lit=document.getElementById('lit'),ph=document.getElementById('ph'),shelf=document.getElementById('shelf'),last=-1;
+  var S=[{p:'New moon',n:'Incense',d:'A fresh start. Light something new and clear the room.'},
+    {p:'Waxing crescent',n:'Crystals',d:'Something to hold onto while things grow. Browse the stones.'},
+    {p:'First quarter',n:'Workshops',d:'Make something with your hands, like a terrarium, at one of the shop\'s workshops.'},
+    {p:'Full moon',n:'Jewelry',d:'Something that catches the light. Pieces to wear or give.'},
+    {p:'Waning gibbous',n:'Artisan gifts',d:'A thank-you for someone. Handcrafted gifts with a story.'},
+    {p:'Last quarter',n:'Tarot',d:'A moment to reflect. Ask about the next tarot event.'},
+    {p:'Waning crescent',n:'Vintage',d:'Something old to carry forward. One-of-a-kind finds.'}];
+  function moon(t){// t 0..1, 0/1 new, .5 full
+    var r=110,cx=150,cy=150,k=Math.cos(t*2*Math.PI),waxing=t<.5;
+    var rx=Math.abs(k)*r,sweepOuter=waxing?1:0,sweepInner=(k>0)===waxing?0:1;
+    if(waxing){lit.setAttribute('d','M'+cx+' '+(cy-r)+' A'+r+' '+r+' 0 0 1 '+cx+' '+(cy+r)+' A'+rx+' '+r+' 0 0 '+(k>0?0:1)+' '+cx+' '+(cy-r)+'Z')}
+    else{lit.setAttribute('d','M'+cx+' '+(cy-r)+' A'+r+' '+r+' 0 0 0 '+cx+' '+(cy+r)+' A'+rx+' '+r+' 0 0 '+(k>0?1:0)+' '+cx+' '+(cy-r)+'Z')}
+    var i=Math.min(6,Math.floor(t*7));if(i!==last){last=i;var s=S[i];shelf.innerHTML='<div class="fade"><div class="phase">'+s.p+'</div><div class="name">'+s.n+'</div><p>'+s.d+'</p></div>';
+      ph.setAttribute('aria-valuetext',s.p+': '+s.n)}}
+  ph.addEventListener('input',function(){moon(ph.value/100)});moon(.5);
+  var reads=['Something new is on the shelf.','A gift for someone who needs it.','Tarot night is a good night.','Trust the vintage rack.','Bring a friend next time.','The right stone finds you.'];
+  document.querySelectorAll('.tcard').forEach(function(c){c.addEventListener('click',function(){c.classList.add('on');c.querySelector('span').innerHTML='<b>☾</b>'+reads[Math.floor(Math.random()*reads.length)]})});
+  document.getElementById('ask').addEventListener('submit',function(e){e.preventDefault();var g=function(id){return document.getElementById(id).value};
+    location.href='mailto:themoongazingrabbitlansdale@gmail.com?subject='+encodeURIComponent(g('ab'))+'&body='+encodeURIComponent('Hi, this is '+g('nm')+'.\n\n'+g('ms')+'\n')});
+})();
+</script>
+</body>
+</html>

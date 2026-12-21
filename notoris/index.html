@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>C R Notoris Clock &amp; Coin · Doylestown, PA</title>
+<meta name="description" content="C R Notoris Clock & Coin on West Court Street in Doylestown. Antique clocks and coins bought, sold and appraised, plus clock repair and servicing. PCGS Authorized Dealer. Call (215) 230-7180.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+:root{--walnut:#2e1c12;--walnut2:#43291a;--brass:#c49a4a;--brass2:#e2c07a;--parch:#f2e9d6;--ox:#6e1f1f;--ink:#22160e;--mute:#7b6a58;
+--cap:"Cinzel",Trajan,serif;--serif:"EB Garamond",Garamond,serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:clip}
+body{margin:0;background:var(--parch);color:var(--ink);font:400 19px/1.65 var(--serif);-webkit-font-smoothing:antialiased}
+a{color:inherit}:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.m-progress{background:var(--brass)}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--cap);font-weight:400;line-height:1.05;margin:0;letter-spacing:.02em}
+h2{font-size:clamp(32px,4.4vw,56px)}
+.kick{font:700 12px/1.6 var(--cap);letter-spacing:.3em;text-transform:uppercase;color:var(--ox);margin:0 0 16px;display:flex;align-items:center;gap:14px}
+.kick::after{content:"";height:1px;width:60px;background:currentColor;opacity:.5}
+.btn{display:inline-flex;align-items:center;gap:10px;font:700 13px/1 var(--cap);letter-spacing:.16em;text-decoration:none;padding:17px 24px;border:1px solid var(--brass);background:linear-gradient(var(--brass2),var(--brass));color:var(--walnut);cursor:pointer;white-space:nowrap;transition:transform .2s cubic-bezier(.2,.8,.2,1),filter .2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.07)}.btn:active{transform:scale(.97)}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+
+.bar{position:fixed;inset:0 0 auto;z-index:20;color:var(--parch);transition:background .3s}
+.bar.solid{background:rgba(46,28,18,.95);backdrop-filter:blur(8px)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:14px}
+.logo{text-decoration:none;font:700 17px/1.1 var(--cap);letter-spacing:.08em;white-space:nowrap}
+.logo span{color:var(--brass2)}
+.bar nav{display:flex;gap:26px;align-items:center;font:400 13px/1 var(--cap);letter-spacing:.14em}
+.bar nav a{text-decoration:none}.bar nav a:not(.btn):hover{color:var(--brass2)}
+.bar nav .btn{padding:12px 14px;font-size:11px}
+@media (max-width:860px){.bar nav a:not(.btn){display:none}}
+@media (max-width:420px){.logo{font-size:13px}.bar nav .btn{padding:11px 10px;letter-spacing:.08em}}
+
+.hero{position:relative;background:radial-gradient(60% 70% at 72% 40%,var(--walnut2),var(--walnut) 70%);color:var(--parch);padding:120px 0 80px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(92deg,rgba(255,255,255,.018) 0 3px,transparent 3px 11px);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:50px;align-items:center}
+.hero .kick{color:var(--brass2)}
+.hero h1{font-size:clamp(44px,6.2vw,88px)}
+.hero h1 em{display:block;font:italic 400 .62em/1.2 var(--serif);color:var(--brass2);letter-spacing:0;margin-top:.2em}
+.hero .lede{max-width:28em;color:#e4d6bd;margin:24px 0 32px;font-size:20px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.badge{display:inline-flex;align-items:center;gap:12px;margin-top:32px;font:400 13px/1.3 var(--cap);letter-spacing:.14em;color:#e4d6bd}
+.badge i{width:40px;height:40px;border-radius:50%;border:1px solid var(--brass);display:grid;place-items:center;font-style:normal;color:var(--brass2)}
+.clock{justify-self:center;width:min(100%,400px);position:relative}
+.clock svg{width:100%;display:block;overflow:visible}
+.pend{transform-origin:200px 360px;animation:swing 2s ease-in-out infinite alternate}
+@keyframes swing{from{transform:rotate(9deg)}to{transform:rotate(-9deg)}}
+@media (prefers-reduced-motion:reduce){.pend{animation:none}}
+.clock .now{text-align:center;font:italic 400 18px/1.4 var(--serif);color:#e4d6bd;margin-top:10px}
+@media (max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.clock{width:min(70%,300px)}}
+
+/* services */
+.svc{padding:120px 0}
+.svc header{max-width:680px;margin-bottom:56px}
+.svc header p{color:#4d3c2c}
+.coins{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px}
+.coin{perspective:900px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer}
+.coin .disc{position:relative;width:min(100%,210px);aspect-ratio:1;margin:0 auto 22px;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.3,.9,.3,1)}
+.coin:hover .disc,.coin:focus-visible .disc,.coin.flip .disc{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;border-radius:50%;backface-visibility:hidden;display:grid;place-items:center;text-align:center;padding:22%}
+.face.f{background:radial-gradient(circle at 35% 30%,#f2d99c,#c49a4a 55%,#8c6a2c);box-shadow:inset 0 0 0 8px rgba(0,0,0,.08),inset 0 0 0 11px rgba(255,255,255,.25),0 18px 30px -18px rgba(46,28,18,.7)}
+.face.f svg{width:70%;opacity:.75}
+.face.b{transform:rotateY(180deg);background:radial-gradient(circle at 35% 30%,#e9e2d2,#a8a196 55%,#6d675e);box-shadow:inset 0 0 0 8px rgba(0,0,0,.08),inset 0 0 0 11px rgba(255,255,255,.3),0 18px 30px -18px rgba(46,28,18,.7);font:400 15px/1.35 var(--serif);color:var(--ink)}
+.coin h3{font-size:24px;margin-bottom:8px}
+.coin p{margin:0;font-size:17px;color:#4d3c2c}
+@media (max-width:900px){.coins{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* repair band */
+.repair{background:var(--walnut);color:var(--parch);padding:120px 0;position:relative;overflow:hidden}
+.repair .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px;align-items:center}
+.repair .kick{color:var(--brass2)}
+.repair p{color:#e4d6bd}
+.gears{position:relative;aspect-ratio:1;max-width:420px;width:100%;justify-self:center}
+.gears svg{position:absolute;width:100%;height:100%}
+.g1{animation:spin 18s linear infinite;transform-origin:150px 150px}
+.g2{animation:spin 12s linear infinite reverse;transform-origin:242px 240px}
+.g3{animation:spin 9s linear infinite;transform-origin:78px 256px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.g1,.g2,.g3{animation:none}}
+.quote{margin-top:28px;padding-left:22px;border-left:2px solid var(--brass);font:italic 400 21px/1.5 var(--serif);color:var(--parch)}
+.quote small{display:block;font:400 12px/1.6 var(--cap);letter-spacing:.16em;color:var(--brass2);margin-top:10px;font-style:normal}
+@media (max-width:860px){.repair .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* intake */
+.intake{padding:120px 0}
+.intake .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:70px;align-items:start}
+.intake .addr{font:400 clamp(24px,2.8vw,34px)/1.3 var(--cap);margin:14px 0 20px}
+.tray{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:8px 0 4px}
+.tray button{font:700 12px/1.3 var(--cap);letter-spacing:.12em;padding:18px 8px;border:1px solid rgba(46,28,18,.3);background:#fbf5e8;cursor:pointer;color:var(--ink);transition:background .25s,color .25s}
+.tray button[aria-pressed="true"]{background:var(--walnut);color:var(--brass2);border-color:var(--walnut)}
+form{background:#fbf5e8;border:1px solid rgba(46,28,18,.18);padding:34px;box-shadow:0 30px 60px -40px rgba(46,28,18,.6);position:relative}
+form::before{content:"";position:absolute;inset:8px;border:1px solid rgba(196,154,74,.45);pointer-events:none}
+form h3{font-size:28px;margin-bottom:6px}
+label{display:block;font:700 11px/1.4 var(--cap);letter-spacing:.18em;margin:18px 0 6px;color:var(--mute)}
+input,textarea{width:100%;font:400 18px/1.4 var(--serif);padding:10px 0;border:0;border-bottom:1px solid rgba(46,28,18,.35);background:transparent;color:var(--ink)}
+input:focus,textarea:focus{outline:none;border-bottom-color:var(--ox)}
+form .btn{margin-top:24px;position:relative}
+.small{font-size:16px;color:var(--mute)}
+@media (max-width:860px){.intake .wrap{grid-template-columns:minmax(0,1fr)}form{padding:26px 20px}}
+footer{background:#1a100a;color:#b9a68b;font-size:15px;padding:28px 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 30px}
+</style>
+</head>
+<body>
+<div class="m-progress" aria-hidden="true"></div>
+<header class="bar" id="bar"><div class="wrap">
+  <a class="logo" href="#top">C R Notoris <span>Clock &amp; Coin</span></a>
+  <nav aria-label="Main"><a href="#services">Buy · Sell · Appraise</a><a href="#repair">Clock repair</a><a class="btn" href="#bring">Bring it in</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div data-m="rise">
+      <p class="kick">Doylestown · West Court Street</p>
+      <h1>Clock &amp; Coin <em>Time and treasure, in good hands.</em></h1>
+      <p class="lede">Antique clocks and collectible coins, bought, sold and appraised in the heart of Doylestown. Clock repair and servicing for the heirloom on your mantel.</p>
+      <div class="ctas"><a class="btn" href="tel:+12152307180">Call (215) 230-7180</a><a class="btn ghost" href="#bring">Get an appraisal</a></div>
+      <div class="badge"><i>✓</i>PCGS Authorized Dealer</div>
+    </div>
+    <div class="clock" aria-hidden="true">
+      <svg viewBox="0 0 400 520">
+        <rect x="70" y="20" width="260" height="490" rx="18" fill="#5a3520" stroke="#1a100a" stroke-width="4"/>
+        <path d="M70 120 Q200 -10 330 120" fill="#6b4128" stroke="#1a100a" stroke-width="4"/>
+        <circle cx="200" cy="170" r="104" fill="#c49a4a" stroke="#1a100a" stroke-width="4"/>
+        <circle cx="200" cy="170" r="92" fill="#f6eedb" stroke="#8c6a2c" stroke-width="3"/>
+        <g id="ticks"></g>
+        <g id="hh"><path d="M200 170 L200 118" stroke="#22160e" stroke-width="7" stroke-linecap="round"/></g>
+        <g id="mh"><path d="M200 170 L200 98" stroke="#22160e" stroke-width="4" stroke-linecap="round"/></g>
+        <g id="sh"><path d="M200 186 L200 92" stroke="#6e1f1f" stroke-width="2"/></g>
+        <circle cx="200" cy="170" r="7" fill="#c49a4a" stroke="#1a100a" stroke-width="2"/>
+        <rect x="120" y="290" width="160" height="196" rx="8" fill="#2e1c12" stroke="#c49a4a" stroke-width="3"/>
+        <g class="pend"><path d="M200 300 L200 432" stroke="#c49a4a" stroke-width="4"/><circle cx="200" cy="446" r="24" fill="#e2c07a" stroke="#8c6a2c" stroke-width="3"/></g>
+      </svg>
+      <p class="now" id="now">It's a good time to come by.</p>
+    </div>
+  </div>
+</section>
+
+<section class="svc" id="services">
+  <div class="wrap">
+    <header data-m="rise"><p class="kick">What we do</p><h2>Buying, selling and appraising clocks and coins.</h2><p>Whether you're building a collection, selling one, or settling an estate, the shop can look at what you have and tell you what it is. Hover or tap a coin to turn it over.</p></header>
+    <div class="coins">
+      <button class="coin" type="button" data-m="rise"><div class="disc"><div class="face f"><svg viewBox="0 0 60 60"><path d="M30 6 L36 24 L54 24 L40 35 L45 53 L30 42 L15 53 L20 35 L6 24 L24 24Z" fill="#7a5a22"/></svg></div><div class="face b">U.S. and collectible coins</div></div><h3>Buy</h3><p>Coins and antique clocks for your collection.</p></button>
+      <button class="coin" type="button" data-m="rise"><div class="disc"><div class="face f"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="18" fill="none" stroke="#7a5a22" stroke-width="5"/><path d="M30 18 V30 L38 36" stroke="#7a5a22" stroke-width="4" fill="none"/></svg></div><div class="face b">Fair offers on what you bring in</div></div><h3>Sell</h3><p>Bring in coins, clocks and collectibles.</p></button>
+      <button class="coin" type="button" data-m="rise"><div class="disc"><div class="face f"><svg viewBox="0 0 60 60"><circle cx="26" cy="26" r="14" fill="none" stroke="#7a5a22" stroke-width="5"/><path d="M36 36 L52 52" stroke="#7a5a22" stroke-width="6"/></svg></div><div class="face b">Know what you have before you decide</div></div><h3>Appraise</h3><p>Appraisals for coins, clocks and collections.</p></button>
+      <button class="coin" type="button" data-m="rise"><div class="disc"><div class="face f"><svg viewBox="0 0 60 60"><path d="M10 50 V24 L30 10 L50 24 V50Z" fill="none" stroke="#7a5a22" stroke-width="5"/><rect x="24" y="32" width="12" height="18" fill="#7a5a22"/></svg></div><div class="face b">Help sorting through a family collection</div></div><h3>Estates</h3><p>Guidance when you're handling an estate.</p></button>
+    </div>
+  </div>
+</section>
+
+<section class="repair" id="repair">
+  <div class="wrap">
+    <div class="gears" aria-hidden="true">
+      <svg viewBox="0 0 320 320">
+        <g class="g1" id="g1"></g><g class="g2" id="g2"></g><g class="g3" id="g3"></g>
+      </svg>
+    </div>
+    <div data-m="rise">
+      <p class="kick">Clock repair</p>
+      <h2>Bring the family clock back to life.</h2>
+      <p>Mantel clocks, wall clocks and heirlooms get a careful look, a thorough cleaning and servicing, and repairs when something stops. Bring it in or call to talk it over.</p>
+      <p class="quote">One customer brought in an inherited mantel clock for a full cleaning and service, then came back years later when it needed a quick repair.<small>Paraphrased from a Yelp review</small></p>
+    </div>
+  </div>
+</section>
+
+<section class="intake" id="bring">
+  <div class="wrap">
+    <div data-m="rise">
+      <p class="kick">Visit the shop</p>
+      <h2>Bring it by Court Street.</h2>
+      <p class="addr">11 West Court Street<br>Doylestown, PA 18901</p>
+      <p>Call ahead for today's hours and to let the shop know what you're bringing.</p>
+      <div class="ctas"><a class="btn" href="tel:+12152307180">Call (215) 230-7180</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=11+W+Court+St+Doylestown+PA+18901" target="_blank" rel="noopener">Directions</a></div>
+    </div>
+    <form id="ask" data-m="rise">
+      <h3>Tell us what you have</h3>
+      <p class="small">This writes an email to the shop. Nothing sends until you press send.</p>
+      <label>It's a</label>
+      <div class="tray" role="group" aria-label="Item type" id="tray"><button type="button" aria-pressed="true">Clock</button><button type="button" aria-pressed="false">Coins</button><button type="button" aria-pressed="false">Estate</button></div>
+      <label for="nm">Your name</label><input id="nm" autocomplete="name" required>
+      <label for="ds">Describe it</label><textarea id="ds" rows="3" placeholder="Maker, age, condition, how many pieces..."></textarea>
+      <label for="wn">What would you like?</label><input id="wn" value="A repair estimate">
+      <button class="btn" type="submit">Write the email</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>C R Notoris Clock &amp; Coin · 11 W Court St, Doylestown, PA 18901 · (215) 230-7180</span><span>Preview concept by Clearpath Web Design. Not the shop's official site yet. Illustrations stand in for photos.</span></div></footer>
+
+<script src="motion.js"></script>
+<script>
+(function(){
+  var bar=document.getElementById('bar');addEventListener('scroll',function(){bar.classList.toggle('solid',scrollY>40)},{passive:true});
+  var t='';for(var i=0;i<60;i++){var a=i*6*Math.PI/180,r1=i%5?84:78;t+='<line x1="'+(200+r1*Math.sin(a)).toFixed(1)+'" y1="'+(170-r1*Math.cos(a)).toFixed(1)+'" x2="'+(200+88*Math.sin(a)).toFixed(1)+'" y2="'+(170-88*Math.cos(a)).toFixed(1)+'" stroke="#22160e" stroke-width="'+(i%5?1:3)+'"/>'}
+  var R=['XII','I','II','III','IV','V','VI','VII','VIII','IX','X','XI'];R.forEach(function(n,i){var a=i*30*Math.PI/180;t+='<text x="'+(200+64*Math.sin(a)).toFixed(1)+'" y="'+(176-64*Math.cos(a)).toFixed(1)+'" text-anchor="middle" font-family="Cinzel" font-size="13" fill="#22160e">'+n+'</text>'});
+  document.getElementById('ticks').innerHTML=t;
+  var hh=document.getElementById('hh'),mh=document.getElementById('mh'),sh=document.getElementById('sh'),now=document.getElementById('now');
+  function tick(){var d=new Date(),s=d.getSeconds(),m=d.getMinutes()+s/60,h=d.getHours()%12+m/60;
+    sh.setAttribute('transform','rotate('+s*6+' 200 170)');mh.setAttribute('transform','rotate('+m*6+' 200 170)');hh.setAttribute('transform','rotate('+h*30+' 200 170)');
+    now.textContent='It\'s '+d.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'})+'. A good time to call.'}
+  tick();setInterval(tick,1000);
+  function gear(id,cx,cy,r,n,fill){var p='';for(var i=0;i<n;i++){var a=i/n*Math.PI*2,w=Math.PI/n*.55;
+      [[r,a-w*1.3],[r+14,a-w*.7],[r+14,a+w*.7],[r,a+w*1.3]].forEach(function(q,j){p+=(i===0&&j===0?'M':'L')+(cx+q[0]*Math.cos(q[1])).toFixed(1)+' '+(cy+q[0]*Math.sin(q[1])).toFixed(1)})}
+    document.getElementById(id).innerHTML='<path d="'+p+'Z" fill="'+fill+'" stroke="#1a100a" stroke-width="2"/><circle cx="'+cx+'" cy="'+cy+'" r="'+r*.55+'" fill="none" stroke="#1a100a" stroke-width="2" opacity=".5"/><circle cx="'+cx+'" cy="'+cy+'" r="10" fill="#2e1c12"/>'}
+  gear('g1',150,150,80,18,'#c49a4a');gear('g2',242,240,46,11,'#e2c07a');gear('g3',78,256,36,9,'#8c6a2c');
+  document.querySelectorAll('.coin').forEach(function(c){c.addEventListener('click',function(){c.classList.toggle('flip')})});
+  var kind='Clock',defs={Clock:'A repair estimate',Coins:'An appraisal or offer',Estate:'Help with an estate'};
+  document.querySelectorAll('#tray button').forEach(function(b){b.onclick=function(){kind=b.textContent;document.querySelectorAll('#tray button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});document.getElementById('wn').value=defs[kind]}});
+  document.getElementById('ask').addEventListener('submit',function(e){e.preventDefault();var g=function(id){return document.getElementById(id).value};
+    location.href='mailto:crncc2@verizon.net?subject='+encodeURIComponent(kind+': '+g('wn'))+'&body='+encodeURIComponent('Hello, this is '+g('nm')+'.\n\nItem: '+kind+'\n'+g('ds')+'\n\nI\'m looking for: '+g('wn')+'\n')});
+})();
+</script>
+</body>
+</html>

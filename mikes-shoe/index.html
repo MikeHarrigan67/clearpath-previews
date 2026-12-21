@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mike's Shoe Repair · Lansdale, PA</title>
+<meta name="description" content="Mike's Shoe Repair at 23 Susquehanna Ave in Lansdale. Heels, soles, machine polishing and shoe care products, done quickly at a fair price. Call (215) 855-8003.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+:root{--ox:#5b1e1a;--tan:#b86b32;--tan2:#d4925a;--blk:#161412;--cream:#efe6d6;--paper:#f7f1e6;--mute:#7a6b5b;
+--disp:"Abril Fatface",Didot,serif;--sans:"Barlow",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:clip}
+body{margin:0;background:var(--cream);color:var(--blk);font:400 18px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}:focus-visible{outline:3px solid var(--tan);outline-offset:3px}
+.m-progress{background:var(--tan)}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1;margin:0}
+h2{font-size:clamp(38px,5.2vw,70px)}
+.kick{font:700 13px/1.6 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--tan);margin:0 0 14px}
+.stitch{border:0;border-top:2px dashed currentColor;opacity:.35;margin:0}
+.btn{display:inline-flex;align-items:center;gap:10px;font:700 15px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;padding:17px 24px;border-radius:6px;border:0;background:var(--tan);color:#fff;cursor:pointer;white-space:nowrap;position:relative;transition:transform .15s cubic-bezier(.2,.8,.2,1),background .2s}
+.btn::after{content:"";position:absolute;inset:4px;border:1.5px dashed rgba(255,255,255,.5);border-radius:4px;pointer-events:none}
+.btn:hover{background:#a35c28;transform:translateY(-2px)}.btn:active{transform:scale(.97)}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}.btn.ghost::after{display:none}
+
+.bar{position:fixed;inset:0 0 auto;z-index:20;color:var(--cream);transition:background .3s}
+.bar.solid{background:rgba(22,20,18,.95);backdrop-filter:blur(8px)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:14px}
+.logo{text-decoration:none;font:400 22px/1 var(--disp);white-space:nowrap}
+.bar nav{display:flex;gap:26px;align-items:center;font:600 15px/1 var(--sans)}
+.bar nav a{text-decoration:none}.bar nav a:not(.btn):hover{color:var(--tan2)}
+.bar nav .btn{padding:11px 14px;font-size:13px}
+@media (max-width:820px){.bar nav a:not(.btn){display:none}}
+@media (max-width:400px){.logo{font-size:18px}.bar nav .btn{padding:10px 10px;font-size:12px}}
+
+.hero{position:relative;background:var(--blk);color:var(--cream);padding:120px 0 0;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 60% at 75% 55%,rgba(184,107,50,.28),transparent 70%);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end}
+.hero .copy{padding-bottom:90px}
+.hero h1{font-size:clamp(58px,8.6vw,128px);line-height:.92}
+.hero h1 span{color:var(--tan2);display:block}
+.hero .lede{max-width:27em;color:#d9cdb9;margin:24px 0 32px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.bench{position:relative;align-self:end}
+.bench svg{width:100%;display:block}
+.hammer{transform-origin:360px 150px;animation:tap 2.4s cubic-bezier(.5,0,.5,1) infinite}
+@keyframes tap{0%,60%,100%{transform:rotate(0)}70%{transform:rotate(-16deg)}80%{transform:rotate(4deg)}}
+@media (prefers-reduced-motion:reduce){.hammer{animation:none}}
+.counter{height:22px;background:var(--ox);border-top:3px solid var(--tan)}
+@media (max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .copy{padding-bottom:20px}.bench{max-width:460px;justify-self:center;width:100%}}
+
+/* before after */
+.ba{padding:120px 0}
+.ba .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:60px;align-items:center}
+.ba p{color:#4a3d30}
+.compare{position:relative;aspect-ratio:16/10;border-radius:14px;overflow:hidden;background:#e4d7c1;box-shadow:0 40px 70px -40px rgba(22,20,18,.6);touch-action:none;cursor:ew-resize;user-select:none}
+.compare svg{position:absolute;inset:0;width:100%;height:100%}
+.compare .after{clip-path:inset(0 0 0 var(--x,50%))}
+.compare .handle{position:absolute;top:0;bottom:0;left:var(--x,50%);width:3px;background:var(--blk);transform:translateX(-50%);pointer-events:none}
+.compare .handle::after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;background:var(--blk);color:var(--cream);display:grid;place-items:center;font-size:22px}
+.lbl{position:absolute;top:16px;font:700 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;padding:8px 12px;border-radius:999px;background:rgba(22,20,18,.85);color:var(--cream);pointer-events:none}
+.lbl.l{left:16px}.lbl.r{right:16px;background:var(--tan)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 6px}
+.pick button{font:700 14px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;padding:12px 16px;border-radius:999px;border:2px solid var(--blk);background:transparent;cursor:pointer;transition:background .2s,color .2s}
+.pick button[aria-pressed="true"]{background:var(--blk);color:var(--cream)}
+.fix{font:400 26px/1.25 var(--disp);margin:16px 0 0;min-height:2.6em}
+.range{width:100%;margin-top:16px;accent-color:var(--tan)}
+@media (max-width:860px){.ba .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* services */
+.menu{background:var(--ox);color:var(--cream);padding:110px 0;position:relative}
+.menu::before{content:"";position:absolute;inset:14px;border:2px dashed rgba(239,230,214,.3);border-radius:8px;pointer-events:none}
+.menu .kick{color:var(--tan2)}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 60px;margin-top:40px}
+.row{display:flex;align-items:baseline;gap:14px;padding:22px 0;border-bottom:1px solid rgba(239,230,214,.2)}
+.row h3{font-size:clamp(24px,2.4vw,32px);white-space:nowrap}
+.row .dots{flex:1;border-bottom:2px dotted rgba(239,230,214,.35);transform:translateY(-6px)}
+.row span{font:600 15px/1.3 var(--sans);color:#e8d9c2;text-align:right;max-width:14em}
+@media (max-width:860px){.list{grid-template-columns:minmax(0,1fr)}.row{flex-wrap:wrap}.row .dots{display:none}.row span{text-align:left;max-width:none;flex-basis:100%}}
+
+/* words */
+.words{padding:120px 0;text-align:center}
+.words .q{font:400 clamp(30px,4vw,54px)/1.15 var(--disp);max-width:17em;margin:0 auto}
+.words .q em{font-style:normal;color:var(--tan)}
+.words p.src{color:var(--mute);font-size:15px;margin-top:20px}
+.shine{display:inline-block;background:linear-gradient(100deg,var(--blk) 40%,#8a6a50 50%,var(--blk) 60%) 0 0/300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 4s linear infinite}
+@keyframes sh{to{background-position:-150% 0}}
+@media (prefers-reduced-motion:reduce){.shine{animation:none;color:var(--blk)}}
+
+/* visit */
+.visit{background:var(--blk);color:var(--cream);padding:110px 0}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px;align-items:start}
+.visit .addr{font:400 clamp(30px,3.4vw,44px)/1.1 var(--disp);margin:16px 0 18px}
+.visit p{color:#d9cdb9}
+.tag{background:var(--paper);color:var(--blk);border-radius:8px;padding:30px 30px 26px;position:relative;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,0 64px,14px 50px,0 36px)}
+.tag::before{content:"";position:absolute;left:30px;top:30px;width:14px;height:14px;border-radius:50%;background:var(--blk);display:none}
+.tag h3{font-size:30px;margin-bottom:4px}
+label{display:block;font:700 12px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;margin:16px 0 6px;color:var(--mute)}
+input,textarea,select{width:100%;font:400 17px/1.4 var(--sans);padding:12px 14px;border:2px solid rgba(22,20,18,.15);border-radius:6px;background:#fff;color:var(--blk)}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--tan)}
+.tag .btn{margin-top:20px}
+.small,.tag .small{font-size:15px;color:var(--mute)}
+@media (max-width:860px){.visit .wrap{grid-template-columns:minmax(0,1fr)}}
+footer{background:#0b0a09;color:#a99a86;font-size:14px;padding:28px 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 30px}
+</style>
+</head>
+<body>
+<div class="m-progress" aria-hidden="true"></div>
+<header class="bar" id="bar"><div class="wrap">
+  <a class="logo" href="#top">Mike's Shoe Repair</a>
+  <nav aria-label="Main"><a href="#fix">Before &amp; after</a><a href="#services">Services</a><a href="#visit">Visit</a><a class="btn" href="tel:+12158558003">Call Mike</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="copy" data-m="rise">
+      <p class="kick">Lansdale · Susquehanna Avenue</p>
+      <h1>Don't toss them. <span>Fix them.</span></h1>
+      <p class="lede">New heels, new soles, a machine polish and good advice on keeping them that way. Quick turnaround and fair prices at Mike's Shoe Repair in Lansdale.</p>
+      <div class="ctas"><a class="btn" href="tel:+12158558003">Call (215) 855-8003</a><a class="btn ghost" href="#fix">See the difference</a></div>
+    </div>
+    <div class="bench" aria-hidden="true">
+      <svg viewBox="0 0 480 340">
+        <!-- last stand -->
+        <rect x="190" y="230" width="22" height="110" fill="#3a2a1e"/><rect x="150" y="320" width="100" height="20" fill="#3a2a1e"/>
+        <!-- shoe on last -->
+        <path d="M80 220 C80 170 120 150 160 150 L230 148 C250 148 262 130 280 126 C320 118 370 150 390 190 C398 206 396 222 380 226 L100 232 C88 232 80 228 80 220Z" fill="#7a2a22" stroke="#0b0a09" stroke-width="3"/>
+        <path d="M100 210 L380 206" stroke="#e8c79a" stroke-width="2" stroke-dasharray="6 6"/>
+        <path d="M82 226 L384 222 L382 240 L84 244Z" fill="#2a1d14" stroke="#0b0a09" stroke-width="3"/>
+        <rect x="84" y="236" width="70" height="28" fill="#2a1d14" stroke="#0b0a09" stroke-width="3"/>
+        <path d="M260 140 C290 132 330 150 352 176" stroke="#c48a5a" stroke-width="6" fill="none" opacity=".55" stroke-linecap="round"/>
+        <g fill="#e8c79a"><circle cx="232" cy="160" r="4"/><circle cx="248" cy="156" r="4"/><circle cx="264" cy="152" r="4"/></g>
+        <!-- hammer -->
+        <g class="hammer"><rect x="350" y="40" width="14" height="120" rx="4" fill="#b86b32" stroke="#0b0a09" stroke-width="3" transform="rotate(30 357 100)"/><rect x="300" y="30" width="80" height="26" rx="4" fill="#9aa1a8" stroke="#0b0a09" stroke-width="3" transform="rotate(30 340 43)"/></g>
+        <!-- tacks -->
+        <g fill="#9aa1a8" stroke="#0b0a09" stroke-width="1.5"><circle cx="420" cy="300" r="5"/><circle cx="436" cy="310" r="5"/><circle cx="404" cy="312" r="5"/></g>
+      </svg>
+    </div>
+  </div>
+  <div class="counter"></div>
+</section>
+
+<section class="ba" id="fix">
+  <div class="wrap">
+    <div data-m="rise">
+      <p class="kick">Before &amp; after</p>
+      <h2>Drag to see the fix.</h2>
+      <p>Pick the problem, then drag across the shoe. It's an illustration, but it's the kind of turnaround people bring their shoes to Mike for.</p>
+      <div class="pick" role="group" aria-label="Problem" id="pick"><button type="button" aria-pressed="true" data-k="heel">Worn heel</button><button type="button" aria-pressed="false" data-k="scuff">Scuffed &amp; dull</button><button type="button" aria-pressed="false" data-k="sole">Sole coming loose</button></div>
+      <p class="fix" id="fixtxt" aria-live="polite"></p>
+    </div>
+    <div>
+      <div class="compare" id="cmp" style="--x:50%">
+        <svg class="before" viewBox="0 0 640 400" aria-hidden="true" id="sb"></svg>
+        <svg class="after" viewBox="0 0 640 400" aria-hidden="true" id="sa"></svg>
+        <span class="lbl l">Before</span><span class="lbl r">After</span>
+        <div class="handle"></div>
+      </div>
+      <label for="rg" class="small" style="margin-top:14px">Slide to compare</label>
+      <input class="range" id="rg" type="range" min="0" max="100" value="50">
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="services">
+  <div class="wrap">
+    <p class="kick" data-m="rise">At the counter</p>
+    <h2 data-m="rise">What Mike can do.</h2>
+    <div class="list" data-m="rise">
+      <div class="row"><h3>Heels</h3><i class="dots"></i><span>Worn-down heels replaced</span></div>
+      <div class="row"><h3>Soles</h3><i class="dots"></i><span>Resoling and loose soles reattached</span></div>
+      <div class="row"><h3>Polish</h3><i class="dots"></i><span>Machine polishing for a real shine</span></div>
+      <div class="row"><h3>Shoe care</h3><i class="dots"></i><span>Polishes, creams and care products in stock</span></div>
+      <div class="row"><h3>Advice</h3><i class="dots"></i><span>Ask how to make a good pair last</span></div>
+      <div class="row"><h3>Leather goods</h3><i class="dots"></i><span>Ask about bags, belts and more</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="words">
+  <div class="wrap" data-m="rise">
+    <p class="kick">What customers say</p>
+    <p class="q">Quick work, <em>fair prices</em>, and <span class="shine">craftsmanship</span> that's hard to find.</p>
+    <p class="src">Paraphrased from customer reviews on Yelp.</p>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div data-m="rise">
+      <p class="kick">Drop them off</p>
+      <h2>Bring them by.</h2>
+      <p class="addr">23 Susquehanna Avenue<br>Lansdale, PA 19446</p>
+      <p>Call ahead for today's hours, or to ask if Mike can fix it.</p>
+      <div class="ctas"><a class="btn" href="tel:+12158558003">Call (215) 855-8003</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=23+Susquehanna+Ave+Lansdale+PA+19446" target="_blank" rel="noopener">Directions</a></div>
+    </div>
+    <form class="tag" id="ask" data-m="rise">
+      <h3>Repair ticket</h3>
+      <p class="small">Describe the repair and it writes an email to Mike. Nothing sends until you press send.</p>
+      <label for="nm">Your name</label><input id="nm" autocomplete="name" required>
+      <label for="it">Item</label><select id="it"><option>Shoes</option><option>Boots</option><option>Heels</option><option>Bag or belt</option></select>
+      <label for="ms">What's wrong?</label><textarea id="ms" rows="3"></textarea>
+      <button class="btn" type="submit">Write the email</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>Mike's Shoe Repair · 23 Susquehanna Ave, Lansdale, PA 19446 · (215) 855-8003</span><span>Preview concept by Clearpath Web Design. Not Mike's official site yet. Illustrations stand in for photos.</span></div></footer>
+
+<script src="motion.js"></script>
+<script>
+(function(){
+  var bar=document.getElementById('bar');addEventListener('scroll',function(){bar.classList.toggle('solid',scrollY>40)},{passive:true});
+  function shoe(o){var up=o.dull?'#6b4a3e':'#7a2a22',hl=o.dull?'':'<path d="M330 150 C380 140 440 170 470 205" stroke="#e0a47a" stroke-width="10" fill="none" opacity=".7" stroke-linecap="round"/><path d="M200 175 C230 168 260 168 290 172" stroke="#e0a47a" stroke-width="6" fill="none" opacity=".5" stroke-linecap="round"/>';
+    var sc=o.scuff?'<g stroke="#c9b6a0" stroke-width="3" opacity=".8" stroke-linecap="round"><path d="M420 200 l30 -10"/><path d="M430 214 l24 -6"/><path d="M180 200 l26 4"/><path d="M300 190 l20 -8"/></g>':'';
+    var heel=o.heel?'<path d="M100 300 L190 300 L184 330 L112 322Z" fill="#2a1d14" stroke="#0b0a09" stroke-width="3"/>':'<rect x="100" y="300" width="90" height="34" fill="#2a1d14" stroke="#0b0a09" stroke-width="3"/><rect x="100" y="326" width="90" height="8" fill="#5a4a3a"/>';
+    var sole=o.gap?'<path d="M380 300 L560 296 L556 316 Q470 326 380 318Z" fill="#2a1d14" stroke="#0b0a09" stroke-width="3" transform="rotate(5 380 300)"/>':'<path d="M100 290 L560 284 L556 304 L104 310Z" fill="#2a1d14" stroke="#0b0a09" stroke-width="3"/>';
+    return '<rect width="640" height="400" fill="'+(o.dull?'#ddd0b8':'#efe3cc')+'"/><rect y="334" width="640" height="66" fill="'+(o.dull?'#b9a88c':'#c9b38f')+'"/>'+
+      '<path d="M96 290 C96 220 150 190 200 188 L300 186 C330 186 346 160 372 154 C430 142 510 190 548 250 C562 272 560 288 540 290Z" fill="'+up+'" stroke="#0b0a09" stroke-width="3"/>'+
+      '<path d="M120 268 L540 262" stroke="#e8c79a" stroke-width="2" stroke-dasharray="8 7" opacity="'+(o.dull?.4:1)+'"/>'+
+      (o.gap?'<path d="M100 290 L380 288 L380 308 L104 310Z" fill="#2a1d14" stroke="#0b0a09" stroke-width="3"/>':'')+sole+heel+
+      '<g fill="#e8c79a"><circle cx="300" cy="200" r="5"/><circle cx="322" cy="194" r="5"/><circle cx="344" cy="188" r="5"/></g>'+hl+sc}
+  var K={heel:{t:'Worn heel: new heel blocks, level and quiet again.',b:{heel:1,dull:1}},scuff:{t:'Scuffed and dull: cleaned, conditioned and machine polished.',b:{scuff:1,dull:1}},sole:{t:'Sole coming loose: reattached so it holds.',b:{gap:1,dull:1}}};
+  var sb=document.getElementById('sb'),sa=document.getElementById('sa'),ft=document.getElementById('fixtxt');sa.innerHTML=shoe({});
+  function pick(k){sb.innerHTML=shoe(K[k].b);ft.textContent=K[k].t;document.querySelectorAll('#pick button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.k===k)})}
+  document.querySelectorAll('#pick button').forEach(function(b){b.onclick=function(){pick(b.dataset.k)}});pick('heel');
+  var cmp=document.getElementById('cmp'),rg=document.getElementById('rg');
+  function setX(p){p=Math.max(0,Math.min(100,p));cmp.style.setProperty('--x',p+'%');rg.value=p}
+  rg.addEventListener('input',function(){setX(+rg.value)});
+  var drag=false;function mv(e){var r=cmp.getBoundingClientRect();setX((e.clientX-r.left)/r.width*100)}
+  cmp.addEventListener('pointerdown',function(e){drag=true;cmp.setPointerCapture(e.pointerId);mv(e)});cmp.addEventListener('pointermove',function(e){if(drag)mv(e)});cmp.addEventListener('pointerup',function(){drag=false});
+  document.getElementById('ask').addEventListener('submit',function(e){e.preventDefault();var g=function(id){return document.getElementById(id).value};
+    location.href='mailto:mikeshoerepairshop@gmail.com?subject='+encodeURIComponent('Repair question: '+g('it'))+'&body='+encodeURIComponent('Hi Mike, this is '+g('nm')+'.\n\nItem: '+g('it')+'\n'+g('ms')+'\n')});
+})();
+</script>
+</body>
+</html>
