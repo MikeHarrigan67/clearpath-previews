@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Julie's Garden Teas &amp; Gift Baskets · Morrisville, PA</title>
+<meta name="description" content="Julie's Garden in Morrisville crafts custom organic teas, soaps, garden-fresh soups, spices and gift baskets. Free local delivery in Bucks County.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+:root{--sage:#8ea57e;--sage-l:#dfe7d5;--leaf:#2e4934;--blush:#e9c4b6;--berry:#9c3d4f;--paper:#f7f2e7;--ink:#1f2a21;--mute:#66705f;
+--serif:"Gilda Display",Georgia,serif;--sans:"Nunito Sans",system-ui,sans-serif;--script:"Mrs Saint Delafield",cursive}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.75 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}:focus-visible{outline:2px solid var(--berry);outline-offset:3px}
+.m-progress{background:var(--berry)}
+.wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(36px,4.6vw,60px)}
+.sc{font-family:var(--script);color:var(--berry);font-size:1.35em;line-height:.6;letter-spacing:0}
+.eyebrow{font:800 12px/1.6 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--sage);margin:0 0 14px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:800 14px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;padding:16px 24px;border-radius:999px;border:1.5px solid var(--leaf);background:var(--leaf);color:#fff;cursor:pointer;white-space:nowrap;transition:transform .2s cubic-bezier(.2,.8,.2,1),background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.97)}
+.btn.ghost{background:transparent;color:var(--leaf)}.btn.ghost:hover{background:var(--leaf);color:#fff}
+
+.bar{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s}
+.bar.solid{background:rgba(247,242,231,.94);backdrop-filter:blur(8px);box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:14px}
+.logo{text-decoration:none;font:400 22px/1 var(--serif);white-space:nowrap}.logo .sc{font-size:34px;margin-right:2px}
+.bar nav{display:flex;gap:26px;align-items:center;font:700 14px/1 var(--sans)}
+.bar nav a{text-decoration:none}
+.bar nav .btn{padding:11px 16px;font-size:12px}
+@media (max-width:800px){.bar nav a:not(.btn){display:none}}
+
+.hero{position:relative;padding:130px 0 90px;overflow:hidden;background:radial-gradient(60% 70% at 80% 40%,var(--sage-l),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(48px,6.6vw,96px)}
+.hero h1 .sc{display:block;font-size:1.1em;margin:.3em 0 .25em .3em}
+.hero .lede{max-width:28em;color:var(--mute);margin:24px 0 30px;font-size:18px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.sprigs{position:relative;aspect-ratio:1;max-width:520px;justify-self:center;width:100%}
+.sprigs svg{width:100%;height:100%;overflow:visible}
+.sprigs .sway{transform-origin:50% 100%;transform-box:fill-box;animation:sway 6s ease-in-out infinite}
+.sprigs .sway:nth-of-type(2){animation-delay:-2s}.sprigs .sway:nth-of-type(3){animation-delay:-4s}
+@keyframes sway{50%{transform:rotate(3deg)}}
+@media (prefers-reduced-motion:reduce){.sprigs .sway{animation:none}}
+@media (max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero{padding-top:100px}.sprigs{max-width:360px}}
+
+/* blend bar */
+.blend{background:var(--leaf);color:#f1efe4;padding:110px 0;position:relative;overflow:hidden}
+.blend .eyebrow{color:var(--blush)}
+.blend h2 .sc{color:var(--blush)}
+.blend .intro{color:#c8d3c1;max-width:34em;margin:16px 0 40px}
+.mix{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
+.jars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.jar{position:relative;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.18);border-radius:18px 18px 22px 22px;padding:18px 12px 16px;text-align:center;cursor:pointer;color:inherit;font:inherit;transition:transform .2s,background .2s,border-color .2s}
+.jar::before{content:"";display:block;width:54%;height:10px;margin:-26px auto 14px;background:#c7a36a;border-radius:4px}
+.jar:hover{transform:translateY(-4px)}
+.jar[aria-pressed="true"]{background:rgba(255,255,255,.16);border-color:var(--c)}
+.jar svg{width:44px;height:44px;display:block;margin:0 auto 8px}
+.jar b{display:block;font:400 19px/1.1 var(--serif)}
+.jar span{font-size:12px;color:#b9c7b2;letter-spacing:.04em}
+.cupwrap{text-align:center}
+.cupwrap svg{width:min(340px,100%);height:auto;overflow:visible}
+#tea{transition:fill .8s}
+.leafbit{transition:opacity .4s}
+.blendname{font:400 30px/1.2 var(--serif);margin:10px 0 4px;min-height:36px}
+.blendnote{color:#c8d3c1;font-size:15px;margin:0 0 18px;min-height:26px}
+.steep{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.steep .btn{background:var(--blush);border-color:var(--blush);color:var(--ink)}
+.steep .btn.ghost{background:transparent;color:#f1efe4;border-color:rgba(255,255,255,.5)}
+.timer{font:800 14px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--blush);margin-top:14px;min-height:16px}
+.disclaim{font-size:13px;color:#9fb197;margin-top:26px}
+@media (max-width:900px){.mix{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:480px){.jars{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+
+/* pressed cards */
+.makes{padding:120px 0}
+.makes .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:40px;align-items:end;margin-bottom:50px}
+.makes .head p{color:var(--mute);margin:0}
+.pressed{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.pressed article{background:#fffdf7;border:1px solid #e3dccb;border-radius:4px;padding:22px 18px 20px;box-shadow:0 1px 0 #e3dccb,0 14px 30px -24px rgba(0,0,0,.4);transform:rotate(var(--r));transition:transform .3s}
+.pressed article:hover{transform:rotate(0) translateY(-6px)}
+.pressed svg{width:100%;height:86px;display:block;margin-bottom:12px}
+.pressed h3{font-size:22px;margin-bottom:6px}
+.pressed p{margin:0;color:var(--mute);font-size:14px;line-height:1.55}
+@media (max-width:1000px){.pressed{grid-template-columns:repeat(2,minmax(0,1fr))}.makes .head{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:520px){.pressed{grid-template-columns:minmax(0,1fr)}}
+
+/* delivery */
+.deliver{padding:0 0 120px}
+.deliver .card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-radius:28px;overflow:hidden;background:var(--blush)}
+.deliver .l{padding:50px 44px}
+.deliver .l p{color:#5a3e3a}
+.deliver .stamp{display:inline-grid;place-items:center;width:130px;height:130px;border-radius:50%;border:2px dashed var(--berry);color:var(--berry);font:800 12px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;text-align:center;transform:rotate(-10deg);margin-top:10px}
+.deliver form{background:#fffaf3;padding:44px 40px}
+.deliver label{display:block;font:800 11px/1.5 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--mute);margin:12px 0 6px}
+.deliver input,.deliver select,.deliver textarea{width:100%;font:400 16px var(--sans);padding:12px 14px;border:1px solid #d9d0bf;border-radius:12px;background:#fff}
+.deliver textarea{min-height:80px;resize:vertical}
+.deliver form .btn{width:100%;justify-content:center;margin-top:18px}
+.deliver small{display:block;color:var(--mute);font-size:13px;margin-top:10px}
+@media (max-width:860px){.deliver .card{grid-template-columns:minmax(0,1fr)}.deliver .l,.deliver form{padding:32px 24px}}
+
+.say{padding:0 0 120px;text-align:center}
+.say p{font:400 clamp(30px,4.2vw,54px)/1.2 var(--serif);max-width:18em;margin:0 auto}
+.say p em{font-style:normal;color:var(--berry)}
+
+.visit{background:var(--sage-l);padding:100px 0}
+.visit .grid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:end}
+.visit .addr{font:400 26px/1.35 var(--serif);margin:12px 0 10px}
+.visit p.m{color:var(--mute);margin:0 0 24px}
+.visit .ctas{display:flex;flex-wrap:wrap;gap:12px}
+@media (max-width:760px){.visit .grid{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--leaf);color:#b9c7b2;font-size:14px;padding:30px 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+</style>
+</head>
+<body>
+<div class="m-progress"></div>
+<header class="bar" id="bar"><div class="wrap">
+  <a class="logo" href="#top"><span class="sc">Julie's</span> Garden</a>
+  <nav><a href="#blend">Blend a cup</a><a href="#makes">What Julie makes</a><a href="#order">Order</a><a class="btn" href="tel:+14849811885">(484) 981-1885</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div data-m="hero-copy">
+      <p class="eyebrow">Morrisville · Bucks County</p>
+      <h1>Small-batch tea, <span class="sc">from the garden</span> to your cup.</h1>
+      <p class="lede">Julie crafts custom organic teas, handmade soaps, garden-fresh soups, spices, mixes and gift baskets. Free local delivery in Bucks County, and shipping anywhere in the continental US.</p>
+      <div class="ctas"><a class="btn" href="#order">Ask about an order</a><a class="btn ghost" href="#blend">Blend a cup</a></div>
+    </div>
+    <div class="sprigs" aria-hidden="true">
+      <svg viewBox="0 0 500 500">
+        <circle cx="250" cy="250" r="210" fill="#e9c4b6" opacity=".45"/>
+        <g class="sway"><path d="M170 470 C160 360 190 260 150 120" fill="none" stroke="#2e4934" stroke-width="4"/>
+          <g fill="#8ea57e"><ellipse cx="150" cy="140" rx="10" ry="26" transform="rotate(-20 150 140)"/><ellipse cx="172" cy="200" rx="10" ry="28" transform="rotate(30 172 200)"/><ellipse cx="150" cy="250" rx="10" ry="28" transform="rotate(-35 150 250)"/><ellipse cx="180" cy="300" rx="10" ry="28" transform="rotate(30 180 300)"/><ellipse cx="158" cy="350" rx="10" ry="26" transform="rotate(-30 158 350)"/></g></g>
+        <g class="sway"><path d="M260 470 C270 380 250 280 300 150" fill="none" stroke="#2e4934" stroke-width="4"/>
+          <g fill="#9b7fc4"><circle cx="300" cy="150" r="7"/><circle cx="292" cy="166" r="7"/><circle cx="306" cy="172" r="7"/><circle cx="288" cy="184" r="7"/><circle cx="300" cy="192" r="7"/><circle cx="284" cy="204" r="6"/><circle cx="296" cy="212" r="6"/></g>
+          <g fill="#8ea57e"><ellipse cx="270" cy="300" rx="7" ry="30" transform="rotate(-25 270 300)"/><ellipse cx="280" cy="360" rx="7" ry="30" transform="rotate(25 280 360)"/></g></g>
+        <g class="sway"><path d="M340 470 C350 400 380 340 360 260" fill="none" stroke="#2e4934" stroke-width="4"/>
+          <g><circle cx="360" cy="250" r="26" fill="#fff"/><circle cx="360" cy="250" r="11" fill="#e8b33c"/><g fill="#fff"><ellipse cx="360" cy="214" rx="9" ry="16"/><ellipse cx="360" cy="286" rx="9" ry="16"/><ellipse cx="324" cy="250" rx="16" ry="9"/><ellipse cx="396" cy="250" rx="16" ry="9"/></g><circle cx="360" cy="250" r="11" fill="#e8b33c"/></g>
+          <g fill="#8ea57e"><ellipse cx="370" cy="350" rx="9" ry="24" transform="rotate(30 370 350)"/></g></g>
+        <path d="M120 470 h260" stroke="#2e4934" stroke-width="3"/>
+        <text x="250" y="72" text-anchor="middle" font-family="Mrs Saint Delafield" font-size="44" fill="#9c3d4f">grown with care</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="blend" id="blend">
+  <div class="wrap">
+    <div data-m="rise"><p class="eyebrow">Blend a cup</p><h2>Pick up to three. <span class="sc">Watch it steep.</span></h2>
+    <p class="intro">A little play garden of classic tea herbs. Choose what sounds good and see your cup come together. Julie's real blends change with what's growing, so ask what's in the jars this week.</p></div>
+    <div class="mix">
+      <div class="jars" id="jars">
+        <button class="jar" style="--c:#f2d36b" data-n="Chamomile" data-c="#e5c25a" data-w="calm"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="7" fill="#e8b33c"/><g fill="#fff"><ellipse cx="22" cy="9" rx="5" ry="7"/><ellipse cx="22" cy="35" rx="5" ry="7"/><ellipse cx="9" cy="22" rx="7" ry="5"/><ellipse cx="35" cy="22" rx="7" ry="5"/></g><circle cx="22" cy="22" r="6" fill="#e8b33c"/></svg><b>Chamomile</b><span>soft &amp; floral</span></button>
+        <button class="jar" style="--c:#9b7fc4" data-n="Lavender" data-c="#a58cc7" data-w="dreamy"><svg viewBox="0 0 44 44"><path d="M22 42V12" stroke="#2e4934" stroke-width="2"/><g fill="#9b7fc4"><circle cx="22" cy="8" r="4"/><circle cx="18" cy="14" r="4"/><circle cx="26" cy="15" r="4"/><circle cx="19" cy="21" r="4"/><circle cx="25" cy="22" r="4"/></g></svg><b>Lavender</b><span>dreamy</span></button>
+        <button class="jar" style="--c:#6fae74" data-n="Mint" data-c="#7fae6d" data-w="bright"><svg viewBox="0 0 44 44"><g fill="#6fae74"><ellipse cx="15" cy="20" rx="8" ry="13" transform="rotate(-30 15 20)"/><ellipse cx="29" cy="20" rx="8" ry="13" transform="rotate(30 29 20)"/></g><path d="M22 42V18" stroke="#2e4934" stroke-width="2"/></svg><b>Mint</b><span>cool &amp; bright</span></button>
+        <button class="jar" style="--c:#e08a9c" data-n="Rose" data-c="#d98a8a" data-w="romantic"><svg viewBox="0 0 44 44"><circle cx="22" cy="20" r="12" fill="#e08a9c"/><path d="M22 12c-6 4-6 12 0 16 6-4 6-12 0-16z" fill="#c5607a"/><path d="M22 42V32" stroke="#2e4934" stroke-width="2"/></svg><b>Rose</b><span>romantic</span></button>
+        <button class="jar" style="--c:#e7c94a" data-n="Lemon balm" data-c="#c9c15a" data-w="sunny"><svg viewBox="0 0 44 44"><ellipse cx="22" cy="22" rx="14" ry="10" fill="#f2d36b"/><ellipse cx="22" cy="22" rx="9" ry="6" fill="#f7e49a"/></svg><b>Lemon balm</b><span>sunny</span></button>
+        <button class="jar" style="--c:#c26a3a" data-n="Cinnamon" data-c="#b8743f" data-w="cozy"><svg viewBox="0 0 44 44"><rect x="8" y="16" width="28" height="12" rx="6" fill="#b8743f" transform="rotate(-20 22 22)"/><path d="M12 22a10 6 0 0 1 20 0" stroke="#7d4520" stroke-width="2" fill="none" transform="rotate(-20 22 22)"/></svg><b>Cinnamon</b><span>cozy</span></button>
+      </div>
+      <div class="cupwrap">
+        <svg viewBox="0 0 320 260" aria-hidden="true">
+          <ellipse cx="160" cy="238" rx="130" ry="16" fill="rgba(0,0,0,.18)"/>
+          <ellipse cx="160" cy="228" rx="118" ry="16" fill="#f7f2e7"/>
+          <path d="M250 110c40 0 40 60 -6 66" fill="none" stroke="#f7f2e7" stroke-width="12"/>
+          <path d="M60 90 h200 c0 80 -40 130 -100 130 s-100 -50 -100 -130z" fill="#f7f2e7"/>
+          <ellipse cx="160" cy="92" rx="100" ry="16" fill="#d8cfbd"/>
+          <ellipse id="tea" cx="160" cy="94" rx="92" ry="12" fill="#e9dcc4"/>
+          <g id="bits"></g>
+          <path d="M70 130 q90 30 180 0" stroke="#9c3d4f" stroke-width="3" fill="none" opacity=".4"/>
+        </svg>
+        <p class="blendname" id="bname">Your blend</p>
+        <p class="blendnote" id="bnote">Pick a jar to start.</p>
+        <div class="steep"><button class="btn" id="steepBtn" type="button">Steep 4 minutes</button><button class="btn ghost" id="clearBtn" type="button">Empty cup</button></div>
+        <p class="timer" id="timer" aria-live="polite"></p>
+      </div>
+    </div>
+    <p class="disclaim">Just for fun. These herbs are examples, not Julie's current menu.</p>
+  </div>
+</section>
+
+<section class="makes" id="makes">
+  <div class="wrap">
+    <div class="head" data-m="rise"><div><p class="eyebrow">What Julie makes</p><h2>Made by hand, <span class="sc">in small batches.</span></h2></div><p>Everything comes out of Julie's kitchen and garden. Mix and match into a gift basket for any occasion.</p></div>
+    <div class="pressed">
+      <article style="--r:-1.2deg" data-m="rise"><svg viewBox="0 0 160 86" aria-hidden="true"><path d="M30 70 q50 -70 100 -40" stroke="#2e4934" stroke-width="2" fill="none"/><g fill="#8ea57e"><ellipse cx="60" cy="48" rx="6" ry="16" transform="rotate(40 60 48)"/><ellipse cx="90" cy="34" rx="6" ry="16" transform="rotate(60 90 34)"/><ellipse cx="116" cy="30" rx="6" ry="14" transform="rotate(80 116 30)"/></g></svg><h3>Organic teas</h3><p>Custom, small-batch herbal blends.</p></article>
+      <article style="--r:.8deg" data-m="rise"><svg viewBox="0 0 160 86" aria-hidden="true"><rect x="40" y="26" width="80" height="44" rx="10" fill="#e9c4b6"/><rect x="40" y="26" width="80" height="12" rx="6" fill="#d9a99a"/><circle cx="62" cy="54" r="4" fill="#fff" opacity=".7"/><circle cx="74" cy="58" r="3" fill="#fff" opacity=".7"/></svg><h3>Soaps</h3><p>Handmade soaps and botanical bath goodies.</p></article>
+      <article style="--r:-.4deg" data-m="rise"><svg viewBox="0 0 160 86" aria-hidden="true"><path d="M36 36 h88 c0 26 -20 40 -44 40 s-44 -14 -44 -40z" fill="#c26a3a"/><ellipse cx="80" cy="36" rx="44" ry="8" fill="#e08a50"/><path d="M70 22 q-6 -10 0 -18 M90 22 q-6 -10 0 -18" stroke="#8ea57e" stroke-width="2" fill="none"/></svg><h3>Garden soups</h3><p>Garden-fresh soups, made in season.</p></article>
+      <article style="--r:1.1deg" data-m="rise"><svg viewBox="0 0 160 86" aria-hidden="true"><rect x="50" y="20" width="26" height="54" rx="6" fill="#b8743f"/><rect x="84" y="28" width="26" height="46" rx="6" fill="#9c3d4f"/><rect x="50" y="14" width="26" height="10" rx="3" fill="#2e4934"/><rect x="84" y="22" width="26" height="10" rx="3" fill="#2e4934"/></svg><h3>Spices &amp; mixes</h3><p>Blends for the kitchen and the pantry.</p></article>
+      <article style="--r:-.9deg" data-m="rise"><svg viewBox="0 0 160 86" aria-hidden="true"><path d="M40 40 h80 l-8 36 h-64z" fill="#c7a36a"/><path d="M50 40 a30 26 0 0 1 60 0" fill="none" stroke="#a07c42" stroke-width="4"/><path d="M40 50 h80 M44 62 h72" stroke="#a07c42" stroke-width="2"/><circle cx="66" cy="36" r="8" fill="#e08a9c"/><circle cx="86" cy="34" r="7" fill="#8ea57e"/></svg><h3>Gift baskets</h3><p>Put together for any occasion.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="deliver" id="order">
+  <div class="wrap">
+    <div class="card" data-m="rise">
+      <div class="l"><p class="eyebrow" style="color:var(--berry)">Delivery &amp; shipping</p><h2>Close by or <span class="sc">far away.</span></h2>
+        <p>Free local delivery in Bucks County. Julie also ships anywhere in the continental US, so a basket can reach family across the country.</p>
+        <div class="stamp">Free local<br>delivery<br>Bucks Co.</div></div>
+      <form id="ask">
+        <label for="what">I'm interested in</label>
+        <select id="what"><option>A gift basket</option><option>Tea</option><option>Soaps</option><option>Soups</option><option>Spices &amp; mixes</option><option>A custom tea blend</option></select>
+        <label for="for">For</label>
+        <select id="for"><option>Local delivery in Bucks County</option><option>Shipping to another state</option><option>Pickup</option></select>
+        <label for="nm">Your name</label><input id="nm" autocomplete="name">
+        <label for="msg">Message</label><textarea id="msg" placeholder="Occasion, budget, favorite flavors…"></textarea>
+        <button class="btn" type="submit">Email Julie</button>
+        <small>Opens your email app with this filled in. Nothing sends until you press send.</small>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="say"><div class="wrap"><p data-m="words">A cup of something <em>grown nearby,</em> made by someone who cares how it tastes.</p></div></section>
+
+<section class="visit">
+  <div class="wrap grid">
+    <div data-m="rise"><p class="eyebrow">Find Julie</p><h2>In Morrisville.</h2>
+      <p class="addr">829 S Pennsylvania Avenue<br>Morrisville, PA 19067</p><p class="m">Call or email before you stop by.</p>
+      <div class="ctas"><a class="btn" href="tel:+14849811885">Call (484) 981-1885</a><a class="btn ghost" href="mailto:cmbmags@yahoo.com">Email</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=829+S+Pennsylvania+Ave+Morrisville+PA+19067" target="_blank" rel="noopener">Directions</a></div></div>
+    <p class="sc" style="font-size:80px;line-height:1;margin:0" aria-hidden="true">steep well</p>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>Julie's Garden Teas &amp; Gift Baskets · 829 S Pennsylvania Ave, Morrisville, PA · (484) 981-1885</span><span>Preview concept by Clearpath Web Design. Not Julie's official site yet. Illustrations stand in for photos.</span></div></footer>
+
+<script src="motion.js"></script>
+<script>
+(function(){
+  var bar=document.getElementById('bar');addEventListener('scroll',function(){bar.classList.toggle('solid',scrollY>40)},{passive:true});
+  var picked=[],tea=document.getElementById('tea'),bits=document.getElementById('bits'),bn=document.getElementById('bname'),bt=document.getElementById('bnote'),timer=document.getElementById('timer'),iv=null;
+  function hex(h){return[1,3,5].map(function(i){return parseInt(h.substr(i,2),16)})}
+  function render(){
+    if(!picked.length){tea.setAttribute('fill','#e9dcc4');bits.innerHTML='';bn.textContent='Your blend';bt.textContent='Pick a jar to start.';return}
+    var c=[0,0,0];picked.forEach(function(j){var h=hex(j.dataset.c);c[0]+=h[0];c[1]+=h[1];c[2]+=h[2]});
+    c=c.map(function(v){return Math.round(v/picked.length*.85)});tea.setAttribute('fill','rgb('+c+')');
+    bits.innerHTML='';picked.forEach(function(j,i){for(var k=0;k<4;k++){var e=document.createElementNS('http://www.w3.org/2000/svg','ellipse');e.setAttribute('cx',100+Math.random()*120);e.setAttribute('cy',90+Math.random()*8);e.setAttribute('rx',4);e.setAttribute('ry',2);e.setAttribute('fill',j.style.getPropertyValue('--c'));e.setAttribute('class','leafbit');bits.appendChild(e)}});
+    var names=picked.map(function(j){return j.dataset.n}),words=picked.map(function(j){return j.dataset.w});
+    bn.textContent=names.length===1?names[0]+' tea':names.slice(0,-1).join(', ')+' & '+names[names.length-1];
+    bt.textContent='A '+words.join(', ')+' cup.'}
+  document.querySelectorAll('.jar').forEach(function(j){j.setAttribute('aria-pressed','false');j.addEventListener('click',function(){
+    var on=j.getAttribute('aria-pressed')!=='true';if(on&&picked.length>=3){bt.textContent='Three is plenty. Take one out first.';return}
+    j.setAttribute('aria-pressed',on);if(on)picked.push(j);else picked=picked.filter(function(x){return x!==j});render()})});
+  document.getElementById('clearBtn').addEventListener('click',function(){picked.forEach(function(j){j.setAttribute('aria-pressed','false')});picked=[];clearInterval(iv);timer.textContent='';render()});
+  document.getElementById('steepBtn').addEventListener('click',function(){if(!picked.length){bt.textContent='Add an herb first.';return}
+    clearInterval(iv);var s=240;function f(){var m=Math.floor(s/60),r=s%60;timer.textContent=s>0?'Steeping · '+m+':'+(r<10?'0':'')+r:'Ready. Enjoy your cup!';if(s<=0)clearInterval(iv);s--}f();iv=setInterval(f,1000)});
+  document.getElementById('ask').addEventListener('submit',function(e){e.preventDefault();var f=e.target;
+    var b='Hi Julie,\n\nI\'m interested in: '+f.what.value+'\nFor: '+f.for.value+'\nName: '+(f.nm.value||'-')+'\n\n'+(f.msg.value||'')+'\n\nThank you!';
+    location.href='mailto:cmbmags@yahoo.com?subject='+encodeURIComponent('Question about '+f.what.value.toLowerCase())+'&body='+encodeURIComponent(b)});
+})();
+</script>
+</body>
+</html>

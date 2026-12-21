@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Happy Hour Tavern · Levittown, PA</title>
+<meta name="description" content="Happy Hour Tavern on Veterans Highway in Levittown. A smoke-free neighborhood bar owned by two local families since 2010. Cheesesteaks, wings, beers on tap, games and karaoke. Call (215) 757-7728.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+:root{--navy:#0f1f36;--navy2:#162c4b;--red:#e2403a;--cream:#f6ecd6;--cork:#c99a5c;--gold:#f2c14e;--ink:#0b0f16;--mute:#9fb0c6;
+--bung:"Bungee",Impact,sans-serif;--shade:"Bungee Shade",Impact,sans-serif;--sans:"Chivo",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:clip}
+body{margin:0;background:var(--navy);color:var(--cream);font:400 17px/1.7 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.m-progress{background:var(--gold)}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--bung);font-weight:400;line-height:1;margin:0}
+h2{font-size:clamp(34px,4.8vw,62px)}
+.kick{font:700 12px/1.6 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin:0 0 14px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:400 15px/1 var(--bung);text-decoration:none;padding:16px 22px;border-radius:8px;border:0;background:var(--red);color:#fff;cursor:pointer;white-space:nowrap;box-shadow:0 5px 0 #8f1f1b;transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 7px 0 #8f1f1b}.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #8f1f1b}
+.btn.ghost{background:transparent;color:var(--cream);box-shadow:inset 0 0 0 2px var(--cream)}
+.btn.ghost:active{transform:translateY(2px)}
+
+.bar{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s}
+.bar.solid{background:rgba(11,15,22,.94);backdrop-filter:blur(8px)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:14px}
+.logo{text-decoration:none;font:400 20px/1 var(--bung);color:var(--gold);white-space:nowrap}
+.bar nav{display:flex;gap:24px;align-items:center;font:700 14px/1 var(--sans)}
+.bar nav a{text-decoration:none}
+.bar nav .btn{padding:11px 14px;font-size:13px;box-shadow:0 3px 0 #8f1f1b}
+@media (max-width:800px){.bar nav a:not(.btn){display:none}}
+
+.hero{position:relative;padding:120px 0 80px;overflow:hidden;background:radial-gradient(60% 50% at 75% 40%,var(--navy2),var(--navy) 70%)}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 2px,transparent 2px 80px);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero h1{font:400 clamp(54px,8vw,120px)/.9 var(--shade);color:var(--gold)}
+.hero h1 span{display:block;font-family:var(--bung);color:var(--cream);font-size:.42em;margin-top:.3em}
+.hero .lede{color:#cfd7e3;max-width:30em;margin:24px 0 30px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px}
+.since{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.since span{font:700 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;border:1.5px solid rgba(246,236,214,.35);border-radius:999px;padding:9px 12px}
+
+/* dartboard */
+.dart{position:relative;justify-self:center;width:min(460px,100%)}
+.cork{position:relative;padding:26px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ddb27a,var(--cork) 55%,#8e6531);box-shadow:0 30px 60px -20px rgba(0,0,0,.6),inset 0 0 0 6px rgba(0,0,0,.15)}
+.cork svg{display:block;width:100%;height:auto;cursor:crosshair;border-radius:50%}
+.cork svg text{font-family:var(--bung);pointer-events:none}
+.pin{position:absolute;width:40px;height:40px;margin:-20px 0 0 -4px;pointer-events:none;animation:thunk .25s cubic-bezier(.2,1.6,.5,1)}
+.pin svg{width:100%;height:100%;overflow:visible}
+@keyframes thunk{from{transform:translate(40px,-40px) scale(1.6);opacity:0}}
+.callout{margin:20px auto 0;max-width:380px;text-align:center;background:var(--cream);color:var(--ink);border-radius:12px;padding:16px 18px;min-height:96px;position:relative}
+.callout::before{content:"";position:absolute;left:50%;top:-10px;margin-left:-10px;border:10px solid transparent;border-top:0;border-bottom-color:var(--cream)}
+.callout b{display:block;font:400 22px/1.1 var(--bung);color:var(--red)}
+.callout p{margin:6px 0 0;font-size:15px}
+.dart .hint{text-align:center;font:700 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin:14px 0 0}
+@media (max-width:880px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero{padding-top:100px}.dart{width:min(360px,100%)}}
+
+/* chalk menu */
+.menu{background:var(--cream);color:var(--ink);padding:110px 0}
+.menu .kick{color:var(--red)}
+.menu .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:44px}
+.menu article{border:3px solid var(--ink);border-radius:14px;padding:26px 24px;background:#fffaf0;position:relative;overflow:hidden}
+.menu article::after{content:attr(data-n);position:absolute;right:-6px;bottom:-30px;font:400 120px/1 var(--bung);color:rgba(226,64,58,.1)}
+.menu h3{font-size:26px;margin-bottom:8px}
+.menu p{margin:0;color:#4b4b52}
+@media (max-width:860px){.menu .grid{grid-template-columns:minmax(0,1fr)}}
+
+/* smoke-free + families */
+.fams{padding:110px 0}
+.fams .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px;align-items:center}
+.sign{aspect-ratio:1;max-width:340px;border-radius:50%;border:14px solid var(--red);display:grid;place-items:center;position:relative;justify-self:center;width:100%;background:var(--navy2)}
+.sign::after{content:"";position:absolute;width:118%;height:14px;background:var(--red);transform:rotate(-45deg)}
+.sign svg{width:56%;height:auto}
+.fams p{color:#cfd7e3;font-size:18px}
+.fams .big{font:400 clamp(24px,3vw,36px)/1.2 var(--bung);color:var(--cream)}
+.fams .big em{font-style:normal;color:var(--gold)}
+@media (max-width:860px){.fams .wrap{grid-template-columns:minmax(0,1fr)}}
+
+.combo{background:var(--red);padding:90px 0;color:#fff}
+.combo .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:40px;align-items:center}
+.combo .amp{font:400 clamp(90px,14vw,190px)/.8 var(--shade);color:var(--gold)}
+.combo h2{font-size:clamp(30px,4vw,52px)}
+.combo p{margin:12px 0 0;font-size:18px;max-width:34em}
+@media (max-width:760px){.combo .wrap{grid-template-columns:minmax(0,1fr);gap:10px}}
+
+.visit{padding:110px 0}
+.visit .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.visit .addr{font:400 clamp(26px,3vw,36px)/1.25 var(--bung);margin:12px 0 10px;color:var(--gold)}
+.visit .m{color:#cfd7e3;margin:0 0 26px}
+.visit .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.strip{border:2px dashed rgba(246,236,214,.4);border-radius:18px;padding:30px;display:grid;gap:14px}
+.strip div{display:flex;justify-content:space-between;gap:12px;font:700 16px var(--sans);border-bottom:1px solid rgba(246,236,214,.15);padding-bottom:12px}
+.strip div:last-child{border:0;padding:0}
+.strip span:last-child{color:var(--gold)}
+@media (max-width:820px){.visit .grid{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--ink);color:#8796ab;font-size:14px;padding:30px 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+</style>
+</head>
+<body>
+<div class="m-progress"></div>
+<header class="bar" id="bar"><div class="wrap">
+  <a class="logo" href="#top">Happy Hour Tavern</a>
+  <nav><a href="#menu">Food &amp; drinks</a><a href="#fams">About</a><a href="#visit">Visit</a><a class="btn" href="tel:+12157577728">Call</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div data-m="hero-copy">
+      <p class="kick">Veterans Highway · Levittown</p>
+      <h1>Happy Hour<span>Tavern</span></h1>
+      <p class="lede">Easy to miss on Veterans Highway, hard to leave. A smoke-free neighborhood bar with cheesesteaks, wings, cold beers on tap, the game on TV and a crowd that treats you like a regular.</p>
+      <div class="ctas"><a class="btn" href="tel:+12157577728">Call (215) 757-7728</a><a class="btn ghost" href="#visit">Find us</a></div>
+      <div class="since"><span>Since 2010</span><span>Smoke free</span><span>Two local families</span></div>
+    </div>
+    <div class="dart">
+      <div class="cork" id="cork">
+        <svg viewBox="-110 -110 220 220" id="board" role="img" aria-label="Dartboard. Tap to throw a dart and see what tonight looks like."></svg>
+      </div>
+      <p class="hint">tap the board to throw a dart</p>
+      <div class="callout" id="call" aria-live="polite"><b>Take your shot</b><p>Every sector is something waiting for you at the tavern.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div data-m="rise"><p class="kick">Food &amp; drinks</p><h2 style="color:var(--ink)">Pub classics, done right.</h2></div>
+    <div class="grid">
+      <article data-n="01" data-m="rise"><h3>Cheesesteaks</h3><p>A Philly-area bar staple. Ask how they're making them tonight.</p></article>
+      <article data-n="02" data-m="rise"><h3>Wings &amp; fries</h3><p>Game-day food for the table, or just for you.</p></article>
+      <article data-n="03" data-m="rise"><h3>On tap</h3><p>A selection of beers on tap plus mixed drinks at the bar.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="fams" id="fams">
+  <div class="wrap">
+    <div class="sign" data-m="rise" aria-hidden="true"><svg viewBox="0 0 100 60"><rect x="4" y="26" width="70" height="12" rx="2" fill="#f6ecd6"/><rect x="74" y="26" width="16" height="12" rx="2" fill="#e2403a"/><path d="M80 20 q-6 -8 0 -16 M88 20 q-6 -8 0 -16" stroke="#9fb0c6" stroke-width="3" fill="none"/></svg></div>
+    <div data-m="rise">
+      <p class="kick">About the tavern</p>
+      <p class="big">Owned by <em>two local families.</em> Smoke free. A Levittown favorite since 2010.</p>
+      <p>It's all about good food, cold drinks and a fun, friendly neighborhood feel. Shoot some darts, sing some karaoke, catch the game, and you'll feel like a regular before you finish your first round.</p>
+    </div>
+  </div>
+</section>
+
+<section class="combo">
+  <div class="wrap" data-m="rise">
+    <div class="amp" aria-hidden="true">&amp;</div>
+    <div><h2>Dale's Deli &amp; Happy Hour Tavern</h2><p>The deli and the tavern share the same owners and the same strip on Veterans Highway. Grab a sandwich, then grab a seat.</p></div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap grid">
+    <div data-m="rise"><p class="kick">Visit</p><h2>Pull up a stool.</h2>
+      <p class="addr">929 Veterans Highway<br>Levittown, PA 19056</p><p class="m">In the small commercial strip on Veterans Highway. Call for tonight's hours and what's going on.</p>
+      <div class="ctas"><a class="btn" href="tel:+12157577728">Call (215) 757-7728</a><a class="btn ghost" href="mailto:happyhour413@gmail.com">Email</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=929+Veterans+Hwy+Levittown+PA+19056" target="_blank" rel="noopener">Directions</a></div></div>
+    <div class="strip" data-m="rise"><div><span>Smoking</span><span>None. Smoke free</span></div><div><span>Food</span><span>Cheesesteaks, wings, fries</span></div><div><span>Drinks</span><span>Beers on tap, mixed drinks</span></div><div><span>Fun</span><span>Bar games, sports, karaoke</span></div></div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>Happy Hour Tavern · 929 Veterans Hwy, Levittown, PA · (215) 757-7728</span><span>Preview concept by Clearpath Web Design. Not the tavern's official site yet. Please drink responsibly.</span></div></footer>
+
+<script src="motion.js"></script>
+<script>
+(function(){
+  var bar=document.getElementById('bar');addEventListener('scroll',function(){bar.classList.toggle('solid',scrollY>40)},{passive:true});
+  var S=[{t:'Wings',d:'A basket for the table. Call ahead and ask about tonight.'},{t:'Cheesesteak',d:'The classic. Pair it with a cold one.'},{t:'Karaoke',d:'Grab the mic when karaoke night comes around. Call for dates.'},{t:'The big game',d:'Catch it on the TVs with a friendly crowd.'},{t:'Cold one on tap',d:'Pull up a stool and pick from the beers on tap.'},{t:'Fries',d:'Hot, salty and gone in a minute.'},{t:'Bar games',d:'Darts and games while you wait for your order.'},{t:'Mixed drinks',d:'Not a beer person? The bar has you covered.'}];
+  var svg=document.getElementById('board'),NS='http://www.w3.org/2000/svg',n=S.length*2;
+  function arc(r1,r2,a1,a2,fill){var p=document.createElementNS(NS,'path');function pt(r,a){return[r*Math.cos(a),r*Math.sin(a)]}
+    var A=pt(r2,a1),B=pt(r2,a2),C=pt(r1,a2),D=pt(r1,a1);p.setAttribute('d','M'+A+' A'+r2+' '+r2+' 0 0 1 '+B+' L'+C+' A'+r1+' '+r1+' 0 0 0 '+D+'Z');p.setAttribute('fill',fill);svg.appendChild(p)}
+  var bg=document.createElementNS(NS,'circle');bg.setAttribute('r',108);bg.setAttribute('fill','#0b0f16');svg.appendChild(bg);
+  for(var i=0;i<n;i++){var a1=i/n*Math.PI*2-Math.PI/2-Math.PI/n,a2=a1+Math.PI*2/n,odd=i%2;
+    arc(14,58,a1,a2,odd?'#f6ecd6':'#0b0f16');arc(58,66,a1,a2,odd?'#2a8a4a':'#e2403a');arc(66,90,a1,a2,odd?'#f6ecd6':'#0b0f16');arc(90,98,a1,a2,odd?'#2a8a4a':'#e2403a')}
+  var bull=document.createElementNS(NS,'circle');bull.setAttribute('r',14);bull.setAttribute('fill','#2a8a4a');svg.appendChild(bull);
+  var be=document.createElementNS(NS,'circle');be.setAttribute('r',6);be.setAttribute('fill','#e2403a');svg.appendChild(be);
+  S.forEach(function(s,i){var a=(i*2+.5)/n*Math.PI*2-Math.PI/2,t=document.createElementNS(NS,'text');t.setAttribute('x',(104*Math.cos(a)).toFixed(1));t.setAttribute('y',(104*Math.sin(a)+2).toFixed(1));t.setAttribute('font-size','6');t.setAttribute('fill','#f2c14e');t.setAttribute('text-anchor','middle');t.textContent=String(i+1);svg.appendChild(t)});
+  var cork=document.getElementById('cork'),call=document.getElementById('call'),pins=[];
+  function throwAt(cx,cy){var r=svg.getBoundingClientRect(),x=(cx-r.left)/r.width*220-110,y=(cy-r.top)/r.height*220-110;
+    x+=(Math.random()-.5)*14;y+=(Math.random()-.5)*14;var d=Math.hypot(x,y);if(d>98){x*=96/d;y*=96/d;d=96}
+    var ang=(Math.atan2(y,x)+Math.PI/2+Math.PI/n+Math.PI*4)%(Math.PI*2),idx=Math.floor(ang/(Math.PI*2/n)),s=S[Math.floor(idx/2)%S.length];
+    var cr=cork.getBoundingClientRect(),px=r.left-cr.left+(x+110)/220*r.width,py=r.top-cr.top+(y+110)/220*r.height;
+    var pin=document.createElement('span');pin.className='pin';pin.style.left=px+'px';pin.style.top=py+'px';
+    pin.innerHTML='<svg viewBox="0 0 40 40"><path d="M4 20 L26 -2" stroke="#ccc" stroke-width="3"/><path d="M26 -2 L36 -12 M26 -2 L38 -4 M26 -2 L32 -14" stroke="#e2403a" stroke-width="3"/><circle cx="4" cy="20" r="2.5" fill="#333"/></svg>';cork.appendChild(pin);pins.push(pin);if(pins.length>3)pins.shift().remove();
+    var bullseye=d<14;call.innerHTML='<b></b><p></p>';call.querySelector('b').textContent=bullseye?'Bullseye! First round\'s on… just kidding.':s.t;call.querySelector('p').textContent=bullseye?'But the welcome is free. Come say hi on Veterans Highway.':s.d}
+  svg.addEventListener('click',function(e){throwAt(e.clientX,e.clientY)});
+  svg.setAttribute('tabindex','0');svg.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();var r=svg.getBoundingClientRect();throwAt(r.left+r.width*(0.2+Math.random()*.6),r.top+r.height*(0.2+Math.random()*.6))}});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Comic Zen · Comic Book Store · Lansdale, PA</title>
+<meta name="description" content="Comic Zen on West Main Street in Lansdale. New comics, graphic novels, back issues, supplies, figures and games. Pull lists and special orders. Call (267) 263-4219.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+:root{--yel:#ffe14d;--cy:#2bb6da;--mg:#e8336d;--ink:#111;--paper:#fffaf0;--mute:#555;
+--pow:"Bangers",Impact,sans-serif;--sans:"Rubik",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}:focus-visible{outline:3px solid var(--mg);outline-offset:3px}
+.m-progress{background:var(--mg)}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--pow);font-weight:400;letter-spacing:.02em;line-height:.95;margin:0}
+h2{font-size:clamp(44px,6vw,86px)}
+.dots{background-image:radial-gradient(rgba(0,0,0,.14) 1.4px,transparent 1.6px);background-size:9px 9px}
+.cap{display:inline-block;background:var(--yel);border:3px solid var(--ink);padding:6px 12px;font:600 13px/1.3 var(--sans);letter-spacing:.06em;text-transform:uppercase;box-shadow:4px 4px 0 var(--ink);margin:0 0 18px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:400 22px/1 var(--pow);letter-spacing:.06em;text-decoration:none;padding:14px 22px;border:3px solid var(--ink);background:var(--mg);color:#fff;cursor:pointer;white-space:nowrap;box-shadow:5px 5px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}.btn:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink)}
+.btn.alt{background:#fff;color:var(--ink)}
+
+.bar{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s}
+.bar.solid{background:var(--paper);box-shadow:0 3px 0 var(--ink)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:14px}
+.logo{text-decoration:none;font:400 32px/1 var(--pow);letter-spacing:.04em;white-space:nowrap}.logo span{color:var(--mg)}
+.bar nav{display:flex;gap:22px;align-items:center;font:600 14px/1 var(--sans);text-transform:uppercase;letter-spacing:.04em}
+.bar nav a{text-decoration:none}
+.bar nav .btn{font-size:18px;padding:9px 14px;box-shadow:3px 3px 0 var(--ink)}
+@media (max-width:800px){.bar nav a:not(.btn){display:none}}
+
+/* page of panels */
+.hero{padding:96px 0 70px}
+.page{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:auto auto;gap:14px}
+.panel{position:relative;border:4px solid var(--ink);background:#fff;overflow:hidden}
+.p1{grid-column:span 4;grid-row:span 2;background:var(--cy);padding:40px 34px;display:flex;flex-direction:column;justify-content:flex-end;min-height:520px}
+.p1::before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 80% 20%,rgba(255,255,255,.18) 0 6deg,transparent 6deg 14deg);pointer-events:none}
+.p1 h1{position:relative;font-size:clamp(64px,9.4vw,142px);color:#fff;-webkit-text-stroke:3px var(--ink);paint-order:stroke fill;text-shadow:6px 6px 0 var(--ink)}
+.p1 p{position:relative;max-width:32em;background:#fff;border:3px solid var(--ink);padding:12px 16px;margin:18px 0 22px;font-size:17px}
+.p1 .ctas{position:relative;display:flex;flex-wrap:wrap;gap:14px}
+.p2{grid-column:span 2;background:var(--yel);display:grid;place-items:center;min-height:250px;cursor:pointer}
+.p3{grid-column:span 2;background:var(--mg);color:#fff;padding:24px;display:flex;flex-direction:column;justify-content:center;min-height:250px}
+.p3 b{font:400 96px/.8 var(--pow);-webkit-text-stroke:2px var(--ink);text-shadow:4px 4px 0 var(--ink)}
+.p3 span{font:600 14px/1.4 var(--sans);text-transform:uppercase;letter-spacing:.08em;margin-top:10px}
+.burst{position:relative;width:86%;max-width:260px;aspect-ratio:1;transition:transform .2s cubic-bezier(.3,1.8,.5,1)}
+.burst svg{width:100%;height:100%}
+.burst text{font-family:var(--pow)}
+.p2:hover .burst{transform:rotate(-6deg) scale(1.05)}
+.burst.hit{animation:hit .4s}
+@keyframes hit{40%{transform:scale(1.25) rotate(8deg)}}
+.p2 small{position:absolute;bottom:10px;left:0;right:0;text-align:center;font:600 12px var(--sans);text-transform:uppercase;letter-spacing:.1em}
+@media (max-width:900px){.page{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.p1{grid-column:span 2;min-height:0;padding:30px 22px}.p2,.p3{grid-column:span 1;min-height:200px}.p3 b{font-size:64px}}
+
+/* shelves */
+.racks{padding:100px 0;border-top:4px solid var(--ink);background:var(--yel)}
+.racks .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:40px}
+.rack{background:#fff;border:4px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:22px 20px;transition:transform .2s}
+.rack:hover{transform:rotate(-1.5deg) translateY(-4px)}
+.rack .ic{display:flex;gap:6px;height:70px;align-items:flex-end;margin-bottom:16px}
+.rack .ic i{flex:1;border:3px solid var(--ink);background:var(--c)}
+.rack h3{font-size:34px}
+.rack p{margin:6px 0 0;color:var(--mute);font-size:15px}
+@media (max-width:900px){.racks .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.racks .grid{grid-template-columns:minmax(0,1fr)}}
+
+/* pull list */
+.pull{padding:110px 0}
+.pull .wrap{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:50px;align-items:start}
+.pull .lead{color:var(--mute);margin:16px 0 22px}
+.addrow{display:flex;gap:10px}
+.addrow input{flex:1;min-width:0;font:400 17px var(--sans);padding:14px 14px;border:3px solid var(--ink);background:#fff}
+.addrow .btn{font-size:20px;padding:12px 18px}
+.sugg{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.sugg button{font:600 13px var(--sans);padding:8px 12px;border:2px solid var(--ink);background:#fff;cursor:pointer;border-radius:999px;transition:background .15s}
+.sugg button:hover{background:var(--cy)}
+.box{position:relative;border:4px solid var(--ink);background:#d8b98c;padding:70px 18px 18px;min-height:340px;box-shadow:8px 8px 0 var(--ink)}
+.box::before{content:"COMIC ZEN · PULL BOX";position:absolute;left:0;right:0;top:0;height:50px;display:grid;place-items:center;background:#c4a273;border-bottom:4px solid var(--ink);font:400 24px/1 var(--pow);letter-spacing:.08em}
+.slots{display:flex;flex-direction:column;gap:8px}
+.slot{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#fff;border:3px solid var(--ink);padding:10px 12px;font:600 15px var(--sans);animation:drop .35s cubic-bezier(.3,1.5,.4,1)}
+.slot i{width:12px;height:36px;background:var(--c);border:2px solid var(--ink);flex:none}
+.slot span{flex:1}
+.slot button{border:0;background:none;font:600 12px var(--sans);text-transform:uppercase;color:var(--mg);cursor:pointer}
+.empty{font:400 26px/1.2 var(--pow);color:#7a6040;text-align:center;padding:40px 0}
+@keyframes drop{from{transform:translateY(-30px);opacity:0}}
+.sendrow{margin-top:18px;display:grid;gap:10px}
+.sendrow input{font:400 16px var(--sans);padding:12px 14px;border:3px solid var(--ink)}
+.sendrow small{color:var(--mute);font-size:13px}
+@media (max-width:900px){.pull .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* origin story */
+.origin{background:var(--ink);color:#fff;padding:110px 0;overflow:hidden}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:40px}
+.strip article{border:4px solid #fff;padding:26px 22px;background:#1d1d1d;position:relative;min-height:220px}
+.strip .yr{font:400 60px/1 var(--pow);color:var(--yel)}
+.strip p{margin:10px 0 0;color:#ddd}
+.strip .bubble{position:absolute;right:16px;top:-22px;background:#fff;color:var(--ink);border:3px solid var(--ink);border-radius:20px;padding:6px 12px;font:400 20px/1 var(--pow)}
+.strip .bubble::after{content:"";position:absolute;left:20px;bottom:-12px;border:8px solid transparent;border-top-color:var(--ink)}
+.origin .note{font-size:13px;color:#999;margin-top:18px}
+@media (max-width:860px){.strip{grid-template-columns:minmax(0,1fr);gap:30px}}
+
+.visit{padding:100px 0}
+.visit .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;border:4px solid var(--ink);box-shadow:8px 8px 0 var(--ink);background:#fff}
+.visit .info{padding:40px 36px}
+.visit .addr{font:600 22px/1.4 var(--sans);margin:14px 0 6px}
+.visit .m{color:var(--mute);margin:0 0 24px}
+.visit .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.visit .door{background:var(--mg);display:grid;place-items:center;padding:30px;border-left:4px solid var(--ink)}
+.visit .door b{font:400 clamp(48px,6vw,80px)/.9 var(--pow);color:#fff;-webkit-text-stroke:2px var(--ink);text-shadow:5px 5px 0 var(--ink);text-align:center;transform:rotate(-4deg)}
+@media (max-width:820px){.visit .grid{grid-template-columns:minmax(0,1fr)}.visit .door{border-left:0;border-top:4px solid var(--ink)}.visit .info{padding:28px 22px}}
+footer{background:var(--ink);color:#aaa;font-size:14px;padding:30px 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+</style>
+</head>
+<body>
+<div class="m-progress"></div>
+<header class="bar" id="bar"><div class="wrap">
+  <a class="logo" href="#top">Comic <span>Zen</span></a>
+  <nav><a href="#racks">In the shop</a><a href="#pull">Pull list</a><a href="#visit">Visit</a><a class="btn" href="tel:+12672634219">Call</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero dots">
+  <div class="wrap page">
+    <div class="panel p1" data-m="hero-copy">
+      <p class="cap">Meanwhile, on Main Street in Lansdale…</p>
+      <h1>New comics every week.</h1>
+      <p>Comic Zen carries new comics, graphic novels, back issues, supplies, action figures, statues and games. Set up a pull list and we'll hold your books every month.</p>
+      <div class="ctas"><a class="btn" href="#pull">Start a pull list</a><a class="btn alt" href="tel:+12672634219">(267) 263-4219</a></div>
+    </div>
+    <button class="panel p2" id="pow" type="button" aria-label="Tap for a sound effect">
+      <span class="burst" id="burst"><svg viewBox="0 0 200 200" aria-hidden="true"><path d="M100 6 L118 60 L174 34 L146 84 L196 104 L146 120 L170 172 L116 140 L100 196 L84 140 L30 172 L54 120 L4 104 L54 84 L26 34 L82 60 Z" fill="#e8336d" stroke="#111" stroke-width="6" stroke-linejoin="round"/><text id="powtxt" x="100" y="118" text-anchor="middle" font-size="52" fill="#fff" stroke="#111" stroke-width="3" paint-order="stroke">POW!</text></svg></span>
+      <small>tap me</small>
+    </button>
+    <div class="panel p3" data-m="rise"><b>4.9★</b><span>from 64 Google reviews</span></div>
+  </div>
+</section>
+
+<section class="racks" id="racks">
+  <div class="wrap">
+    <div data-m="rise"><p class="cap" style="background:#fff">In the shop</p><h2>Something for every collector.</h2></div>
+    <div class="grid">
+      <article class="rack" data-m="rise"><div class="ic"><i style="--c:#e8336d;height:90%"></i><i style="--c:#2bb6da;height:100%"></i><i style="--c:#ffe14d;height:85%"></i><i style="--c:#7ad151;height:95%"></i></div><h3>New comics</h3><p>The week's new releases on the wall.</p></article>
+      <article class="rack" data-m="rise"><div class="ic"><i style="--c:#2bb6da;height:70%"></i><i style="--c:#111;height:100%"></i><i style="--c:#e8336d;height:80%"></i></div><h3>Graphic novels</h3><p>Collections and trades to dig into.</p></article>
+      <article class="rack" data-m="rise"><div class="ic"><i style="--c:#d8b98c;height:60%"></i><i style="--c:#d8b98c;height:60%"></i><i style="--c:#ffe14d;height:100%"></i></div><h3>Back issues</h3><p>Boxes to flip through for the missing piece.</p></article>
+      <article class="rack" data-m="rise"><div class="ic"><i style="--c:#7ad151;height:100%"></i><i style="--c:#e8336d;height:75%"></i><i style="--c:#2bb6da;height:60%"></i></div><h3>Figures &amp; games</h3><p>Action figures, statues, novelties, games and supplies.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="pull" id="pull">
+  <div class="wrap">
+    <div data-m="rise">
+      <p class="cap">Subscription service</p>
+      <h2>Never miss an issue.</h2>
+      <p class="lead">Add the series you read and we'll drop them in your pull box. When you're done, send the list to Comic Zen and they'll set up your subscription. Special orders for comics and games, too.</p>
+      <form class="addrow" id="addf"><input id="title" placeholder="Type a series name…" aria-label="Series name"><button class="btn" type="submit">Add</button></form>
+      <div class="sugg" id="sugg" aria-label="Quick add"><button type="button">Batman</button><button type="button">Spider-Man</button><button type="button">X-Men</button><button type="button">Saga</button><button type="button">TMNT</button><button type="button">Something new, surprise me</button></div>
+    </div>
+    <div data-m="rise">
+      <div class="box"><div class="slots" id="slots"><p class="empty">Your pull box is empty!</p></div></div>
+      <form class="sendrow" id="sendf"><input id="who" placeholder="Your name" autocomplete="name" aria-label="Your name"><button class="btn" type="submit">Send my pull list</button><small>Opens your email app with the list filled in. Nothing sends until you press send.</small></form>
+    </div>
+  </div>
+</section>
+
+<section class="origin">
+  <div class="wrap">
+    <div data-m="rise"><p class="cap">Origin story</p><h2>Every shop has one.</h2></div>
+    <div class="strip">
+      <article data-m="rise"><span class="bubble">Ka-chunk!</span><div class="yr">2016</div><p>Comic Zen opens on West Main Street in Lansdale, in the spot where Royal Comics and Gaming used to be.</p></article>
+      <article data-m="rise"><span class="bubble">Ooh!</span><div class="yr">Every week</div><p>New books hit the wall, pull boxes fill up, and regulars dig through the back issues.</p></article>
+      <article data-m="rise"><span class="bubble">Free!</span><div class="yr">Free Comic Book Day</div><p>A favorite day at the shop for readers of every age.</p></article>
+    </div>
+    <p class="note">From the shop's public listings and reviews.</p>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="grid" data-m="rise">
+      <div class="info"><p class="cap">Visit</p><h2>Find the shop.</h2>
+        <p class="addr">301 W Main Street, Suite A<br>Lansdale, PA 19446</p><p class="m">Call for this week's hours and new-release day.</p>
+        <div class="ctas"><a class="btn" href="tel:+12672634219">Call (267) 263-4219</a><a class="btn alt" href="mailto:comiczenpa@gmail.com">Email</a><a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=301+W+Main+St+Lansdale+PA+19446" target="_blank" rel="noopener">Directions</a></div></div>
+      <div class="door" aria-hidden="true"><b>To be continued… in store!</b></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>Comic Zen · 301 W Main St, Lansdale, PA · (267) 263-4219</span><span>Preview concept by Clearpath Web Design. Not the shop's official site yet. Series names are examples only.</span></div></footer>
+
+<script src="motion.js"></script>
+<script>
+(function(){
+  var bar=document.getElementById('bar');addEventListener('scroll',function(){bar.classList.toggle('solid',scrollY>40)},{passive:true});
+  var words=['POW!','ZAP!','BAM!','WHAM!','KRAK!','BOOM!'],wi=0,burst=document.getElementById('burst'),pt=document.getElementById('powtxt');
+  document.getElementById('pow').addEventListener('click',function(){wi=(wi+1)%words.length;pt.textContent=words[wi];burst.classList.remove('hit');void burst.offsetWidth;burst.classList.add('hit')});
+  var list=[],slots=document.getElementById('slots'),cols=['#e8336d','#2bb6da','#ffe14d','#7ad151','#ff9a3c'];
+  function render(){slots.innerHTML='';if(!list.length){slots.innerHTML='<p class="empty">Your pull box is empty!</p>';return}
+    list.forEach(function(t,i){var d=document.createElement('div');d.className='slot';d.innerHTML='<i></i><span></span><button type="button">remove</button>';d.querySelector('i').style.setProperty('--c',cols[i%cols.length]);d.querySelector('span').textContent=t;
+      d.querySelector('button').onclick=function(){list.splice(i,1);render()};slots.appendChild(d)})}
+  function add(t){t=t.trim();if(!t||list.indexOf(t)>-1||list.length>=12)return;list.push(t);render()}
+  document.getElementById('addf').addEventListener('submit',function(e){e.preventDefault();var i=document.getElementById('title');add(i.value);i.value='';i.focus()});
+  document.querySelectorAll('#sugg button').forEach(function(b){b.addEventListener('click',function(){add(b.textContent)})});
+  document.getElementById('sendf').addEventListener('submit',function(e){e.preventDefault();
+    var b='Hi Comic Zen,\n\nI\'d like to set up a pull list.\n\nSeries:\n'+(list.length?list.map(function(t){return'- '+t}).join('\n'):'- (not sure yet)')+'\n\nName: '+(document.getElementById('who').value||'-')+'\n\nThanks!';
+    location.href='mailto:comiczenpa@gmail.com?subject='+encodeURIComponent('Pull list request')+'&body='+encodeURIComponent(b)});
+})();
+</script>
+</body>
+</html>
