@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Volpe's Italian Ice &amp; Ice Cream · Bensalem, PA</title>
+<meta name="description" content="Volpe's Italian Ice and Ice Cream on Bristol Pike in Bensalem. Family Italian ice recipes, hand-dipped ice cream, rotating flavors. Call (215) 253-9186.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+:root{--cream:#fff8ec;--pist:#9cc97a;--pist-d:#3f7a3a;--cherry:#d7263d;--cherry-d:#9c1529;--lemon:#ffe066;--sky:#bfe6f2;--ink:#2b1d16;--mute:#7c6a5e;--cone:#d9954a;
+--disp:"Shrikhand",Georgia,serif;--sans:"DM Sans",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:clip}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 18px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}:focus-visible{outline:3px solid var(--cherry);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:8px 12px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.m-progress{background:var(--cherry)}
+.wrap{width:min(1160px,90vw);margin-inline:auto}
+.eyebrow{font:700 12px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--cherry)}
+h2{font:400 clamp(38px,5vw,66px)/1.05 var(--disp);margin:.25em 0 .4em;color:var(--ink)}
+h2 em{font-style:normal;color:var(--cherry)}
+.top{position:fixed;inset:0 0 auto;z-index:40;padding:14px 0;background:var(--cream);box-shadow:0 2px 0 var(--ink);transition:background .3s,box-shadow .3s}
+.top.solid{background:rgba(255,248,236,.95);backdrop-filter:blur(8px);box-shadow:0 1px 0 rgba(43,29,22,.1)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font:400 26px/1 var(--disp);color:var(--cherry);text-decoration:none}
+nav{display:flex;gap:22px;align-items:center}
+nav a{text-decoration:none;font:700 15px/1 var(--sans);color:var(--ink)}nav a:hover{color:var(--cherry)}
+nav a.cta{white-space:nowrap;background:var(--cherry);color:#fff;padding:12px 18px;border-radius:999px;transition:transform .2s cubic-bezier(.2,.8,.2,1),background .2s}
+nav a.cta:hover{background:var(--cherry-d)}nav a.cta:active{transform:scale(.96)}
+@media (max-width:760px){nav a:not(.cta){display:none}}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:15px 22px;border-radius:999px;font:700 16px/1 var(--sans);text-decoration:none;border:2.5px solid var(--ink);transition:transform .2s cubic-bezier(.2,.8,.2,1),background .2s,color .2s,box-shadow .2s;cursor:pointer;box-shadow:4px 4px 0 var(--ink)}
+.btn.fill{background:var(--lemon);color:var(--ink)}.btn.line{background:#fff;color:var(--ink)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+
+/* HERO with awning */
+.hero{position:relative;min-height:100svh;padding:66px 0 70px;background:linear-gradient(180deg,var(--sky),var(--cream) 70%);overflow:hidden}
+.awning{position:relative;height:150px;background:repeating-linear-gradient(90deg,var(--cherry) 0 60px,#fff 60px 120px);box-shadow:0 10px 20px -10px rgba(0,0,0,.25)}
+.awning::after{content:"";position:absolute;left:0;right:0;bottom:-30px;height:30px;background:radial-gradient(circle at 30px 0,var(--cherry) 29px,transparent 30px) 0 0/120px 30px repeat-x,radial-gradient(circle at 90px 0,#fff 29px,transparent 30px) 0 0/120px 30px repeat-x;filter:drop-shadow(0 6px 4px rgba(0,0,0,.12))}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;padding-top:70px}
+.hero h1{font:400 clamp(56px,9vw,124px)/.92 var(--disp);margin:0 0 .2em;color:var(--cherry);text-shadow:4px 4px 0 var(--ink)}
+.hero h1 span{display:block;font:700 clamp(18px,2vw,24px)/1.2 var(--sans);color:var(--ink);text-shadow:none;letter-spacing:.04em;margin-top:14px}
+.hero p.lede{max-width:30em;font-size:clamp(18px,1.6vw,21px);margin:0 0 28px}
+.cup-stage{position:relative;display:flex;justify-content:center;align-items:flex-end;min-height:440px}
+.cup-stage svg{width:min(320px,80%);height:auto;overflow:visible}
+.drip{animation:drip 3.4s ease-in-out infinite;transform-origin:top}
+@keyframes drip{0%,60%{transform:scaleY(1)}80%{transform:scaleY(1.35)}100%{transform:scaleY(1)}}
+.season{position:absolute;right:0;top:10px;background:#fff;border:2.5px solid var(--ink);border-radius:14px;padding:12px 16px;box-shadow:4px 4px 0 var(--ink);transform:rotate(4deg);font:700 15px/1.3 var(--sans);max-width:220px}
+.season b{display:block;font:400 22px/1 var(--disp);color:var(--cherry);margin-bottom:4px}
+@media (max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-top:40px}.cup-stage{min-height:360px}.awning{height:90px}}
+@media (prefers-reduced-motion:reduce){.drip{animation:none}}
+
+/* BUILDER */
+.build{padding:120px 0;background:#fff;border-top:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink)}
+.build .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px;align-items:center}
+.flv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:24px 0}
+.flv button{display:flex;align-items:center;gap:12px;padding:12px 14px;border:2.5px solid var(--ink);border-radius:14px;background:var(--cream);font:700 16px/1.2 var(--sans);color:var(--ink);cursor:pointer;text-align:left;transition:transform .15s cubic-bezier(.2,.8,.2,1),background .2s}
+.flv button i{flex:none;width:30px;height:30px;border-radius:50%;border:2px solid var(--ink)}
+.flv button:hover{transform:translateY(-2px);background:#fff}.flv button:active{transform:scale(.96)}
+.flv button small{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.base{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.base label{cursor:pointer}.base input{position:absolute;opacity:0}
+.base span{display:inline-block;padding:9px 16px;border-radius:999px;border:2px solid var(--ink);font-weight:700;font-size:15px}
+.base input:checked+span{background:var(--ink);color:#fff}
+.base input:focus-visible+span{outline:3px solid var(--cherry);outline-offset:2px}
+.tray{position:relative;display:flex;justify-content:center;align-items:flex-end;min-height:460px;background:radial-gradient(60% 40% at 50% 90%,rgba(0,0,0,.08),transparent 70%)}
+.tray svg{width:min(300px,90%);height:auto;overflow:visible}
+.scoop{transform-box:fill-box;transform-origin:50% 100%}
+.scoop.new{animation:plop .5s cubic-bezier(.3,1.6,.5,1)}
+@keyframes plop{from{transform:translateY(-120px) scale(.9)}to{transform:none}}
+.readout{margin-top:6px;font-weight:700}
+.readout span{color:var(--mute);font-weight:400}
+.ctrl{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.ctrl button{font:700 14px/1 var(--sans);padding:10px 14px;border-radius:999px;border:2px solid var(--ink);background:#fff;cursor:pointer}
+.ctrl button:active{transform:scale(.96)}
+@media (max-width:860px){.build .wrap{grid-template-columns:minmax(0,1fr)}.tray{min-height:380px}}
+@media (prefers-reduced-motion:reduce){.scoop.new{animation:none}}
+
+/* family */
+.family{padding:120px 0}
+.family .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px;align-items:center}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{border:2.5px solid var(--ink);border-radius:18px;padding:22px;box-shadow:5px 5px 0 var(--ink);background:#fff}
+.card:nth-child(1){background:var(--lemon)}.card:nth-child(2){background:var(--pist)}.card:nth-child(3){background:var(--sky)}.card:nth-child(4){background:#ffc6cf}
+.card b{display:block;font:400 22px/1.1 var(--disp);margin-bottom:6px}
+.card p{margin:0;font-size:15px}
+@media (max-width:860px){.family .wrap{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:480px){.cards{grid-template-columns:minmax(0,1fr)}}
+
+/* hours */
+.hours{padding:110px 0;background:var(--pist-d);color:#fff}
+.hours .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px;align-items:start}
+.hours h2{color:#fff}.hours h2 em{color:var(--lemon)}.hours .eyebrow{color:var(--lemon)}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+.day{border:2px solid rgba(255,255,255,.5);border-radius:14px;padding:14px 6px;text-align:center}
+.day b{display:block;font:400 20px/1 var(--disp)}
+.day span{display:block;font-size:13px;margin-top:8px;opacity:.85}
+.day.on{background:var(--lemon);color:var(--ink);border-color:var(--lemon)}
+.day.today{outline:3px solid #fff;outline-offset:3px}
+.note{margin-top:18px;font-size:15px;opacity:.9}
+@media (max-width:860px){.hours .wrap{grid-template-columns:minmax(0,1fr)}.week{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+.visit{padding:110px 0;background:var(--cherry);color:#fff}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:end}
+.visit h2{color:#fff;text-shadow:3px 3px 0 var(--ink)}.visit .eyebrow{color:var(--lemon)}
+.addr{font:700 clamp(24px,2.6vw,32px)/1.3 var(--sans)}
+@media (max-width:860px){.visit .wrap{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--ink);color:#bfae9f;padding:30px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="m-progress"></div>
+<header class="top" id="bar"><div class="wrap">
+  <a class="brand" href="#top">Volpe's</a>
+  <nav><a href="#build">Build a cup</a><a href="#hours">Hours</a><a href="#visit">Find us</a><a class="cta" href="tel:+12152539186">Call</a></nav>
+</div></header>
+<main id="main">
+<section class="hero" id="top">
+  <div class="awning" aria-hidden="true"></div>
+  <div class="wrap">
+    <div data-m="hero-copy">
+      <p class="eyebrow">Bristol Pike · Bensalem</p>
+      <h1>Volpe's<span>Italian ice &amp; hand-dipped ice cream</span></h1>
+      <p class="lede">Family Italian ice recipes, scooped by the family. Flavors rotate all the time, so there's always a reason to come back.</p>
+      <div class="btns"><a class="btn fill" href="#build">Build your cup</a><a class="btn line" href="#hours">When are you open?</a></div>
+    </div>
+    <div class="cup-stage" aria-hidden="true">
+      <svg viewBox="0 0 300 420">
+        <path d="M70 230h160l-22 170H92z" fill="#fff" stroke="#2b1d16" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M78 262h144" stroke="#d7263d" stroke-width="10"/><path d="M82 292h136" stroke="#d7263d" stroke-width="10"/>
+        <text x="150" y="350" text-anchor="middle" font-family="Shrikhand" font-size="30" fill="#d7263d">Volpe's</text>
+        <path d="M60 232c0-70 40-120 90-120s90 50 90 120z" fill="#ffe066" stroke="#2b1d16" stroke-width="5"/>
+        <path d="M92 150c0-44 26-80 58-80s58 36 58 80" fill="#ffc6cf" stroke="#2b1d16" stroke-width="5"/>
+        <path class="drip" d="M196 210c0 14 10 30 0 40-6 6-12-4-10-16" fill="#ffe066" stroke="#2b1d16" stroke-width="4"/>
+        <ellipse cx="120" cy="120" rx="14" ry="8" fill="#fff" opacity=".6" transform="rotate(-30 120 120)"/>
+        <path d="M150 70c-4-20 6-36 20-40" stroke="#2b1d16" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <circle cx="172" cy="28" r="13" fill="#d7263d" stroke="#2b1d16" stroke-width="4"/>
+      </svg>
+      <div class="season"><b>Ask what's new</b>We rotate flavors all season long.</div>
+    </div>
+  </div>
+</section>
+
+<section class="build" id="build">
+  <div class="wrap">
+    <div data-m="rise">
+      <p class="eyebrow">Build a cup</p>
+      <h2>Stack it <em>sky high.</em></h2>
+      <p style="color:var(--mute);margin:0">Tap flavors to pile them on. Just for fun; the real list changes all the time, so check the board at the window.</p>
+      <div class="flv" id="flv">
+        <button type="button" data-c="#ffe066" data-n="Lemon water ice"><i style="background:#ffe066"></i><span>Lemon<small>water ice</small></span></button>
+        <button type="button" data-c="#d7263d" data-n="Cherry water ice"><i style="background:#d7263d"></i><span>Cherry<small>water ice</small></span></button>
+        <button type="button" data-c="#3aa0e0" data-n="Cookie Monster ice cream"><i style="background:#3aa0e0"></i><span>Cookie Monster<small>ice cream</small></span></button>
+        <button type="button" data-c="#f7f0e0" data-n="Vanilla ice cream"><i style="background:#f7f0e0"></i><span>Vanilla<small>hand-dipped</small></span></button>
+        <button type="button" data-c="#6b3a24" data-n="Chocolate ice cream"><i style="background:#6b3a24"></i><span>Chocolate<small>hand-dipped</small></span></button>
+        <button type="button" data-c="#9cc97a" data-n="Mint water ice"><i style="background:#9cc97a"></i><span>Mystery<small>flavor of the week</small></span></button>
+      </div>
+      <div class="base" role="radiogroup" aria-label="Serve it in">
+        <label><input type="radio" name="base" value="cup" checked><span>Cup</span></label>
+        <label><input type="radio" name="base" value="cone"><span>Waffle cone</span></label>
+      </div>
+      <p class="readout" aria-live="polite" id="ro">Empty cup. <span>Pick a flavor.</span></p>
+      <div class="ctrl"><button type="button" id="undo">Take one off</button><button type="button" id="clr">Start over</button></div>
+    </div>
+    <div class="tray" aria-hidden="true">
+      <svg viewBox="0 0 300 560" id="cupsvg">
+        <g id="vessel"></g>
+        <g id="scoops"></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="family">
+  <div class="wrap">
+    <div data-m="rise">
+      <p class="eyebrow">A family shop</p>
+      <h2>Old family recipes. <em>New flavors all the time.</em></h2>
+      <p>Volpe's is a family business that takes pride in its Italian ice recipes and hand-dipped ice cream. Reviewers keep mentioning how fast and friendly the window is, even with a line.</p>
+    </div>
+    <div class="cards">
+      <div class="card" data-m="rise"><b>Italian ice</b><p>Family recipes. Lemon is the one people name.</p></div>
+      <div class="card" data-m="rise"><b>Ice cream</b><p>Hand-dipped, with sundaes and waffle cones.</p></div>
+      <div class="card" data-m="rise"><b>Waffle Wednesdays</b><p>A regular favorite during the season. Ask at the window.</p></div>
+      <div class="card" data-m="rise"><b>For the kids</b><p>Mini golf and a chalk set to keep them busy while you wait.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="hours" id="hours">
+  <div class="wrap">
+    <div data-m="rise">
+      <p class="eyebrow">Hours</p>
+      <h2>Cold weather? <em>Weekend scoops.</em></h2>
+      <p>In the colder months the window opens Saturday and Sunday evenings. Hours grow with the season, and holiday hours can change, so give a call or check Facebook before you drive over.</p>
+    </div>
+    <div data-m="rise">
+      <div class="week" id="week"></div>
+      <p class="note" id="nownote"></p>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div data-m="rise"><p class="eyebrow">Find the window</p><h2>Grab a spoon.</h2><p class="addr">3518 Bristol Pike<br>Bensalem, PA 19020</p></div>
+    <div class="btns" data-m="rise"><a class="btn fill" href="tel:+12152539186">Call (215) 253-9186</a><a class="btn line" href="https://www.google.com/maps/search/?api=1&amp;query=Volpe%27s+Italian+Ice+3518+Bristol+Pike+Bensalem+PA" target="_blank" rel="noopener">Directions</a><a class="btn line" href="mailto:volpesoriginal@gmail.com">Email</a></div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>Volpe's Italian Ice &amp; Ice Cream · 3518 Bristol Pike, Bensalem, PA</span><span>Preview concept by Clearpath Web Design. Flavors shown are examples; the real board rotates.</span></div></footer>
+<script src="motion.js"></script>
+<script>
+(function(){
+  var bar=document.getElementById('bar');function sc(){bar.classList.toggle('solid',scrollY>40)}addEventListener('scroll',sc,{passive:true});sc();
+  var NS='http://www.w3.org/2000/svg',scoops=document.getElementById('scoops'),vessel=document.getElementById('vessel'),stack=[],ro=document.getElementById('ro');
+  function el(t,a){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);return e}
+  function base(){return document.querySelector('input[name=base]:checked').value}
+  function drawVessel(){vessel.innerHTML='';if(base()==='cup'){vessel.appendChild(el('path',{d:'M70 420h160l-22 130H92z',fill:'#fff',stroke:'#2b1d16','stroke-width':5,'stroke-linejoin':'round'}));
+      vessel.appendChild(el('path',{d:'M76 452h148',stroke:'#d7263d','stroke-width':10}))}
+    else{vessel.appendChild(el('path',{d:'M78 420h144l-72 136z',fill:'#d9954a',stroke:'#2b1d16','stroke-width':5,'stroke-linejoin':'round'}));
+      for(var i=0;i<5;i++){vessel.appendChild(el('path',{d:'M'+(92+i*26)+' 420l'+(40-i*14)+' 90',stroke:'#a8692c','stroke-width':3}));vessel.appendChild(el('path',{d:'M'+(208-i*26)+' 420l-'+(40-i*14)+' 90',stroke:'#a8692c','stroke-width':3}))}}}
+  function render(animLast){scoops.innerHTML='';stack.forEach(function(s,i){var y=420-i*62,w=Math.max(70,92-i*3);
+      var g=el('g',{'class':'scoop'+(animLast&&i===stack.length-1?' new':'')});
+      g.appendChild(el('path',{d:'M'+(150-w)+' '+y+'c0-50 '+(w*.4)+'-80 '+w+'-80s'+w+' 30 '+w+' 80c-14 10-28 0-40 8s-28 4-40-2-34 6-'+(w*2-80)+'-6z',fill:s.c,stroke:'#2b1d16','stroke-width':5,'stroke-linejoin':'round'}));
+      g.appendChild(el('ellipse',{cx:150-w*.45,cy:y-48,rx:12,ry:7,fill:'#fff',opacity:.55,transform:'rotate(-30 '+(150-w*.45)+' '+(y-48)+')'}));scoops.appendChild(g)});
+    var top=420-(stack.length)*62;document.getElementById('cupsvg').setAttribute('viewBox','0 '+Math.min(0,top-120)+' 300 '+(560-Math.min(0,top-120)));
+    ro.innerHTML=stack.length?stack.length+(stack.length===1?' scoop':' scoops')+' in a '+(base()==='cup'?'cup':'waffle cone')+'. <span>'+stack.map(function(s){return s.n}).join(', ')+(stack.length>=6?'. That is a lot of ice.':'')+'</span>':'Empty '+(base()==='cup'?'cup':'cone')+'. <span>Pick a flavor.</span>'}
+  document.querySelectorAll('#flv button').forEach(function(b){b.addEventListener('click',function(){if(stack.length>=8)return;stack.push({c:b.dataset.c,n:b.querySelector('span').firstChild.textContent.trim()+' '+b.querySelector('small').textContent});render(true)})});
+  document.getElementById('undo').addEventListener('click',function(){stack.pop();render()});
+  document.getElementById('clr').addEventListener('click',function(){stack=[];render()});
+  document.querySelectorAll('input[name=base]').forEach(function(r){r.addEventListener('change',function(){drawVessel();render()})});
+  drawVessel();stack=[{c:'#ffe066',n:'Lemon water ice'},{c:'#d7263d',n:'Cherry water ice'}];render();
+  // hours (winter schedule from Google)
+  var H={0:'3–9 PM',6:'3–9 PM'},S=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'})),d=now.getDay(),wk=document.getElementById('week');
+  [1,2,3,4,5,6,0].forEach(function(k){var x=document.createElement('div');x.className='day'+(H[k]?' on':'')+(k===d?' today':'');x.innerHTML='<b>'+S[k]+'</b><span>'+(H[k]||'Closed')+'</span>';wk.appendChild(x)});
+  var h=now.getHours();document.getElementById('nownote').textContent=(H[d]&&h>=15&&h<21)?'The window is open right now, until 9 PM.':'Current winter hours. Today is outlined.';
+})();
+</script>
+</body>
+</html>
