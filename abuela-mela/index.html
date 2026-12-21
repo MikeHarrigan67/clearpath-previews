@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Abuela Mela Colombian Bakery, Audubon, PA</title>
+<meta name="description" content="Pandebono, pan queso, pastel de pollo and natural juices at Abuela Mela Colombian Bakery, 2601 Egypt Rd, Audubon, Pennsylvania. Call (484) 250-3166.">
+<meta name="theme-color" content="#1c2f6e">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{
+  --navy:#1c2f6e;    /* the counter */
+  --blue:#2f6db3;    /* the paper on every tray */
+  --red:#c0272b;     /* Mela, on the sign */
+  --wall:#efd09a;    /* gold plaster */
+  --trim:#b89a5e;
+  --paper:#f3f4f3;
+  --ink:#1d1a22;
+  --show:'Caprasimo',serif;
+  --text:'Mulish',sans-serif;
+  --out:cubic-bezier(.23,1,.32,1);
+  --pad:clamp(20px,4.6vw,76px);
+  --sq:clamp(30px,3.1vw,50px);
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+main{overflow-x:clip}
+body{font:400 19px/1.5 var(--text);color:var(--ink);background:var(--paper)}
+img{display:block;width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:2px}
+h1,h2,h3{font-family:var(--show);font-weight:400;text-wrap:balance}
+h2{font-size:clamp(44px,6.4vw,104px);line-height:.98;letter-spacing:-.012em}
+p{text-wrap:pretty}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--navy);outline-offset:3px;border-radius:6px;box-shadow:0 0 0 3px #fff}
+::selection{background:var(--blue);color:#fff}
+.gingham{background:repeating-conic-gradient(var(--blue) 0 25%,var(--paper) 0 50%) 0 0/calc(var(--sq)*2) calc(var(--sq)*2)}
+
+/* ---------- 1. the counter ---------- */
+.bar{position:relative;height:max(100svh,760px);max-height:1120px;background:url(img/wall.jpg) 50% 0/cover;overflow:hidden;--top:31%}
+.bar::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(70% 60% at 62% 26%,rgba(255,248,224,.6),transparent 70%)}
+/* marble top, brass strip, navy front */
+.counter{position:absolute;left:0;right:0;bottom:0;height:var(--top);background:linear-gradient(#eef1f4,#fbfcfd 30px,#dfe3e8 124px,#a6adb8 127px,#c5a972 129px,#a5874c 146px,#13204d 148px,var(--navy) 190px,#17275c)}
+.counter::before{content:"";position:absolute;left:0;right:0;top:0;height:124px;opacity:.5;background:repeating-linear-gradient(163deg,transparent 0 90px,rgba(120,128,140,.35) 92px,transparent 97px 210px,rgba(120,128,140,.2) 213px,transparent 216px 330px)}
+.sign{position:absolute;z-index:3;left:var(--pad);top:clamp(66px,12.5vh,130px)}
+h1{line-height:.76;letter-spacing:-.02em}
+h1 span{display:block}
+h1 .a{color:var(--blue);font-size:min(9.4vw,17.5vh,158px)}
+h1 .m{color:var(--red);font-size:min(15vw,28vh,252px);padding-left:.09em}
+.sign p{margin-top:clamp(14px,2.6vh,30px);font-weight:800;font-size:clamp(18px,1.6vw,24px);line-height:1.3;color:var(--navy)}
+.top{position:absolute;z-index:4;left:var(--pad);right:var(--pad);top:22px;display:flex;justify-content:space-between;gap:20px;font-weight:800;font-size:17px;color:var(--navy)}
+.top nav{display:flex;gap:26px}.top a{white-space:nowrap;padding:5px 0;margin:-5px 0}
+/* a sheet of tray paper with today's bread on it */
+.sheet{position:absolute;z-index:2;left:calc(var(--pad)*.4);bottom:calc(var(--top) - 126px);width:min(37vw,580px);aspect-ratio:3.5}
+.sheet i{position:absolute;inset:0;top:12%;transform:perspective(700px) rotateX(62deg) rotateZ(-2deg);transform-origin:50% 100%;box-shadow:0 14px 18px rgba(30,30,50,.35);--sq:26px}
+.sheet img{position:absolute;width:35%;bottom:30%;filter:drop-shadow(0 12px 8px rgba(30,20,10,.5))}
+.sheet .p1{left:14%}.sheet .p2{left:50%;width:34%;bottom:27%;transform:rotate(-68deg)}
+
+/* the blender */
+#jar{position:absolute;z-index:3;right:calc(var(--pad) + min(23vw,330px) + 26px);bottom:calc(var(--top) - 108px);height:min(66%,740px);aspect-ratio:560/860;touch-action:pan-y;cursor:pointer}
+.pick{position:absolute;z-index:4;right:var(--pad);top:clamp(80px,14vh,150px);width:min(23vw,330px)}
+.pick h2{font-size:clamp(26px,2.3vw,37px);line-height:1.05;color:var(--navy);letter-spacing:0}
+.fruits{display:grid;gap:2px;margin:12px 0 0 -10px}
+.fruit{display:flex;align-items:center;gap:12px;text-align:left;min-height:54px;padding:3px 12px 3px 8px;border-radius:40px;font-weight:800;line-height:1.1;color:var(--ink);transition:background .16s,color .16s,transform .16s var(--out)}
+.fruit svg{width:50px;height:50px;flex:none;filter:drop-shadow(0 3px 2px rgba(80,50,0,.35));transition:transform .4s var(--out)}
+.fruit span{display:block;font-weight:400;font-size:16px;margin-top:2px}
+.fruit:active{transform:scale(.97)}.fruit[aria-pressed=true]{background:var(--navy);color:#fff}
+.fruit[aria-pressed=true] svg{transform:rotate(-16deg) scale(1.08)}
+@media (hover:hover){.fruit:hover:not([aria-pressed=true]){background:rgba(255,255,255,.5)}}
+.with{display:flex;margin:10px 0 12px;border:2.500px solid var(--navy);border-radius:30px;overflow:hidden;background:rgba(255,255,255,.4)}
+.with button{flex:1;min-height:46px;font-weight:800;color:var(--navy)}.with button[aria-pressed=true]{background:var(--navy);color:#fff}
+.with button:focus-visible{outline-offset:-6px;outline-color:var(--red)}
+.go{width:100%;min-height:60px;border-radius:30px;background:var(--red);color:#fff;font:400 24px/1 var(--show);box-shadow:0 5px 0 #7c1216;transition:transform .1s,box-shadow .1s;touch-action:none;user-select:none;-webkit-user-select:none}
+.go:active,.go.on{transform:translateY(4px);box-shadow:0 1px 0 #7c1216}
+.say{position:absolute;z-index:4;left:var(--pad);bottom:24px;width:min(60vw,820px);color:#fff}
+.say b{display:block;font:400 clamp(23px,2.2vw,34px)/1.12 var(--show)}
+.say span{display:block;margin-top:5px;font-size:18px;line-height:1.35;color:#d9e2f7}
+
+/* ---------- 2. the tray ---------- */
+.tray{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.06fr);align-items:stretch}
+.tray .photo img{height:100%;object-fit:cover;object-position:50% 76%}
+.tags{padding:clamp(64px,8vw,130px) var(--pad) clamp(64px,8vw,130px) clamp(26px,4.6vw,76px)}
+.panel{background:var(--paper);padding:clamp(28px,3.4vw,54px) clamp(22px,3vw,50px) clamp(24px,3vw,44px);box-shadow:0 20px 30px -18px rgba(10,26,70,.55)}
+.panel h2{color:var(--red);font-size:clamp(42px,5vw,82px)}
+.panel>p{margin-top:16px}
+/* like the little enamel tags in the case */
+.tags ul{list-style:none;padding:0;margin-top:26px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.tags li{position:relative;text-align:center;background:#fff;padding:20px 14px 16px;border-radius:14px;box-shadow:inset 0 0 0 2px #24222a,inset 0 0 0 5px #fff,inset 0 0 0 6.500px #24222a,0 6px 10px -4px rgba(20,20,40,.4)}
+.tags li:nth-child(odd){transform:rotate(-1.2deg)}.tags li:nth-child(3n){transform:rotate(1.3deg)}
+.tags h3{color:var(--red);font-size:clamp(21px,1.9vw,29px);line-height:1}
+.tags li span{display:block;font-weight:800;font-size:16px;line-height:1.25;margin-top:5px}
+.tags li b{display:block;font:400 25px/1 var(--show);margin-top:8px;color:var(--ink)}
+.small{font-size:16px;margin-top:20px}
+
+/* ---------- 3. the case, wide ---------- */
+.case{position:relative;background:var(--navy);color:#fff}
+.case img{height:min(48vw,800px);object-fit:cover;object-position:0 60%}
+.case p{padding:26px var(--pad) 34px;font:400 clamp(27px,3.5vw,58px)/1.12 var(--show);max-width:23em}
+
+/* ---------- 4. drinks ---------- */
+.drinks{background:url(img/wall.jpg) 0 0/cover;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.9fr);gap:clamp(30px,6vw,110px);padding:clamp(70px,9vw,150px) var(--pad);align-items:center}
+.drinks h2{color:var(--navy)}
+.drinks dl{margin-top:44px}
+.drinks dt{display:flex;align-items:baseline;gap:12px;font:400 clamp(24px,2.3vw,36px)/1.1 var(--show);color:var(--ink);padding-top:15px}
+.drinks dt::before{content:"";order:1;flex:1;border-bottom:3px dotted #9a7532}.drinks dt b{order:2;font-weight:400;color:var(--red)}
+.drinks dd{margin:3px 0 0;font-size:18px}
+.drinks figure{margin:0;transform:rotate(1.6deg);background:#fff;padding:14px;box-shadow:0 22px 30px -14px rgba(90,60,0,.6)}
+
+/* ---------- 5. the room ---------- */
+.room{position:relative;background:var(--paper)}
+.room .wide{height:min(66vw,980px);object-fit:cover}
+.room .txt{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px clamp(30px,6vw,100px);padding:clamp(36px,4.6vw,74px) var(--pad) clamp(70px,8vw,130px);align-items:end}
+.room h2{color:var(--blue)}
+
+/* ---------- 6. coffee they grow, and cake ---------- */
+.shelf{background:var(--navy);color:#fff;display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr)}
+.shelf .txt{padding:clamp(60px,8vw,130px) var(--pad) clamp(60px,8vw,130px) clamp(26px,5vw,84px);align-self:center}
+.shelf h2{color:var(--wall)}
+.shelf p{margin-top:24px;max-width:28em;font-size:20px}
+.shelf .photo img{height:100%;object-fit:cover}
+.cake{position:relative;background:#e4e6f1}
+.cake img{height:min(60vw,900px);object-fit:cover;object-position:50% 40%}
+.cake h2{position:absolute;left:52%;top:22%;transform:translate(-50%,-50%);color:var(--red);font-size:clamp(24px,3.7vw,62px);text-align:center;width:6em}
+
+/* ---------- 7. visit: written on the tray paper ---------- */
+.visit{padding:clamp(56px,7vw,110px) var(--pad);--sq:clamp(34px,4.6vw,74px);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:start}
+.receipt{grid-column:1/7;grid-row:1;background:#fff;padding:clamp(28px,3.4vw,54px);box-shadow:0 24px 34px -18px rgba(10,26,70,.6);z-index:1;transform:rotate(-1deg)}
+.receipt h2{color:var(--red);font-size:clamp(40px,4.6vw,76px)}
+.now{font-weight:800;color:var(--navy);margin-top:16px;font-size:20px}
+/* a week of pandebono: one roll for every day they bake */
+.receipt ul{list-style:none;padding:0;margin-top:8px}
+.receipt li{display:grid;grid-template-columns:50px 1fr auto;align-items:center;min-height:52px;border-bottom:2px solid #d9e2ee;font-variant-numeric:tabular-nums}
+.receipt li::before{content:"";width:40px;height:43px;background:url(img/bread.webp) 50%/contain no-repeat;transform:rotate(38deg)}
+.receipt li.off::before{filter:grayscale(1) brightness(0) opacity(.12)}
+.receipt li b{font-weight:400}.receipt li.today,.receipt li.today b{font-weight:800}
+.store{grid-column:6/13;grid-row:1;margin-top:clamp(90px,10vw,170px)}
+.store img{box-shadow:0 24px 34px -18px rgba(10,26,70,.6)}
+.store address{position:relative;margin:-54px 0 0 auto;width:min(420px,86%);background:var(--navy);color:#fff;padding:26px 30px;font-style:normal;font-size:20px;line-height:1.4}
+  .store address b{display:block;font:400 clamp(24px,2.1vw,29px)/1.12 var(--show);margin-bottom:8px}
+.store address a{display:inline-block;font-weight:800;padding:6px 0}
+footer{background:var(--navy);color:#d5def3;padding:24px var(--pad);font-size:15px}
+
+@media (max-width:860px){
+  body{font-size:18px}
+  .bar{height:auto;max-height:none;min-height:0;padding:50px 18px 26px;display:flex;flex-direction:column;background-size:auto 900px}
+  .bar>*{position:relative;inset:auto;flex:none}
+  .bar::after{display:none}
+  .top{position:absolute;left:18px;right:18px;top:14px;font-size:16px}.top nav a:first-child,.top [data-now]{display:none}.top{justify-content:flex-end}
+  .sign{order:0;left:0;top:0}
+  h1 .a{font-size:16.500vw}h1 .m{font-size:27vw}
+  .sign p{margin-top:12px;font-size:17px}
+  .sheet{display:none}
+  #jar{order:1;position:relative;inset:auto;width:51vw;height:78.3vw;max-width:360px;max-height:553px;margin:-4px auto 0;z-index:3}
+  .counter{position:absolute;left:0;right:0;bottom:0;top:var(--cut,560px);height:auto;background:linear-gradient(#fbfcfd,#dfe3e8 54px,#a6adb8 56px,#c5a972 58px,#a5874c 68px,#13204d 70px,var(--navy) 104px,#17275c)}.counter::before{height:54px}
+  .say{order:3;inset:auto;width:auto;margin-top:20px;min-height:92px}
+  .pick{order:2;inset:auto;width:auto;margin-top:44px}
+  .pick h2{color:var(--wall);font-size:24px}
+  .fruits{grid-template-columns:repeat(5,1fr);margin:12px -8px 0;gap:0}
+  .fruit{flex-direction:column;gap:3px;padding:6px 0 8px;border-radius:12px;text-align:center;font-size:12.500px;letter-spacing:-.03em;color:#fff}
+  .fruit svg{width:52px;height:52px}.fruit span{display:none}
+  .fruit[aria-pressed=true]{background:#fff;color:var(--navy)}
+  .with{border-color:#fff;background:none}.with button{color:#fff}.with button[aria-pressed=true]{background:#fff;color:var(--navy)}
+  .tray,.drinks,.shelf,.room .txt{grid-template-columns:minmax(0,1fr)}
+  .tray .photo img{height:auto;aspect-ratio:1/1.08}
+  .tags{padding:30px 14px 44px}.tags ul{gap:12px 10px}.tags li{padding:18px 8px 14px}
+  h2,.panel h2{font-size:13.4vw}
+  .case img{height:88vw;object-position:0 50%}
+  .drinks figure{max-width:340px;margin:0 auto}
+  .room .wide{height:96vw;object-position:60% 50%}
+  .cake img{height:112vw;object-position:42% 50%}.cake h2{left:64%;top:33%;font-size:7.4vw;width:50vw}
+  .visit{display:block;padding:34px 14px 40px}
+  .store{margin-top:26px}.receipt h2{font-size:12.500vw}.receipt{padding:28px 20px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<!-- the five fruits on the juice menu, cut open. Used on the buttons and dropped into the jar. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="fruitart">
+  <symbol id="mango" viewBox="0 0 100 100"><path d="M14 58C10 30 34 8 60 12c24 4 34 28 26 50S56 94 38 88 16 74 14 58z" fill="#c8421e"/><path d="M17 57C14 32 36 13 59 16c21 4 30 26 23 45S55 89 39 84 19 72 17 57z" fill="#f08a1c"/><path d="M21 56C19 34 38 18 58 21c18 3 26 22 20 39S54 83 41 79 23 69 21 56z" fill="#ffb62e"/><g stroke="#e88f12" stroke-width="3" fill="none"><path d="M35 26 27 72M50 20 41 80M65 24 56 80M76 36 70 70M24 42 80 52M22 58 74 67M34 28 78 38"/></g><path d="M34 32c8-7 18-9 26-7" stroke="#ffe08a" stroke-width="5" fill="none" stroke-linecap="round"/></symbol>
+  <symbol id="mora" viewBox="0 0 100 100"><path d="M50 6c4 8 14 6 20 4-2 10-10 14-20 14S32 20 30 10c6 2 16 4 20-4z" fill="#5e8f2f"/><g id="dr"></g></symbol>
+  <symbol id="guanabana" viewBox="0 0 100 100"><path d="M50 5C74 8 90 34 86 60 82 82 66 95 48 95 28 94 13 78 13 56 13 30 28 4 50 5z" fill="#4e7d2c"/><path d="m22 26-8-3m-1 20-9-1m10 21-8 4m16 14-6 7m22 5-1 8m24-8 4 7m13-21 8 4m-2-23 9-1M76 24l7-5" stroke="#4e7d2c" stroke-width="4" stroke-linecap="round"/><path d="M50 12C70 15 82 38 79 58 76 77 63 88 48 88 32 87 20 74 20 56 20 34 32 11 50 12z" fill="#fbf8ea"/><path d="M50 18v62M28 44c14 8 30 8 44 0M26 62c16 6 32 6 48 0" stroke="#e2dcc2" stroke-width="3" fill="none"/><g fill="#2a1a12"><ellipse cx="37" cy="36" rx="4" ry="7" transform="rotate(24 37 36)"/><ellipse cx="62" cy="35" rx="4" ry="7" transform="rotate(-24 62 35)"/><ellipse cx="33" cy="56" rx="4" ry="7" transform="rotate(60 33 56)"/><ellipse cx="66" cy="57" rx="4" ry="7" transform="rotate(-60 66 57)"/><ellipse cx="42" cy="74" rx="4" ry="7" transform="rotate(-20 42 74)"/><ellipse cx="58" cy="73" rx="4" ry="7" transform="rotate(20 58 73)"/></g></symbol>
+  <symbol id="maracuya" viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="#d99a12"/><circle cx="50" cy="50" r="40" fill="#f4c936"/><circle cx="50" cy="50" r="35" fill="#fdf0d4"/><circle cx="50" cy="50" r="29" fill="#f0a21a"/><g fill="#ffcb45"><circle cx="38" cy="38" r="8"/><circle cx="56" cy="34" r="8"/><circle cx="67" cy="48" r="8"/><circle cx="60" cy="64" r="8"/><circle cx="42" cy="66" r="8"/><circle cx="33" cy="52" r="8"/><circle cx="50" cy="50" r="8"/></g><g fill="#2b2118"><ellipse cx="38" cy="38" rx="3" ry="5"/><ellipse cx="56" cy="34" rx="3" ry="5" transform="rotate(30 56 34)"/><ellipse cx="67" cy="48" rx="3" ry="5" transform="rotate(80 67 48)"/><ellipse cx="60" cy="64" rx="3" ry="5" transform="rotate(-40 60 64)"/><ellipse cx="42" cy="66" rx="3" ry="5" transform="rotate(20 42 66)"/><ellipse cx="33" cy="52" rx="3" ry="5" transform="rotate(-70 33 52)"/><ellipse cx="50" cy="50" rx="3" ry="5"/></g></symbol>
+  <symbol id="lulo" viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="#d9641b"/><circle cx="50" cy="50" r="40" fill="#f5a63c"/><circle cx="50" cy="50" r="36" fill="#dfe08a"/><g fill="#8cab32"><path d="M47 46 20 38a32 32 0 0 1 27-20z"/><path d="M53 46V18a32 32 0 0 1 27 20z"/><path d="M53 54l27 8a32 32 0 0 1-27 20z"/><path d="M47 54v28a32 32 0 0 1-27-20z"/></g><g fill="#e9efb0"><circle cx="38" cy="32" r="2.500"/><circle cx="33" cy="38" r="2.500"/><circle cx="42" cy="39" r="2.500"/><circle cx="62" cy="31" r="2.500"/><circle cx="68" cy="38" r="2.500"/><circle cx="59" cy="39" r="2.500"/><circle cx="62" cy="69" r="2.500"/><circle cx="68" cy="62" r="2.500"/><circle cx="59" cy="61" r="2.500"/><circle cx="38" cy="69" r="2.500"/><circle cx="33" cy="62" r="2.500"/><circle cx="42" cy="61" r="2.500"/></g></symbol>
+</defs></svg>
+
+<main>
+<section class="bar" aria-label="Abuela Mela Colombian Bakery">
+  <div class="counter"></div>
+  <div class="top"><span data-now></span><nav aria-label="Contact"><a href="#visit">Hours and address</a><a href="tel:+14842503166">(484) 250-3166</a></nav></div>
+  <div class="sign"><h1><span class="a">Abuela</span><span class="m">Mela</span></h1><p>Colombian bakery and coffee shop<br>in Audubon, Pennsylvania</p></div>
+  <div class="sheet" aria-hidden="true"><i class="gingham"></i><img class="p1" src="img/pastry.webp" alt="" width="697" height="653"><img class="p2" src="img/bread.webp" alt="" width="602" height="656"></div>
+  <canvas id="jar" aria-hidden="true"></canvas>
+  <div class="say" aria-live="polite"><b id="es"></b><span id="en"></span></div>
+  <div class="pick">
+    <h2>Blend a natural juice</h2>
+    <div class="fruits" id="fruits" role="group" aria-label="Fruit"></div>
+    <div class="with" role="group" aria-label="Made with"><button type="button" data-w="milk" aria-pressed="true">With milk</button><button type="button" data-w="water" aria-pressed="false">With water</button></div>
+    <button class="go" id="go" type="button">Hold to blend</button>
+  </div>
+</section>
+
+<section class="tray gingham">
+  <div class="photo"><img src="img/tray.jpg" width="1275" height="1700" alt="A square pastry with a savory filling, a seeded roll and an iced coffee on blue checked paper" loading="lazy"></div>
+  <div class="tags"><div class="panel">
+    <h2>What the tags say</h2>
+    <p>The case changes through the day. These breads and pastries were in it when the photo was taken, with the prices on their tags.</p>
+    <ul>
+      <li><h3>Pandebono</h3><span>Traditional cheese bread</span><b>$3.12</b></li>
+      <li><h3>Pan galleta</h3><span>Cookie bread</span><b>$3.74</b></li>
+      <li><h3>Pastel de pollo</h3><span>Chicken pastry</span><b>$4.68</b></li>
+      <li><h3>Pastel de carne</h3><span>Beef pastry</span><b>$5.20</b></li>
+      <li><h3>Pan queso</h3><span>Small cheese bread</span><b>$3.64</b></li>
+      <li><h3>Pan queso</h3><span>Large cheese bread</span><b>$7.80</b></li>
+    </ul>
+    <p class="small">Prices may have changed since then.</p>
+  </div></div>
+</section>
+
+<section class="case">
+  <img src="img/case.jpg" width="1700" height="680" alt="The glass case: almond-topped pan galleta, beef and chicken pastries, cheese breads on a marble stand" loading="lazy">
+  <p>Start with the pandebono. It's what the reviews come back to, along with the almond cookie and the iced mocha.</p>
+</section>
+
+<section class="drinks">
+  <div>
+    <h2>From the drinks board</h2>
+    <dl>
+      <dt>Mochaccino<b>$5.50</b></dt><dd>Espresso blended with chocolate and milk foam</dd>
+      <dt>Colombian hot chocolate<b>$5</b></dt>
+      <dt>Milo<b>$5</b></dt><dd>Colombian chocolate milk</dd>
+      <dt>Yellow fruit tea<b>$6</b></dt><dd>Panela, pineapple and passion fruit</dd>
+      <dt>Red fruit tea<b>$6</b></dt><dd>Panela, strawberry and blackberry</dd>
+      <dt>Natural juice<b>$7.50</b></dt><dd>Mango, blackberry, soursop, passion fruit or lulo</dd>
+      <dt>Iced latte<b>$7.50</b></dt>
+    </dl>
+    <p class="small">Panela is cane sugar. There are coconut, watermelon and panela lemonades too.</p>
+  </div>
+  <figure><img src="img/mocha.jpg" width="854" height="1096" alt="A blended iced mocha with whipped cream and chocolate drizzle in an Abuela Mela cup" loading="lazy"></figure>
+</section>
+
+<section class="room">
+  <img class="wide" src="img/room.jpg" width="1700" height="1275" alt="The dining room: white walls, tall green plants, wooden tables and the navy pastry counter" loading="lazy">
+  <div class="txt"><h2>Sit by the plants</h2><p>Eat here or take a bag home. Parking is free, and your dog can come inside too.</p></div>
+</section>
+
+<section class="shelf">
+  <div class="photo"><img src="img/shelf.jpg" width="1275" height="1700" alt="Shelves of coffee makers, mugs, painted plates and Colombian figurines under the Abuela Mela sign" loading="lazy"></div>
+  <div class="txt"><h2>Their own Colombian coffee</h2><p>The coffee is 100% Colombian, and the family says they produce it themselves.</p><p>People who review the place mention the welcome as often as the bread. It has 5.0 out of 5 from 171 Google reviews.</p></div>
+</section>
+
+<section class="cake">
+  <img src="img/cake.jpg" width="1700" height="1275" alt="A white cake ringed with strawberries, raspberries, blackberries, blueberries and mint" loading="lazy">
+  <h2>Cakes as well as bread</h2>
+</section>
+
+<section class="visit gingham" id="visit">
+  <div class="receipt">
+    <h2>One roll for every day they bake</h2>
+    <p class="now" data-now></p>
+    <ul data-hours></ul>
+  </div>
+  <div class="store">
+    <img src="img/front.jpg" width="1700" height="1509" alt="The brick storefront on Egypt Road, with a red Colombian Coffee and Bakery sign and the logo in the window" loading="lazy">
+    <address><b>2601 Egypt Rd<br>Audubon,&nbsp;PA&nbsp;19403</b><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Abuela+Mela+Colombian+Bakery%2C+2601+Egypt+Rd%2C+Audubon%2C+PA+19403">Get directions</a><br><a href="tel:+14842503166">(484) 250-3166</a><br><a href="mailto:abuelamecolombianbakery@gmail.com" style="font-size:16px">abuelamecolombianbakery<wbr>@gmail.com</a></address>
+  </div>
+</section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Abuela Mela Colombian Bakery site yet. Photos were posted on Google Maps.</p></footer>
+<script>window.HOURS=[[[8,14]],null,[[7,15]],[[7,15]],'Call for hours','Call for hours',[[8,14]]] /* Sunday first */</script>
+<script src="hours.js"></script>
+<script>
+/* The blender. Fruit pieces are circles that fall and pile up in the jar. While the button is held they are
+   carried round the blade on a circle seen from the side, shrink, and give their colour to the liquid. */
+(() => {
+const $ = id => document.getElementById(id), NS = 'http://www.w3.org/2000/svg';
+// blackberry: rows of round drupelets
+{ const rows = [[36, 50, 64], [27, 42, 58, 73], [23, 38, 53, 68, 79], [27, 42, 57, 72], [34, 49, 64], [43, 56]]; let s = '';
+  rows.forEach((r, j) => r.forEach((x, i) => { const y = 30 + j * 12; s += `<circle cx="${x}" cy="${y}" r="10" fill="#2b1030"/><circle cx="${x}" cy="${y}" r="8.500" fill="${(i + j) % 2 ? '#5a1f4f' : '#481943'}"/><circle cx="${x - 3}" cy="${y - 3}" r="2.400" fill="#d58ab8"/>`; }));
+  $('dr').innerHTML = s; }
+const FRUIT = [
+  {id: 'mango', es: 'mango', en: 'Mango', milk: [255, 196, 92], water: [250, 164, 34]},
+  {id: 'mora', es: 'mora', en: 'Blackberry', milk: [196, 116, 168], water: [118, 24, 72]},
+  {id: 'guanabana', es: 'guanábana', en: 'Soursop', milk: [252, 249, 238], water: [238, 238, 218]},
+  {id: 'maracuya', es: 'maracuyá', en: 'Passion fruit', milk: [252, 216, 122], water: [240, 176, 32]},
+  {id: 'lulo', es: 'lulo', en: 'Lulo', milk: [216, 226, 158], water: [172, 190, 70]}
+];
+const BASE = {milk: [250, 247, 240], water: [206, 226, 234]};
+const cv = $('jar'), ctx = cv.getContext('2d'), calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const W = 560, H = 860, rnd = (a, b) => a + Math.random() * (b - a), mix = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t);
+const css = (c, a = 1) => `rgba(${c.map(Math.round).join()},${a})`;
+/* the glass: left and right wall at height y */
+const TOP = 120, BOT = 610, half = y => 178 - (y - TOP) / (BOT - TOP) * 58, CX = 280;
+let fruit = FRUIT[1], base = 'milk', bits = [], level = 0, want = 0, done = 0, spin = 0, ang = 0, on = false, tint = BASE.milk, t0 = 0, raf = 0, seen = true, foam = [];
+const art = {};
+FRUIT.forEach(f => {
+  const b = document.createElement('button'); b.type = 'button'; b.className = 'fruit'; b.dataset.f = f.id;
+  b.innerHTML = `<svg viewBox="0 0 100 100" aria-hidden="true"><use href="#${f.id}"/></svg><div>${f.es[0].toUpperCase() + f.es.slice(1)}<span>${f.id === 'mango' ? 'Same in English' : f.id === 'lulo' ? 'Tart, green inside' : f.en}</span></div>`;
+  b.onclick = () => { fruit = f; load(); }; $('fruits').append(b);
+  const im = new Image(), src = $(f.id).innerHTML;
+  im.src = 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="${NS}" width="200" height="200" viewBox="0 0 100 100">${src}</svg>`); art[f.id] = im;
+  im.onload = wake;
+});
+/* fresh jar */
+function load() {
+  on = false; spin *= .3; done = 0; level = 0; want = 0; foam = []; tint = BASE[base];
+  bits = Array.from({length: 7}, (_, i) => ({x: CX + rnd(-90, 90), y: calm ? 420 + i * 20 : -60 - i * 95, vx: rnd(-1, 1), vy: 0, r: rnd(43, 54), a: rnd(0, 6.3), va: rnd(-.05, .05), th: rnd(0, 6.3), h: rnd(.1, .9), s: 1}));
+  setTimeout(() => { want = .62; wake(); }, calm ? 0 : 900);
+  document.querySelectorAll('.fruit').forEach(b => b.setAttribute('aria-pressed', b.dataset.f === fruit.id));
+  document.querySelectorAll('.with button').forEach(b => b.setAttribute('aria-pressed', b.dataset.w === base));
+  words(); wake();
+}
+let told = '';
+function words() {
+  const how = base === 'milk' ? 'en leche' : 'en agua', name = fruit.es, ready = done >= 1, key = fruit.id + base + ready; if (key === told) return; told = key;
+  $('es').textContent = ready ? `Un jugo de ${name} ${how}, por favor.` : `Jugo de ${name} ${how}`;
+  $('en').textContent = ready ? `That's how you ask for it at the counter. $7.50.` : `${fruit.en} juice made with ${base}. Hold the red button to blend it.`;
+  $('go').textContent = ready ? 'Blend another' : 'Hold to blend';
+}
+function step() {
+  spin += ((on ? 1 : 0) - spin) * (on ? .07 : .045); if (spin < .002) spin = 0;
+  ang += spin * .42; level += (want - level) * .05;
+  if (on && done < 1 && level > .4) { done = Math.min(1, done + 1 / 170); if (done >= 1) { words(); setTimeout(() => { on = false; $('go').classList.remove('on'); }, 260); } }
+  tint = mix(BASE[base], fruit[base], Math.min(1, done * 1.25));
+  const surf = BOT - level * (BOT - TOP);
+  for (const b of bits) {
+    b.s = Math.max(0, 1 - done * 1.15); const r = b.r * (.25 + .75 * b.s);
+    // carried round by the blade
+    b.th += spin * (.16 + .1 * (1 - b.h)); const tx = CX + Math.cos(b.th) * (half(480) - r - 6) * (.45 + .5 * b.h), ty = BOT - 26 - r * .4 - b.h * 210 + Math.sin(b.th * 2) * 14;
+    b.vy += .55; const sub = b.y > surf; if (sub) { b.vy -= .5; b.vy *= .93; b.vx *= .95; }
+    b.vx += (tx - b.x) * .05 * spin; b.vy += (ty - b.y) * .05 * spin; if (spin > .05) { b.vx *= 1 - .14 * spin; b.vy *= 1 - .14 * spin; }
+    b.x += b.vx; b.y += b.vy; b.a += b.va + spin * .16; b.va *= .97; b.rr = r;
+  }
+  for (let k = 0; k < 3; k++) {
+    if (spin < .3) for (let i = 0; i < bits.length; i++) for (let j = i + 1; j < bits.length; j++) {
+      const a = bits[i], b = bits[j], dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 1, m = (a.rr + b.rr) * .86;
+      if (d < m) { const q = (m - d) / d / 2; a.x -= dx * q; a.y -= dy * q; b.x += dx * q; b.y += dy * q; const v = (b.vx - a.vx) * .1; a.vx += v; b.vx -= v; }
+    }
+    for (const b of bits) { const w = half(Math.max(TOP, b.y)) - b.rr * .86; if (b.x < CX - w) { b.x = CX - w; b.vx *= -.3; b.va += b.vy * .002; } if (b.x > CX + w) { b.x = CX + w; b.vx *= -.3; } if (b.y > BOT - 20 - b.rr * .8) { b.y = BOT - 20 - b.rr * .8; b.vy *= -.22; b.vx *= .8; } }
+  }
+  if (spin > .4 && foam.length < 46) foam.push({x: rnd(-1, 1), y: rnd(0, .16), r: rnd(3, 10), l: 1});
+  foam.forEach(f => { f.l -= spin > .2 ? .004 : .0016; f.x += Math.sin(ang + f.y * 40) * .004 * spin; }); foam = foam.filter(f => f.l > 0);
+}
+function draw() {
+  const dpr = Math.min(2, devicePixelRatio || 1), cw = cv.clientWidth, ch = cv.clientHeight; if (cv.width !== Math.round(cw * dpr)) { cv.width = Math.round(cw * dpr); cv.height = Math.round(ch * dpr); }
+  ctx.setTransform(cv.width / W, 0, 0, cv.height / H, 0, 0); ctx.clearRect(0, 0, W, H);
+  const shake = spin * Math.sin(ang * 7) * 1.4; ctx.translate(shake, 0);
+  // shadow on the marble
+  let g = ctx.createRadialGradient(290, 838, 20, 290, 838, 230); g.addColorStop(0, 'rgba(20,24,40,.5)'); g.addColorStop(1, 'rgba(20,24,40,0)'); ctx.save(); ctx.translate(0, 838); ctx.scale(1, .1); ctx.translate(0, -838); ctx.fillStyle = g; ctx.fillRect(40, 600, 500, 480); ctx.restore();
+  // handle
+  ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  ctx.beginPath(); ctx.moveTo(448, 190); ctx.bezierCurveTo(560, 170, 545, 330, 520, 420); ctx.bezierCurveTo(505, 480, 470, 500, 418, 505);
+  ctx.strokeStyle = 'rgba(120,136,150,.55)'; ctx.lineWidth = 38; ctx.stroke(); ctx.strokeStyle = 'rgba(236,244,248,.85)'; ctx.lineWidth = 30; ctx.stroke(); ctx.strokeStyle = 'rgba(255,255,255,.9)'; ctx.lineWidth = 6; ctx.stroke();
+  // jar interior
+  const jar = new Path2D(); jar.moveTo(CX - half(TOP), TOP); jar.lineTo(CX - half(BOT), BOT - 16); jar.quadraticCurveTo(CX - half(BOT) + 2, BOT, CX - half(BOT) + 20, BOT); jar.lineTo(CX + half(BOT) - 20, BOT); jar.quadraticCurveTo(CX + half(BOT) - 2, BOT, CX + half(BOT), BOT - 16); jar.lineTo(CX + half(TOP), TOP); jar.closePath();
+  ctx.fillStyle = 'rgba(255,255,255,.3)'; ctx.fill(jar);
+  ctx.save(); ctx.clip(jar);
+  const surf = BOT - level * (BOT - TOP) - spin * 26, hw = half(surf), dip = spin * 120, edge = -spin * 40, water = base === 'water' ? .45 + .5 * done : .97;
+  const top = () => { ctx.moveTo(CX - hw - 30, surf + edge); ctx.bezierCurveTo(CX - hw * .4, surf + edge, CX - 34, surf + dip, CX, surf + dip); ctx.bezierCurveTo(CX + 34, surf + dip, CX + hw * .4, surf + edge, CX + hw + 30, surf + edge); };
+  const chunks = back => { for (const b of bits) { if (b.s <= .02) continue; if (spin > .15 && (Math.sin(b.th) < 0) !== back) continue; if (spin <= .15 && back) continue;
+    ctx.save(); ctx.translate(b.x, b.y); ctx.rotate(b.a); const z = spin > .15 ? 1 + Math.sin(b.th) * .16 : 1; ctx.globalAlpha = Math.min(1, b.s * 3) * (back ? .55 : 1); ctx.drawImage(art[fruit.id], -b.rr * z, -b.rr * z, b.rr * 2 * z, b.rr * 2 * z); ctx.restore(); } };
+  chunks(true);
+  if (level > .01) {
+    ctx.beginPath(); top(); ctx.lineTo(CX + 220, BOT + 10); ctx.lineTo(CX - 220, BOT + 10); ctx.closePath();
+    g = ctx.createLinearGradient(CX - hw, 0, CX + hw, 0); const dk = mix(tint, [60, 30, 20], .22), lt = mix(tint, [255, 255, 255], .25);
+    g.addColorStop(0, css(dk, water)); g.addColorStop(.22, css(tint, water)); g.addColorStop(.6, css(lt, water)); g.addColorStop(1, css(dk, water)); ctx.fillStyle = g; ctx.fill();
+    ctx.save(); ctx.clip();
+    // streaks of fruit turning in the liquid
+    const raw = fruit.water; for (let i = 0; i < 26; i++) {
+      const p = i / 26, y = surf + 30 + p * (BOT - surf - 40), a = ang * (.55 + .3 * p) + i * 2.4, r = half(y) * (.35 + .6 * ((i * 7) % 10) / 10), front = Math.sin(a) > -.2; if (!front) continue;
+      ctx.beginPath(); ctx.ellipse(CX, y, r, r * .16, 0, a % 6.283 - .9, a % 6.283 + .5); ctx.strokeStyle = i % 3 ? css(mix(raw, [255, 255, 255], .15), (.12 + .5 * Math.min(done * 3, 1) * (1 - done * .72)) * Math.max(spin, .16)) : css([255, 255, 255], .3 * spin); ctx.lineWidth = 5 + (i % 4) * 4; ctx.stroke(); }
+    ctx.restore();
+  }
+  chunks(false);
+  if (level > .01) { // submerged pieces sit under a thin veil of liquid
+    ctx.beginPath(); top(); ctx.lineTo(CX + 220, BOT + 10); ctx.lineTo(CX - 220, BOT + 10); ctx.closePath(); ctx.fillStyle = css(tint, base === 'milk' ? .34 + .3 * done : .18); ctx.fill();
+    ctx.beginPath(); top(); ctx.strokeStyle = css(mix(tint, [255, 255, 255], .55), .95); ctx.lineWidth = 9; ctx.stroke();
+    foam.forEach(f => { const x = CX + f.x * (hw - 12), y = surf + edge + (dip - edge) * Math.exp(-f.x * f.x * 9) + 6 + f.y * 90; ctx.beginPath(); ctx.arc(x, y, f.r, 0, 7); ctx.fillStyle = css(mix(tint, [255, 255, 255], .6), .7 * f.l); ctx.fill(); ctx.strokeStyle = css(mix(tint, [90, 40, 20], .25), .35 * f.l); ctx.lineWidth = 1; ctx.stroke(); });
+  }
+  // blade
+  ctx.save(); ctx.translate(CX, BOT - 22); const c = Math.cos(ang * 1.7); ctx.fillStyle = spin > .3 ? 'rgba(210,216,224,.35)' : '#cdd3da'; ctx.strokeStyle = 'rgba(80,90,105,.7)'; ctx.lineWidth = 2;
+  if (spin > .3) { ctx.beginPath(); ctx.ellipse(0, -6, 66, 14, 0, 0, 7); ctx.fill(); } else [[1, -26], [-1, -26], [1, -4], [-1, -4]].forEach(([s, u]) => { ctx.beginPath(); ctx.moveTo(0, 2); ctx.lineTo(s * 66 * Math.max(.35, Math.abs(c)), u); ctx.lineTo(s * 24, 8); ctx.closePath(); ctx.fill(); ctx.stroke(); });
+  ctx.beginPath(); ctx.arc(0, 0, 11, 0, 7); ctx.fillStyle = '#8f98a3'; ctx.fill(); ctx.restore();
+  ctx.restore();
+  // glass
+  ctx.lineWidth = 7; ctx.strokeStyle = 'rgba(150,170,184,.75)'; ctx.stroke(jar); ctx.lineWidth = 3; ctx.strokeStyle = 'rgba(255,255,255,.9)'; ctx.stroke(jar);
+  ctx.beginPath(); ctx.moveTo(CX - 140, 160); ctx.lineTo(CX - 96, 560); ctx.lineTo(CX - 74, 560); ctx.lineTo(CX - 104, 160); ctx.closePath(); g = ctx.createLinearGradient(0, 160, 0, 560); g.addColorStop(0, 'rgba(255,255,255,.62)'); g.addColorStop(1, 'rgba(255,255,255,.08)'); ctx.fillStyle = g; ctx.fill();
+  ctx.strokeStyle = 'rgba(28,47,110,.55)'; ctx.lineWidth = 4; for (let i = 0; i < 6; i++) { const y = 200 + i * 62; ctx.beginPath(); ctx.moveTo(CX + half(y) - 12, y); ctx.lineTo(CX + half(y) - (i % 2 ? 34 : 54), y); ctx.stroke(); }
+  // lid
+  const lid = (x, y, w, h, r, f) => { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); ctx.fillStyle = f; ctx.fill(); };
+  g = ctx.createLinearGradient(90, 0, 470, 0); g.addColorStop(0, '#16265b'); g.addColorStop(.3, '#3f5cab'); g.addColorStop(1, '#131f4c');
+  const up = Math.max(0, 1 - (performance.now() - t0) / 100); lid(92, 84, 376, 44, 12, g); lid(196, 48, 168, 42, 14, g);
+  // motor base
+  g = ctx.createLinearGradient(110, 0, 450, 0); g.addColorStop(0, '#142355'); g.addColorStop(.26, '#4867b8'); g.addColorStop(.5, '#253d88'); g.addColorStop(1, '#101a42');
+  lid(152, 604, 256, 34, 8, '#b89a5e'); lid(152, 604, 256, 9, 8, '#e4cf9c');
+  ctx.beginPath(); ctx.moveTo(166, 636); ctx.lineTo(394, 636); ctx.bezierCurveTo(412, 700, 432, 760, 440, 814); ctx.quadraticCurveTo(441, 832, 422, 832); ctx.lineTo(138, 832); ctx.quadraticCurveTo(119, 832, 120, 814); ctx.bezierCurveTo(128, 760, 148, 700, 166, 636); ctx.fillStyle = g; ctx.fill();
+  ctx.beginPath(); ctx.arc(CX, 744, 44, 0, 7); ctx.fillStyle = '#e4cf9c'; ctx.fill(); ctx.beginPath(); ctx.arc(CX, 744, 36, 0, 7); ctx.fillStyle = on ? '#e23a3d' : '#c0272b'; ctx.fill(); ctx.beginPath(); ctx.arc(CX - 10, 733, 11, 0, 7); ctx.fillStyle = 'rgba(255,255,255,.35)'; ctx.fill();
+}
+let acc = 0, last = 0;
+function tick(t) {
+  raf = 0; acc = Math.min(60, acc + Math.min(60, t - last)); last = t; while (acc >= 16.6) { step(); acc -= 16.6; } draw();
+  const busy = on || spin > .003 || Math.abs(want - level) > .002 || bits.some(b => Math.abs(b.vy) + Math.abs(b.vx) > .25) || t - t0 < 2600; if (busy && seen) raf = requestAnimationFrame(tick);
+}
+function wake() { t0 = performance.now(); if (!raf) { last = t0; raf = requestAnimationFrame(tick); } }
+/* hold the button, or the jar itself; Space and Enter work too */
+const press = e => { if (e.type === 'keydown') { if (e.repeat || (e.key !== ' ' && e.key !== 'Enter')) return; e.preventDefault(); } if (done >= 1) { load(); return; } want = .62; on = true; $('go').classList.add('on'); wake(); };
+const free = e => { if (e.type === 'keyup' && e.key !== ' ' && e.key !== 'Enter') return; on = false; $('go').classList.remove('on'); };
+$('go').addEventListener('pointerdown', press); cv.addEventListener('pointerdown', press); $('go').addEventListener('keydown', press); $('go').addEventListener('keyup', free); $('go').addEventListener('contextmenu', e => e.preventDefault());
+addEventListener('pointerup', free); addEventListener('pointercancel', free); addEventListener('blur', () => { on = false; $('go').classList.remove('on'); });
+document.querySelectorAll('.with button').forEach(b => b.onclick = () => { base = b.dataset.w; load(); });
+/* phones: the marble starts just above the foot of the blender */
+const bar = document.querySelector('.bar'); const cut = () => { bar.style.setProperty('--cut', cv.offsetTop + cv.offsetHeight * .9 + 'px'); draw(); }; new ResizeObserver(cut).observe(bar);
+new IntersectionObserver(([e]) => { seen = e.isIntersecting; if (seen) wake(); }).observe(cv);
+load(); document.fonts && document.fonts.ready.then(cut);
+})();
+</script>
+</body>
+</html>
