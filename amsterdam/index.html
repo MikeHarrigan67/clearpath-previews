@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Amsterdam Coffee Bar, Lahaska PA</title>
+<meta name="description" content="Coffee bar on York Road in Lahaska, near Peddler's Village. Lattes with homemade syrups, liege waffles and bonsai trees. Open every day until 4 PM.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+:root{--clap:#4A1822;--counter:#1E2723;--leaf:#7FA046;--milk:#F4F1EA;--crema:#C98A45;--pink:#EE9BAA;--ease:cubic-bezier(.23,1,.32,1);--pad:clamp(20px,4.5vw,72px)}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font:400 18px/1.55 Gantari,system-ui,sans-serif;color:var(--milk);background:var(--clap);overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+h1,h2,.big{font-family:"Sansita Swashed",Georgia,serif;font-weight:800;line-height:1;letter-spacing:-.012em;text-wrap:balance}
+p{text-wrap:pretty;max-width:60ch}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--milk);outline-offset:4px}
+.skip{position:absolute;left:12px;top:-60px;z-index:60;background:var(--milk);color:var(--clap);padding:12px 18px}
+.skip:focus{top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 20px;border:0;border-radius:4px;font:700 17px/1 Gantari,sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer;touch-action:manipulation;transition:transform .16s var(--ease),background-color .16s}
+.btn:active{transform:scale(.97)}
+.milk{background:var(--milk);color:var(--clap);box-shadow:0 1px 0 #fff inset,0 5px 14px rgba(0,0,0,.35)}
+/* small letterboard plates on a wooden rail, like the signs in the bonsai trays */
+.plate{background:var(--counter);color:var(--milk);box-shadow:0 1px 0 rgba(255,255,255,.14) inset,0 5px 0 -1px #a26a35,0 6px 0 -1px #3b200f,0 12px 16px rgba(0,0,0,.4)}
+@media(hover:hover) and (pointer:fine){.milk:hover{background:#fff}.plate:hover{background:#31403a}}
+.siding{background:#4a1822 url(img/siding.webp) 0 0/900px 72px}
+
+/* ---- the table ---- */
+#top{position:relative;height:100svh;min-height:690px;max-height:1080px;overflow:hidden;isolation:isolate;
+  --u:min(18.2vw,calc((min(100svh,1080px) - 232px)*.41));--cx:45.2vw;--cy:calc(100% - var(--u)*1.27 - 12px)}
+#top h1{position:relative;z-index:4;padding:clamp(14px,2.6svh,28px) var(--pad) 0;font-size:min(8.7vw,150px);white-space:nowrap;color:var(--milk);text-shadow:.018em .022em 0 #1c070c,.034em .044em 0 #1c070c,.06em .09em .12em rgba(0,0,0,.45)}
+.slab{position:absolute;left:0;top:clamp(120px,min(11.6vw,19svh),182px);width:100%;min-width:1500px;height:1300px;object-fit:cover;object-position:0 0;filter:drop-shadow(0 -6px 10px rgba(0,0,0,.45));z-index:0}
+.set{position:absolute;inset:0;z-index:2}
+.mug{position:absolute;left:calc(var(--cx) - var(--u)*2.3);top:calc(var(--cy) - var(--u)*2.3);width:calc(var(--u)*4.6);height:calc(var(--u)*4.6);max-width:none;pointer-events:none}
+#cup{position:absolute;left:calc(var(--cx) - var(--u)*1.064);top:calc(var(--cy) - var(--u)*1.064);width:calc(var(--u)*2.128);height:calc(var(--u)*2.128);border-radius:50%;touch-action:none;cursor:crosshair;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#cup:focus-visible{outline-offset:calc(var(--u)*.16)}
+#brew{display:block;width:100%;height:100%;border-radius:50%}
+.sun{position:absolute;z-index:3;pointer-events:none;max-width:none;transform-origin:0 20%;opacity:.4}
+.sun.a{left:-7vw;top:13svh;width:max(56vw,560px);animation:sway 11s ease-in-out infinite alternate}
+.sun.b{right:-9vw;top:9svh;width:max(50vw,520px);transform-origin:100% 10%;opacity:.36;animation:sway 14s ease-in-out -5s infinite alternate-reverse}
+@keyframes sway{from{transform:rotate(-1.6deg) translate(-6px,0)}to{transform:rotate(1.8deg) translate(12px,8px)}}
+.away .sun{animation-play-state:paused}
+/* the pitcher: its origin is the point where the milk lands */
+#jug{position:absolute;z-index:4;left:74.5vw;top:calc(var(--cy) - var(--u)*.28);width:0;height:0;pointer-events:none;transition:transform .42s var(--ease)}
+#jug.up{transition:none}
+#jug img{position:absolute;max-width:none;width:calc(var(--u)*1.42);left:calc(var(--u)*-.20);top:calc(var(--u)*-1.12);transform-origin:24% 68%;transition:transform .3s var(--ease)}
+#jug.up img{transform:rotate(-7deg) scale(1.05)}
+#jug.up.dry img{transform:rotate(2deg) scale(1.08)}
+#jug .cast{position:absolute;width:calc(var(--u)*.95);height:calc(var(--u)*.95);left:calc(var(--u)*.12);top:calc(var(--u)*-.68);border-radius:50%;background:radial-gradient(closest-side,rgba(14,5,3,.8) 55%,rgba(14,5,3,0));transition:transform .3s var(--ease),opacity .3s}
+#jug.up .cast{transform:translate(26%,30%) scale(1.06);opacity:.42}
+#jug .run{position:absolute;left:0;top:0;width:calc(var(--u)*.215);height:calc(var(--u)*.072);transform-origin:0 50%;transform:translateY(-50%) rotate(-45deg) scaleX(0);opacity:0;border-radius:50% 0 0 50%/50% 20% 20% 50%;clip-path:polygon(0 14%,12% 0,100% 26%,100% 74%,12% 100%,0 86%);background:linear-gradient(#fffdf6,#f3ead9 45%,#c9b698);transition:transform .14s var(--ease),opacity .1s}
+#jug.up:not(.dry) .run{transform:translateY(-50%) rotate(-45deg) scaleX(1);opacity:1}
+.tell,.do{position:absolute;z-index:5;bottom:clamp(22px,4.5svh,44px)}
+.tell{left:var(--pad);width:min(19.5vw,290px)}
+.tell p{font-size:clamp(18px,1.45vw,21px);line-height:1.4;text-shadow:0 1px 8px #1a0a05}
+.tell .now{margin-top:8px;font-weight:700}
+.tell .btn{display:flex;margin-top:14px}
+.do{right:var(--pad);width:min(23vw,330px)}
+#say{font-size:clamp(18px,1.45vw,21px);line-height:1.4;font-weight:600;text-shadow:0 1px 8px #1a0a05;min-height:4.2em;display:flex;align-items:flex-end}
+.do div{display:grid;grid-template-columns:1fr 1fr;gap:16px 12px;margin-top:16px}
+.do #fresh{grid-column:1/-1}
+@media(min-width:761px) and (max-width:1100px){.do .btn{padding:0 8px;font-size:15px}.tell .btn{padding:0 8px;font-size:15px}}
+
+/* ---- the one to order ---- */
+.first{background:var(--milk);color:var(--clap);display:grid;grid-template-columns:minmax(0,57fr) minmax(0,43fr)}
+.first figure{height:min(108vh,1020px);overflow:hidden}
+.first img{width:100%;height:100%;object-fit:cover;object-position:50% 70%}
+.first div{padding:clamp(48px,8vw,120px) var(--pad) clamp(48px,6vw,88px) clamp(28px,4.4vw,72px);display:flex;flex-direction:column;justify-content:space-between;gap:48px}
+.first h2{font-size:clamp(52px,6.9vw,112px);line-height:.96}
+.first p+p{margin-top:14px}
+.first p{font-size:20px;color:#3a1720}
+
+/* ---- letterboard ---- */
+.board{background:var(--counter);padding:clamp(64px,8vw,120px) var(--pad);display:grid;grid-template-columns:minmax(0,1.72fr) minmax(0,1fr);column-gap:clamp(28px,5vw,80px);align-items:end}
+.felt{position:relative;padding:clamp(14px,1.9vw,28px);background:#3a1c10 url(img/slab-m.webp) 50% 60%/1100px;box-shadow:0 30px 50px -18px rgba(0,0,0,.7),0 1px 0 rgba(255,220,180,.35) inset,0 -2px 0 rgba(0,0,0,.5) inset}
+.felt ul{list-style:none;padding:10px 0 0;background:linear-gradient(160deg,#39443d,#252e29 45%,#1b2320);box-shadow:0 3px 14px rgba(0,0,0,.8) inset,0 0 0 1px rgba(0,0,0,.6)}
+.felt li{position:relative;padding:clamp(10px,1.25vw,18px) clamp(14px,2.2vw,32px) 0;height:clamp(52px,5.9vw,84px);font-weight:700;font-size:clamp(22px,3.15vw,46px);line-height:1;color:#fbfaf4;display:flex;align-items:flex-end}
+.felt li::after{content:"";position:absolute;left:0;right:0;bottom:0;height:clamp(7px,.75vw,11px);background:linear-gradient(#e0a869,#a96c37 40%,#7a4722);box-shadow:0 5px 7px rgba(0,0,0,.55)}
+.felt span{display:inline-block;letter-spacing:.09em;text-shadow:0 2px 2px rgba(0,0,0,.65);padding-bottom:clamp(7px,.7vw,10px);white-space:pre}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.board aside img{width:100%;height:auto;margin-bottom:28px}
+.board h2{font-size:clamp(38px,4vw,62px);margin-bottom:16px}
+
+/* ---- strawberry matcha ---- */
+.matcha{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:#47714D}
+.matcha img{width:min(100%,560px);height:auto;align-self:end}
+.matcha div{background:var(--pink);color:#3d0f1a;padding:clamp(44px,6vw,96px) var(--pad) clamp(44px,5vw,72px) clamp(24px,5vw,80px);display:flex;flex-direction:column;justify-content:flex-end}
+.matcha h2{font-size:clamp(50px,6.6vw,104px);margin-bottom:20px}
+
+/* ---- waffles ---- */
+.waf{background:var(--milk);color:var(--clap);padding:clamp(72px,9vw,136px) 0 clamp(64px,8vw,120px) var(--pad);display:grid;grid-template-columns:minmax(0,3.3fr) minmax(0,8.7fr);column-gap:clamp(24px,4vw,64px)}
+.waf h2{grid-column:1/-1;font-size:clamp(46px,8.3vw,134px);line-height:.98;margin-bottom:clamp(28px,4vw,60px);padding-right:var(--pad)}
+.waf .side{align-self:end;color:#3a1720}
+.waf .side p+p{margin-top:16px}
+.waf figure img{width:100%;height:auto;aspect-ratio:1355/860;object-fit:cover;object-position:50% 30%}
+
+/* ---- the room ---- */
+.room{background:var(--counter)}
+.look{height:min(94vh,900px);overflow:hidden}
+.look img{width:100%;height:100%;object-fit:cover;object-position:62% 78%}
+.know{padding:clamp(44px,5.5vw,84px) var(--pad) clamp(64px,7vw,108px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:36px clamp(32px,7vw,120px)}
+.know h2{font-size:clamp(42px,5vw,78px)}
+.know dl{display:grid;grid-template-columns:auto 1fr;column-gap:clamp(20px,3vw,48px);align-content:start}
+.know dt,.know dd{padding:13px 0;border-top:1px solid #4a5a52}
+.know dt{font-weight:700;color:#b5cf83}
+
+/* ---- what people say, one line to a board ---- */
+.say{padding:72px 0 144px;background-position:0 0}
+.say .r{padding:0 var(--pad);margin:0}
+.say h2{line-height:72px;font-size:clamp(36px,4.6vw,64px);letter-spacing:-.01em}
+.say ul{list-style:none;padding:72px var(--pad) 0}
+.say li{font-family:"Sansita Swashed",serif;font-weight:600;font-size:clamp(23px,3.35vw,49px);line-height:72px;color:#f0dfc8;white-space:nowrap}
+.say li:nth-child(2){padding-left:9vw}.say li:nth-child(3){padding-left:3vw}.say li:nth-child(4){padding-left:14vw}
+.say .src{padding:0 var(--pad);line-height:72px}
+
+/* ---- finding it ---- */
+.find{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);align-items:end;column-gap:clamp(24px,4vw,64px);padding-right:var(--pad)}
+.find figure{box-shadow:0 24px 40px rgba(0,0,0,.45)}
+.find img{width:100%;height:auto}
+.find p{font-size:20px;padding-bottom:20px}
+.where{position:relative;overflow:hidden;isolation:isolate}
+.where .addr{padding:clamp(56px,6vw,92px) var(--pad) 0;font-style:normal}
+.where h2{font-size:min(11.1vw,176px);white-space:nowrap;text-shadow:.018em .022em 0 #1c070c,.034em .044em 0 #1c070c}
+.where .town{font:600 clamp(24px,2.8vw,40px)/1.2 "Sansita Swashed",serif;margin-top:12px}
+.table{position:relative;margin-top:12px;padding:clamp(130px,13vw,190px) var(--pad) clamp(44px,5vw,72px)}
+.table picture img{position:absolute;left:0;top:0;width:100%;min-width:1500px;height:100%;min-height:900px;object-fit:cover;object-position:0 0;max-width:none;z-index:-1;filter:drop-shadow(0 -6px 10px rgba(0,0,0,.45))}
+.week{list-style:none;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));align-items:end;gap:10px}
+.week li{text-align:center;position:relative;line-height:1.3;text-shadow:0 1px 6px #1a0a05}
+.week b{display:block;margin-top:14px}
+.week .sm{--k:clamp(27px,3.25vw,47px);position:relative;display:block;width:calc(var(--k)*2.2);height:calc(var(--k)*2.2);margin:0 auto}
+.week .today .sm{--k:clamp(48px,6vw,86px)}
+.week .sm img{position:absolute;left:50%;top:50%;width:calc(var(--k)*4.6);max-width:none;transform:translate(-50%,-50%)}
+.week .sm canvas{position:absolute;left:50%;top:50%;width:calc(var(--k)*2.128);height:calc(var(--k)*2.128);transform:translate(-50%,-50%);border-radius:50%}
+.week li:not(.today) canvas{transform:translate(-50%,-50%) rotate(var(--t))}
+.week b,.week li>span{position:relative;z-index:2}
+.week .today{font-size:20px;font-weight:700}
+.go{margin-top:clamp(40px,4.5vw,64px);display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.go p{flex:1 1 300px;font-weight:600;font-size:20px;text-shadow:0 1px 8px #1a0a05}
+footer{background:var(--counter);padding:32px var(--pad);font-size:16px;color:#cfd4cc}
+footer p{max-width:90ch}
+
+@media(max-width:760px){
+  body{font-size:17px}
+  #top{height:auto;min-height:0;max-height:none;--u:min(39.5vw,calc((100svh - 470px)*.44));--cx:46vw;--cy:calc(158px + min(46vw,150px)*.0 + var(--u)*1.17 + 26px);padding-bottom:26px}
+  #top h1{font-size:min(16.2vw,84px);line-height:.92;white-space:normal;padding-top:14px}
+  .slab{top:146px;min-width:900px;width:900px;left:-120px}
+  .tell,.do{position:relative;bottom:auto;left:auto;right:auto;width:auto;padding:0 20px}
+  .set{height:100%}
+  .do{margin-top:calc(var(--u)*2.34 + 58px)}
+  #say{min-height:2.7em;font-size:17px;line-height:1.35;align-items:center;padding-right:46px}
+  .do div{grid-template-columns:repeat(3,auto);gap:8px;margin-top:8px}
+  .do #fresh{grid-column:auto}
+  .do .btn{padding:0 6px;font-size:15px;min-height:46px}
+  .tell{margin-top:20px;display:grid;grid-template-columns:1.35fr 1fr;gap:10px 8px}
+  .tell p{grid-column:1/-1;font-size:17px;line-height:1.35}
+  .tell .now{margin:-8px 0 0}
+  .tell .btn{margin:0;padding:0 8px;font-size:16px}
+  #jug{left:87vw;top:calc(var(--cy) - var(--u)*.72)}
+  .sun.a{left:-62vw;top:150px;opacity:.34}.sun.b{right:-66vw;top:130px;opacity:.3}.sun{z-index:1}
+  .first,.board,.matcha,.waf,.know,.find{grid-template-columns:minmax(0,1fr)}
+  .first figure{height:118vw}
+  .first div{padding:40px 20px 56px;gap:28px}
+  .first h2{font-size:15.5vw}
+  .board{row-gap:44px}
+  .felt li{height:54px;font-size:min(6.1vw,26px)}
+  .felt span{letter-spacing:.07em}
+  .matcha div{order:-1;padding:48px 20px 40px}
+  .matcha img{width:88%}
+  .waf h2{font-size:14vw}
+  .waf figure{order:2}.waf .side{order:3;padding:26px 20px 0 0}
+  .look{height:112vw}.look img{object-position:88% 80%}
+  .know dl{grid-template-columns:1fr}.know dd{border:0;padding-top:0}.know dt{padding-bottom:0}
+  .say{padding:72px 0 72px}
+  .say h2{font-size:min(9vw,40px)}
+  .say ul{padding-top:0}
+  .say li{white-space:normal;font-size:min(7vw,30px);line-height:36px;padding:0 0 36px!important}
+  .say .src{line-height:36px}
+  .siding{background-size:900px 72px}
+  .find{padding-right:0}.find p{padding:22px 20px 0}
+  .where h2{font-size:12.2vw}
+  .table{padding-top:120px}
+  .table picture img{width:900px;min-width:900px;left:-60px}
+  .week{grid-template-columns:1fr;gap:0}
+  .week li{display:grid;grid-template-columns:132px 1fr;grid-template-rows:auto auto;column-gap:10px;text-align:left;align-items:center;min-height:86px}
+  .week .sm{grid-row:1/3;--k:27px}.week .today .sm{--k:54px}
+  .week .today{min-height:150px}
+  .week b{margin:0;align-self:end}.week span:last-child{align-self:start}
+  .go .btn{flex:1 1 100%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sun{animation:none!important}.btn,#jug,#jug *{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#visit">Skip to hours and directions</a>
+<main>
+<section id="top" class="siding" aria-label="Amsterdam Coffee Bar">
+  <h1>Amsterdam Coffee Bar</h1>
+  <picture><source media="(max-width:760px)" srcset="img/slab-m.webp"><img class="slab" src="img/slab.webp" alt="" width="2400" height="1300"></picture>
+  <div class="set">
+    <img class="mug" src="img/cup.webp" alt="" width="1500" height="1500">
+    <div id="cup" tabindex="0" role="application" aria-label="A cup of coffee you can pour milk into. Arrow keys move the pitcher, space starts and stops the milk. The buttons that follow pour a heart or a rosetta for you."><canvas id="brew"></canvas></div>
+    <div id="jug" aria-hidden="true"><i class="cast"></i><i class="run"></i><img src="img/pitcher.webp" alt="" width="720" height="720"></div>
+  </div>
+  <img class="sun a" src="img/shade-a.webp" alt="" width="1000" height="760"><img class="sun b" src="img/shade-b.webp" alt="" width="900" height="700">
+  <div class="do">
+    <p id="say" aria-live="polite">Hold and drag in the cup to pour. Wiggle up, then pull straight down.</p>
+    <div><button class="btn plate" id="heart" type="button">Pour a heart</button><button class="btn plate" id="rosetta" type="button">Pour a rosetta</button><button class="btn plate" id="fresh" type="button">Fresh cup</button></div>
+  </div>
+  <div class="tell">
+    <p>Lattes, waffles and bonsai trees on York Road in Lahaska, by Peddler's Village.</p>
+    <p class="now" data-now></p>
+    <a class="btn milk" href="https://www.google.com/maps/dir/?api=1&amp;destination=Amsterdam+Coffee+Bar+5667+York+Rd+%237+Lahaska+PA+18931">Get directions</a>
+    <a class="btn plate" href="tel:+12675440295">Call (267) 544-0295</a>
+  </div>
+</section>
+
+<section class="first" aria-labelledby="h-first">
+  <figure data-m="reveal"><img src="img/latte-bonsai.jpg" alt="A latte with a rosetta in a black cup, on a wood counter between potted bonsai trees" width="1494" height="1800" loading="lazy"></figure>
+  <div>
+    <h2 id="h-first">Chocolate peanut butter latte</h2>
+    <div style="display:block;padding:0"><p>First time here? This is the shop's signature drink, and the one reviewers bring up most.</p><p>They also name the mocha and the blueberry latte. The syrups are homemade.</p></div>
+  </div>
+</section>
+
+<section class="board" aria-labelledby="h-board">
+  <div class="felt"><ul id="letters"><li>Dirty Chai</li><li>London Fog</li><li>Strawberry Fields</li><li>King of Spice</li><li>Lemon Lush</li><li>Peppermint Mocha</li><li>Mushroom Hero</li><li>Lavender</li></ul></div>
+  <aside><img src="img/latte-close.jpg" alt="Latte art in a paper cup, seen from above" width="1100" height="1263" loading="lazy"><h2 id="h-board">Off the letterboard</h2><p>These names come from a photo of the board in the shop. For what's on today, and what it costs, ask at the counter or call <a href="tel:+12675440295">(267)&nbsp;544-0295</a>.</p></aside>
+</section>
+
+<section class="matcha" aria-labelledby="h-matcha">
+  <img src="img/matcha.jpg" alt="A hand holding an iced matcha, green over a pink strawberry layer" width="666" height="672" loading="lazy">
+  <div><h2 id="h-matcha">Strawberry matcha</h2><p>Not in the mood for coffee? Green on top, pink underneath, over ice. Stir it first.</p></div>
+</section>
+
+<section class="waf" aria-labelledby="h-waf">
+  <h2 id="h-waf">Liege waffles, vanilla or brownie batter</h2>
+  <div class="side"><p>Something to eat with it: reviewers name both waffles and the chocolate croissant.</p><p>The shop leans organic and clean-eating. If you need to know what's in something, ask before you order.</p></div>
+  <figure><img src="img/waffles.jpg" alt="Two liege waffles on a grey plate behind a latte in a white cup, on a walnut table" width="1355" height="960" loading="lazy"></figure>
+</section>
+
+<section class="room" aria-labelledby="h-room">
+  <div class="look"><img data-m="parallax" src="img/room.jpg" alt="Inside the shop: a bonsai and bonsai books on a live-edge walnut table, with the dark green counter behind" width="1470" height="1290" loading="lazy"></div>
+  <div class="know">
+    <h2 id="h-room">Take a seat. Dale, the owner, may join you.</h2>
+    <dl><dt>Tables</dt><dd>Live-edge wood, with little bonsai trees all over the shop</dd><dt>Laptops</dt><dd>Welcome, and there's Wi-Fi</dd><dt>Outside</dt><dd>Outdoor seating</dd><dt>Access</dt><dd>Wheelchair accessible</dd><dt>In a hurry</dt><dd>Everything to go, too</dd></dl>
+  </div>
+</section>
+
+<section class="siding" aria-label="Reviews and location">
+  <div class="say">
+    <h2 class="r">4.8 from 312 Google reviews</h2>
+    <ul><li>Order the chocolate peanut butter latte.</li><li>You can tell the syrups are homemade.</li><li>There are tiny bonsai trees everywhere.</li><li>The owner sits down and talks with you.</li></ul>
+    <p class="src">Google reviews, paraphrased</p>
+  </div>
+  <div class="find">
+    <figure><img src="img/outside.jpg" alt="The shop from outside: burgundy clapboard, a white door and a carved live-edge wood sign" width="1530" height="1120" loading="lazy"></figure>
+    <p>Coming from Peddler's Village? You're close. Look for burgundy siding, a white door and a carved slab of wood hanging over it.</p>
+  </div>
+  <div class="where" id="visit">
+    <address class="addr"><h2>5667 York Rd #7</h2><p class="town">Lahaska, PA 18931</p></address>
+    <div class="table">
+      <picture><source media="(max-width:760px)" srcset="img/slab-m.webp"><img src="img/slab.webp" alt="" width="2400" height="1300" loading="lazy"></picture>
+      <h3 class="vh">Hours</h3>
+      <ul class="week" data-hours></ul>
+      <div class="go"><p><span data-now></span>. Today's cup has your latte art in it.</p>
+      <a class="btn milk" href="https://www.google.com/maps/dir/?api=1&amp;destination=Amsterdam+Coffee+Bar+5667+York+Rd+%237+Lahaska+PA+18931">Get directions</a>
+      <a class="btn plate" href="tel:+12675440295">Call (267) 544-0295</a>
+      <a class="btn plate" href="mailto:acbcoffee@gmail.com">Email acbcoffee@gmail.com</a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Amsterdam Coffee Bar site yet. Photos were posted on Google Maps.</p></footer>
+<script>window.HOURS=[[[8,16]],[[7,16]],[[7,16]],[[7,16]],'Call for hours','Call for hours',[[8,16]]]</script>
+<script src="hours.js"></script>
+<script>
+// a cup for each day; today's gets a copy of whatever is in the big cup
+document.querySelectorAll('.week li').forEach(function(li,i){var t=li.classList.contains('today'),s=document.createElement('i');s.className='sm';s.setAttribute('aria-hidden','true');
+  s.innerHTML='<img src="img/cup-s.webp" alt="" width="480" height="480"><canvas class="'+(t?'mine':'plain')+'" width="'+(t?400:220)+'" height="'+(t?400:220)+'"></canvas>';li.style.setProperty('--t',(i*9-24)+'deg');li.prepend(s)});
+// letterboard letters never sit perfectly straight
+document.querySelectorAll('#letters li').forEach(function(li,r){var t=li.textContent;li.textContent='';var v=document.createElement('b');v.className='vh';v.textContent=t;var o=document.createElement('span');o.setAttribute('aria-hidden','true');o.style.padding=0;
+  t.toUpperCase().split('').forEach(function(c,i){var s=document.createElement('span'),k=Math.sin(i*12.9+r*78.2)*43758.5;k-=Math.floor(k);s.textContent=c;s.style.transform='translateY('+((k-.6)*3).toFixed(1)+'px) rotate('+((k-.5)*3).toFixed(1)+'deg)';o.appendChild(s)});li.append(v,o)});
+</script>
+<script src="pour.js"></script>
+</body>
+</html>
