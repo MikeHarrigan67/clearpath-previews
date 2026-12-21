@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Flor de Liz · Gifts, arrangements & shipping · Phoenixville, PA</title>
+<meta name="description" content="Flor de Liz in Phoenixville: hand-made gift arrangements, balloons and seasonal decor, plus package shipping and bill payments to family abroad. Open every day.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+:root{--rosa:#d81b67;--rosa-2:#ff5c9a;--oro:#f6a400;--hoja:#2a7a4b;--crema:#fff6ee;--ciruela:#3a0f2c;--ink:#231019;--mute:#6f5a63;
+--disp:"Rozha One",Georgia,serif;--sans:"Manrope",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:clip}
+body{margin:0;background:var(--crema);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}a{color:inherit}
+:focus-visible{outline:3px solid var(--oro);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:8px 12px}
+.m-progress{background:var(--rosa)}
+.wrap{width:min(1240px,92vw);margin-inline:auto}
+.es{display:block;font:italic 600 .42em/1.2 var(--sans);letter-spacing:.01em;color:var(--rosa);margin-top:.35em}
+
+/* papel-free festive top: a ribbon bar */
+.top{position:fixed;inset:0 0 auto;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:14px 4vw}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;background:var(--crema);padding:8px 16px 8px 10px;border-radius:40px;box-shadow:0 8px 24px -14px rgba(58,15,44,.5)}
+.logo svg{width:32px;height:32px}
+.logo b{font:400 24px/1 var(--disp);color:var(--ciruela)}
+.top nav{display:flex;gap:4px;background:var(--ciruela);padding:5px;border-radius:40px}
+.top nav a{color:#fff;font:700 14px/1 var(--sans);text-decoration:none;padding:11px 15px;border-radius:30px;transition:background .2s}
+.top nav a:hover{background:rgba(255,255,255,.12)}
+.top nav a.cta{background:var(--rosa)}
+@media (max-width:760px){.top nav a:not(.cta){display:none}}
+
+.hero{position:relative;min-height:100svh;display:grid;grid-template-columns:1fr 1fr;background:var(--ciruela);color:#fff;overflow:hidden}
+.hero .copy{padding:150px 5vw 80px;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
+.hero h1{font:400 clamp(64px,9vw,150px)/.88 var(--disp);margin:0;letter-spacing:-.01em}
+.hero h1 .es{color:var(--oro);font-size:.24em}
+.hero p{max-width:40ch;color:#ecd8e2;font-size:19px;margin:28px 0 32px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;font:800 16px/1 var(--sans);text-decoration:none;padding:17px 24px;border-radius:40px;border:2px solid currentColor;transition:transform .2s cubic-bezier(.2,.8,.2,1),background .2s,color .2s;cursor:pointer;background:transparent;color:inherit}
+.btn.solid{background:var(--rosa);border-color:var(--rosa);color:#fff}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.97)}
+.windows{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:110px 4vw 0 0;align-items:start}
+.windows figure{margin:0;border-radius:200px 200px 0 0;overflow:hidden;border:6px solid var(--oro)}
+.windows figure:nth-child(2){margin-top:90px;border-color:var(--rosa-2)}
+.windows img{aspect-ratio:9/16;object-fit:cover;width:100%}
+.petal{position:absolute;width:14px;height:20px;border-radius:50% 0 50% 0;background:var(--rosa-2);opacity:.85;animation:fall linear infinite;z-index:1;top:-30px}
+@keyframes fall{to{transform:translate(var(--dx),110svh) rotate(540deg)}}
+@media (max-width:900px){.hero{grid-template-columns:1fr}.hero .copy{padding:120px 6vw 30px}.windows{padding:0 6vw 0;grid-template-columns:1fr 1fr}.windows img{aspect-ratio:3/4}}
+
+.three{padding:130px 0}
+.three h2{font:400 clamp(44px,6vw,90px)/.95 var(--disp);margin:0 0 60px;max-width:14ch;color:var(--ciruela)}
+.tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.t{border-radius:30px;padding:34px;color:#fff;position:relative;overflow:hidden;min-height:330px;display:flex;flex-direction:column;justify-content:flex-end;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.t:hover{transform:translateY(-6px) rotate(-.6deg)}
+.t:nth-child(1){background:var(--rosa)}.t:nth-child(2){background:var(--hoja)}.t:nth-child(3){background:var(--oro);color:var(--ciruela)}
+.t svg{position:absolute;right:20px;top:20px;width:110px;height:110px;opacity:.9}
+@media (max-width:900px){.t{padding-top:120px}.t svg{width:80px;height:80px}}
+.t h3{font:400 38px/1 var(--disp);margin:0 0 10px}
+.t h3 .es{color:inherit;opacity:.8;font-size:.45em}
+.t p{margin:0;opacity:.92}
+@media (max-width:900px){.tgrid{grid-template-columns:1fr}.t{min-height:260px}}
+
+.state{background:var(--rosa);color:#fff;padding:140px 0}
+.state p{font:400 clamp(34px,4.6vw,68px)/1.1 var(--disp);margin:0;max-width:20ch}
+.state p em{font-style:normal;color:var(--ciruela)}
+
+/* builder */
+.build{padding:130px 0;background:var(--crema)}
+.bgrid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.build h2{font:400 clamp(44px,6vw,90px)/.95 var(--disp);margin:0 0 16px;color:var(--ciruela)}
+.build .lead{color:var(--mute);max-width:44ch}
+.step{margin:26px 0 0}
+.step b{display:block;font:800 13px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--rosa);margin-bottom:12px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill{appearance:none;border:2px solid #ead3dc;background:#fff;border-radius:40px;padding:12px 16px;font:700 15px/1 var(--sans);cursor:pointer;color:var(--ink);transition:background .2s,border-color .2s,color .2s,transform .15s}
+.pill:hover{border-color:var(--rosa)}.pill:active{transform:scale(.95)}
+.pill[aria-pressed="true"]{background:var(--ciruela);border-color:var(--ciruela);color:#fff}
+.preview{position:relative;aspect-ratio:4/5;border-radius:32px;overflow:hidden;box-shadow:0 40px 70px -40px rgba(58,15,44,.7)}
+.preview img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .5s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.preview img.out{opacity:0;transform:scale(1.06)}
+.card{position:absolute;left:20px;right:20px;bottom:20px;background:var(--crema);border-radius:20px;padding:18px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+.card .to{font:400 24px/1.1 var(--disp);color:var(--ciruela)}
+.card p{margin:6px 0 14px;color:var(--mute);font-size:15px}
+.card .btn{padding:13px 18px;font-size:14px}
+@media (max-width:900px){.bgrid{grid-template-columns:1fr}}
+
+/* scene */
+.scene .shade{background:linear-gradient(180deg,transparent,rgba(58,15,44,.72))}
+.scene .cap{font:400 clamp(44px,7vw,100px)/.95 var(--disp);color:#fff;text-align:center;margin:0;padding:0 5vw}
+.scene .cap small{display:block;font:600 18px/1.5 var(--sans);margin-top:16px}
+
+/* seasons wall */
+.seasons{padding:130px 0;background:#fff}
+.seasons .head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.seasons h2{font:400 clamp(44px,6vw,90px)/.95 var(--disp);margin:0;color:var(--ciruela)}
+.seasons .head p{max-width:38ch;margin:0;color:var(--mute)}
+.track{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(240px,26%);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:16px;scrollbar-color:var(--rosa) transparent}
+.track figure{margin:0;scroll-snap-align:start;position:relative;border-radius:24px;overflow:hidden}
+.track img{aspect-ratio:9/14;object-fit:cover;width:100%}
+.track figcaption{position:absolute;left:14px;top:14px;background:var(--crema);border-radius:30px;padding:8px 14px;font:800 13px/1 var(--sans);color:var(--ciruela)}
+.arrows{display:flex;gap:8px}
+.arrows button{width:52px;height:52px;border-radius:50%;border:2px solid var(--ciruela);background:transparent;cursor:pointer;font:800 20px/1 var(--sans);color:var(--ciruela);transition:background .2s,color .2s}
+.arrows button:hover{background:var(--ciruela);color:#fff}
+@media (max-width:700px){.track{grid-auto-columns:72%}}
+
+.envios{background:var(--hoja);color:#fff;padding:130px 0;position:relative;overflow:hidden}
+.envios::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(-45deg,transparent 0 30px,rgba(255,255,255,.04) 30px 60px)}
+.egrid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.envios h2{font:400 clamp(44px,6vw,90px)/.95 var(--disp);margin:0 0 20px}
+.envios h2 .es{color:var(--oro)}
+.envios ul{list-style:none;padding:0;margin:26px 0 0}
+.envios li{padding:16px 0;border-top:1px solid rgba(255,255,255,.2);display:flex;gap:14px;align-items:baseline}
+.envios li::before{content:"✓";color:var(--oro);font-weight:800}
+.label{background:#fff;color:var(--ink);border-radius:8px;padding:26px;font:600 15px/1.5 ui-monospace,Menlo,monospace;box-shadow:0 40px 60px -30px rgba(0,0,0,.6);transform:rotate(2deg)}
+.label .bar{height:60px;background:repeating-linear-gradient(90deg,#111 0 2px,transparent 2px 4px,#111 4px 7px,transparent 7px 9px,#111 9px 10px,transparent 10px 13px);margin:16px 0}
+.label .big{font:400 34px/1 var(--disp);color:var(--rosa)}
+.label hr{border:0;border-top:2px dashed #ccc;margin:14px 0}
+@media (max-width:900px){.egrid{grid-template-columns:1fr}}
+
+.rev{padding:130px 0}
+.rgrid{display:grid;grid-template-columns:1.2fr 1fr;gap:20px}
+.rv{border-radius:30px;padding:36px;background:#fff;box-shadow:0 30px 60px -40px rgba(58,15,44,.5)}
+.rv p{font:400 clamp(24px,2.4vw,34px)/1.2 var(--disp);margin:0 0 14px;color:var(--ciruela)}
+.rv span{font:700 14px/1 var(--sans);color:var(--rosa)}
+.rv.alt{background:var(--oro)}
+@media (max-width:900px){.rgrid{grid-template-columns:1fr}}
+
+.visit{background:var(--ciruela);color:#fff;padding:120px 0 50px}
+.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.visit h2{font:400 clamp(52px,8vw,120px)/.9 var(--disp);margin:0 0 20px}
+.visit h2 .es{color:var(--oro);font-size:.28em}
+.hrs{list-style:none;padding:0;margin:0}
+.hrs li{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.15);font-weight:600}
+.hrs li.today{color:var(--oro)}
+.open{display:inline-block;padding:8px 14px;border-radius:30px;background:rgba(255,255,255,.12);font:800 13px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;margin-bottom:20px}
+.open.yes{background:#2fb36a}
+footer{background:var(--ciruela);color:#bfa4b3;font-size:13px;padding:0 0 34px}
+footer .wrap{border-top:1px solid rgba(255,255,255,.15);padding-top:20px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media (max-width:900px){.vgrid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.petal{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="m-progress" aria-hidden="true"></div>
+<header class="top">
+  <a class="logo" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="#d81b67"><ellipse cx="16" cy="9" rx="4.5" ry="7"/><ellipse cx="16" cy="9" rx="4.5" ry="7" transform="rotate(72 16 16)"/><ellipse cx="16" cy="9" rx="4.5" ry="7" transform="rotate(144 16 16)"/><ellipse cx="16" cy="9" rx="4.5" ry="7" transform="rotate(216 16 16)"/><ellipse cx="16" cy="9" rx="4.5" ry="7" transform="rotate(288 16 16)"/></g><circle cx="16" cy="16" r="4" fill="#f6a400"/></svg><b>Flor de Liz</b></a>
+  <nav aria-label="Main"><a href="#detalle">Gifts</a><a href="#temporadas">Seasons</a><a href="#envios">Shipping</a><a class="cta" href="tel:+14849248086">Call</a></nav>
+</header>
+<main id="main">
+<section class="hero" id="top">
+  <div class="copy" data-m="hero-copy">
+    <h1>Every season,<br>dressed up.<span class="es">Cada temporada, con mucho cariño.</span></h1>
+    <p>A little Phoenixville shop where Liz builds gift arrangements, balloons and seasonal displays by hand, and where you can ship a package or pay a bill back home in the same visit.</p>
+    <div class="btns"><a class="btn solid" href="#detalle">Build a gift</a><a class="btn" href="#envios">Shipping & payments</a></div>
+  </div>
+  <div class="windows" aria-hidden="true">
+    <figure><img data-m="hero-img" src="img/p1.jpg" alt="" width="721" height="1600" fetchpriority="high"></figure>
+    <figure><img src="img/p10.jpg" alt="" width="900" height="1600"></figure>
+  </div>
+</section>
+
+<section class="three" aria-labelledby="th-h">
+  <div class="wrap">
+    <h2 id="th-h">Three reasons to stop in.</h2>
+    <div class="tgrid">
+      <article class="t" data-m="rise"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="38" cy="36" r="22" fill="#ff5c9a"/><circle cx="64" cy="30" r="18" fill="#fff" opacity=".85"/><path d="M38 58q4 20-6 38M64 48q-2 20 8 46" stroke="#fff" stroke-width="2" fill="none"/></svg><h3>Gifts & balloons<span class="es">Regalos y globos</span></h3><p>Birthdays, Valentine's, Mother's Day, graduations. Arranged to order.</p></article>
+      <article class="t" data-m="rise"><svg viewBox="0 0 100 100" aria-hidden="true"><rect x="18" y="30" width="64" height="50" rx="4" fill="#fff" opacity=".9"/><path d="M18 46h64M50 30v50" stroke="#2a7a4b" stroke-width="4"/><path d="M36 30l14-14 14 14" fill="none" stroke="#f6a400" stroke-width="4"/></svg><h3>Ship packages<span class="es">Envíos</span></h3><p>Several shipping companies under one roof, to the U.S. and abroad.</p></article>
+      <article class="t" data-m="rise"><svg viewBox="0 0 100 100" aria-hidden="true"><rect x="16" y="22" width="68" height="56" rx="8" fill="#3a0f2c"/><path d="M16 38h68" stroke="#f6a400" stroke-width="8"/><rect x="26" y="54" width="22" height="8" rx="2" fill="#fff"/></svg><h3>Pay bills abroad<span class="es">Pagos al extranjero</span></h3><p>Electricity, water, Dish and more, paid for family in other countries.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="state"><div class="wrap"><p data-m="words">"I love the owner's creativity and customer service." Every window here is <em>a little party</em> you can take home.</p></div></section>
+
+<section class="build" id="detalle" aria-labelledby="b-h">
+  <div class="wrap bgrid">
+    <div data-m="rise">
+      <h2 id="b-h">Build a gift.<span class="es">Arma tu detalle.</span></h2>
+      <p class="lead">Pick the occasion and the style. You'll see something Liz has made before, then send her your idea to get it started.</p>
+      <div class="step"><b>1 · Occasion / Ocasión</b><div class="pills" id="occ"></div></div>
+      <div class="step"><b>2 · Style / Estilo</b><div class="pills" id="sty"></div></div>
+      <div class="step"><b>3 · For whom? / ¿Para quién?</b><div class="pills" id="who"></div></div>
+    </div>
+    <div class="preview" data-m="rise">
+      <img id="pv" src="img/p6.jpg" alt="" width="1600" height="900" loading="lazy">
+      <div class="card"><div class="to" id="to"></div><p id="desc"></p><a class="btn solid" id="send" href="#">Text this idea to Liz</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="scene" aria-label="Inside the shop">
+  <div class="stage">
+    <div class="frame"><img src="img/p9.jpg" alt="" width="900" height="1600" loading="lazy"></div>
+    <div class="shade"></div>
+    <p class="cap c1">Fresh fruit.<small>Pineapple, berries and blooms in one basket.</small></p>
+    <p class="cap c2">Sunflowers.<small>Always a yes.</small></p>
+    <p class="cap c3">Made by hand.<small>Hecho a mano, aquí en Phoenixville.</small></p>
+  </div>
+</section>
+
+<section class="seasons" id="temporadas" aria-labelledby="s-h">
+  <div class="wrap">
+    <div class="head"><h2 id="s-h">Window by window.<span class="es">Temporada por temporada.</span></h2><div class="arrows"><button type="button" id="prev" aria-label="Previous photos">←</button><button type="button" id="next" aria-label="Next photos">→</button></div></div>
+    <div class="track" id="track" tabindex="0" aria-label="Seasonal displays">
+      <figure><img src="img/p1.jpg" alt="A Christmas window with Santa and a snowy tree" width="721" height="1600" loading="lazy"><figcaption>Navidad</figcaption></figure>
+      <figure><img src="img/p5.jpg" alt="A Valentine's cart with a teddy bear and red hearts" width="721" height="1600" loading="lazy"><figcaption>San Valentín</figcaption></figure>
+      <figure><img src="img/p2.jpg" alt="An Easter window with bunnies and pastel flowers" width="900" height="1600" loading="lazy"><figcaption>Pascua</figcaption></figure>
+      <figure><img src="img/p10.jpg" alt="A spring cart display with a doll and flowers" width="900" height="1600" loading="lazy"><figcaption>Primavera</figcaption></figure>
+      <figure><img src="img/p7.jpg" alt="Wreaths of flowers hanging on a wall" width="900" height="1600" loading="lazy"><figcaption>Coronas</figcaption></figure>
+      <figure><img src="img/p8.jpg" alt="A wooden Simply Blessed box with flowers" width="721" height="1600" loading="lazy"><figcaption>Detalles</figcaption></figure>
+      <figure><img src="img/p4.jpg" alt="A clear balloon filled with pink roses" width="721" height="1600" loading="lazy"><figcaption>Globos</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="envios" id="envios" aria-labelledby="e-h">
+  <div class="wrap egrid">
+    <div data-m="rise">
+      <h2 id="e-h">Send it home.<span class="es">Envíos y pagos.</span></h2>
+      <p>One reviewer put it simply: it's very easy to send packages and pay bills from other countries here. Bring it in, we'll help with the rest.</p>
+      <ul><li>Several shipping companies available</li><li>Pay electricity, water, Dish and more abroad</li><li>Friendly help in English and Spanish</li></ul>
+    </div>
+    <div class="label" data-m="rise" aria-hidden="true">
+      <div>FROM / DE: Phoenixville, PA</div><hr>
+      <div>TO / PARA:</div><div class="big" id="dest">Mamá, con amor</div>
+      <div class="bar"></div>
+      <div>HANDLE WITH CARIÑO · FLOR DE LIZ</div>
+    </div>
+  </div>
+</section>
+
+<section class="rev" aria-label="Reviews">
+  <div class="wrap rgrid">
+    <div class="rv" data-m="rise"><p>"Very attentive and friendly service, they have several shipping companies available."</p><span>Google review</span></div>
+    <div class="rv alt" data-m="rise"><p>"Very easy to send packages and pay bills from other countries, like electricity, water, Dish."</p><span>Google review, translated from Spanish</span></div>
+  </div>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="v-h">
+  <div class="wrap vgrid">
+    <div>
+      <h2 id="v-h">Ven a vernos.<span class="es">Come see us, seven days a week.</span></h2>
+      <span class="open" id="open">Hours</span>
+      <p style="font-size:19px">28 Gay Street<br>Phoenixville, PA 19460<br><a href="tel:+14849248086">(484) 924-8086</a><br><a href="mailto:lizcositas29@yahoo.com.mx">lizcositas29@yahoo.com.mx</a></p>
+      <div class="btns"><a class="btn solid" href="https://maps.google.com/?q=Flor+de+Liz+28+Gay+St+Phoenixville+PA" target="_blank" rel="noopener">Directions</a></div>
+    </div>
+    <ul class="hrs" id="hrs" aria-label="Hours"></ul>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>Flor de Liz · Phoenixville, PA</span><span>Preview concept by Clearpath Web Design. Photos posted on Google Maps by the shop and visitors, to be swapped for the owner's own.</span></div></footer>
+<script src="motion.js"></script>
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,hero=document.querySelector('.hero');
+  if(!reduce)for(var i=0;i<14;i++){var p=document.createElement('span');p.className='petal';p.style.left=Math.random()*100+'%';p.style.setProperty('--dx',(Math.random()*160-80)+'px');p.style.animationDuration=(9+Math.random()*9)+'s';p.style.animationDelay=(-Math.random()*16)+'s';p.style.background=['#ff5c9a','#f6a400','#fff'][i%3];hero.appendChild(p)}
+
+  var occ=[['Birthday','Cumpleaños'],['Valentine\'s','San Valentín'],['Mother\'s Day','Día de las Madres'],['Graduation','Graduación'],['Just because','Porque sí']];
+  var sty=[['Balloons','Globos','p4'],['Flowers & fruit','Flores y fruta','p9'],['Teddy & sweets','Peluche y dulces','p6'],['Keepsake box','Cajita de recuerdo','p8']];
+  var who=['Mamá','My love','A friend','Abuela','A teacher'];
+  var sel={o:0,s:1,w:0};
+  function pills(id,arr,key,lab){var el=document.getElementById(id);arr.forEach(function(a,i){var b=document.createElement('button');b.type='button';b.className='pill';b.textContent=lab(a);b.setAttribute('aria-pressed',i===sel[key]);b.addEventListener('click',function(){sel[key]=i;el.querySelectorAll('.pill').forEach(function(x,j){x.setAttribute('aria-pressed',j===i)});draw()});el.appendChild(b)})}
+  pills('occ',occ,'o',function(a){return a[0]+' · '+a[1]});pills('sty',sty,'s',function(a){return a[0]});pills('who',who,'w',function(a){return a});
+  var pv=document.getElementById('pv'),last='';
+  function draw(){var o=occ[sel.o],s=sty[sel.s],w=who[sel.w];
+    if(last!==s[2]){last=s[2];pv.classList.add('out');setTimeout(function(){pv.src='img/'+s[2]+'.jpg';pv.alt=s[0]+' arrangement made at Flor de Liz';pv.onload=function(){pv.classList.remove('out')}},reduce?0:250)}
+    document.getElementById('to').textContent='Para '+w+' · '+o[1];
+    document.getElementById('desc').textContent=s[0]+' ('+s[1].toLowerCase()+') for '+o[0].toLowerCase()+'. Photo shows a past piece from the shop.';
+    var msg='Hola Liz! I\'d like a '+s[0].toLowerCase()+' gift for '+o[0]+', for '+w+'. Can you help? / ¿Me ayudas con un detalle de '+s[1].toLowerCase()+'?';
+    document.getElementById('send').href='sms:+14849248086?&body='+encodeURIComponent(msg);
+    document.getElementById('dest').textContent=w==='Mamá'?'Mamá, con amor':w;}
+  draw();
+
+  var tr=document.getElementById('track');
+  document.getElementById('next').addEventListener('click',function(){tr.scrollBy({left:tr.clientWidth*.6,behavior:reduce?'auto':'smooth'})});
+  document.getElementById('prev').addEventListener('click',function(){tr.scrollBy({left:-tr.clientWidth*.6,behavior:reduce?'auto':'smooth'})});
+
+  var F=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],H={0:[11,18],1:[12,20],2:[12,20],3:[12,20],4:[12,20],5:[12,20],6:[10,20]};
+  function f(h){return (h%12||12)+(h<12?' AM':' PM')}
+  var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'})),td=n.getDay(),hh=n.getHours()+n.getMinutes()/60,ul=document.getElementById('hrs');
+  [1,2,3,4,5,6,0].forEach(function(d){var li=document.createElement('li');if(d===td)li.className='today';li.innerHTML='<span>'+F[d]+'</span><span>'+f(H[d][0])+' – '+f(H[d][1])+'</span>';ul.appendChild(li)});
+  var op=document.getElementById('open');if(hh>=H[td][0]&&hh<H[td][1]){op.textContent='Abierto · Open now';op.classList.add('yes')}else op.textContent='Cerrado · Closed now';
+})();
+</script>
+</body>
+</html>

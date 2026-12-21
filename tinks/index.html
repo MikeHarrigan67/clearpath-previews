@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tink's Antiques · Tamaqua, PA · Used furniture, collectables, estates</title>
+<meta name="description" content="Tink's Antiques on South Railroad Street in Tamaqua: used furniture, collectables, penny candy, and estates bought one piece at a time or whole. Open Friday to Sunday, 11 to 5.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+:root{
+  --oxblood:#6e1a1c; --oxblood-2:#8d2426; --cream:#f4ead6; --paper:#ebdfc6; --ink:#211a16;
+  --slate:#2f3a48; --brass:#b88a3e; --brass-2:#d9b26a; --mute:#6b5d4f;
+  --serif:"Bodoni Moda",Didot,"Times New Roman",serif; --sans:"Libre Franklin",system-ui,sans-serif; --type:"Special Elite","Courier New",monospace;
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .14 0 0 0 0 .08 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;background:var(--grain);pointer-events:none;z-index:60;mix-blend-mode:multiply;opacity:.55}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.m-progress{background:var(--brass)}
+.wrap{width:min(1240px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:2px dashed var(--brass);outline-offset:3px}
+
+/* ---------- header: a hanging shop sign ---------- */
+header.top{position:fixed;inset:0 0 auto;z-index:40;display:flex;align-items:center;justify-content:space-between;padding:14px 4vw;pointer-events:none}
+.badge{pointer-events:auto;display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--cream);background:var(--oxblood);padding:9px 18px 9px 12px;border-radius:40px 40px 40px 40px/26px;box-shadow:0 0 0 2px var(--oxblood),0 0 0 4px var(--brass-2),0 10px 30px -10px rgba(0,0,0,.5)}
+.badge svg{width:26px;height:26px}
+.badge b{font:italic 600 21px/1 var(--serif);letter-spacing:.01em}
+.badge small{display:block;font:600 9.5px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--brass-2);margin-top:3px}
+nav.links{pointer-events:auto;display:flex;gap:4px;background:rgba(244,234,214,.86);backdrop-filter:blur(8px);padding:5px;border-radius:30px;box-shadow:0 8px 24px -14px rgba(0,0,0,.5)}
+nav.links a{font:600 13px/1 var(--sans);text-decoration:none;padding:10px 14px;border-radius:20px;letter-spacing:.02em;transition:background .2s,color .2s}
+nav.links a:hover{background:var(--oxblood);color:var(--cream)}
+nav.links a.call{background:var(--ink);color:var(--cream)}
+@media (max-width:760px){nav.links a:not(.call){display:none}.badge small{display:none}.hide-s{display:none}}
+html,body{overflow-x:clip}
+@media (prefers-reduced-motion:reduce){.ticker div,.tag{animation:none}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100svh;display:grid;grid-template-columns:1.1fr .9fr;background:var(--slate);color:var(--cream);overflow:hidden}
+.hero .pic{position:relative;overflow:hidden}
+.hero .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 60%,var(--slate))}
+.hero .copy{position:relative;display:flex;flex-direction:column;justify-content:center;padding:120px 5vw 70px 3vw;z-index:2}
+.eyebrow{font:400 13px/1.3 var(--type);letter-spacing:.08em;color:var(--brass-2);display:flex;gap:10px;align-items:center}
+.eyebrow::before{content:"";width:34px;height:1px;background:currentColor}
+.hero h1{font:400 clamp(58px,8.6vw,138px)/.86 var(--serif);margin:18px 0 0;letter-spacing:-.02em}
+.hero h1 i{display:block;font-weight:400;color:var(--brass-2);font-size:.52em;letter-spacing:0;margin-top:.22em}
+.hero p.lede{max-width:30ch;font-size:19px;color:#e4d8c3;margin:26px 0 30px}
+.tag{position:absolute;top:96px;right:6vw;transform-origin:50% 0;animation:swing 5s ease-in-out infinite;z-index:3}
+.tag::before{content:"";position:absolute;left:50%;top:-60px;height:62px;border-left:1.5px solid var(--brass-2)}
+.tag .card{background:var(--paper);color:var(--ink);font:400 14px/1.35 var(--type);padding:16px 18px 14px 26px;width:178px;clip-path:polygon(18px 0,100% 0,100% 100%,18px 100%,0 50%);box-shadow:0 14px 30px -12px rgba(0,0,0,.6)}
+.tag .card::before{content:"";position:absolute;left:10px;top:calc(50% - 4px);width:8px;height:8px;border-radius:50%;background:var(--slate)}
+.tag .now{display:block;font:italic 600 22px/1.1 var(--serif);margin-bottom:4px}
+.tag .now.open{color:#2f6b3a}.tag .now.shut{color:var(--oxblood)}
+@keyframes swing{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 15px/1 var(--sans);text-decoration:none;padding:16px 22px;border-radius:2px;border:1.5px solid var(--brass-2);transition:transform .2s cubic-bezier(.2,.8,.2,1),background .2s,color .2s}
+.btn.solid{background:var(--brass-2);color:var(--ink)}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(0) scale(.98)}
+.btn.ghost{color:var(--cream)}.btn.ghost:hover{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.ticker{position:absolute;left:0;right:0;bottom:0;background:var(--oxblood);color:var(--cream);font:400 14px/1 var(--type);letter-spacing:.12em;white-space:nowrap;overflow:hidden;z-index:4;border-top:1px solid var(--brass)}
+.ticker div{display:inline-block;padding:13px 0;animation:tick 40s linear infinite}
+.ticker span{margin:0 26px}.ticker span::after{content:"✦";margin-left:52px;color:var(--brass-2)}
+@keyframes tick{to{transform:translateX(-50%)}}
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;grid-template-rows:56svh auto}
+  .hero .pic::after{background:linear-gradient(180deg,transparent 55%,var(--slate))}
+  .hero .copy{padding:20px 6vw 90px}
+  .tag{top:auto;bottom:calc(100% - 56svh + 18px);right:5vw;transform-origin:50% 0}
+  .tag::before{display:none}
+}
+
+/* ---------- statement ---------- */
+.state{padding:150px 0 130px;background:var(--cream)}
+.state p{font:400 clamp(30px,4.1vw,60px)/1.12 var(--serif);margin:0;max-width:20ch;letter-spacing:-.01em}
+.state p em{color:var(--oxblood);font-style:italic}
+.state .meta{margin-top:40px;display:flex;gap:40px;flex-wrap:wrap;font:400 14px/1.5 var(--type);color:var(--mute)}
+.state .meta b{display:block;font:italic 400 44px/1 var(--serif);color:var(--ink)}
+
+/* ---------- rooms: strung price tags ---------- */
+.rooms{background:var(--paper);padding:120px 0 140px;position:relative}
+.rooms::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 46px,rgba(110,26,28,.05) 46px 47px);pointer-events:none}
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:60px;flex-wrap:wrap}
+.head h2{font:400 clamp(40px,5.6vw,84px)/.95 var(--serif);margin:0;letter-spacing:-.02em}
+.head h2 i{color:var(--oxblood)}
+.head p{max-width:38ch;margin:0;color:var(--mute)}
+.collage{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:70px;gap:18px;position:relative}
+.collage figure{margin:0;position:relative}
+.collage .ph{height:100%;overflow:hidden;box-shadow:0 30px 50px -30px rgba(33,26,22,.6)}
+.collage .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.collage figure:hover img{transform:scale(1.05)}
+.pt{position:absolute;z-index:2;background:var(--cream);font:400 13px/1.3 var(--type);padding:8px 12px 8px 22px;clip-path:polygon(12px 0,100% 0,100% 100%,12px 100%,0 50%);box-shadow:0 6px 14px -6px rgba(0,0,0,.4);transform:rotate(var(--r,-4deg));transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.pt::before{content:"";position:absolute;left:7px;top:calc(50% - 3px);width:6px;height:6px;border-radius:50%;background:var(--oxblood)}
+.collage figure:hover .pt{transform:rotate(0) translateY(-4px)}
+.c1{grid-column:1/6;grid-row:span 7}.c1 .pt{left:-10px;bottom:24px}
+.c2{grid-column:6/10;grid-row:span 5;margin-top:60px}.c2 .pt{right:-8px;top:18px;--r:5deg}
+.c3{grid-column:10/13;grid-row:span 4}.c3 .pt{left:10px;bottom:-12px}
+.c4{grid-column:10/13;grid-row:span 4}.c4 .pt{right:12px;bottom:14px;--r:3deg}
+.c5{grid-column:2/7;grid-row:span 5}.c5 .pt{right:-12px;top:30px;--r:-6deg}
+.c6{grid-column:7/12;grid-row:span 5;margin-top:-40px}.c6 .pt{left:-10px;bottom:30px;--r:4deg}
+@media (max-width:820px){
+  .collage{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-auto-rows:auto;gap:12px}
+  .collage figure{grid-column:auto!important;grid-row:auto!important;margin:0!important}
+  .collage .ph{aspect-ratio:4/5}.c1{grid-column:1/3!important}.c1 .ph{aspect-ratio:4/3}
+  .pt{font-size:11.5px}
+}
+
+/* ---------- penny candy counter ---------- */
+.candy{background:var(--slate);color:var(--cream);padding:130px 0;position:relative;overflow:hidden}
+.candy::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 80% 10%,rgba(217,178,106,.18),transparent 70%)}
+.candy .grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:60px;align-items:center;position:relative}
+.candy h2{font:400 clamp(40px,5.4vw,80px)/.95 var(--serif);margin:0 0 20px;letter-spacing:-.02em}
+.candy h2 i{color:var(--brass-2)}
+.candy p{color:#d6cbb8;max-width:42ch}
+.candy .photo{position:relative;margin-top:34px;max-width:440px}
+.candy .photo img{aspect-ratio:4/3;object-fit:cover;width:100%;border:8px solid var(--cream);transform:rotate(-2deg);box-shadow:0 30px 50px -24px #000}
+.counter{background:linear-gradient(#3b4757,#2a3340);border:1px solid rgba(217,178,106,.35);border-radius:6px;padding:28px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 40px 60px -40px #000}
+.jars{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.jar{appearance:none;border:0;background:none;color:inherit;cursor:pointer;padding:0;display:flex;flex-direction:column;align-items:center;gap:8px;font:400 12px/1.2 var(--type);text-align:center}
+.jar .glass{position:relative;width:100%;aspect-ratio:3/4;border-radius:14px 14px 18px 18px;background:linear-gradient(90deg,rgba(255,255,255,.18),rgba(255,255,255,.04) 30%,rgba(255,255,255,.02) 70%,rgba(255,255,255,.14));border:1.5px solid rgba(255,255,255,.3);overflow:hidden;transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+.jar .glass::before{content:"";position:absolute;left:12%;right:12%;top:-6px;height:16px;border-radius:5px;background:var(--brass);box-shadow:0 2px 0 #7d5c25}
+.jar .fill{position:absolute;inset:auto 6px 6px;height:var(--h,62%);border-radius:4px 4px 12px 12px;background:radial-gradient(circle at 20% 30%,var(--a) 0 7px,transparent 8px) 0 0/22px 20px,radial-gradient(circle at 70% 70%,var(--b) 0 6px,transparent 7px) 0 0/18px 18px,var(--c);transition:height .4s cubic-bezier(.2,.8,.2,1)}
+.jar:hover .glass{transform:translateY(-4px) rotate(-2deg)}
+.jar:active .glass{transform:scale(.96)}
+.jar[aria-pressed="true"] .glass{border-color:var(--brass-2);box-shadow:0 0 0 3px rgba(217,178,106,.25)}
+.bag{margin-top:24px;display:grid;grid-template-columns:110px 1fr;gap:20px;align-items:center;border-top:1px dashed rgba(244,234,214,.3);padding-top:22px}
+.bag .sack{position:relative;height:120px;background:linear-gradient(#c9a878,#a8875a);clip-path:polygon(8% 12%,14% 0,22% 12%,30% 0,38% 12%,46% 0,54% 12%,62% 0,70% 12%,78% 0,86% 12%,92% 0,92% 100%,8% 100%);display:grid;place-items:center;color:#4b3620;font:400 13px/1.1 var(--type);text-align:center}
+.bag .sack b{display:block;font:italic 600 38px/1 var(--serif)}
+.bag .sack.pop{animation:pop .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes pop{40%{transform:scale(1.08) rotate(-2deg)}}
+.bag ul{list-style:none;margin:0;padding:0;font:400 14px/1.6 var(--type);color:#e8dcc6;min-height:4.8em}
+.bag .note{font-size:12.5px;color:#a99d8a;margin:10px 0 0}
+.bag button.clear{margin-top:10px;background:none;border:1px solid rgba(244,234,214,.4);color:var(--cream);font:600 12px/1 var(--sans);padding:8px 12px;cursor:pointer;border-radius:2px}
+@media (max-width:900px){.candy .grid{grid-template-columns:1fr}.jars{grid-template-columns:repeat(4,1fr);gap:10px}}
+@media (max-width:520px){.jars{gap:8px}.jar{font-size:10px}.counter{padding:18px}.board{padding:20px;font-size:14px}.row{grid-template-columns:1fr 1.1fr .8fr}.row .st{font-size:10px}}
+
+/* ---------- scene ---------- */
+.scene .shade{background:linear-gradient(180deg,rgba(33,26,22,.15),rgba(33,26,22,.7))}
+.scene .cap{color:var(--cream);text-align:center;font:400 clamp(36px,5.4vw,80px)/1 var(--serif);max-width:16ch;margin:0;padding:0 5vw}
+.scene .cap small{display:block;font:400 16px/1.5 var(--type);margin-top:18px;color:#efe3cc;letter-spacing:.03em}
+
+/* ---------- estates ---------- */
+.estates{padding:140px 0;background:var(--cream)}
+.estates .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px}
+.eh{font:400 clamp(40px,5.4vw,80px)/.95 var(--serif);letter-spacing:-.02em;margin:16px 0 0}.eh i{color:var(--oxblood)}
+.steps{list-style:none;margin:40px 0 0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:70px 1fr;gap:10px;padding:22px 0;border-top:1px solid rgba(33,26,22,.18)}
+.steps li::before{content:counter(s,upper-roman);font:italic 400 40px/1 var(--serif);color:var(--oxblood)}
+.steps b{font:600 18px/1.3 var(--sans);display:block;margin-bottom:4px}
+.steps span{color:var(--mute)}
+form.lot{background:var(--paper);padding:34px;position:relative;box-shadow:0 30px 60px -40px rgba(33,26,22,.7)}
+form.lot::before{content:"";position:absolute;inset:10px;border:1px solid rgba(110,26,28,.3);pointer-events:none}
+form.lot h3{font:italic 400 34px/1.05 var(--serif);margin:0 0 8px}
+form.lot p.sub{margin:0 0 22px;color:var(--mute);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 20px;border:0;padding:0}
+.chips legend{font:600 13px/1 var(--sans);margin-bottom:10px;letter-spacing:.04em}
+.chips label{position:relative}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-block;font:400 14px/1 var(--type);padding:10px 13px;border:1px solid rgba(33,26,22,.35);cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.chips input:checked+span{background:var(--oxblood);color:var(--cream);border-color:var(--oxblood)}
+.chips input:focus-visible+span{outline:2px dashed var(--brass);outline-offset:2px}
+.chips span:active{transform:scale(.96)}
+.field{display:block;margin-bottom:16px}
+.field span{display:block;font:600 13px/1 var(--sans);margin-bottom:8px;letter-spacing:.04em}
+.field input,.field textarea,.field select{width:100%;font:400 16px/1.4 var(--sans);padding:12px 14px;border:1px solid rgba(33,26,22,.35);background:var(--cream);color:var(--ink);border-radius:0}
+.field textarea{min-height:90px;resize:vertical}
+form.lot .btn{border-color:var(--oxblood);background:var(--oxblood);color:var(--cream);cursor:pointer;width:100%;justify-content:center}
+form.lot .out{font:400 13px/1.4 var(--type);color:var(--mute);margin:12px 0 0;min-height:1.4em}
+@media (max-width:900px){.estates .grid{grid-template-columns:1fr;gap:40px}}
+
+/* ---------- words ---------- */
+.words{background:var(--oxblood);color:var(--cream);padding:130px 0}
+.words h2{font:400 14px/1 var(--type);letter-spacing:.2em;text-transform:uppercase;color:var(--brass-2);margin:0 0 50px}
+.quotes{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:44px}
+.quotes blockquote{margin:0;font:400 20px/1.45 var(--serif)}
+.quotes blockquote:first-child{font-size:clamp(26px,2.6vw,36px);line-height:1.2;font-style:italic}
+.quotes cite{display:block;margin-top:16px;font:400 13px/1 var(--type);font-style:normal;color:var(--brass-2)}
+.stars{font:italic 400 clamp(80px,12vw,180px)/.8 var(--serif);color:var(--brass-2);margin:70px 0 0;display:flex;align-items:baseline;gap:24px;flex-wrap:wrap}
+.stars small{font:400 15px/1.4 var(--type);color:#eadcc3;max-width:22ch}
+@media (max-width:900px){.quotes{grid-template-columns:1fr}}
+
+/* ---------- timetable ---------- */
+.visit{padding:130px 0 0;background:var(--cream)}
+.board{background:#1d1a17;color:#f2e6c9;padding:34px;border-radius:4px;box-shadow:0 0 0 6px #3a2f26,0 0 0 7px var(--brass),0 40px 70px -40px #000;font:400 17px/1 var(--type)}
+.board h3{display:flex;justify-content:space-between;margin:0 0 20px;font:400 13px/1 var(--type);letter-spacing:.22em;color:var(--brass-2)}
+.row{display:grid;grid-template-columns:1.2fr 1fr 1fr;padding:14px 0;border-top:1px solid rgba(242,230,201,.12);align-items:center}
+.row .st{font-size:13px;letter-spacing:.14em;text-align:right}
+.row.on{color:#fff}.row.on .st{color:#9fe0a8}
+.row.off{color:#7d7365}
+.row.today{background:rgba(217,178,106,.12);margin:0 -14px;padding-inline:14px}
+.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.vgrid h2{font:400 clamp(40px,5.4vw,80px)/.95 var(--serif);margin:0 0 24px;letter-spacing:-.02em}
+.vgrid h2 i{color:var(--oxblood)}
+.addr{font:400 19px/1.6 var(--sans);margin:0 0 26px}
+.addr a{font-weight:600}
+.vgrid .btn.solid{background:var(--oxblood);color:var(--cream);border-color:var(--oxblood)}
+.vgrid .btn.ghost{color:var(--ink);border-color:var(--ink)}
+.vgrid .btn.ghost:hover{background:var(--ink);color:var(--cream)}
+.strip{margin-top:110px;display:grid;grid-template-columns:2fr 1fr 1fr;height:340px}
+.strip img{width:100%;height:100%;object-fit:cover}
+@media (max-width:900px){.vgrid{grid-template-columns:1fr}.strip{grid-template-columns:1fr 1fr;height:220px}.strip img:first-child{grid-column:1/3}.strip{height:auto}.strip img{aspect-ratio:4/3}}
+footer{background:var(--ink);color:#bfb3a2;padding:44px 0;font-size:13.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{color:var(--cream);font:italic 600 18px/1 var(--serif)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="m-progress" aria-hidden="true"></div>
+<header class="top">
+  <a class="badge" href="#top" aria-label="Tink's Antiques, back to top">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3c4 3 9 3 12 2-1 8-1 15-12 24C5 20 5 13 4 5c3 1 8 1 12-2z" fill="none" stroke="#d9b26a" stroke-width="1.6"/><path d="M11 13h10M16 13v9" stroke="#f4ead6" stroke-width="1.6"/></svg>
+    <span><b>Tink's Antiques</b><small>Tamaqua · Est. on Railroad St</small></span>
+  </a>
+  <nav class="links" aria-label="Main">
+    <a href="#rooms">The shop</a><a href="#candy">Penny candy</a><a href="#estates">Estates</a><a href="#visit">Visit</a>
+    <a class="call" href="tel:+15704492094">Call<span class="hide-s"> (570) 449-2094</span></a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="pic"><img data-m="hero-img" src="img/t2.jpg" alt="Tink's Antiques' red carved sign on the building's blue front door" width="1125" height="2000" fetchpriority="high"></div>
+  <div class="copy" data-m="hero-copy">
+    <span class="eyebrow">28 South Railroad Street · Tamaqua, PA</span>
+    <h1>Tink's<br>Antiques<i>& collectables</i></h1>
+    <p class="lede">Used furniture, old treasures and a counter full of penny candy, in a historic building three doors from the tracks. We buy one piece or the whole estate.</p>
+    <div class="btns"><a class="btn solid" href="#visit">Plan a Saturday visit</a><a class="btn ghost" href="#estates">Selling an estate?</a></div>
+  </div>
+  <div class="tag" aria-live="polite"><div class="card"><span class="now" id="now">Open Fri–Sun</span><span id="nowsub">11 AM to 5 PM</span></div></div>
+  <div class="ticker" aria-hidden="true"><div><span>Used furniture</span><span>Collectables</span><span>Penny candy</span><span>Estate sales</span><span>Clean-outs</span><span>One piece or entire estates</span><span>Used furniture</span><span>Collectables</span><span>Penny candy</span><span>Estate sales</span><span>Clean-outs</span><span>One piece or entire estates</span></div></div>
+</section>
+
+<section class="state">
+  <div class="wrap">
+    <p data-m="words">Three days a week the lights come on, the door on Railroad Street opens, and a <em>step back in time</em> is priced fairly enough to take home.</p>
+    <div class="meta" data-m="rise">
+      <span><b>4.6</b>stars from 101 Google reviews</span>
+      <span><b>Fri–Sun</b>open 11 AM to 5 PM</span>
+      <span><b>1 or 1,000</b>pieces bought, one item or an estate</span>
+    </div>
+  </div>
+</section>
+
+<section class="rooms" id="rooms" aria-labelledby="rooms-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="rooms-h">Room by room,<br><i>shelf by shelf.</i></h2>
+      <p>Visitors say they could spend hours here. Glass cases of china and cobalt, brick walls hung with mirrors and prints, and a front window that changes with the seasons.</p>
+    </div>
+    <div class="collage">
+      <figure class="c1" data-m="reveal"><div class="ph"><img src="img/t1.jpg" alt="The shop's front porch with a wagon wheel, bunting and open doors" width="1600" height="900" loading="lazy"></div><figcaption class="pt">The front porch, Railroad St.</figcaption></figure>
+      <figure class="c2" data-m="reveal"><div class="ph"><img src="img/t5.jpg" alt="A tall glass display case full of glassware and china" width="1200" height="1600" loading="lazy"></div><figcaption class="pt">Glass cases · china & cobalt</figcaption></figure>
+      <figure class="c3" data-m="reveal"><div class="ph"><img src="img/t4.jpg" alt="A stained glass window with a Tiffany-style lamp and holiday figures" width="1600" height="1200" loading="lazy"></div><figcaption class="pt">Leaded glass, lamp lit</figcaption></figure>
+      <figure class="c4" data-m="reveal"><div class="ph"><img src="img/t3.jpg" alt="A red awning over the shop window at night" width="1600" height="900" loading="lazy"></div><figcaption class="pt">After dark in December</figcaption></figure>
+      <figure class="c5" data-m="reveal"><div class="ph"><img src="img/t6.jpg" alt="A wooden wagon wheel and vintage farm pieces beside a lamp" width="1600" height="1200" loading="lazy"></div><figcaption class="pt">Farmhouse & primitives</figcaption></figure>
+      <figure class="c6" data-m="reveal"><div class="ph"><img src="img/t7.jpg" alt="A brick wall hung with mirrors, prints and a gilded hutch" width="1600" height="1200" loading="lazy"></div><figcaption class="pt">Mirrors, frames, a gilded hutch</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="candy" id="candy" aria-labelledby="candy-h">
+  <div class="wrap grid">
+    <div data-m="rise">
+      <span class="eyebrow">The counter by the register</span>
+      <h2 id="candy-h">Penny candy,<br><i>still by the piece.</i></h2>
+      <p>Reviewers keep mentioning it: a long wall of the candy you remember, sold one piece at a time. Fill a pretend bag here, then come fill a real one.</p>
+      <div class="photo"><img src="img/t8.jpg" alt="Shelves stacked with boxes of old-fashioned penny candy" width="1600" height="1200" loading="lazy"></div>
+    </div>
+    <div class="counter" data-m="rise">
+      <div class="jars" id="jars"></div>
+      <div class="bag">
+        <div class="sack" id="sack"><span><b id="count">0</b>in the bag</span></div>
+        <div>
+          <ul id="list"><li>Tap a jar to drop one in.</li></ul>
+          <button class="clear" type="button" id="clear">Empty the bag</button>
+          <p class="note">Just for fun. What's on the real shelves changes, so stop by to see.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="scene" aria-label="Inside Tink's">
+  <div class="stage">
+    <div class="frame"><img src="img/t7.jpg" alt="" width="1600" height="1200" loading="lazy"></div>
+    <div class="shade"></div>
+    <p class="cap c1">Come for a lamp.<small>Stay for the whole back room.</small></p>
+    <p class="cap c2">Inexpensive to investment.<small>Everyday vintage next to real antiques, priced fairly either way.</small></p>
+    <p class="cap c3">Ask the owner.<small>Friendly, and knows where everything came from.</small></p>
+  </div>
+</section>
+
+<section class="estates" id="estates" aria-labelledby="est-h">
+  <div class="wrap grid">
+    <div data-m="rise">
+      <span class="eyebrow" style="color:var(--oxblood)">Buying · liquidations · clean-outs</span>
+      <h2 class="eh" id="est-h">One piece<br><i>or the entire estate.</i></h2>
+      <ol class="steps">
+        <li><div><b>Tell us what you have</b><span>A single dresser or a full house. Photos help, but a description works.</span></div></li>
+        <li><div><b>We take a look</b><span>Tink's comes out to see the pieces, or you bring them by the shop.</span></div></li>
+        <li><div><b>Sale or clean-out</b><span>We buy outright, run an estate sale, or clear the place out, whichever fits.</span></div></li>
+      </ol>
+    </div>
+    <form class="lot" id="lot" data-m="rise" novalidate>
+      <h3>Start a lot sheet</h3>
+      <p class="sub">Pick what you have and we'll write the email for you to send.</p>
+      <fieldset class="chips"><legend>What's in it?</legend>
+        <label><input type="checkbox" name="k" value="Furniture"><span>Furniture</span></label>
+        <label><input type="checkbox" name="k" value="Glass & china"><span>Glass & china</span></label>
+        <label><input type="checkbox" name="k" value="Lamps"><span>Lamps</span></label>
+        <label><input type="checkbox" name="k" value="Jewelry"><span>Jewelry</span></label>
+        <label><input type="checkbox" name="k" value="Tools & primitives"><span>Tools & primitives</span></label>
+        <label><input type="checkbox" name="k" value="Holiday decor"><span>Holiday decor</span></label>
+        <label><input type="checkbox" name="k" value="Toys & collectables"><span>Toys & collectables</span></label>
+      </fieldset>
+      <label class="field"><span>How much?</span>
+        <select name="size"><option>One piece</option><option>A room's worth</option><option>A whole house</option></select></label>
+      <label class="field"><span>Where is it? (town)</span><input name="town" autocomplete="address-level2" placeholder="Tamaqua"></label>
+      <label class="field"><span>Anything else</span><textarea name="note" placeholder="Grandmother's oak dining set, six chairs…"></textarea></label>
+      <button class="btn" type="submit">Write my email to Tink's</button>
+      <p class="out" id="out" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section class="words" aria-labelledby="w-h">
+  <div class="wrap">
+    <h2 id="w-h">What visitors say</h2>
+    <div class="quotes">
+      <blockquote data-m="rise">“A step back in time is definitely their large selection of penny candy.”<cite>Google review</cite></blockquote>
+      <blockquote data-m="rise">“The building is historic, it's full of fairly priced treasures and the owner is very friendly.”<cite>Google review</cite></blockquote>
+      <blockquote data-m="rise">“I could have spent hours looking at all the unique things they had.”<cite>Google review</cite></blockquote>
+    </div>
+    <p class="stars" data-m="rise">4.6<small>average across 101 reviews on Google Maps</small></p>
+  </div>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="v-h">
+  <div class="wrap vgrid">
+    <div data-m="rise">
+      <h2 id="v-h">Come by<br><i>this weekend.</i></h2>
+      <p class="addr">28 South Railroad Street<br>Tamaqua, PA 18252<br><a href="tel:+15704492094">(570) 449-2094</a> · <a href="mailto:tinks85@ptd.net">tinks85@ptd.net</a></p>
+      <div class="btns"><a class="btn solid" href="https://maps.google.com/?q=Tink's+Antiques+28+S+Railroad+St+Tamaqua+PA" target="_blank" rel="noopener">Get directions</a><a class="btn ghost" href="tel:+15704492094">Call the shop</a></div>
+    </div>
+    <div class="board" data-m="rise" aria-label="Opening hours">
+      <h3><span>DEPARTURES · HOURS</span><span id="clock">--:--</span></h3>
+      <div id="rows"></div>
+    </div>
+  </div>
+  <div class="strip" aria-hidden="true">
+    <img src="img/t1.jpg" alt="" width="1600" height="900" loading="lazy"><img src="img/t4.jpg" alt="" width="1600" height="1200" loading="lazy"><img src="img/t3.jpg" alt="" width="1600" height="900" loading="lazy">
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><b>Tink's Antiques</b> · 28 S Railroad St, Tamaqua, PA</span>
+    <span>Preview concept by Clearpath Web Design. Photos posted on Google Maps by visitors and the shop, to be replaced with the owner's own.</span>
+  </div>
+</footer>
+
+<script src="motion.js"></script>
+<script>
+(function(){
+  // ---- open / closed, in shop time ----
+  var days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  var open={0:[11,17],5:[11,17],6:[11,17]};
+  function nowET(){var s=new Date().toLocaleString('en-US',{timeZone:'America/New_York'});return new Date(s)}
+  function fmt(h){return (h>12?h-12:h)+(h>=12?' PM':' AM')}
+  function paint(){
+    var d=nowET(),day=d.getDay(),h=d.getHours()+d.getMinutes()/60,o=open[day];
+    var isOpen=o&&h>=o[0]&&h<o[1];
+    var now=document.getElementById('now'),sub=document.getElementById('nowsub');
+    if(isOpen){now.textContent='Open now';now.className='now open';sub.textContent='Until 5 PM today'}
+    else{var n=day,k=0;do{n=(n+1)%7;k++}while(!open[n]);if(o&&h<o[0]){n=day;k=0}
+      now.textContent='Closed now';now.className='now shut';sub.textContent='Opens '+(k===0?'today':k===1?'tomorrow':days[n])+', 11 AM'}
+    document.getElementById('clock').textContent=d.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'});
+    var rows='';for(var i=0;i<7;i++){var x=(i+1)%7,oo=open[x];
+      rows+='<div class="row '+(oo?'on':'off')+(x===day?' today':'')+'"><span>'+days[x].toUpperCase()+'</span><span>'+(oo?fmt(oo[0])+' – '+fmt(oo[1]):'—')+'</span><span class="st">'+(x===day&&isOpen?'NOW BOARDING':oo?'ON TIME':'NO SERVICE')+'</span></div>'}
+    document.getElementById('rows').innerHTML=rows;
+  }
+  paint();setInterval(paint,30000);
+
+  // ---- penny candy jars ----
+  var jars=[['Root beer barrels','#8a4b1c','#c97a35','#5e2f10'],['Mary Janes','#e9c46a','#b5651d','#d9a441'],['Swedish Fish','#d62828','#f25c54','#9d0208'],['Atomic Fireballs','#e63946','#ff9f1c','#9e1b1b'],['Bit-O-Honey','#e9d8a6','#ca9b52','#b07d3a'],['Squirrel Nut Zippers','#a0522d','#f4e1c1','#6f3b1e'],['Tootsie Rolls','#4a2c1a','#7b4a2e','#2e1a0e'],['Wax bottles','#4cc9f0','#f72585','#7209b7']];
+  var box=document.getElementById('jars'),bag={},total=0,sack=document.getElementById('sack');
+  jars.forEach(function(j,i){var b=document.createElement('button');b.type='button';b.className='jar';b.setAttribute('aria-pressed','false');
+    b.innerHTML='<span class="glass"><span class="fill" style="--a:'+j[1]+';--b:'+j[2]+';--c:'+j[3]+';--h:'+(52+((i*13)%30))+'%"></span></span><span>'+j[0]+'</span>';
+    b.addEventListener('click',function(){bag[j[0]]=(bag[j[0]]||0)+1;total++;b.setAttribute('aria-pressed','true');var f=b.querySelector('.fill');f.style.setProperty('--h',Math.max(18,parseFloat(f.style.getPropertyValue('--h'))-4)+'%');render();sack.classList.remove('pop');void sack.offsetWidth;sack.classList.add('pop')});
+    box.appendChild(b)});
+  function render(){document.getElementById('count').textContent=total;var l=document.getElementById('list');
+    var k=Object.keys(bag);l.innerHTML=k.length?k.map(function(n){return '<li>'+bag[n]+' × '+n+'</li>'}).join(''):'<li>Tap a jar to drop one in.</li>'}
+  document.getElementById('clear').addEventListener('click',function(){bag={};total=0;document.querySelectorAll('.jar').forEach(function(b,i){b.setAttribute('aria-pressed','false');b.querySelector('.fill').style.setProperty('--h',(52+((i*13)%30))+'%')});render()});
+
+  // ---- estate lot sheet -> email ----
+  document.getElementById('lot').addEventListener('submit',function(e){e.preventDefault();var f=e.target;
+    var k=[].map.call(f.querySelectorAll('input[name=k]:checked'),function(x){return x.value});
+    var body='Hi Tink\'s,\n\nI have '+f.size.value.toLowerCase()+' to sell'+(f.town.value?' in '+f.town.value:'')+'.\n'+(k.length?'It includes: '+k.join(', ')+'.\n':'')+(f.note.value?'\n'+f.note.value+'\n':'')+'\nCould you take a look?\n';
+    document.getElementById('out').textContent='Opening your email app with the details filled in…';
+    location.href='mailto:tinks85@ptd.net?subject='+encodeURIComponent('Estate / pieces to sell: '+f.size.value)+'&body='+encodeURIComponent(body)});
+})();
+</script>
+</body>
+</html>
