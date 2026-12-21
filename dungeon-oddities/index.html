@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0c1a14">
+<title>Dungeon Oddities, antiques and oddities in Oley, PA</title>
+<meta name="description" content="Vintage oddities, taxidermy, books and work by local artists in an old stone house at 6 Cricket Slope Dr, Oley, PA. Open Saturday 11 to 6 and Sunday 12 to 5.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+:root{
+  --pine:#12291f;      /* the shop's wall */
+  --pit:#0b1712;       /* the wall with the lights off */
+  --bone:#e4dfcb;      /* enamel */
+  --bone-dim:#b9bca6;
+  --ink:#171510;
+  --brass:#c9a357;
+  --ox:#5a1719;
+  --slab:Rokkitt,Rockwell,serif;
+  --read:Spectral,Georgia,serif;
+  --out:cubic-bezier(.23,1,.32,1);
+  --edge:clamp(20px,5vw,84px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--pit);scrollbar-color:#6d5a30 var(--pit)}
+body{margin:0;background:var(--pine);color:var(--bone);font:400 19px/1.55 var(--read);-webkit-font-smoothing:antialiased}
+h1,h2,p,ul,ol,dl,dd,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+img{display:block;width:100%;height:auto}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.2em}
+h2{font:800 clamp(44px,6.4vw,92px)/.9 var(--slab);letter-spacing:-.015em;text-wrap:balance}
+::selection{background:var(--brass);color:var(--ink)}
+:focus-visible{outline:3px solid var(--brass);outline-offset:4px}
+figcaption{font-size:16px;line-height:1.45;color:var(--bone-dim)}
+.enamel{background:#ddd9c5 url(img/enamel-wide.jpg) center/100% 100%;color:var(--ink)}
+
+/* ---------- 1. the exam ---------- */
+.exam{position:relative;height:max(100svh,720px);max-height:1180px;overflow:hidden;background:var(--pit);isolation:isolate}
+.exam .room{position:absolute;inset:-4%;width:108%;height:108%;object-fit:cover;object-position:0 50%;z-index:-2;filter:saturate(1.2)}
+.exam::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,14,10,.35),rgba(6,14,10,.05) 45%,rgba(6,14,10,.5))}
+#wheel{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}
+#wheel.held{cursor:grabbing}
+
+/* the wall chart */
+.chart{position:absolute;left:var(--edge);top:0;width:var(--cw);height:var(--ch);
+  --cw:min(33vw,58svh,560px);--ch:calc(var(--cw)*1.36);margin-top:max(26px,calc((100svh - var(--ch))*.38));
+  container-type:inline-size;background:#ddd9c5 url(img/enamel-chart.jpg) center/100% 100%;border-radius:7px;color:var(--ink);
+  box-shadow:0 0 0 1px #241d15,0 2px 0 1px #0a0806,10px 26px 44px -4px rgba(0,0,0,.72),4px 8px 12px rgba(0,0,0,.4)}
+.chart h1{position:absolute;inset:0;margin:0;font:900 10cqw/1 var(--slab)}
+.chart .line{position:absolute;left:0;right:0;display:flex;justify-content:center;align-items:center;line-height:1}
+.chart .line i{font-style:normal;display:block}
+.chart .l1{top:5.5cqw;font-size:52cqw;height:36cqw}
+.chart .l2{top:45.5cqw;font-size:34cqw;height:24cqw;gap:8cqw}
+.chart .l3{top:74cqw;font-size:23cqw;height:16cqw;gap:5cqw}
+.chart .l4{top:95.5cqw;font-size:14.6cqw;height:11cqw;gap:1.9cqw}
+.chart hr{position:absolute;left:8cqw;right:8cqw;height:1.5cqw;margin:0;border:0}
+.chart .green{top:92cqw;background:#1f4a35}
+.chart .red{top:109cqw;background:#7a2023}
+.chart .small{position:absolute;left:7cqw;right:7cqw;top:114cqw;text-align:center}
+.chart .small b{display:block;font:800 5.7cqw/1.15 var(--slab)}
+.chart .small span{display:block;font:500 max(13px,3.9cqw)/1.25 var(--slab);margin-top:1.6cqw}
+.screw{position:absolute;width:13px;height:13px;border-radius:50%;
+  background:linear-gradient(38deg,transparent 44%,#2b1f0c 45% 55%,transparent 56%),radial-gradient(circle at 34% 28%,#fbe7b0,#b98f45 45%,#5c4218 90%);
+  box-shadow:0 1px 2px rgba(0,0,0,.7),0 0 0 1px rgba(40,26,8,.6)}
+.screw:nth-of-type(2n){rotate:64deg}
+.s1{left:11px;top:11px}.s2{right:11px;top:11px}.s3{left:11px;bottom:11px}.s4{right:11px;bottom:11px}
+
+/* the examiner's panel under the lens */
+.panel{position:absolute;left:var(--px);top:var(--py);width:var(--pw);translate:-50% 0;padding:18px 26px 20px;border-radius:9px;text-align:center;
+  background:linear-gradient(168deg,#2b312d,#151a17 34%,#0c100e 78%,#1a201c);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.2),inset 0 0 0 1px rgba(0,0,0,.8),inset 0 0 0 5px #141916,inset 0 0 0 6px #8d6f36,0 18px 34px rgba(0,0,0,.62),0 3px 6px rgba(0,0,0,.5)}
+.panel h2{font:800 25px/1.1 var(--slab);letter-spacing:0}
+.keys{display:flex;gap:12px;justify-content:center;margin-top:12px}
+.key{flex:1;min-height:50px;border:0;border-radius:6px;cursor:pointer;color:#20170a;font:800 23px/1 var(--slab);padding:4px 10px 0;
+  text-shadow:0 1px 0 rgba(255,240,196,.55);
+  background:repeating-linear-gradient(90deg,rgba(70,45,8,.07) 0 1px,transparent 1px 3px),linear-gradient(178deg,#f3dba0,#cfa556 38%,#b3873a 70%,#d9b469);
+  box-shadow:inset 0 1px 0 #fff3cf,inset 0 -2px 2px rgba(80,50,10,.55),0 5px 0 #5f4519,0 8px 10px rgba(0,0,0,.6);
+  transition:transform 130ms var(--out),box-shadow 130ms var(--out),filter 160ms ease}
+.key:active,.key[aria-pressed=true]{transform:translateY(4px);filter:brightness(1.1);box-shadow:inset 0 1px 0 #fff3cf,inset 0 2px 5px rgba(80,50,10,.45),0 1px 0 #5f4519,0 2px 4px rgba(0,0,0,.6)}
+.key.next{flex:1.35}
+.said{min-height:3em;margin-top:15px;font-size:18px;line-height:1.45;text-wrap:balance}
+@media (hover:hover) and (pointer:fine){.key:hover{filter:brightness(1.07)}}
+
+/* ---------- 2. the room, corrected ---------- */
+.corrected{background:var(--pit)}
+.corrected img{max-width:1800px;margin:auto}
+.corrected div{display:grid;grid-template-columns:1.15fr 1fr;gap:28px clamp(32px,7vw,120px);padding:clamp(44px,6vw,88px) var(--edge) clamp(64px,8vw,120px);align-items:start}
+.corrected p{max-width:34em;font-size:21px}
+
+/* ---------- 3. what's on the shelves, as an acuity chart ---------- */
+.shelf{box-shadow:inset 0 0 0 1px #241d15,0 0 40px rgba(0,0,0,.6);z-index:1;padding:clamp(64px,8vw,116px) var(--edge) clamp(60px,7vw,104px);text-align:center;container-type:inline-size;position:relative}
+.shelf h2{font:500 clamp(22px,2.3vw,30px)/1.2 var(--slab);letter-spacing:0}
+.shelf ol{margin-top:clamp(18px,2.4vw,34px);font-family:var(--slab);font-weight:900}
+.shelf li{font-size:max(var(--min),var(--s));line-height:.98;letter-spacing:.035em;padding-top:.09em}
+.shelf p{max-width:33em;margin:clamp(28px,3.4vw,48px) auto 0;font-size:18px}
+
+/* ---------- 4. mantel, stock that moves ---------- */
+.mantel{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);background:var(--pine)}
+.mantel .big{height:100%;overflow:hidden}
+.mantel .big img{height:100%;object-fit:cover}
+.mantel .side{padding:clamp(56px,8vw,130px) var(--edge) clamp(48px,6vw,90px) clamp(32px,5vw,80px);display:flex;flex-direction:column;justify-content:space-between;gap:56px}
+.mantel .side p{margin-top:26px;max-width:29em}
+.mantel figure.plates{max-width:440px}
+.mantel figcaption{margin-top:12px}
+
+/* ---------- 5. the cats ---------- */
+.cats{background:#070d0a;padding:clamp(70px,9vw,140px) var(--edge);position:relative;overflow:hidden}
+.pair{display:grid;grid-template-columns:repeat(2,auto);justify-content:space-between;align-items:end;gap:40px}
+.cat svg{display:block;width:clamp(170px,27vw,460px);height:auto;margin-bottom:clamp(14px,2vw,28px);overflow:visible}
+.cat b{display:block;font:900 clamp(60px,13.4vw,230px)/.8 var(--slab);letter-spacing:-.02em;color:#e9e4d0}
+.cat:nth-child(2){padding-bottom:clamp(0px,6vw,100px)}
+.cats p{max-width:27em;margin:clamp(36px,3vw,48px) 0 0 auto;font-size:21px}
+.lid{transition:transform 110ms ease-out}
+.iris{transition:transform 420ms var(--out)}
+
+/* ---------- 6. look up ---------- */
+.up{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);background:var(--pit)}
+.up img{aspect-ratio:4/4.6;object-fit:cover;object-position:50% 70%}
+.up div{padding:clamp(56px,7vw,110px) clamp(28px,4vw,64px) clamp(56px,7vw,110px) var(--edge);display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.up h2{font-size:clamp(52px,8.2vw,140px);line-height:.84}
+.up p{margin-top:24px;max-width:25em}
+
+/* ---------- 7. the owners ---------- */
+.owners{background:var(--ox);padding:clamp(72px,9vw,140px) var(--edge)}
+.owners h2{font-size:clamp(58px,13.1vw,240px);line-height:.8;white-space:nowrap;margin-left:-.03em}
+.owners ul{display:grid;grid-template-columns:1.5fr 1.15fr .95fr;gap:28px clamp(28px,4.5vw,76px);margin-top:clamp(40px,5vw,72px);align-items:start}
+.owners li:nth-child(1){font-size:30px;line-height:1.36}
+.owners li:nth-child(2){font-size:23px;line-height:1.48}
+.owners li:nth-child(3){font-size:18px;line-height:1.55}
+.owners .src{margin-top:clamp(32px,3.4vw,52px);font-size:16px;color:#e6cdbf}
+
+/* ---------- 8. counter ---------- */
+.counter{background:var(--pine);padding:clamp(56px,7vw,110px) 0 0}
+.counter figure{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:clamp(24px,3vw,48px);align-items:stretch;padding-right:var(--edge)}
+.counter figure img{max-width:1800px}
+.counter figcaption{font-size:18px;color:var(--bone);display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:6px}
+.counter figcaption h2{font-size:clamp(44px,5vw,84px);margin:-.1em 0 18px}
+
+/* ---------- 9. the house ---------- */
+.house{background:var(--pine);padding-top:clamp(64px,8vw,120px)}
+.house div{padding:0 var(--edge) 34px;display:flex;justify-content:space-between;align-items:end;gap:28px 60px;flex-wrap:wrap}
+.house p{max-width:29em}
+.house img{max-width:1690px;margin:auto}
+
+/* ---------- 10. hours chart and prescription ---------- */
+.visit{background:var(--pit);padding:clamp(56px,7vw,104px) var(--edge) clamp(64px,8vw,120px);display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:clamp(28px,3.4vw,56px);align-items:center}
+.hours{position:relative;border-radius:8px;padding:clamp(40px,4.4vw,68px) 6% clamp(34px,3.6vw,54px);text-align:center;container-type:inline-size;box-shadow:0 0 0 1px #241d15,0 26px 50px rgba(0,0,0,.6)}
+.hours h2{font:500 clamp(20px,1.9vw,26px)/1.2 var(--slab);letter-spacing:0}
+.hours ul{display:flex;flex-direction:column;font-family:var(--slab);margin-top:14px}
+.hours li{display:flex;flex-direction:column;align-items:center;line-height:.95;text-transform:uppercase}
+.hours li b{font-weight:900}
+.hours li span{font-weight:800}
+/* the list is written Monday first; the chart puts the open days on top */
+.hours li:nth-child(6){order:1}.hours li:nth-child(6) b{font-size:17.6cqw;letter-spacing:.02em}.hours li:nth-child(6) span{font-size:8.6cqw;color:#7a2023}
+.hours li:nth-child(7){order:2;margin-top:2.6cqw}.hours li:nth-child(7) b{font-size:12.4cqw;letter-spacing:.05em}.hours li:nth-child(7) span{font-size:6.6cqw;color:#1f4a35}
+.hours li.off{order:3;flex-direction:row;justify-content:center;gap:.7em;letter-spacing:.12em;user-select:none}
+.hours li.off:nth-child(1){margin-top:3.4cqw;font-size:4.6cqw;filter:blur(2.4px)}
+.hours li.off:nth-child(2){margin-top:1.2cqw;font-size:4cqw;filter:blur(2.5px)}
+.hours li.off:nth-child(3){margin-top:1.1cqw;font-size:3.4cqw;filter:blur(2.6px)}
+.hours li.off:nth-child(4){margin-top:1cqw;font-size:2.9cqw;filter:blur(2.7px)}
+.hours li.off:nth-child(5){margin-top:.9cqw;font-size:2.5cqw;filter:blur(2.8px)}
+.hours p{margin-top:22px;font-size:17px}
+.slip{background:#efebdc;color:var(--ink);padding:34px 32px 30px;rotate:1.4deg;box-shadow:0 22px 40px rgba(0,0,0,.55),0 2px 4px rgba(0,0,0,.4);position:relative}
+.slip h2{font:800 34px/1 var(--slab);letter-spacing:0;padding-bottom:16px;border-bottom:3px double #6b2224;color:#6b2224}
+.slip dl{display:grid}
+.slip dt{font:500 16px/1.2 var(--slab);color:#5b5341;padding-top:16px}
+.slip dd{padding:2px 0 10px;border-bottom:1px solid #b5ad95;font-size:20px;line-height:1.4}
+.slip a.do{display:block;width:fit-content;padding:9px 0 7px;font-weight:600}
+.slip a.do:hover{color:#6b2224}
+.slip .tel{font:800 32px/1 var(--slab);letter-spacing:.005em;text-decoration-thickness:2px}
+.slip .fine{margin-top:16px;font-size:16px;line-height:1.45}
+
+footer{background:var(--pit);border-top:1px solid #24382e;padding:26px var(--edge) 32px;font-size:15px;color:var(--bone-dim)}
+
+/* photos pull into focus as they come up the screen */
+@media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){
+  .pull{overflow:hidden}
+  .pull img{animation:pull linear both;animation-timeline:view();animation-range:entry 5% cover 38%}
+  @keyframes pull{from{filter:blur(16px);transform:scale(1.05)}70%{filter:blur(2px)}to{filter:blur(0);transform:none}}
+}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.key,.lid,.iris{transition:none}}
+
+@media (min-width:861px){.fold{display:none}}
+
+/* ---------- phone and narrow tablet ---------- */
+@media (max-width:860px){
+  body{font-size:18px}
+  .exam{height:max(100svh,850px);max-height:940px}
+  .chart{--cw:min(calc(100vw - 40px),420px);--ch:calc(var(--cw)*.86);left:50%;translate:-50% 0;margin-top:14px;background-image:url(img/enamel-wide.jpg)}
+  .chart .l1{top:4.5cqw;font-size:28cqw;height:19cqw}
+  .chart .l2{top:26.5cqw;font-size:21.5cqw;height:15cqw;gap:5cqw}
+  .chart .l3{top:44.5cqw;font-size:16.5cqw;height:11.5cqw;gap:3.6cqw}
+  .chart .l4{top:60.5cqw;font-size:12.6cqw;height:9cqw;gap:1.7cqw}
+    .chart .green{top:57.4cqw;height:1.3cqw}.chart .red{top:71cqw;height:1.3cqw}
+  .chart .small{top:74.2cqw}
+  .chart .small b{font-size:4.9cqw}.chart .small span{display:none}
+  .panel{padding:15px 18px 15px}
+  .panel h2{font-size:22px}.keys{margin-top:9px;gap:9px}.key{font-size:21px;padding-inline:6px}
+  .said{font-size:17px;margin-top:13px;line-height:1.38;min-height:4.14em}
+
+  .corrected img{height:62svh;width:100%;object-fit:cover;object-position:36% 50%}
+  .corrected div{grid-template-columns:1fr}
+  .corrected p{font-size:19px}
+  .shelf{padding-inline:16px}
+  .mantel{grid-template-columns:1fr}
+  .mantel .big img{height:auto;aspect-ratio:4/4.7;object-position:50% 40%}
+  .mantel .side{padding:48px var(--edge) 64px;gap:44px}
+  .pair{grid-template-columns:1fr;gap:56px}
+  .cat b{font-size:21vw}
+  .cat:nth-child(2){justify-self:end;padding:0}
+  .cat svg{width:52vw}
+  .up{grid-template-columns:1fr}
+  .up div{order:-1;padding-bottom:36px}.up h2{font-size:17vw}
+  .owners h2{font-size:24vw;line-height:.84}
+  .owners ul{grid-template-columns:1fr;gap:24px}
+  .owners li:nth-child(1){font-size:24px}
+  .counter figure{grid-template-columns:1fr;padding:0}
+  .cats p{margin-left:0;font-size:19px}
+  .counter figcaption{padding:0 var(--edge);order:-1}
+  .counter figure img{height:56svh;object-fit:cover;object-position:62% 50%}
+  .house img{height:52svh;object-fit:cover;object-position:27% 50%}
+  .visit{grid-template-columns:1fr;padding-inline:20px;gap:44px}
+  .hours{padding-inline:4%}
+  .hours li:nth-child(6) b{font-size:19.4cqw}.hours li:nth-child(6) span{font-size:9.6cqw}
+  .hours li:nth-child(7) b{font-size:14.6cqw}.hours li:nth-child(7) span{font-size:8cqw}
+  .hours li.off:nth-child(n){font-size:max(12.5px,4cqw);margin-top:5px}.hours li.off:nth-child(1){margin-top:16px;font-size:17px}.hours li.off:nth-child(2){font-size:15.5px}.hours li.off:nth-child(3){font-size:14px}
+  .slip{padding:28px 24px;margin-inline:4px}
+}
+</style>
+</head>
+<body>
+<main>
+
+<section class="exam" id="exam">
+  <img class="room" src="img/room-blurred.jpg" alt="">
+  <canvas id="wheel" aria-hidden="true"></canvas>
+
+  <div class="chart">
+    <h1 aria-label="Dungeon Oddities">
+      <span class="line l1" aria-hidden="true"><i>D</i></span>
+      <span class="line l2" aria-hidden="true"><i>U</i><i>N</i></span>
+      <span class="line l3" aria-hidden="true"><i>G</i><i>E</i><i>O</i><i>N</i></span>
+      <span class="line l4" aria-hidden="true"><i>O</i><i>D</i><i>D</i><i>I</i><i>T</i><i>I</i><i>E</i><i>S</i></span>
+    </h1>
+    <hr class="green" aria-hidden="true"><hr class="red" aria-hidden="true">
+    <p class="small"><b>Antiques, oddities and local art</b><span>Oley, Pennsylvania. Open weekends.</span></p>
+    <i class="screw s1"></i><i class="screw s2"></i><i class="screw s3"></i><i class="screw s4"></i>
+  </div>
+
+  <div class="panel" role="group" aria-labelledby="ask">
+    <h2 id="ask">Better one, or two?</h2>
+    <div class="keys">
+      <button class="key" type="button" data-slot="0" aria-pressed="false">One</button>
+      <button class="key" type="button" data-slot="1" aria-pressed="false">Two</button>
+      <button class="key next" type="button" data-next>Next pair</button>
+    </div>
+    <p class="said" id="said" aria-live="polite">Two. The optometrist’s sign, above a cabinet of old medicine bottles. He is not in.</p>
+  </div>
+</section>
+
+<section class="corrected">
+  <div class="pull" style="display:block;padding:0"><img src="img/room.jpg" width="1800" height="1013" alt="The main room: dark green walls, an OPTOMETRIST sign, a glass-front cabinet of bottles, a mounted bear, a hanging skeleton and a glass counter"></div>
+  <div>
+    <h2>This is the room with your eyes corrected</h2>
+    <p>Dungeon Oddities sells antiques and strange old things out of a stone house in Oley, next to work by local artists. The horseman, the skeleton and the doctor’s bag were all in the shop when this was taken. Prices are on the string tags.</p>
+  </div>
+</section>
+
+<section class="shelf enamel">
+  <h2>Read down to the smallest line you can</h2>
+  <ol>
+    <li style="--s:15.2cqw;--min:0px">TAXIDERMY</li>
+    <li style="--s:11.6cqw;--min:0px">OLD BOOKS</li>
+    <li style="--s:8.8cqw;--min:35px">JEWELRY</li>
+    <li style="--s:6.6cqw;--min:30px">ART PRINTS</li>
+    <li style="--s:4.7cqw;--min:26px">SCENTS</li>
+    <li style="--s:3.3cqw;--min:23px">STICKERS</li>
+    <li style="--s:2.4cqw;--min:20px">LOLLIPOPS</li>
+    <li style="--s:1.6cqw;--min:16px">MOTHMAN BUMPER STICKERS</li>
+  </ol>
+  <p>If you got to the Mothman bumper stickers, your eyes are fine and you should come in.</p>
+  <i class="screw s1"></i><i class="screw s2"></i><i class="screw s3"></i><i class="screw s4"></i>
+</section>
+
+<section class="mantel">
+  <div class="big pull"><img src="img/mantel.jpg" width="1350" height="1700" alt="A stone fireplace with a grinning witch bust, witch figures along the mantel, dried orange garland and a mounted deer head on the hearth" loading="lazy"></div>
+  <div class="side">
+    <div>
+      <h2>Different every weekend</h2>
+      <p>The stock changes from one weekend to the next, so what you see on this mantel may already be on somebody else’s. If something looks back at you, buy it then.</p>
+    </div>
+    <figure class="plates">
+      <img src="img/plates.jpg" width="680" height="568" alt="China plates in a glass cabinet, one lettered Home Sweet Haunted Home, one printed like a talking board" loading="lazy">
+      <figcaption>The china cabinet. The lower shelves are ruder.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="cats" id="cats">
+  <div class="pair">
+    <div class="cat" data-eyes="0"><b>Roxanne</b></div>
+    <div class="cat" data-eyes="1"><b>Ruby</b></div>
+  </div>
+  <p>The shop cats, and by most reviews the stars of the place. There is no photograph of either one here, so you will have to come and be looked at.</p>
+</section>
+
+<section class="up">
+  <div>
+    <h2>Now look up</h2>
+    <p>The beams in this room are covered in vines and hung with painted eggs, beads and one witch on a broom. The saints are on the shelves below. The wicker monkey has a price tag.</p>
+  </div>
+  <img src="img/ceiling.jpg" width="1350" height="1800" alt="A beamed ceiling covered in green vines with painted eggs hanging from it, above cabinets of religious statues and glassware" loading="lazy">
+</section>
+
+<section class="owners">
+  <h2>Karis <br class="fold">and Ivan</h2>
+  <ul>
+    <li>They own the place, and almost every review praises the two of them by name. The skulls come second.</li>
+    <li>Reviewers call the prices fair, which is not a given with antiques.</li>
+    <li>They also point out that the stock keeps changing, which is the reason to come twice.</li>
+  </ul>
+  <p class="src">Paraphrased from Google reviews. Rated 5.0 across 50 of them.</p>
+</section>
+
+<section class="counter">
+  <figure>
+    <img src="img/counter.jpg" width="1800" height="1085" alt="Crow paintings, a hare painting, animal skulls in gilt frames and under glass, a crystal candelabra and a shaving mirror on the glass counter" loading="lazy">
+    <figcaption>
+      <h2>Crows by the counter</h2>
+      <p>Paintings hang between the skulls. Some of the bones are framed, one is under a glass dome, and the business cards are in the white dish.</p>
+    </figcaption>
+  </figure>
+</section>
+
+<section class="house">
+  <div>
+    <h2>The stone house on Cricket Slope</h2>
+    <p>Look for the black sign out by the road. The house was dressed for October when this was taken.</p>
+  </div>
+  <img src="img/house.jpg" width="1690" height="1013" alt="The black Dungeon Oddities sign in a flower bed, with the old stone house behind it and spider webs over the front door" loading="lazy">
+</section>
+
+<section class="visit" id="visit">
+  <div class="hours enamel">
+    <h2>Which days can you read?</h2>
+    <ul data-hours></ul>
+    <p>Saturday and Sunday. We’re closed Monday to Friday.</p>
+    <i class="screw s1"></i><i class="screw s2"></i><i class="screw s3"></i><i class="screw s4"></i>
+  </div>
+  <div class="slip">
+    <h2>Your prescription</h2>
+    <dl>
+      <dt>Take</dt><dd>One visit, on a weekend. Repeat as needed.</dd>
+      <dt>Where</dt><dd>6 Cricket Slope Dr, Oley, PA 19547
+        <a class="do" href="https://www.google.com/maps/dir/?api=1&amp;destination=Dungeon+Oddities%2C+6+Cricket+Slope+Dr%2C+Oley%2C+PA+19547">Get directions</a></dd>
+      <dt>Questions</dt><dd><a class="do tel" href="tel:+14843661166">(484) 366-1166</a></dd>
+      <dt>Right now</dt><dd data-now></dd>
+    </dl>
+    <p class="fine">Christmas week may run differently, so call before you drive out.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+<p>Preview concept by Clearpath Web Design. Not the official Dungeon Oddities site yet. Photos were posted on Google Maps.</p>
+</footer>
+
+<script>window.HOURS=[[[12,17]],null,null,null,null,null,[[11,18]]] /* Sunday first */</script>
+<script src="hours.js"></script>
+<script src="wheel.js"></script>
+<script src="eyes.js"></script>
+</body>
+</html>

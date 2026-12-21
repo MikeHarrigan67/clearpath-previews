@@ -1,0 +1,704 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Captain Bones Bait and Tackle, Odessa, Delaware</title>
+<meta name="description" content="Bait, tackle and hunting supplies at 3195 S Dupont Hwy in Odessa, Delaware. Rig a line off the pegboard, see customers' catches, and get hours and directions.">
+<meta name="theme-color" content="#4a2f1b">
+<link rel="stylesheet" href="fonts.css">
+<style>
+/* ---------- tokens: pegboard, BAIT sign, June sky, river, swan note ---------- */
+:root{
+  --peg:#f3cf26; --peg-lit:#fbe162; --peg-deep:#d3a80f;
+  --ink:#2a1a06; --wood:#4a2f1b; --wood-dk:#2c1a0e;
+  --red:#a81f39; --plank:#efebdf;
+  --sky:#69a6e5; --sky-lt:#acd9ff;
+  --foam:#f3f1e2; --note:#74dd8b;
+  --lx:66%;      /* where the leader line hangs */
+  --gut:125px;   /* half the width of the column kept clear for it */
+  --pad:48px;
+  --p:24px;      /* pegboard hole pitch */
+  --out:cubic-bezier(.23,1,.32,1);
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:20px}
+body{position:relative;font:400 18px/1.55 Overpass,"Trebuchet MS",sans-serif;color:var(--ink);background:var(--wood-dk);overflow-x:hidden}
+@supports (overflow:clip){body{overflow-x:clip}}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2{font-family:Bevan,Rockwell,serif;font-weight:400;line-height:1.04;text-wrap:balance}
+h2{font-size:clamp(34px,4.3vw,66px);letter-spacing:-.01em}
+p{text-wrap:pretty;max-width:34em}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1.5px}
+ul{list-style:none;padding:0}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:3px}
+.water :focus-visible{outline-color:var(--foam)}
+::selection{background:var(--red);color:#fff}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+/* ---------- the pegboard ---------- */
+.board{
+  background:
+    radial-gradient(70% 60% at 30% 0,rgba(255,250,200,.62),transparent 70%),
+    radial-gradient(50% 55% at 86% 4%,rgba(255,250,200,.5),transparent 70%),
+    linear-gradient(90deg,transparent 0 calc(100% - 2px),rgba(90,62,0,.42) 0) 0 0/calc(var(--p)*26) 100%,
+    radial-gradient(circle at 50% 50%,#4b3300 0 2.1px,rgba(75,51,0,.35) 2.9px,transparent 3.4px) 0 0/var(--p) var(--p),
+    radial-gradient(circle at 50% 56%,rgba(255,250,210,.95) 0 3.3px,transparent 4.2px) 0 0/var(--p) var(--p),
+    linear-gradient(#f6d536,#e9c01b);
+}
+.wall{position:relative;min-height:max(100svh,850px);padding:46px 0 34px}
+/* dark ceiling trim, as over the shop's walls */
+.wall::before{content:"";position:absolute;inset:0 0 auto;height:22px;z-index:1;
+  background:repeating-linear-gradient(91deg,rgba(0,0,0,.18) 0 2px,transparent 2px 9px,rgba(255,220,170,.05) 9px 11px,transparent 11px 23px),linear-gradient(#5a3a23,#2f1c0f);
+  box-shadow:0 10px 18px rgba(70,45,0,.45)}
+/* the painted plank, lettered like the BAIT board on the highway */
+.sign{position:relative;margin-left:var(--pad);width:calc(var(--lx) - var(--pad) - var(--gut) + 30px);padding:26px 30px 18px;
+  transform:rotate(-1.1deg);
+  background:
+    radial-gradient(circle at 14px 14px,#8b8779 0 3px,rgba(0,0,0,.25) 3.5px 4.5px,transparent 5px),
+    radial-gradient(circle at calc(100% - 14px) 14px,#8b8779 0 3px,rgba(0,0,0,.25) 3.5px 4.5px,transparent 5px),
+    repeating-linear-gradient(1deg,rgba(120,110,80,.07) 0 1px,transparent 1px 5px,rgba(120,110,80,.05) 5px 6px,transparent 6px 13px),
+    linear-gradient(100deg,#f6f3ea,#e9e4d5 60%,#dcd6c4);
+  box-shadow:0 1px 0 #fff inset,0 -3px 0 #b9b29c inset,0 3px 3px rgba(80,55,0,.5),0 16px 22px rgba(80,55,0,.42)}
+h1{color:var(--red);font-size:min(5.2vw,92px);line-height:.98;white-space:nowrap;filter:url(#brush)}
+h1 span{display:inline-block}
+.sub{display:flex;gap:20px;align-items:center;justify-content:space-between;margin:20px 0 0 var(--pad);width:calc(var(--lx) - var(--pad) - var(--gut) + 30px);font-weight:700;font-size:20px;line-height:1.3}
+.sub p,.sub a{background:#fffdf4;box-shadow:0 1px 2px rgba(80,55,0,.55);padding:7px 13px 4px}
+.sub a{white-space:nowrap;font-weight:800;background:var(--red);color:#fff;text-decoration:none;padding:11px 16px 8px}
+@media (hover:hover){.sub a:hover{background:#8f1830}}
+
+/* pegs */
+.pegs{display:grid}
+.pegs.l{grid-template-columns:repeat(5,1fr);margin:20px 0 0 calc(var(--pad) - 12px);width:calc(var(--lx) - var(--pad) - var(--gut) + 42px)}
+.pegs.r{position:absolute;left:calc(var(--lx) + var(--gut));right:20px;bottom:22px;grid-template-columns:repeat(3,1fr)}
+.peg{position:relative;display:block;width:100%;height:clamp(178px,calc((100svh - 298px)/3),215px);touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab}
+.peg svg{position:absolute;left:50%;top:34px;width:1px;height:1px;overflow:visible;pointer-events:none}
+.peg .front{filter:drop-shadow(5px 9px 4px rgba(82,54,0,.46));transform-origin:0 0;transition:transform .5s var(--out)}
+.peg .back{filter:drop-shadow(8px 9px 5px rgba(82,54,0,.4)) brightness(.8)}
+.peg i{position:absolute;left:50%;top:2px;transform:translateX(-50%);white-space:nowrap;font-style:normal;font-weight:700;font-size:14px;line-height:1;padding:5px 8px 3px;
+  background:#fffdf4;box-shadow:0 1px 2px rgba(80,55,0,.55);transition:background-color .16s,color .16s}
+.peg[aria-pressed=true] i{background:var(--red);color:#fff}
+.peg[aria-pressed=true] .front{visibility:hidden}
+.peg::before{content:"";position:absolute;left:0;right:0;top:0;bottom:4px}
+@media (hover:hover) and (pointer:fine){.peg:hover .front{transform:rotate(7deg)}}
+.peg:active .front{transform:rotate(-5deg)}
+.lift{position:absolute;z-index:30;left:0;top:0;width:1px;height:1px;overflow:visible;pointer-events:none;filter:drop-shadow(14px 22px 9px rgba(60,40,0,.4))}
+
+/* neon paper note, the same green as the one on the swan */
+.note{background:linear-gradient(170deg,#86e79b,#62cf7b);color:#0d2412;box-shadow:0 2px 2px rgba(60,45,0,.4),0 12px 16px rgba(60,45,0,.28)}
+.rig-note{position:absolute;left:calc(var(--lx) + var(--gut) + 6px);right:36px;top:58px;padding:20px 20px 18px;transform:rotate(1.2deg);font-size:16.5px;line-height:1.38}
+.rig-note h2{font-size:25px;margin-bottom:6px}
+.rig-note output{display:block;margin:10px 0 14px;padding-top:10px;border-top:2px dashed rgba(13,36,18,.4);font-weight:700;min-height:5.6em}
+.acts{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.go{background:var(--red);color:#fff;font-weight:800;padding:12px 16px 10px;border-radius:4px;box-shadow:0 2px 0 #6d0e21;transition:transform .14s var(--out),background-color .14s}
+.go:active{transform:scale(.97)}
+.clr{font-weight:700;text-decoration:underline;text-underline-offset:.2em;min-height:44px;padding:4px 2px}
+@media (hover:hover){.go:hover{background:#8f1830}}
+
+/* ---------- the line that runs down the page ---------- */
+.run{position:absolute;z-index:10;left:var(--lx);top:22px;width:1px;pointer-events:none;clip-path:inset(0 -400px -1400px -400px)}
+.rig{position:sticky;top:104px;width:1px;height:1px}
+.rig svg,.parked{position:absolute;left:0;top:0;width:1px;height:1px;overflow:visible}
+.rig .part,.parked .part{pointer-events:auto;cursor:grab;touch-action:pan-y}
+.onwall svg{filter:drop-shadow(9px 11px 5px rgba(82,54,0,.42))}
+.rig .part.under{cursor:default;pointer-events:none}
+
+/* ---------- shared three-part grid: content, line column, content ---------- */
+.row{display:grid;grid-template-columns:calc(var(--lx) - var(--gut)) calc(var(--gut)*2) minmax(0,1fr)}
+.row>*{grid-column:1}
+.row>.r{grid-column:3;padding-right:36px}
+figure{margin:0}
+figcaption{font-size:16px;line-height:1.4;margin-top:12px;max-width:26em}
+figcaption b{font-weight:800}
+
+/* counter: yellow laminate, dark edge */
+.counter{background:linear-gradient(#e9c01b,#f0c923 40px,#f0c923);padding:0}
+.counter .pic{height:min(62vw,960px)}
+.counter .pic img{object-position:50% 62%}
+.counter .r{align-self:end;padding-bottom:54px}
+.counter h2{margin-bottom:18px;font-size:clamp(34px,3.35vw,54px)}
+/* swan */
+.swan{background:#f0c923;padding:90px 0 100px}
+.swan .in{display:flex;align-items:flex-end;gap:44px;padding-left:var(--pad)}
+.swan figure{position:relative;flex:0 1 550px}
+.swan .hand{position:absolute;right:-34px;bottom:-26px;font:800 25px/1 Overpass,sans-serif;padding:15px 16px 10px;transform:rotate(-5deg);text-align:center}
+.swan .hand b{display:block;font-size:38px;letter-spacing:.02em}
+.swan .txt{flex:1 1 200px;padding-bottom:12px}
+.swan h2{font-size:clamp(34px,3.35vw,54px);margin-bottom:14px}
+.edge{height:46px;background:linear-gradient(#ffe45a,#e2b813 22%,#b98f07 24%,transparent 25%),repeating-linear-gradient(90.6deg,rgba(0,0,0,.2) 0 2px,transparent 2px 11px,rgba(255,220,170,.06) 11px 14px,transparent 14px 29px),linear-gradient(#53351f,#2b190d)}
+
+/* sky */
+.sky{position:relative;background:linear-gradient(#5b9be0,#8cc3f3 60%,#c4e3f8);padding:120px 0 230px}
+.sky blockquote{margin:0;padding-left:var(--pad);font:400 clamp(34px,4.7vw,74px)/1.1 Bevan,serif;color:#0c2440;max-width:13em;text-wrap:balance}
+.sky .r{align-self:end;color:#0c2440;font-size:17px}
+.sky .r b{font:400 58px/1 Bevan,serif;display:block;margin-bottom:8px}
+
+/* ---------- under water ---------- */
+.water{position:relative;color:var(--foam);
+  background:
+    radial-gradient(1.6px 1.6px at 40px 60px,rgba(230,235,190,.34),transparent),radial-gradient(1.2px 1.2px at 170px 220px,rgba(230,235,190,.3),transparent),
+    radial-gradient(2px 2px at 260px 130px,rgba(230,235,190,.16),transparent),radial-gradient(1.4px 1.4px at 90px 300px,rgba(230,235,190,.24),transparent),
+    linear-gradient(#5a7059 0,#4d6248 7%,#3f523a 28%,#2c3b28 52%,#1b261a 74%,#0f1610 92%,#0c110c);
+  background-size:330px 350px,330px 350px,330px 350px,330px 350px,100% 100%}
+.surface{position:absolute;left:0;right:0;bottom:calc(100% - 2px);height:86px;overflow:hidden;pointer-events:none}
+.surface svg{position:absolute;bottom:0;left:-10%;width:120%;height:86px}
+.shafts{position:absolute;inset:0 0 auto;height:1500px;overflow:hidden;pointer-events:none;
+  background:linear-gradient(101deg,transparent 12%,rgba(226,236,180,.13) 14% 19%,transparent 22% 34%,rgba(226,236,180,.1) 36% 38%,transparent 41% 60%,rgba(226,236,180,.12) 63% 70%,transparent 74%);
+  -webkit-mask:linear-gradient(#000,transparent);mask:linear-gradient(#000,transparent)}
+.depth{position:relative}
+.depth h2{margin-bottom:14px}
+.here{display:none;margin-top:18px;padding:12px 16px 10px;background:var(--red);color:#fff;font-weight:700;font-size:17px;line-height:1.35;width:fit-content;max-width:25em}
+.here.on{display:block}
+.here button,.here a{font-weight:800;text-decoration:underline;text-underline-offset:.2em}
+.try{margin-top:18px}
+.try button{min-height:44px;font-weight:800;text-decoration:underline;text-underline-offset:.2em;text-align:left}
+
+.d1{padding-top:78px}
+.d1 .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:44px;padding-left:var(--pad)}
+.d1 .pic{height:min(56vw,860px)}
+.d1 .pic img{object-position:60% 42%}
+.d2{padding-top:150px}
+.d2 .pic{aspect-ratio:1600/1204}
+.d2 .r{align-self:center}
+.d3{padding-top:170px}
+.d3 .txt{padding:0 0 0 var(--pad);align-self:end;grid-row:1}
+.d3 .three{grid-row:2;margin:56px 0 0 var(--pad)}
+.d3 .r{grid-row:1/span 2;padding-right:0}
+.d3 .r .pic{height:min(74vw,1080px)}
+.d3 .r .pic img{object-position:46% 40%}
+.d3 .r figcaption{padding-right:36px}
+.d4{padding-top:190px}
+.d4 .pair{display:grid;grid-template-columns:1.42fr 1fr;gap:30px;align-items:start}
+.d4 .pair figure:last-child{margin-top:210px}
+.d4 .pair figure:first-child figcaption{padding-left:var(--pad)}
+.d4 .big{height:min(66vw,1000px)}.d4 .big img{object-position:55% 46%}
+.d4 .small{height:min(44vw,640px)}.d4 .small img{object-position:50% 40%}
+.d4 .r{padding-top:60px}
+.d5{padding-top:190px}
+.d5 .txt{padding-left:var(--pad)}
+.d5 h2{font-size:clamp(40px,7vw,112px)}
+.bed{position:relative;height:360px;margin-top:0}
+.bed svg{position:absolute;inset:0;width:100%;height:100%}
+
+/* back up on the dock */
+.dock{background:#17120c;color:var(--foam)}
+.dock .wide{height:min(56.1vw,1010px);max-width:1800px;margin:auto}
+.dock .foot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:60px;padding:44px var(--pad) 96px;align-items:start}
+.dock h2{margin-bottom:14px}
+.dock .foot figure{margin-top:-130px;position:relative;border:10px solid #17120c;border-bottom:0}
+
+/* ---------- roadside ---------- */
+.road{position:relative;background:linear-gradient(#69a6e5,#8ec4f5 45%,#b9defa 74%,#cfe8f8);color:#0c2440;display:grid;grid-template-columns:minmax(0,47%) minmax(0,1fr);overflow:hidden}
+.road .photo{height:100%;min-height:900px;max-height:1500px}
+.road .photo img{object-position:62% 40%}
+.road .side{padding:84px var(--pad) 96px 64px;display:flex;flex-direction:column;gap:46px;align-items:flex-start}
+.road h2{margin-bottom:16px}
+.marquee{position:relative;width:100%;max-width:640px;margin-top:74px}
+.arrow{position:absolute;left:-46px;right:-8px;top:-78px;height:96px;width:calc(100% + 54px)}
+.panel{position:relative;background:#191715;padding:12px;box-shadow:0 18px 24px rgba(20,40,70,.3)}
+.panel ul,.panel .now{background:linear-gradient(180deg,#fdfdfb,#eceef0);color:#14130f}
+.panel .now{padding:14px 18px 9px;font-weight:800;font-size:19px;line-height:1.2;color:var(--red);border-bottom:3px solid #b8b4a6}
+.panel li{display:flex;justify-content:space-between;gap:12px;padding:9px 18px 4px;border-bottom:3px solid #c9c5b7;font-weight:800;font-size:clamp(17px,1.75vw,25px);line-height:1.2;text-transform:uppercase;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.panel li:last-child{border-bottom:0}
+.panel li.today{background:var(--peg)}
+.legs{height:44px;margin:0 9%;border:solid #191715;border-width:0 9px;transform:perspective(300px) rotateX(-18deg);transform-origin:top}
+.call{display:block;text-decoration:none;background:linear-gradient(100deg,#f8f5ec,#e6e1d1);box-shadow:0 -3px 0 #b9b29c inset,0 12px 18px rgba(20,40,70,.28);padding:18px 26px 10px;transform:rotate(-1.4deg);transition:transform .16s var(--out)}
+.call span{display:block;font-weight:800;font-size:18px;line-height:1.2;color:var(--ink)}
+.call b{font:400 clamp(33px,4vw,58px)/1.15 Bevan,serif;color:var(--red);white-space:nowrap}
+.guide{display:block;text-decoration:none;background:#00693d;color:#fff;border-radius:14px;padding:7px;box-shadow:0 12px 18px rgba(20,40,70,.28);transition:transform .16s var(--out)}
+.guide>span{display:block;border:3px solid #fff;border-radius:9px;padding:20px 26px 14px;font-weight:700;font-size:clamp(23px,2.3vw,33px);line-height:1.22}
+.guide small{display:block;font-size:18px;font-weight:700;margin-top:8px;text-decoration:underline;text-underline-offset:.2em}
+.call:active,.guide:active{transform:scale(.98)}
+.road :focus-visible{outline-color:#0c2440}
+footer{background:var(--wood-dk);color:#e9dcc6;padding:30px var(--pad) 34px;font-size:15px}
+footer p{max-width:none}
+
+/* ---------- phones and narrow tablets: line gets its own right-hand column ---------- */
+@media (max-width:860px){
+  :root{--lx:calc(100% - 45px);--gut:45px;--pad:18px;--p:20px}
+  body{font-size:17px}
+  .wall{padding-top:36px;min-height:0;padding-bottom:30px}
+  .sign{width:calc(100% - 28px);margin-left:14px;padding:18px 14px 6px;text-align:left}
+  h1{font-size:min(14.6vw,110px);line-height:.96;white-space:normal}
+  .sub{display:block;width:auto;margin:14px 96px 0 18px;font-size:16.5px}
+  .sub a{display:inline-block;margin-top:9px;padding:13px 16px 10px}
+  .pegs.l{width:calc(100% - 92px);margin:4px 0 0 4px;grid-template-columns:repeat(3,1fr)}
+  .pegs.r,.pegs .x{display:none}
+  .peg{height:132px}
+  .peg svg{top:27px}
+  .peg i{font-size:12.5px;padding:4px 5px 2px}
+  .rig-note{position:relative;left:auto;right:auto;top:auto;margin:14px 104px 0 14px;padding:16px 15px 14px;transform:rotate(-.8deg);font-size:16px}
+  .rig-note output{min-height:7em}
+  .run{top:220px}
+  .rig{top:88px}
+  .row{grid-template-columns:calc(100% - 90px) 90px}
+  .row>.r{grid-column:1;padding:22px 0 0 var(--pad)}
+  .counter .pic{height:118vw}
+  .counter .r{padding-bottom:0}
+  .swan{padding:64px 0 56px}
+  .swan .in{display:block;padding-left:0}
+  .swan .hand{right:10px;bottom:-34px;font-size:18px;padding:11px 12px 7px}.swan .hand b{font-size:28px}
+  .swan .txt{padding:56px 0 0 var(--pad)}
+  .sky{padding:72px 0 170px}
+  .sky blockquote{font-size:32px}
+  .d1{padding-top:56px}
+  .d1 .in{display:block;padding-left:0}
+  .d1 .txt{padding:0 0 30px var(--pad)}
+  .d1 .pic{height:128vw}
+  .d1 figcaption,.d2 figcaption,.d3 .three figcaption,.d4 figcaption{padding-left:var(--pad)}
+  .d2,.d3,.d4{padding-top:96px}
+  .d2 .r{grid-row:1;padding:0 0 28px var(--pad)}
+  .d3 .r{grid-row:2;padding:30px 0 0}
+  .d3 .r figcaption{padding:0 0 0 var(--pad)}
+  .d3 .r .pic{height:122vw}
+  .d3 .three{grid-row:3;margin:44px 0 0}
+  .d4 .r{grid-row:1;padding:0 0 30px var(--pad)}
+  .d4 .pair{display:block}
+  .d4 .pair figure:last-child{margin:44px 0 0 var(--pad)}
+  .d4 .pair figure:last-child figcaption{padding-left:0}
+  .d4 .big{height:128vw}.d4 .small{height:104vw}
+  .d5{padding-top:110px}
+  .d5 .txt{padding:0 0 0 var(--pad)}
+  .bed{height:250px}
+  .dock .wide{height:72vw}.dock .wide img{object-position:72% 50%}
+  .dock .foot{display:block;padding:34px var(--pad) 70px}
+  .dock .foot figure{margin:34px 0 0;border:0}
+  .road{display:block}
+  .road .photo{height:133vw;min-height:0}
+  .road .side{padding:44px var(--pad) 70px;gap:36px}
+  .arrow{left:-6px;width:calc(100% + 12px);top:-62px;height:78px}
+  .marquee{margin-top:52px}
+  .call{padding:16px 18px 8px}
+  .call b{font-size:clamp(30px,9.4vw,46px)}
+}
+@media (max-width:860px) and (min-width:560px){.pegs.l{grid-template-columns:repeat(4,1fr)}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.rig{position:absolute;top:0}}
+</style>
+</head>
+<body>
+
+<!-- All tackle is drawn once here, then reused on the pegs and on the line -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="brush" x="-2%" y="-5%" width="104%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".035 .05" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="4.5"/></filter>
+  <defs id="defs"></defs>
+</svg>
+
+<!-- The line and whatever is clipped to it. Height is set in JS: it ends at the depth the rig fishes. -->
+<div class="run" id="run" aria-hidden="true"><div class="rig onwall" id="rig"><svg id="rigsvg"></svg></div></div>
+
+<main>
+<header class="wall board" id="wall">
+  <div class="sign"><h1 id="name" aria-label="Captain Bones">Captain Bones</h1></div>
+  <div class="sub"><p>Bait, tackle and hunting supplies in Odessa, Delaware</p><a href="tel:+13023783377">Call (302) 378-3377</a></div>
+  <ul class="pegs l" id="pegsL" aria-label="Tackle on the pegboard"></ul>
+  <ul class="pegs r" id="pegsR" aria-label="More tackle on the pegboard"></ul>
+  <section class="rig-note note" aria-labelledby="righ">
+    <h2 id="righ">Rig your own line</h2>
+    <p>Drag tackle onto the line, or tap it. Tap it again to hang it back up.</p>
+    <output id="status" aria-live="polite"></output>
+    <div class="acts"><button class="go" id="drop">Drop it in</button><button class="clr" id="clear">Clear the line</button></div>
+  </section>
+</header>
+
+<section class="counter">
+  <div class="row">
+    <div class="pic"><img src="img/counter.jpg" width="1350" height="1800" alt="Inside the shop: yellow pegboard walls packed with lures and hooks, a long yellow counter with lit glass cases under it, fishing rods overhead and a mounted swan at the end"></div>
+    <div class="r"><h2>It's a small place with a lot in it</h2><p>Pegboard on every wall, glass cases under the counter, rods overhead and tackle boxes on the floor. If you can't spot what you came for, ask at the counter.</p></div>
+  </div>
+</section>
+
+<section class="swan">
+  <div class="row"><div class="in">
+    <figure><img src="img/swan.jpg" width="550" height="520" loading="lazy" alt="A mounted white swan on top of a wooden case, with a green handwritten sign on it"><p class="hand note" aria-hidden="true">DO NOT<b>TOUCH</b></p></figure>
+    <div class="txt"><h2>Mind the swan</h2><p>It's mounted, it sits right by the counter, and its sign says do not touch.</p></div>
+  </div></div>
+</section>
+<div class="edge"></div>
+
+<section class="sky">
+  <div class="row">
+    <blockquote>Good selection, courteous staff, great people.</blockquote>
+    <p class="r"><b>4.8</b>out of 5 from 153 Google reviews. The words are a short paraphrase of what customers wrote.</p>
+  </div>
+</section>
+
+<div class="water" id="water">
+  <div class="surface" aria-hidden="true"><svg viewBox="0 0 1600 86" preserveAspectRatio="none">
+    <defs><linearGradient id="sf" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#dff0f4"/><stop offset=".3" stop-color="#8fb0a8"/><stop offset="1" stop-color="#5a7059"/></linearGradient></defs>
+    <path d="M0 30C120 12 210 40 340 28S560 8 700 26s230 16 360 0 210-14 330 4 140 8 210-4V86H0Z" fill="#a9cbd6" opacity=".75"/>
+    <path d="M0 46c110-16 230 10 350 0s240-20 380-4 240 14 370 0 200-10 300 4 140 4 200-4V86H0Z" fill="url(#sf)"/>
+    <path d="M0 46c110-16 230 10 350 0s240-20 380-4 240 14 370 0 200-10 300 4 140 4 200-4" fill="none" stroke="#f4fbfa" stroke-width="2.5" opacity=".8"/>
+    <path d="M120 60c80-6 150 4 230 0M620 57c90 5 160 8 260 2M1130 62c70-6 160 2 240-2" fill="none" stroke="#e6f3ee" stroke-width="2" opacity=".5"/>
+  </svg></div>
+  <div class="shafts" aria-hidden="true"></div>
+
+  <section class="depth d1 row" data-zone="surface">
+    <div class="in">
+      <div class="txt"><h2>At the surface</h2><p>A float with a light hook under it stays up here, where you can see it move.</p>
+        <p class="here">Your rig stops here. <a href="#wall">Change it on the wall</a></p>
+        <p class="try"><button id="tryfloat">Swap in a float and see it sit here</button></p></div>
+      <figure><div class="pic"><img src="img/crankbait.jpg" width="1012" height="1800" loading="lazy" alt="A long, slim, dark-patterned fish hanging from a minnow-shaped lure on a line, just clear of the water"></div>
+        <figcaption>Caught on a lure and lifted straight out. This photo and the others below are customers' catches, posted on Google Maps.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="depth d2 row" data-zone="under">
+    <figure><div class="pic"><img src="img/bluegill.jpg" width="1600" height="1204" loading="lazy" alt="Bluegill held in one hand over green water, orange belly and dark ear flap showing"></div></figure>
+    <div class="r"><h2>Just under</h2><p>A crankbait's lip makes it dig as you reel. A worm on a bare hook sinks slowly through here too.</p><p class="here">Your rig stops here. <a href="#wall">Change it on the wall</a></p>
+      <p style="margin-top:22px;font-size:16px;line-height:1.4"><b>Bluegill.</b> A customer's catch.</p></div>
+  </section>
+
+  <section class="depth d3 row" data-zone="middle">
+    <div class="txt"><h2>Halfway down</h2><p>Pinch on some split shot, or clip on a spinner, and the line settles about here.</p><p class="here">Your rig stops here. <a href="#wall">Change it on the wall</a></p></div>
+    <figure class="r"><div class="pic"><img src="img/crappie.jpg" width="1012" height="1800" loading="lazy" alt="Speckled crappie with a gold eye, held by the lip above gray water"></div><figcaption><b>Crappie.</b> A customer's catch.</figcaption></figure>
+    <figure class="three"><img src="img/three-crappie.jpg" width="1500" height="842" loading="lazy" alt="Three crappie laid side by side on wet blacktop"><figcaption><b>Three more crappie,</b> lined up on wet blacktop.</figcaption></figure>
+  </section>
+
+  <section class="depth d4 row" data-zone="deep">
+    <div class="pair">
+      <figure><div class="big"><img src="img/bass.jpg" width="1012" height="1800" loading="lazy" alt="Largemouth bass held by the jaw over choppy water, a kayak in the distance"></div><figcaption><b>Largemouth bass.</b> A customer's catch.</figcaption></figure>
+      <figure><div class="small"><img src="img/gold-scales.jpg" width="1010" height="1800" loading="lazy" alt="A gold-scaled fish held in one hand, a rod and reel below"></div><figcaption>Every scale on this one looks dipped in gold. A customer's catch.</figcaption></figure>
+    </div>
+    <div class="r"><h2>Down where it's dim</h2><p>A heavy metal spoon gets down here quickly and flashes on the way.</p><p class="here">Your rig stops here. <a href="#wall">Change it on the wall</a></p></div>
+  </section>
+
+  <section class="depth d5" data-zone="bottom">
+    <div class="row"><div class="txt"><h2>On the bottom</h2><p>An egg sinker takes the whole line down and holds the bait on the mud.</p><p class="here">Your rig stops here. <a href="#wall">Change it on the wall</a></p></div></div>
+    <div class="bed" id="bed" aria-hidden="true"></div>
+  </section>
+</div>
+
+<section class="dock">
+  <div class="wide"><img src="img/snakehead.jpg" width="1800" height="1010" loading="lazy" alt="Northern snakehead lying on weathered dock boards with a soft paddle-tail lure at its mouth"></div>
+  <div class="foot">
+    <div><h2>Back up on the dock</h2><p><b>Northern snakehead,</b> still wearing the lure it hit. A customer's catch, posted on Google Maps.</p></div>
+    <figure><img src="img/scale.jpg" width="1000" height="753" loading="lazy" alt="A hand holding a digital fish scale that reads 3.19, a kayak and fall trees behind it"><figcaption>Another customer let the scale do the talking: 3.19.</figcaption></figure>
+  </div>
+</section>
+
+<section class="road" id="visit">
+  <div class="photo"><img src="img/bait-sign.jpg" width="1350" height="1800" loading="lazy" alt="The shop's roadside sign: BAIT in red on a white board, above a glass case on posts with a mako shark inside, and a letterboard with an arrow below"></div>
+  <div class="side">
+    <div><h2>Look for the shark in the glass case</h2><p>It's up on posts by the highway, under the word BAIT. The plaque says mako shark, 1989 state record, 840 pounds. The day this photo was taken it had a Santa hat on.</p></div>
+    <div class="marquee">
+      <svg class="arrow" viewBox="0 0 600 96" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50 66 2V26H590V88H66V96Z" fill="#191715"/><path d="M0 50 66 2V8L10 50Z" fill="#47423a"/></svg>
+      <div class="panel"><p class="now" data-now></p><ul data-hours aria-label="Opening hours"></ul></div><div class="legs" aria-hidden="true"></div>
+      <p>Thursday and Friday are holiday week. They're usually open 8 to 6 on weekdays, so call first.</p>
+    </div>
+    <a class="call" href="tel:+13023783377"><span>Ask what bait is in today</span><b>(302) 378-3377</b></a>
+    <a class="guide" href="https://www.google.com/maps/dir/?api=1&amp;destination=Captain+Bones+Bait+and+Tackle%2C+3195+S+Dupont+Hwy%2C+Odessa%2C+DE+19730"><span>3195 S Dupont Hwy<br>Odessa, DE 19730<small>Get directions</small></span></a>
+  </div>
+</section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Captain Bones Bait and Tackle site yet. Photos were posted on Google Maps. The tackle on the pegboard is drawn, so call to ask what's in stock.</p></footer>
+
+<script>window.HOURS=[[[8,17]],[[8,18]],[[8,18]],[[8,18]],'Call for hours','Call for hours',[[8,17]]] /* Sunday first */</script>
+<script src="hours.js"></script>
+<script>
+/* ==================== 1. DRAWING THE TACKLE ====================
+   Every piece hangs from 0,0 and reaches down to y = its length. */
+const defs=[];                                     // gradients and art, written into #defs once
+let seed=7; const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const grad=(id,stops,dir='x1="0" y1="0" x2="1" y2="0"')=>defs.push(`<linearGradient id="${id}" ${dir}>${stops.map(([o,c,a])=>`<stop offset="${o}" stop-color="${c}"${a!=null?` stop-opacity="${a}"`:''}/>`).join('')}</linearGradient>`);
+const ball=(id,stops,at='cx=".36" cy=".28" r=".8"')=>defs.push(`<radialGradient id="${id}" ${at}>${stops.map(([o,c,a])=>`<stop offset="${o}" stop-color="${c}"${a!=null?` stop-opacity="${a}"`:''}/>`).join('')}</radialGradient>`);
+
+// round wire: dark edge, body, then a thin bright line on the lit side
+const wire=(d,w=3,c=['#26262a','#8c9097','#fdfdfd'])=>`<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="${d}" stroke="${c[0]}" stroke-width="${w}"/><path d="${d}" stroke="${c[1]}" stroke-width="${w*.6}"/><path d="${d}" stroke="${c[2]}" stroke-width="${w*.22}" transform="translate(${-w*.16} ${-w*.1})"/></g>`;
+const ring=(y,r=5,w=2.2,c)=>wire(`M0 ${y-r}a${r} ${r} 0 1 1-.01 0Z`,w,c);
+const treble=(x,y,k=1)=>`<g transform="translate(${x} ${y}) scale(${k})">${wire('M0 10V24C0 32-1 36 0 39',2.8)}${wire('M0 10V26C0 46-19 45-18 28M-18 28l4 5M0 10V26C0 46 19 45 18 28M18 28l-4 5',2.8)}${ring(5,4.5,2)}</g>`;
+
+// shared shading
+ball('gloss',[[0,'#fff',.95],[.18,'#fff',.35],[.45,'#fff',0],[.72,'#000',.05],[.9,'#000',.42],[1,'#000',.3]]);
+ball('gloss2',[[0,'#fff',.5],[.35,'#fff',0],[.75,'#000',.12],[1,'#000',.55]]);
+grad('tube',[[0,'#000',.5],[.16,'#000',.12],[.3,'#fff',.55],[.42,'#fff',.1],[.7,'#000',.08],[.93,'#000',.5],[1,'#000',.35]]);
+grad('steel',[[0,'#55595f'],[.2,'#d5d9dd'],[.36,'#ffffff'],[.5,'#9aa0a7'],[.72,'#6a7077'],[.86,'#c5cace'],[1,'#4b4f55']]);
+grad('brass',[[0,'#5e3d07'],[.2,'#d9a93a'],[.36,'#fff3b8'],[.52,'#c78f22'],[.76,'#7d5410'],[.9,'#dcae48'],[1,'#573a08']]);
+grad('lead',[[0,'#3c3f44'],[.24,'#8f949a'],[.38,'#c9cdd0'],[.6,'#777c83'],[.88,'#3a3d42'],[1,'#5d6167']]);
+ball('leadball',[[0,'#e8eaec'],[.3,'#9ea3a9'],[.7,'#565a60'],[1,'#26282c']]);
+defs.push(`<pattern id="scales" width="9" height="8" patternUnits="userSpaceOnUse"><path d="M0 0a4.5 5 0 0 0 9 0M-4.5 4a4.5 5 0 0 0 9 0M4.5 4a4.5 5 0 0 0 9 0" fill="none" stroke="#000" stroke-opacity=".3" stroke-width=".8"/></pattern>
+<pattern id="hammer" width="11" height="10" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="3" fill="#fff" fill-opacity=".32"/><circle cx="3.8" cy="3.8" r="2.6" fill="#6b4300" fill-opacity=".34"/><circle cx="8.6" cy="8" r="2.7" fill="#fff" fill-opacity=".26"/><circle cx="9.2" cy="8.6" r="2.3" fill="#6b4300" fill-opacity=".3"/></pattern>
+<clipPath id="cb"><circle cy="47" r="35"/></clipPath>
+<clipPath id="cc"><path d="M2 12C-16 18-27 46-23 76-20 100-10 118-3 130 3 132 7 128 8 120 16 100 27 74 25 48 23 28 14 14 2 12Z"/></clipPath>
+<clipPath id="cs"><path d="M0 14C-10 20-25 52-24 84-23 112-11 126 0 128 11 126 23 112 24 84 25 52 10 20 0 14Z"/></clipPath>`);
+
+const art={
+  // round snap float
+  bobber:c=>`${wire('M0 0V14',5,['#5b1218','#d8d8d8','#fff'])}<rect x="-6" y="5" width="12" height="9" rx="2.5" fill="${c.top}"/><rect x="-6" y="5" width="12" height="9" rx="2.5" fill="url(#tube)"/>
+    <g clip-path="url(#cb)"><rect x="-36" y="10" width="72" height="75" fill="#f8f5ea"/><path d="M-36 8H36V46Q0 56-36 46Z" fill="${c.top}"/><path d="M-36 46Q0 56 36 46V49.500Q0 60-36 49.500Z" fill="#1b1512" opacity=".55"/><path d="M-36 50Q0 60 36 50V52Q0 62-36 52Z" fill="#fff" opacity=".7"/></g>
+    <circle cy="47" r="35" fill="url(#gloss)"/><path d="M-24 66A32 32 0 0 0 20 71" fill="none" stroke="#ffe98a" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="-13" cy="28" rx="8" ry="5" transform="rotate(-38 -13 28)" fill="#fff" opacity=".95"/><circle cx="-23" cy="42" r="2.200" fill="#fff" opacity=".8"/>
+    <rect x="-5" y="81" width="10" height="8" rx="2" fill="#f1ede0"/><rect x="-5" y="81" width="10" height="8" rx="2" fill="url(#tube)"/>${wire('M0 89V95',2.4)}`,
+  // slim stick float
+  stick:c=>`<rect x="-2.600" y="0" width="5.200" height="36" rx="2.500" fill="${c.top}"/><rect x="-2.600" y="0" width="5.200" height="36" rx="2.500" fill="url(#tube)"/>
+    <path d="M0 30C-7 34-13 48-13 60-13 80-5 104-2 112H2C5 104 13 80 13 60 13 48 7 34 0 30Z" fill="#d8a45c"/><path d="M0 30C-7 34-13 48-13 60H13C13 48 7 34 0 30Z" fill="${c.top}"/>
+    <path d="M-13 60H13L12.700 66H-12.700Z" fill="#17130f"/><path d="M-12.500 69H12.500L12 73H-12Z" fill="#f7f1df"/><path d="M-8 80c3 6 4 14 6 24M6 78c-1 8-3 16-4 26" stroke="#9b6a2b" stroke-width=".9" fill="none" opacity=".7"/>
+    <path d="M0 30C-7 34-13 48-13 60-13 80-5 104-2 112H2C5 104 13 80 13 60 13 48 7 34 0 30Z" fill="url(#tube)"/><path d="M-6 46c-2 6-2 16 0 26" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none" opacity=".75"/>${wire('M0 111V128',2.8)}`,
+  // two split shot as they sit on the line
+  shot:()=>[11,31].map(y=>`<circle cy="${y}" r="9.500" fill="url(#leadball)"/><path d="M-1 ${y-9}Q3 ${y} -1 ${y+9}" stroke="#1b1c1f" stroke-width="2" fill="none"/><path d="M.8 ${y-8}Q4.500 ${y} .8 ${y+8}" stroke="#d6d9dc" stroke-width=".8" fill="none" opacity=".7"/>`).join(''),
+  // split shot as sold: carded pouch
+  pouch:()=>{let s='';for(let r=0;r<4;r++)for(let i=0;i<5-(r>2);i++)s+=`<circle cx="${-22+i*11+(r%2)*4+rnd()*2}" cy="${96-r*9.500+rnd()*2}" r="6.400" fill="url(#leadball)"/>`;
+    return `<rect x="-33" y="-6" width="66" height="112" rx="3" fill="#fdfcf0" fill-opacity=".42"/>${s}<path d="M-33 30H33V103a3 3 0 0 1-3 3H-30a3 3 0 0 1-3-3Z" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".75"/>
+    <path d="M-27 36l7 62M-14 34l3 20M24 36l-5 40" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".6"/><rect x="-34" y="-8" width="68" height="40" rx="2" fill="#a81f39"/><rect x="-34" y="22" width="68" height="6" fill="#f6edd6"/><circle r="4.200" fill="#5c420a"/><text y="18" text-anchor="middle" font-family="Overpass" font-weight="800" font-size="13" fill="#fff">SPLIT SHOT</text>`},
+  egg:()=>`${wire('M0 0V8',2.4)}<ellipse cy="35" rx="21" ry="29" fill="url(#lead)"/><ellipse cy="35" rx="21" ry="29" fill="url(#gloss2)"/><path d="M4 7C13 20 13 50 4 63" stroke="#2f3136" stroke-width="1.300" fill="none" opacity=".7"/><path d="M5.500 8C14.500 20 14.500 50 5.500 62" stroke="#e8eaec" stroke-width=".8" fill="none" opacity=".5"/>
+    <ellipse cy="7.500" rx="5" ry="2.400" fill="#17181a"/><ellipse cx="-8" cy="24" rx="4.500" ry="10" transform="rotate(14 -8 24)" fill="#fff" opacity=".6"/><path d="M-12 44l5 3M-4 50l4-2M8 30l5 2M10 45l3-2" stroke="#25272a" stroke-width="1.200" opacity=".55"/><path d="M-10 57Q2 63 12 55" stroke="#ffe9a0" stroke-width="1.600" fill="none" opacity=".5"/>${wire('M0 62V70',2.4)}`,
+  hook:()=>`${ring(6,5.5,3,['#1d1713','#8d7f70','#fff6e2'])}${wire('M0 12V62C0 98 40 98 40 64L38 48M40 62L31 69M0 22l-5-5M0 32l-5-5',4.6,['#1d1713','#8d7f70','#fff6e2'])}`,
+  spinner:c=>`${ring(6,5.5,2.6)}${wire('M0 12V124',2.6)}${[80,90,100].map(y=>`<circle cy="${y}" r="5.600" fill="${c.bead}"/><circle cy="${y}" r="5.600" fill="url(#gloss)"/>`).join('')}
+    <path d="M-7 106H7L9 132Q0 137-9 132Z" fill="url(#brass)"/><path d="M-8 112H8M-8.500 118H8.500" stroke="#4b2f05" stroke-width="1" opacity=".6"/>${treble(0,128,.9)}
+    <g>${Array.from({length:46},()=>{const a=(rnd()-.5),l=38+rnd()*18;return `<path d="M${(a*9).toFixed(1)} 134Q${(a*26).toFixed(1)} ${(146+rnd()*8).toFixed(1)} ${(a*46).toFixed(1)} ${(134+l).toFixed(1)}" stroke="${c.hair[Math.floor(rnd()*3)]}" stroke-width="${(1+rnd()).toFixed(1)}" fill="none" stroke-linecap="round"/>`}).join('')}</g><rect x="-6.500" y="131" width="13" height="6" rx="2" fill="${c.bead}"/>
+    <g class="blade" transform="translate(0 22)"><g transform="rotate(13)"><path d="M0-4C-8 4-17 24-16 40-15 54-6 62 0 62S15 54 16 40C17 24 8 4 0-4Z" fill="url(#${c.metal})" stroke="#4a3c1c" stroke-width=".8"/><path d="M0 4C-5 11-11 27-10.500 39-10 49-4 55 0 55S10 49 10.500 39C11 27 5 11 0 4Z" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.500"/>${c.dots?[16,28,40].map((y,i)=>`<circle cy="${y}" r="${2.6+i*.9}" fill="#b5142c"/>`).join(''):''}<path d="M-7 18C-10 28-10 38-6 48" stroke="#fff" stroke-width="3.400" stroke-linecap="round" fill="none" opacity=".85"/><circle r="2.200" cy="1" fill="#222"/></g></g>`,
+  crank:c=>`<path d="M4 20C10 4 22-10 34-8 42-4 32 18 15 32Z" fill="#e6f6ff" fill-opacity=".55" stroke="#fff" stroke-width="1.300"/><path d="M13 14C19 4 26-3 33-3" stroke="#fff" stroke-width="2.400" stroke-linecap="round" fill="none" opacity=".9"/>${wire('M0 0C2 8 8 12 10 16',2.6)}
+    ${treble(21,62,.8)}${treble(-2,122,.86)}
+    <g clip-path="url(#cc)"><rect x="-30" y="8" width="60" height="128" fill="url(#${c.id})"/>${c.bars?Array.from({length:7},(_,i)=>`<path d="M-30 ${44+i*13}Q-8 ${37+i*13} 6 ${45+i*13}L5 ${49+i*13}Q-8 ${43+i*13}-30 ${52+i*13}Z" fill="${c.bars}" opacity=".85"/>`).join(''):''}<rect x="-30" y="42" width="60" height="96" fill="url(#scales)"/>
+      <path d="M-30 6H30V41Q4 53-30 40Z" fill="${c.head}" opacity=".55"/><path d="M22 40Q0 53-26 40" stroke="#000" stroke-opacity=".45" stroke-width="1.600" fill="none"/><path d="M18 44Q8 50-2 48L0 54Q10 55 19 49Z" fill="#c3172f" opacity=".9"/>
+      <path d="M-21 40C-24 70-16 104-5 128" stroke="#000" stroke-width="13" fill="none" opacity=".3"/><path d="M24 40C27 70 16 104 7 128" stroke="#000" stroke-width="8" fill="none" opacity=".24"/><path d="M-9 22C-17 46-13 84-6 106" stroke="#fff" stroke-width="5.500" stroke-linecap="round" fill="none" opacity=".72"/><path d="M-1 58C1 76 0 92-2 106" stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none" opacity=".4"/></g>
+    <circle cx="4" cy="31" r="7.200" fill="#f7d34c"/><circle cx="4" cy="31" r="7.200" fill="none" stroke="#201a10" stroke-width="1.300"/><circle cx="4" cy="31" r="4" fill="#0b0a08"/><circle cx="2" cy="28.600" r="1.900" fill="#fff"/>`,
+  spoon:c=>`${ring(6,6,2.4)}${treble(0,124,.95)}<g clip-path="url(#cs)"><rect x="-26" y="12" width="52" height="118" fill="${c.fill}"/>${c.stripe?`<path d="M-30 86C-6 92 0 54 30 48V80C8 82 2 116-30 116Z" fill="#f7f2e4"/><path d="M-30 86C-6 92 0 54 30 48M30 80C8 82 2 116-30 116" stroke="#3b0710" stroke-width="1.200" fill="none" opacity=".5"/>`:'<rect x="-26" y="12" width="52" height="118" fill="url(#hammer)"/>'}<rect x="-25" y="12" width="50" height="118" fill="url(#tube)" opacity=".85"/></g>
+    <path d="M0 14C-10 20-25 52-24 84-23 112-11 126 0 128 11 126 23 112 24 84 25 52 10 20 0 14Z" fill="none" stroke="${c.rim}" stroke-width="2"/><path d="M-13 50C-18 70-18 92-12 108" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none" opacity=".85"/><path d="M12 56C15 74 15 92 11 106" stroke="#fff" stroke-width="1.600" stroke-linecap="round" fill="none" opacity=".5"/><circle cy="18" r="2.600" fill="#211a12"/><circle cy="124" r="2.300" fill="#211a12"/>`,
+  swivel:()=>`${ring(5,4.5,2.2,['#3b2a08','#c79a3c','#fff3c4'])}<rect x="-5" y="9" width="10" height="11" rx="3" fill="url(#brass)"/>${ring(24,4.5,2.2,['#3b2a08','#c79a3c','#fff3c4'])}`
+};
+/* A soft worm is built from a centre line, so the same code draws it still on a peg or bending on the line */
+function wormArt(pts,c,k=1){
+  const N=34,P=[];                                 // resample with Catmull-Rom so it bends like rubber
+  for(let i=0;i<=N;i++){const u=i/N*(pts.length-1),j=Math.min(pts.length-2,Math.floor(u)),t=u-j,a=pts[Math.max(0,j-1)],b=pts[j],d=pts[j+1],e=pts[Math.min(pts.length-1,j+2)];
+    P.push([0,1].map(q=>.5*(2*b[q]+(d[q]-a[q])*t+(2*a[q]-5*b[q]+4*d[q]-e[q])*t*t+(3*b[q]-a[q]-3*d[q]+e[q])*t*t*t)))}
+  const w=i=>{const t=i/N;return k*(t<.05?5+t*70:t>.28&&t<.4?10:t<.74?8.6-t*2.4:t<.86?6.8-(t-.74)*24:3.9+Math.sin((t-.86)/.14*3.05)*5.2)};
+  const nrm=P.map((p,i)=>{const a=P[Math.max(0,i-1)],b=P[Math.min(N,i+1)],l=Math.hypot(b[0]-a[0],b[1]-a[1])||1;return [-(b[1]-a[1])/l,(b[0]-a[0])/l]});
+  const f=n=>n.toFixed(1),off=(i,s)=>f(P[i][0]+nrm[i][0]*w(i)*s)+' '+f(P[i][1]+nrm[i][1]*w(i)*s);
+  const idx=[...P.keys()],path=(s,a=0,b=N)=>'M'+idx.slice(a,b+1).map(i=>off(i,s)).join('L');
+  const ribs=idx.filter(i=>i>1&&i<27).map(i=>`M${off(i,.92)}Q${f(P[i][0]+(P[i+1][0]-P[i][0])*.9)} ${f(P[i][1]+(P[i+1][1]-P[i][1])*.9)} ${off(i,-.92)}`).join('');
+  return `<path d="${path(1)}L${idx.slice().reverse().map(i=>off(i,-1)).join('L')}Z" fill="${c.body}" stroke="${c.edge}" stroke-width="1.400" stroke-linejoin="round"/><path d="${path(-.55,1,N-1)}" stroke="${c.edge}" stroke-width="${5*k}" fill="none" opacity=".42" stroke-linecap="round" stroke-linejoin="round"/><path d="${ribs}" stroke="${c.edge}" stroke-width="1.300" fill="none" opacity=".62"/><path d="${path(.42,1,26)}" stroke="#fff" stroke-width="${2.6*k}" fill="none" opacity=".62" stroke-linecap="round" stroke-dasharray="26 5 9 4"/>${idx.filter(i=>i%3==1&&i<30).map(i=>`<circle cx="${off(i,(i%2?.3:-.35)).replace(' ','" cy="')}" r="1" fill="${c.fleck}"/>`).join('')}`;
+}
+const pegWorm=[[0,-2],[3,18],[-3,40],[2,64],[5,86],[-3,108],[-13,124],[-8,138]];
+
+/* What hangs on the wall. w = how hard it pulls the line down. x = left off on phones. */
+const C={shad:['#24464f','#a9bfc6','#f8f6ec'],tiger:['#1c7a2e','#dfe326','#ff7d1c'],craw:['#3b0f0a','#bd2c1a','#ef9a34']};
+for(const k in C)grad('c-'+k,[[.04,C[k][0]],[.34,C[k][1]],[.66,C[k][1]],[.95,C[k][2]]]);
+const W={purple:{body:'#6b2c91',edge:'#2c0b42',fleck:'#ff9be8'},green:{body:'#6f7a26',edge:'#2b3108',fleck:'#ff9a3a'},pink:{body:'#f0608c',edge:'#8b1740',fleck:'#fff'},black:{body:'#2b2f45',edge:'#0b0c14',fleck:'#5db4ff'}};
+const KIND={bobber:{len:95,w:0},stick:{len:128,w:0},shot:{len:42,w:.7},egg:{len:70,w:8},hook:{len:92,w:.5},spinner:{len:168,w:2.1},crank:{len:158,w:1.5},spoon:{len:166,w:3.5},worm:{len:140,w:.8},swivel:{len:29,w:0}};
+const ITEMS=[
+  ['red','bobber','Red bobber',{top:'#cf1f2e'}],['purple','worm','Purple worm',W.purple],['tiger','crank','Crankbait',{id:'c-tiger',head:'#176b28',bars:'#0f3d18'},'Green crankbait'],['egg','egg','Egg sinker',{}],['silver','spinner','Spinner',{metal:'steel',bead:'#c51c2f',hair:['#f6f1e2','#e4dcc4','#fff']},'Silver spinner'],
+  ['dare','spoon','Red spoon',{fill:'#c4152c',stripe:1,rim:'#d9b65b'}],['stick','stick','Stick float',{top:'#ff6a13'}],['shot','shot','Split shot',{}],['green','worm','Green worm',W.green],['hook','hook','Hook',{}],
+  ['shad','crank','Silver shad',{id:'c-shad',head:'#1f3f49'},'Silver crankbait'],['lime','bobber','Lime bobber',{top:'#7dbb12'}],['pink','worm','Pink worm',W.pink],['gold','spoon','Gold spoon',{fill:'url(#brass)',rim:'#7b5310'}],['craw','crank','Red craw',{id:'c-craw',head:'#2b0a07',bars:'#35100a'},'Red crankbait'],
+  ['goldsp','spinner','Gold spinner',{metal:'brass',dots:1,bead:'#e9b32b',hair:['#3a2413','#6b4524','#20140a']}],['black','worm','Black worm',W.black],['blue','bobber','Blue bobber',{top:'#1f63b5'}],
+  ['hammer','spoon','Silver spoon',{fill:'url(#steel)',rim:'#5b6067'}],['limestick','stick','Lime float',{top:'#8fd018'}],['bluesp','spinner','Blue spinner',{metal:'steel',bead:'#1f63b5',hair:['#1f63b5','#dfe9f5','#123a70']}]
+].map(([id,kind,tag,c,name])=>({id,kind,tag,c,name:(name||tag).toLowerCase()}));
+const byId=Object.fromEntries(ITEMS.map(i=>[i.id,i]));
+const phoneHide=new Set(['craw','pink','shad']);
+
+for(const it of ITEMS)defs.push(`<g id="a-${it.id}">${it.kind=='worm'?wormArt(pegWorm,it.c):art[it.kind](it.c)}</g>`);
+defs.push(`<g id="a-swivel">${art.swivel()}</g><g id="a-pouch">${art.pouch()}</g>`,
+  `<g id="peghook"><ellipse cy="-13" rx="3" ry="2.600" fill="#3a2700"/>${wire('M0-12V-2C0 5 8 4 8-2',3.6)}<circle cx="8" cy="-3" r="2.500" fill="#d9dce0" stroke="#2a2a2d" stroke-width=".8"/></g>`);
+document.getElementById('defs').innerHTML=defs.join('');
+
+/* Hang the wall: one in front, more of the same behind it, like a shop peg */
+const $=s=>document.querySelector(s), small=matchMedia('(max-width:860px)'), still=matchMedia('(prefers-reduced-motion:reduce)');
+ITEMS.forEach((it,i)=>{
+  const li=document.createElement('li'),u=it.kind=='shot'?'pouch':it.id;
+  if(phoneHide.has(it.id))li.className='x';
+  li.innerHTML=`<button class="peg" data-id="${it.id}" aria-pressed="false" aria-label="${it.name[0].toUpperCase()+it.name.slice(1)}"><i>${it.tag}</i>
+    <svg aria-hidden="true"><g class="s"><g class="back"><use href="#a-${u}" x="9" y="-5"/></g><g class="front"><use href="#a-${u}"/></g><use href="#peghook"/></g></svg></button>`;
+  $(i<15?'#pegsL':'#pegsR').append(li);
+});
+$('#name').innerHTML='CAPTAIN BONES'.split(' ').map((w,j)=>`<span aria-hidden="true">${[...w].map((ch,i)=>`<span style="transform:rotate(${[-1.4,1.2,-.6,1.6,-1,.7,-1.3][(i+j)%7]}deg) translateY(${[0,.018,-.012,.02,-.015,.01,0][(i+j*2)%7]}em)">${ch}</span>`).join('')}</span>`).join(' ');
+
+/* ==================== 2. THE RIG ==================== */
+const on={float:null,shot:null,egg:null,lure:'hook',worm:'purple'};     // the hook is also a lure slot
+on.egg='egg';                                                            // opening rig: egg sinker, hook, worm
+const slotOf=k=>k=='bobber'||k=='stick'?'float':k=='shot'||k=='egg'||k=='worm'?k:'lure';
+const isOn=id=>Object.values(on).includes(id);
+
+function fishes(){                                                       // which depth this rig works at
+  const ids=['shot','egg','lure','worm'].map(s=>on[s]).filter(Boolean),w=ids.reduce((a,i)=>a+KIND[byId[i].kind].w,0);
+  if(on.float&&w<=(byId[on.float].kind=='bobber'?4:3))return 'surface';
+  if(!ids.length)return 'surface';
+  return w>=8?'bottom':w>2.7?'deep':w>1.7?'middle':'under';
+}
+const WORDS={surface:'It stays at the surface.',under:'It fishes just under the surface.',middle:'It fishes about halfway down.',deep:'It gets down deep.',bottom:'It goes all the way to the bottom.'};
+function say(extra=''){
+  const names=['float','shot','egg','lure','worm'].map(s=>on[s]).filter(Boolean).map(i=>byId[i].name),z=fishes();
+  const list=names.length>1?names.slice(0,-1).join(', ')+' and '+names.at(-1):names[0];
+  $('#status').textContent=names.length?`${extra}On the line: ${list}. ${on.float&&z!='surface'?'That is too heavy for the float, so it sinks. ':''}${WORDS[z]}`:'The line is empty. Take something off a peg.';
+}
+
+/* --- physics: points joined by fixed lengths (verlet), heavier pieces move less --- */
+const rigEl=$('#rig'),svg=$('#rigsvg'),run=$('#run');
+let N=[],L=[],tail=[],parts=[],scale=1,restLen=0,floatY=0,awake=0,enter={};
+const lineLen=a=>a*scale;
+function build(){
+  scale=small.matches?.74:Math.min(1.12,Math.max(.86,innerHeight/840));
+  const old=N.map(n=>({x:n.x,y:n.y}));
+  N=[{x:0,y:0,m:0}];L=[];parts=[];let y=0;
+  const add=(len,m)=>{y+=len;let x=0;for(let i=1;i<old.length;i++)if(old[i].y>=y||i==old.length-1){x=old[i].x*.9;break}
+    N.push({x,y,m:1/m});L.push([N.length-2,N.length-1,len])};
+  const line=len=>{const n=Math.max(1,Math.round(len/34));for(let i=0;i<n;i++)add(lineLen(len/n),.5)};
+  const part=(id,kind,m)=>{const a=N.length-1;add(KIND[kind].len*scale,m);parts.push({id,kind,a,b:a+1})};
+  line(on.float?26:62);part('swivel','swivel',.8);line(on.float?22:56);
+  if(on.float){floatY=y+48*scale;part(on.float,byId[on.float].kind,1.2);line(on.egg&&on.shot?26:46)}else floatY=0;
+  if(on.shot){part('shot','shot',1.6);line(30)}
+  if(on.egg){part('egg','egg',5);line(on.float||on.shot?36:54)}
+  if(on.lure)part(on.lure,byId[on.lure].kind,byId[on.lure].kind=='spoon'?3:1.6);
+  restLen=y;N.forEach(n=>{n.px=n.x;n.py=n.y});
+  tail=[];if(on.worm&&on.lure){const h=N[N.length-2];for(let i=0;i<6;i++)tail.push({x:h.x,y:h.y+(74+i*19)*scale});tail.forEach(n=>{n.px=n.x;n.py=n.y})}
+  // one <g> per piece; the worm is redrawn every frame because it bends
+  svg.innerHTML=`<path class="ln" fill="none" stroke="#1d1a12" stroke-opacity=".5" stroke-width="2.600"/><path class="ln" fill="none" stroke="#fbfdf5" stroke-width="1.300"/>`+
+    parts.map(p=>`<g class="part" data-id="${p.id}"><rect x="-30" width="60" height="${KIND[p.kind].len}" fill="transparent"/>${p.kind=='spinner'?art.spinner(byId[p.id].c):`<use href="#a-${p.id}"/>`}</g>`).join('')+
+    (tail.length?`<g class="part" data-id="${on.worm}" id="lw"></g>`:'');
+  parts.forEach(p=>p.g=svg.querySelector(`.part[data-id="${p.id}"]`));
+  parts.forEach(p=>p.blade=p.g.querySelector('.blade'));
+  wake();
+}
+let t=0,lastY=scrollY,vel=0,wet=0;
+function step(dt){
+  t+=dt;const lim=small.matches?30:92,damp=wet?.972:.9925,g=1500;
+  const kick=vel*(small.matches?.35:.8),idle=Math.sin(t*1.25)*(wet?26:9);
+  for(let i=1;i<N.length;i++){const n=N[i],vx=(n.x-n.px)*damp,vy=(n.y-n.py)*damp;n.px=n.x;n.py=n.y;
+    n.x+=vx+(idle+kick*Math.sin(t*7+i*.35)*(i/N.length))*dt*dt*4;n.y+=vy+g*dt*dt}
+  for(let k=0;k<14;k++)for(const [a,b,len] of L){const A=N[a],B=N[b],dx=B.x-A.x,dy=B.y-A.y,d=Math.hypot(dx,dy)||1,w=A.m+B.m;if(!w)continue;
+    const f=(d-len)/d/w;A.x+=dx*f*A.m;A.y+=dy*f*A.m;B.x-=dx*f*B.m;B.y-=dy*f*B.m}
+  for(const n of N)n.x=Math.max(-lim,Math.min(lim,n.x));
+  if(tail.length){const r=wormRoot();tail[0].x=r[3][0];tail[0].y=r[3][1];
+    for(let i=1;i<tail.length;i++){const n=tail[i],vx=(n.x-n.px)*.95,vy=(n.y-n.py)*.95;n.px=n.x;n.py=n.y;n.x+=vx+(Math.sin(t*2.4-i*.9)*70*(wet?1.6:.6)+kick*Math.sin(t*9-i)*2)*dt*dt*4;n.y+=vy+420*dt*dt}
+    for(let k=0;k<8;k++)for(let i=1;i<tail.length;i++){const A=tail[i-1],B=tail[i],dx=B.x-A.x,dy=B.y-A.y,d=Math.hypot(dx,dy)||1,f=(d-19*scale)/d;
+      if(i==1){B.x-=dx*f;B.y-=dy*f}else{A.x+=dx*f*.5;A.y+=dy*f*.5;B.x-=dx*f*.5;B.y-=dy*f*.5}}}
+}
+function wormRoot(){                                                      // where the worm is threaded on the hook
+  const A=N[N.length-2],B=N[N.length-1],d=Math.hypot(B.x-A.x,B.y-A.y)||1,ux=(B.x-A.x)/d,uy=(B.y-A.y)/d;
+  return [[-1,10],[-3,30],[2,52],[-3,74]].map(([x,y])=>[A.x+(ux*y+uy*x)*scale,A.y+(uy*y-ux*x)*scale]);
+}
+function draw(now){
+  const covered=new Set(parts.map(p=>p.b));let d='M0-9000';
+  N.forEach((n,i)=>{d+=(covered.has(i)?'M':'L')+n.x.toFixed(1)+' '+n.y.toFixed(1)});
+  svg.querySelectorAll('.ln').forEach(l=>l.setAttribute('d',d));
+  const slide=id=>{const e=enter[id];if(!e)return [0,0];const k=Math.min(1,(now-e.t)/420),q=(1-k)**4;if(k==1){delete enter[id];nudge(e.x>0?-1:1)}return [e.x*q,e.y*q]};
+  for(const p of parts){const A=N[p.a],B=N[p.b],[sx,sy]=slide(p.id);
+    p.g.setAttribute('transform',`translate(${(A.x+sx).toFixed(2)} ${(A.y+sy).toFixed(2)}) rotate(${(-Math.atan2(B.x-A.x,B.y-A.y)*57.3).toFixed(2)}) scale(${scale})`);
+    if(p.blade)p.blade.setAttribute('transform',`translate(0 22) scale(${(wet||Math.abs(vel)>30?Math.cos(t*13):1).toFixed(2)} 1)`)}
+  if(tail.length){const [sx,sy]=slide(on.worm),r=wormRoot(),lw=$('#lw');
+    lw.innerHTML=wormArt([...r.slice(0,3),...tail.map(n=>[n.x,n.y])],byId[on.worm].c,scale);lw.setAttribute('transform',`translate(${sx} ${sy})`)}
+}
+const nudge=dir=>{N.forEach((n,i)=>n.px-=dir*i/N.length*(small.matches?1.6:4.2));tail.forEach(n=>n.px-=dir*2);wake()};
+let raf=0,prev=0;
+function wake(){awake=performance.now()+4500;if(still.matches){for(let i=0;i<50;i++)step(1/60);t=0;draw(performance.now()+1e4);park();return}if(!raf){prev=0;raf=requestAnimationFrame(tick)}}
+function tick(now){
+  const dt=Math.min(.034,prev?(now-prev)/1000:.016);prev=now;
+  const y=scrollY,top=rigEl.getBoundingClientRect().top;vel+=((y-lastY)/dt-vel)*.18;lastY=y;
+  vel=Math.max(-1800,Math.min(1800,vel));wet=top+y>waterTop-120;
+  rigEl.classList.toggle('onwall',top+y+120<wallBottom);
+  svg.querySelectorAll('.part').forEach(g=>g.classList.toggle('under',y>innerHeight*.75));
+  step(dt/2);step(dt/2);draw(now);
+  const seen=top<innerHeight&&top>-restLen-300;
+  raf=seen&&(wet||now<awake)?requestAnimationFrame(tick):0;               // sleep when settled or off screen
+}
+addEventListener('scroll',()=>{if(!still.matches){awake=performance.now()+2500;if(!raf){prev=0;lastY=scrollY;raf=requestAnimationFrame(tick)}}},{passive:true});
+
+/* --- where the line ends: measured from the page, so it lands beside the right depth --- */
+let stopY=0,waterTop=1e9,wallBottom=900;
+const pageY=e=>e.getBoundingClientRect().top+scrollY;
+function layout(){
+  const z=fishes();
+  document.querySelectorAll('[data-zone]').forEach(s=>s.querySelector('.here').classList.toggle('on',s.dataset.zone==z));
+  $('.try').hidden=z=='surface';
+  waterTop=pageY($('#water'));wallBottom=pageY($('#wall'))+$('#wall').offsetHeight;
+  const s=$(`[data-zone="${z}"]`),top=pageY(s),r0=pageY(run),low=restLen+(tail.length?70*scale:0);
+  if(z=='surface')stopY=waterTop-34-(floatY||low*.5);
+  else if(z=='bottom')stopY=pageY($('#bed'))+$('#bed').offsetHeight*.66-low;
+  else stopY=top+Math.min(s.offsetHeight*.5,small.matches?520:640)-low*.6;
+  run.style.height=Math.max(200,stopY-r0)+'px';
+}
+function park(){                                                          // reduced motion: a still copy already waiting at its depth
+  document.querySelector('.parked')?.remove();if(!still.matches)return;
+  const c=svg.cloneNode(true);c.removeAttribute('id');c.querySelector('#lw')?.removeAttribute('id');c.setAttribute('class','parked');c.style.top=(stopY-pageY(run))+'px';run.append(c);
+}
+
+/* ==================== 3. TAKING THINGS OFF THE PEGS ==================== */
+function refresh(msg){
+  document.querySelectorAll('.peg').forEach(b=>b.setAttribute('aria-pressed',isOn(b.dataset.id)));
+  layout();build();layout();park();say(msg);
+}
+function clip(id,from){                                                   // from: page position it is coming from
+  const it=byId[id],s=slotOf(it.kind);let msg='';
+  if(it.kind=='worm'&&(!on.lure||byId[on.lure].kind!='hook')){on.lure='hook';msg='A worm needs a hook, so that came along. '}
+  if(s=='lure'&&it.kind!='hook')on.worm=null;
+  on[s]=id;refresh(msg);
+  if(from&&!still.matches){const p=parts.find(p=>p.id==id),n=p?N[p.a]:N[N.length-2],r=rigEl.getBoundingClientRect();enter[id]={x:from.x-r.left-n.x,y:from.y-r.top-n.y,t:performance.now()};wake()}
+}
+function unclip(id){const s=slotOf(byId[id].kind);if(on[s]!=id)return;on[s]=null;if(s=='lure')on.worm=null;refresh();nudge(1)}
+const pegOf=id=>$(`.peg[data-id="${id}"]`);
+const pegSpot=id=>{const r=pegOf(id).getBoundingClientRect();return {x:r.left+r.width/2,y:r.top+(small.matches?27:34)}};
+const shown=id=>pegOf(id).offsetParent!==null;
+
+// a loose copy that follows the finger, tilting with its own weight
+function lift(id){const g=document.createElementNS('http://www.w3.org/2000/svg','svg');g.setAttribute('class','lift');g.setAttribute('aria-hidden','true');g.innerHTML=`<g><use href="#a-${id}"/></g>`;document.body.append(g);return g}
+function place(g,x,y,a=0){g.style.transform=`translate(${x+scrollX}px,${y+scrollY}px) rotate(${a}deg) scale(${scale})`}
+function flyHome(id,x,y){if(!shown(id)||still.matches)return;const g=lift(id),to=pegSpot(id),b=pegOf(id);b.setAttribute('aria-pressed','true');
+  const T=(p,s)=>`translate(${p.x+scrollX}px,${p.y+scrollY}px) scale(${s})`;
+  g.animate([{transform:T({x,y},scale)},{transform:T(to,scale)}],{duration:320,easing:'cubic-bezier(.23,1,.32,1)'}).onfinish=()=>{g.remove();b.setAttribute('aria-pressed',isOn(id))}}
+
+let drag=null,quiet=0;                                                    // quiet: swallow the click that follows a drag
+addEventListener('pointerdown',e=>{
+  if(drag||e.button)return;const el=e.target.closest('.peg,.rig .part');if(!el)return;const id=el.dataset.id;
+  if(id=='swivel')return;const onLine=!el.matches('.peg');if(!onLine&&isOn(id))return;
+  drag={id,onLine,sx:e.clientX,sy:e.clientY,pid:e.pointerId,x:e.clientX,a:0,touch:e.pointerType=='touch'};
+});
+addEventListener('pointermove',e=>{
+  if(!drag||e.pointerId!=drag.pid)return;const dx=e.clientX-drag.sx,dy=e.clientY-drag.sy;
+  if(!drag.g){if(Math.hypot(dx,dy)<8)return;
+    if(drag.onLine)unclip(drag.id);else pegOf(drag.id).setAttribute('aria-pressed','true');
+    drag.g=lift(drag.id);document.documentElement.style.cursor='grabbing'}
+  drag.a+=((drag.x-e.clientX)*-2.2-drag.a)*.3;drag.x=e.clientX;drag.y=e.clientY;
+  place(drag.g,e.clientX,e.clientY-30,Math.max(-38,Math.min(38,drag.a)));
+});
+const drop=e=>{
+  if(!drag||e.pointerId!=drag.pid)return;const d=drag;drag=null;document.documentElement.style.cursor='';
+  if(!d.g){if(d.onLine&&e.type=='pointerup'){const r=rigEl.getBoundingClientRect();const p=parts.find(p=>p.id==d.id);unclip(d.id);flyHome(d.id,r.left,r.top+(p?N[Math.min(p.a,N.length-1)].y:restLen))}return}
+  d.g.remove();quiet=performance.now()+80;
+  const near=Math.abs(e.clientX-rigEl.getBoundingClientRect().left)<(small.matches?74:150);
+  if(near&&e.type=='pointerup')clip(d.id,{x:e.clientX,y:e.clientY-30});
+  else{refresh();flyHome(d.id,e.clientX,e.clientY-30)}
+};
+addEventListener('pointerup',drop);addEventListener('pointercancel',drop);
+document.querySelectorAll('.peg').forEach(b=>b.addEventListener('click',e=>{
+  if(performance.now()<quiet)return;const id=b.dataset.id,key=e.detail===0;
+  if(isOn(id)){unclip(id);return}
+  clip(id,key?null:pegSpot(id));
+}));
+$('#clear').onclick=()=>{for(const k in on)on[k]=null;refresh();nudge(1)};
+$('#tryfloat').onclick=()=>{on.egg=null;if(!on.lure){on.lure='hook';on.worm='purple'}if(byId[on.lure].kind=='spoon')on.shot=null;on.float='red';refresh('The sinker came off and a float went on. ');nudge(1);$('[data-zone=surface] .here a').focus({preventScroll:true})};
+
+/* "Drop it in" rides the page down with the rig; any scroll input takes over */
+let ride=0;const stopRide=()=>{ride++};
+['wheel','touchstart','keydown','pointerdown'].forEach(n=>addEventListener(n,stopRide,{passive:true}));
+$('#drop').onclick=()=>{
+  layout();const from=scrollY,to=Math.max(0,stopY-innerHeight*(small.matches?.16:.2));
+  if(still.matches){scrollTo({top:to,behavior:'instant'});return}
+  const me=++ride,ms=Math.min(7500,1400+(to-from)*.85),t0=performance.now();
+  (function go(now){if(me!=ride)return;const k=Math.min(1,Math.max(0,(now-t0)/ms)),q=k<.5?2*k*k:1-(2-2*k)**2/2;scrollTo({top:from+(to-from)*q,behavior:'instant'});if(k<1)requestAnimationFrame(go)})(t0);
+};
+
+/* riverbed: silt, stones and weed, drawn to the width of the page */
+(function(){const w=1600,h=360;let s='';seed=23;
+  const hump=(y,a,f)=>{let d=`M0 ${h}V${y}`;for(let x=0;x<=w;x+=80)d+=`L${x} ${(y+Math.sin(x/f)*a+Math.sin(x/61)*a*.3).toFixed(0)}`;return d+`V${h}Z`};
+  const stone=(x,y,r,q)=>`<ellipse cx="${x}" cy="${y+r*.5}" rx="${r*1.25}" ry="${r*.28}" fill="#000" opacity=".5"/><ellipse cx="${x}" cy="${y}" rx="${r*1.12}" ry="${r*q}" fill="url(#st${1+Math.floor(rnd()*3)})" transform="rotate(${(rnd()*24-12).toFixed(0)} ${x} ${y})"/>`;
+  const weed=(x,y,l)=>{let o='';for(let i=0;i<7;i++){const b=(rnd()-.5)*70,k=l*(.6+rnd()*.5);o+=`<path d="M${x+i*4} ${y}Q${(x+i*4+b*.1).toFixed(0)} ${(y-k*.6).toFixed(0)} ${(x+i*4+b).toFixed(0)} ${(y-k).toFixed(0)}" stroke="${['#3e5a2a','#2c4420','#54702f'][i%3]}" stroke-width="${(2.4+rnd()*2.6).toFixed(1)}" fill="none" stroke-linecap="round" opacity=".85"/>`}return o};
+  s+=`<defs><linearGradient id="silt" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#4b3f28"/><stop offset=".5" stop-color="#2c2416"/><stop offset="1" stop-color="#17120c"/></linearGradient><radialGradient id="st1" cx=".38" cy=".18" r=".9"><stop stop-color="#8d8a72"/><stop offset=".55" stop-color="#4a4838"/><stop offset="1" stop-color="#1a1912"/></radialGradient><radialGradient id="st2" cx=".38" cy=".18" r=".9"><stop stop-color="#94795a"/><stop offset=".55" stop-color="#4d3a26"/><stop offset="1" stop-color="#1c140b"/></radialGradient><radialGradient id="st3" cx=".38" cy=".18" r=".9"><stop stop-color="#75806f"/><stop offset=".55" stop-color="#3a4336"/><stop offset="1" stop-color="#141812"/></radialGradient></defs>`;
+  s+=`<path d="${hump(196,16,210)}" fill="#1d1c12"/>`+weed(170,240,150)+weed(620,236,110)+weed(1420,240,170)+`<path d="${hump(232,10,260)}" fill="url(#silt)"/>`;
+  for(let i=0;i<46;i++)s+=stone(Math.round(rnd()*w),Math.round(252+i*1.9),4+rnd()*9+(i%9==0?18:0),.62);
+  s+=weed(330,330,120)+weed(1290,344,90);
+  $('#bed').innerHTML=`<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMax slice">${s}</svg>`;
+})();
+/* bulbs along the arrow on the letterboard */
+$('.arrow').insertAdjacentHTML('beforeend','<defs><radialGradient id="bulb" cx=".35" cy=".3" r=".8"><stop stop-color="#fffbe0"/><stop offset=".5" stop-color="#f3cf56"/><stop offset="1" stop-color="#8d6410"/></radialGradient></defs>'+[30,96,196,296,396,496,570].map((x,i)=>`<ellipse cx="${x}" cy="${i?50:50}" rx="9" ry="10" fill="url(#bulb)"/>`).join(''));
+
+/* first paint, then keep everything measured */
+const fitPegs=()=>document.querySelectorAll('.peg .s').forEach(g=>g.setAttribute('transform',`scale(${small.matches?.66:Math.min(1,pegsH()/182)})`));
+const pegsH=()=>document.querySelector('.peg').offsetHeight-34;
+let W0=0;
+function fit(){fitPegs();refresh()}
+fit();if(!still.matches)nudge(1);
+new ResizeObserver(()=>{if(innerWidth!=W0){W0=innerWidth;fit()}else{layout();park()}}).observe(document.body);
+document.fonts?.ready.then(fit);
+</script>
+</body>
+</html>

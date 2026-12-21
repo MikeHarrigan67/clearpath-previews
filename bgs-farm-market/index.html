@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>BG's Farm Market, Rising Sun, MD</title>
+<meta name="description" content="Produce, meats, bread, ice cream, cheese, eggs and flowers at BG's Farm Market, 41 Chandlee Rd, Rising Sun, Maryland. Call (410) 214-2020.">
+<meta name="theme-color" content="#2c66a6">
+<link rel="preload" as="image" href="img/sky.jpg">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{
+  --sky:#2c66a6;      /* photo 5, top of the sky */
+  --gold:#f4b41a;     /* petals */
+  --leaf:#10281a;     /* the green-black on the road sign */
+  --board:#fbfcfb;    /* the painted sign */
+  --stand:#c33a26;    /* the red flower stand */
+  --wide:'Archivo',sans-serif;
+  --text:'Archivo',sans-serif;
+  --script:'Damion',cursive;
+  --ease:cubic-bezier(.23,1,.32,1);
+  --pad:clamp(20px,4vw,64px);
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font:400 18px/1.5 var(--text);font-stretch:108%;color:var(--leaf);background:var(--board);overflow-x:hidden}
+img{display:block;width:100%;height:auto}
+h1,h2,h3{font-weight:800;text-wrap:balance}
+h2{font-family:var(--wide);font-stretch:125%;font-size:clamp(32px,4.4vw,66px);line-height:1.02;letter-spacing:-.03em}
+p{text-wrap:pretty}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:2px}
+::selection{background:var(--gold);color:var(--leaf)}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:3px;box-shadow:0 0 0 3px var(--board)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+/* ---------- 1. the sunflower ---------- */
+.hero{position:relative;height:100svh;min-height:660px;max-height:1180px;overflow:hidden;background:var(--sky)}
+.hero::before{content:"";position:absolute;inset:0;background:
+  linear-gradient(100deg,rgba(18,62,118,.82),rgba(18,62,118,.5) 34%,transparent 56%),
+  url(img/sky.jpg) 0 0/cover}
+#flower{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+#flower:focus-visible{outline-color:var(--board);outline-offset:-10px;box-shadow:none}
+#flower.over{cursor:grab}#flower.held{cursor:grabbing}
+.name{position:absolute;left:var(--pad);top:clamp(28px,6.4vh,76px);color:var(--board);pointer-events:none}
+h1 .script{display:block;letter-spacing:0;font:400 1.62em/.72 var(--script);margin:0 0 -.02em .02em;transform:rotate(-5deg);transform-origin:0 100%}
+h1{font:800 clamp(56px,min(7.4vw,13vh),118px)/.9 var(--wide);font-stretch:125%;letter-spacing:-.045em}
+.name p{margin-top:20px;max-width:19em;font-size:clamp(17px,1.35vw,20px);font-weight:600;line-height:1.4}
+.calls{position:absolute;right:var(--pad);top:clamp(20px,3.6vh,36px);display:flex;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border-radius:4px;background:var(--board);color:var(--leaf);font-weight:700;font-size:16px;text-decoration:none;white-space:nowrap;transition:transform .16s var(--ease),background-color .16s}
+.btn.dark{background:var(--leaf);color:var(--board)}
+.btn:active,.turn:active{transform:scale(.97)}
+@media (hover:hover){.btn:hover,.turn:hover{background:var(--gold);color:var(--leaf)}}
+
+/* what the petal at the top is */
+.says{position:absolute;right:var(--pad);top:clamp(110px,18vh,190px);width:clamp(250px,20vw,300px);padding:20px 22px 22px;background:var(--board);border-radius:4px;box-shadow:0 14px 30px -12px rgba(8,28,54,.55)}
+.says b{display:block;font:800 clamp(23px,1.9vw,29px)/1.08 var(--wide);font-stretch:125%;letter-spacing:-.02em}
+.says .line{margin-top:8px;font-size:17px;line-height:1.4;min-height:2.8em}
+.turns{display:flex;gap:8px;margin-top:16px}
+.turn{flex:1;height:48px;border:0;border-radius:4px;background:var(--leaf);color:var(--board);cursor:pointer;display:grid;place-items:center;transition:transform .16s var(--ease),background-color .16s}
+.turn svg{width:40px;height:20px;fill:currentColor}
+.says small{display:block;margin-top:12px;font-size:15px;line-height:1.35}
+
+/* ---------- 2. shelves ---------- */
+.shelves{display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);align-items:center}
+.shelves img{max-width:900px;height:100%;object-fit:cover;object-position:40% 70%}
+.shelves div{padding:clamp(56px,7vw,110px) var(--pad) clamp(56px,7vw,110px) clamp(28px,5.5vw,96px)}
+.shelves ul{list-style:none;padding:0;margin-top:clamp(20px,2.4vw,36px)}
+.shelves li{padding:.42em 0;font:800 clamp(25px,2.95vw,46px)/1.05 var(--wide);font-stretch:125%;letter-spacing:-.03em}
+.shelves li span{display:block;margin-top:.3em;font:400 18px/1.4 var(--text);font-stretch:108%;letter-spacing:0}
+.lead{font-size:clamp(18px,1.5vw,21px);max-width:34em}
+
+/* ---------- 3. eggs ---------- */
+.eggs{position:relative;background:#c4d3d8}
+.eggs img{max-width:1800px;margin:auto;height:min(75vw,1240px);object-fit:cover;object-position:50% 100%}
+.eggs h2{position:absolute;left:var(--pad);bottom:clamp(20px,3.4vw,54px);font-size:clamp(32px,6.6vw,112px)}
+
+/* ---------- 4. the meat ---------- */
+.meat{background:var(--gold);padding:clamp(72px,10vw,160px) var(--pad)}
+.meat h2{font-size:clamp(38px,8.6vw,146px);line-height:.98;max-width:9.6em}
+.meat dl{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:clamp(24px,4vw,72px);margin-top:clamp(40px,5vw,80px);max-width:1240px}
+.meat blockquote{margin:0;font-size:clamp(20px,1.9vw,27px);line-height:1.35;font-weight:600}
+.meat .src{margin-top:clamp(32px,3.4vw,52px);font-size:17px}
+
+/* ---------- 5. produce ---------- */
+.produce{padding:clamp(72px,9vw,140px) 0 0 var(--pad);display:grid;grid-template-columns:minmax(0,30fr) minmax(0,70fr);gap:clamp(28px,4vw,64px);align-items:end}
+.produce img{max-width:1350px;aspect-ratio:3/2.15;object-fit:cover;object-position:50% 34%}
+.produce p{margin:18px 0 0}
+.produce div{align-self:center}
+
+/* ---------- 6. flowers ---------- */
+.flowers{padding:clamp(72px,9vw,140px) var(--pad);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;max-width:1640px;margin:auto}
+.flowers .stand{grid-column:1/8;grid-row:1/3}
+.flowers .t{grid-column:8/13;padding-left:clamp(0px,2vw,36px)}
+.flowers h2{color:var(--stand)}
+.flowers p{margin-top:18px}
+.flowers .room{grid-column:8/13;grid-row:2;margin-left:clamp(0px,2vw,36px);align-self:end;max-width:760px}
+.flowers .room figcaption{padding:10px 0 0;font-size:16px}
+figure{margin:0}
+
+/* ---------- 7. cheese ---------- */
+.cheese{background:var(--leaf);color:var(--board);display:grid;grid-template-columns:minmax(0,58fr) minmax(0,42fr)}
+.cheese .close{max-width:1350px;height:100%;object-fit:cover;object-position:30% 20%}
+.cheese div{padding:clamp(56px,7vw,112px) var(--pad) clamp(56px,7vw,112px) clamp(28px,4.4vw,72px)}
+.cheese p{margin-top:20px}
+.cheese .fridge{margin-top:clamp(32px,4vw,56px);max-width:340px}
+
+/* ---------- 8. the field ---------- */
+.field{position:relative;padding:clamp(72px,9vw,140px) 0;display:grid;grid-template-columns:minmax(0,38fr) minmax(0,62fr);align-items:center;gap:clamp(28px,4.4vw,72px)}
+.field .t{padding-left:var(--pad)}
+.field p{margin-top:18px}
+.field .bee{max-width:1200px;aspect-ratio:1/.92;object-fit:cover;object-position:50% 38%}
+.field .barn{margin-top:clamp(28px,3vw,44px);max-width:560px}
+
+/* ---------- 9. the road sign ---------- */
+.visit{position:relative;background:#3a74b4 url(img/sunflower-field.jpg) 50% 12%/max(100%,1300px) auto no-repeat;background-size:cover;padding:clamp(60px,7vw,110px) var(--pad) 0;overflow:hidden}
+.sign{position:relative;width:min(600px,100%);margin-left:auto;margin-right:clamp(0px,3vw,60px);padding:34px 40px 300px}
+.sign::before,.sign::after{content:"";position:absolute;top:14px;bottom:-10px;width:34px;background:linear-gradient(90deg,#dfe6e8,#fff 30%,#fdfefe 62%,#b9c6cc);box-shadow:10px 0 18px -8px rgba(4,20,12,.5)}
+.sign::before{left:4px}.sign::after{right:4px}
+.cap{position:absolute;top:0;width:50px;height:20px;background:linear-gradient(#fff,#ccd6da);clip-path:polygon(16% 0,84% 0,100% 45%,100% 100%,0 100%,0 45%);z-index:1}
+.cap.l{left:-4px}.cap.r{right:-4px}
+.board{position:relative;z-index:1;background:linear-gradient(180deg,#fff,#f1f5f5);padding:26px 30px 28px;box-shadow:0 10px 24px -10px rgba(4,20,12,.55)}
+.board+.board{margin-top:14px}
+.board .bg{display:block;letter-spacing:0;font-stretch:100%;font:400 86px/.8 var(--script);text-align:center;transform:rotate(-4deg);margin-bottom:6px}
+.board h2{font-size:clamp(38px,4.6vw,66px);line-height:.98;text-align:center}
+.arrow{display:block;margin:20px 0 0;padding:15px 52px 15px 22px;background:var(--leaf);color:var(--board);font-weight:700;font-size:19px;line-height:1.25;text-align:center;text-decoration:none;clip-path:polygon(0 14%,calc(100% - 44px) 14%,calc(100% - 44px) 0,100% 50%,calc(100% - 44px) 100%,calc(100% - 44px) 86%,0 86%,14px 50%);transition:background-color .16s,color .16s}
+.arrow:focus-visible{background:var(--gold);color:var(--leaf)}
+@media (hover:hover){.arrow:hover{background:var(--stand)}}
+.now{font:800 21px/1.2 var(--wide);font-stretch:125%;margin-bottom:12px}
+.board ul{list-style:none;padding:0}
+.board li{display:flex;justify-content:space-between;gap:16px;padding:5px 0;font-variant-numeric:tabular-nums}
+.board li b{font-weight:600}
+.board li.today{font-weight:800}.board li.today b{font-weight:800}
+.board li.today::before{content:"";order:-1;width:12px;height:12px;border-radius:50%;background:var(--stand);align-self:center;margin-right:-6px}
+.board li.today b{flex:1}
+.reach{margin-top:14px;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;font-size:17px}
+
+footer{padding:26px var(--pad);background:var(--leaf);color:#dfe8e1;font-size:15px}
+
+/* ---------- phone ---------- */
+@media (max-width:820px){
+  body{font-size:17px}
+  .hero{min-height:700px;max-height:960px}
+  .hero::before{background:linear-gradient(180deg,rgba(18,62,118,.78),rgba(18,62,118,.5) 34%,transparent 60%),url(img/sky.jpg) 0 0/cover}
+  .name{top:88px;right:20px}
+  h1{font-size:clamp(50px,16.4vw,96px)}
+  .name p{margin-top:12px;font-size:17px;max-width:none}
+  .calls{top:16px;right:16px}
+  .calls .btn+.btn{display:none}
+  .says{left:16px;right:16px;top:auto;bottom:16px;width:auto;padding:14px 16px 14px;display:grid;grid-template-columns:1fr auto;column-gap:12px}
+  .says b{font-size:23px}
+  .says .line{font-size:16px;margin-top:4px;min-height:2.8em;grid-column:1}
+  .turns{grid-column:2;grid-row:1/3;margin:0;align-self:center}
+  .turn{width:54px;height:54px;flex:none}.turn svg{width:32px}
+  .says small{grid-column:1/3;margin-top:4px}
+  .shelves,.produce,.cheese,.field{grid-template-columns:minmax(0,1fr)}
+  .shelves img{height:auto;aspect-ratio:1/1.12}
+  .eggs{padding-bottom:0}
+  .eggs img{height:118vw;object-position:58% 100%}
+  .eggs h2{bottom:24px}
+  .meat h2{font-size:clamp(38px,12.4vw,80px)}
+  .meat dl{grid-template-columns:1fr}
+  .produce{padding-left:0}
+  .produce div{padding:0 var(--pad)}
+  .produce img{aspect-ratio:1/1.1;grid-row:2}
+  .flowers{display:block}
+  .flowers .t{padding:26px 0 30px}
+  .flowers .stand{margin:0 calc(var(--pad)*-1);width:calc(100% + 2*var(--pad));max-width:none}
+  .flowers .room{margin:0 0 0 15%;position:relative;border:solid var(--board);border-width:8px 0 0 8px;margin-right:calc(var(--pad)*-1)}
+  .flowers .room figcaption{padding:8px var(--pad) 0 0}
+  .cheese .fridge{max-width:none;width:78%}
+  .field{padding-bottom:0}
+  .field .t{padding-right:var(--pad)}
+  .visit{padding:44px 14px 0;background:#3f79b8 url(img/sunflower-field.jpg) 34% 100%/auto 640px no-repeat}
+  .sign{padding:26px 22px 520px;margin:0 auto}
+  .sign::before,.sign::after{width:24px}.sign::before{left:0}.sign::after{right:0}
+  .cap{width:36px;height:16px}.cap.l{left:-6px}.cap.r{right:-6px}
+  .board{padding:22px 16px}
+  .board .bg{font-size:70px}
+  .board h2{font-size:clamp(34px,11.6vw,60px)}
+  .arrow{font-size:17px;padding:14px 46px 14px 20px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<section class="hero" aria-label="BG's Farm Market">
+  <canvas id="flower" tabindex="0" role="slider" aria-label="Sunflower. Turn it to see what the market sells" aria-valuemin="1" aria-valuemax="6" aria-valuenow="1" aria-valuetext="Radishes"></canvas>
+  <div class="name">
+    <h1><span class="script">BG's</span>Farm<br>Market</h1>
+    <p>Produce, meats, bread, ice cream, cheese, eggs and flowers in Rising Sun, Maryland</p>
+  </div>
+  <div class="calls">
+    <a class="btn" href="tel:+14102142020">Call (410) 214-2020</a>
+    <a class="btn" href="#visit">Hours and address</a>
+  </div>
+  <div class="says">
+    <b id="what">Radishes</b>
+    <p class="line" id="line">Bunched, with the tops still on.</p>
+    <div class="turns">
+      <button class="turn" id="prev" type="button" aria-label="Turn to the previous petal"><svg viewBox="0 0 40 20" aria-hidden="true"><path d="M0 10 14 0v6h26v8H14v6z"/></svg></button>
+      <button class="turn" id="next" type="button" aria-label="Turn to the next petal"><svg viewBox="0 0 40 20" aria-hidden="true"><path d="M40 10 26 0v6H0v8h26v6z"/></svg></button>
+    </div>
+    <small>Drag the sunflower to turn it.</small>
+  </div>
+  <p class="sr" aria-live="polite" id="live"></p>
+</section>
+
+<section class="shelves">
+  <img src="img/radishes.jpg" width="1350" height="1800" alt="Bunches of bright pink radishes with their leaves on, in a wooden crate">
+  <div>
+    <h2>What's on the shelves</h2>
+    <ul>
+      <li>Produce<span>Farm Fresh Produce is what it says on our road sign.</span></li>
+      <li>Meats</li>
+      <li>Bread and baked goods</li>
+      <li>Ice cream</li>
+      <li>Cheese<span>Blocks in the fridge, crabby cheddar included when we have it.</span></li>
+      <li>Eggs<span>Brown ones, by the dozen.</span></li>
+      <li>Flowers<span>Pots, boxes and hanging baskets.</span></li>
+    </ul>
+    <p class="lead" style="margin-top:28px">What we have changes. If you're driving over for one thing, <a href="tel:+14102142020">call first</a> and we'll tell you if it's here.</p>
+  </div>
+</section>
+
+<section class="eggs">
+  <img src="img/eggs.jpg" width="1800" height="1350" loading="lazy" alt="An open carton holding a dozen brown eggs">
+  <h2>Brown eggs by the dozen</h2>
+</section>
+
+<section class="meat">
+  <h2>People write to say how good the meat is.</h2>
+  <dl>
+    <blockquote>A small market with produce, meats, baked goods and ice cream, and an excellent selection of meat.</blockquote>
+    <blockquote>The people are very friendly.</blockquote>
+    <blockquote>The fresh bread is good.</blockquote>
+  </dl>
+  <p class="src">Google reviews, paraphrased. Rated 4.7 from 54 reviews.</p>
+</section>
+
+<section class="produce">
+  <div>
+    <h2>Asparagus in a steel pail</h2>
+    <p class="lead">Bundled with a rubber band and stood up in water, purple tips and all.</p>
+  </div>
+  <img src="img/asparagus.jpg" width="1350" height="1800" loading="lazy" alt="Bundles of purple-tipped asparagus standing in a steel pail at the market">
+</section>
+
+<section class="flowers">
+  <img class="stand" src="img/flower-stand.jpg" width="1350" height="1800" loading="lazy" alt="A red wooden stand outside the market with three hanging baskets, pansies and rows of gerbera daisies">
+  <div class="t">
+    <h2>Look for the red stand</h2>
+    <p class="lead">Hanging baskets along the top, then pansies and gerbera daisies in pots.</p>
+  </div>
+  <figure class="room">
+    <img src="img/flower-room.jpg" width="960" height="720" loading="lazy" alt="A room with flowers on plank benches held up by old milk cans, and hanging baskets on a metal frame">
+    <figcaption>More flowers inside, on planks set across old milk cans.</figcaption>
+  </figure>
+</section>
+
+<section class="cheese">
+  <img class="close" src="img/crabby-cheddar.jpg" width="1350" height="1130" loading="lazy" alt="A block of Chesapeake Gold crabby cheddar cheese on a fridge shelf">
+  <div>
+    <h2>Crabby cheddar</h2>
+    <p class="lead">It's made by Chesapeake Gold Farms in North East, Maryland, and it's one of the cheeses we've stocked. Look in the fridge, above the eggs.</p>
+    <img class="fridge" src="img/cheese-fridge.jpg" width="1350" height="1800" loading="lazy" alt="The market fridge with three shelves of Chesapeake Gold cheese and a carton of brown eggs at the bottom">
+  </div>
+</section>
+
+<section class="field">
+  <div class="t">
+    <h2>Sunflowers with the barn behind them</h2>
+    <p class="lead">The bees get there first. If you want to see the field in bloom, call before you come.</p>
+    <img class="barn" src="img/barn.jpg" width="721" height="480" loading="lazy" alt="The white market barn with BG's lettering, seen past a sunflower">
+  </div>
+  <img class="bee" src="img/bee.jpg" width="1350" height="1800" loading="lazy" alt="Close view of a honeybee on the seed head of a sunflower">
+</section>
+
+<section class="visit" id="visit">
+  <div class="sign">
+    <i class="cap l"></i><i class="cap r"></i>
+    <div class="board">
+      <h2><span class="bg">BG's</span>FARM MARKET</h2>
+      <a class="arrow" href="https://www.google.com/maps/dir/?api=1&amp;destination=BG%27s+Farm+Market%2C+41+Chandlee+Rd%2C+Rising+Sun%2C+MD+21911">41 Chandlee Rd<br>Rising&nbsp;Sun, MD&nbsp;21911<br><u>Get directions</u></a>
+    </div>
+    <div class="board">
+      <p class="now" data-now></p>
+      <ul data-hours></ul>
+      <p class="reach"><a class="btn dark" href="tel:+14102142020">Call (410) 214-2020</a><a href="mailto:bgsfarmmarket@yahoo.com">bgsfarmmarket@yahoo.com</a></p>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+<p>Preview concept by Clearpath Web Design. Not the official BG's Farm Market site yet. Photos were posted on Google Maps.</p>
+</footer>
+
+<script>
+/* Sunday first. Thursday and Friday are Christmas Eve and Christmas Day week, so they say to call. */
+window.HOURS=[null,null,[[9,18]],[[9,18]],'Call for hours','Call for hours',[[9,17]]];
+</script>
+<script src="hours.js"></script>
+<script>
+/* The sunflower.
+   Every petal is a cutout of a real petal from the market's own photos. Six wide ones carry a photo.
+   `turn` is the flower's angle in degrees. When photo petal i sits at the top (i*60 + turn = 0) it opens. */
+(function(){
+  var ITEMS=[
+    ['Radishes','Bunched, with the tops still on.','img/petal-radishes.webp'],
+    ['Brown eggs','By the dozen, on the bottom shelf of the fridge.','img/petal-eggs.webp'],
+    ['Hanging baskets','On the red stand outside, over the potted flowers.','img/petal-baskets.webp'],
+    ['Crabby cheddar','A Chesapeake Gold cheese we\'ve stocked.','img/petal-cheddar.webp'],
+    ['Pansies','Boxed up with other potted flowers to take home.','img/petal-pansies.webp'],
+    ['Asparagus','In bundles, standing in a steel pail.','img/petal-asparagus.webp']
+  ];
+  var PLAIN=['img/petal-a.webp','img/petal-c.webp','img/petal-d.webp','img/petal-f.webp','img/petal-i.webp','img/petal-k.webp'];
+  var STEP=360/ITEMS.length, RAD=Math.PI/180;
+  var calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var cv=document.getElementById('flower'), ctx=cv.getContext('2d'), hero=cv.parentNode;
+  var what=document.getElementById('what'), line=document.getElementById('line'), live=document.getElementById('live');
+
+  var turn=calm?0:-74, speed=0, goal=0, held=false, ready=false, seen=true;
+  var flex=0, flexSpeed=0;                 // how far the petals trail behind the turn
+  var shown=0, W=0, H=0, dpr=1, g={};      // g: geometry of the flower
+  var plain=[], dark=[], photo=[], head=null, raw={};
+
+  function wrap(a){a=(a+180)%360;return (a<0?a+360:a)-180}
+  function rnd(n){var x=Math.sin(n*127.1+31.7)*43758.5;return x-Math.floor(x)}
+
+  /* two rings of plain petals, slightly uneven like the real thing */
+  var RING=[], N=25;
+  for(var i=0;i<N;i++){
+    RING.push({back:true, at:(i+.5)*360/N+(rnd(i)-.5)*5, len:.97+rnd(i+40)*.1, img:(i*5+2)%6, flip:rnd(i+9)>.5, give:.8+rnd(i+3)*.7});
+  }
+  for(i=0;i<N;i++){
+    RING.push({back:false,at:i*360/N+(rnd(i+70)-.5)*5, len:.86+rnd(i+90)*.1, img:(i*7+1)%6, flip:rnd(i+77)>.5, give:.6+rnd(i+13)*.6});
+  }
+
+  function measure(){
+    W=hero.clientWidth; H=hero.clientHeight; dpr=Math.min(window.devicePixelRatio||1,2);
+    cv.width=W*dpr; cv.height=H*dpr;
+    if(W<=820){
+      var u=Math.min(W,560);
+      g={x:W/2, y:H-70, disc:u*.40, tip:u*.86};
+      var nameEnd=document.querySelector('.name').getBoundingClientRect().bottom-hero.getBoundingClientRect().top;
+      g.open=g.y-g.disc*.7-nameEnd-14;
+    }else{
+      var s=Math.min(H,W*.72);
+      g={x:W*.6, y:H+s*.05, disc:s*.285, tip:s*.68};
+      g.open=g.y-g.disc*.7-H*.045;
+    }
+    g.open=Math.min(g.open, g.tip*1.25);
+    bake();
+  }
+
+  /* draw each sprite once at the size it's needed, with a soft shadow, so a frame is only a few dozen copies */
+  function sprite(img,h,shadow,dim){
+    var k=h*dpr/img.naturalHeight, pad=Math.ceil(shadow*2.2*dpr), c=document.createElement('canvas');
+    c.width=Math.ceil(img.naturalWidth*k)+pad*2; c.height=Math.ceil(img.naturalHeight*k)+pad*2;
+    var x=c.getContext('2d'); x.imageSmoothingQuality='high';
+    x.shadowColor='rgba(70,26,0,.62)'; x.shadowBlur=shadow*dpr;
+    x.drawImage(img,pad,pad,c.width-pad*2,c.height-pad*2);
+    if(dim){x.shadowColor='transparent';x.globalCompositeOperation='source-atop';x.fillStyle='rgba(150,62,0,'+dim+')';x.fillRect(0,0,c.width,c.height)}
+    return {c:c,pad:pad/c.height, r:c.width/c.height, h0:h*dpr/c.height};
+  }
+  function bake(){
+    if(!ready)return;
+    var L=g.tip-g.disc*.7;
+    plain=PLAIN.map(function(s){return sprite(raw[s],L,g.disc*.035,0)});
+    dark=PLAIN.map(function(s){return sprite(raw[s],L*1.07,g.disc*.03,.34)});
+    photo=ITEMS.map(function(it){return sprite(raw[it[2]],Math.min(g.open,1200/dpr),g.disc*.055,0)});
+    head=raw['img/seedhead.webp'];
+  }
+
+  /* one petal: its base sits inside the seed head, `deg` is measured clockwise from straight up */
+  function petal(s,deg,bend,len,flip){
+    var a=deg*RAD, r=g.disc*.7, h=len/s.h0;
+    ctx.save();
+    ctx.translate(g.x+Math.sin(a)*r, g.y-Math.cos(a)*r);
+    ctx.rotate(a+bend*RAD);
+    if(flip)ctx.scale(-1,1);
+    ctx.drawImage(s.c,-h*s.r/2,-h*(1-s.pad),h*s.r,h);
+    ctx.restore();
+  }
+  function openness(i){var d=Math.abs(wrap(i*STEP+turn))/33; if(d>=1)return 0; d=1-d; return d*d*(3-2*d)}
+
+  function draw(t){
+    if(!ready)return;
+    ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,W,H);
+    var L=g.tip-g.disc*.7, open=ITEMS.map(function(_,i){return openness(i)});
+    var most=Math.max.apply(null,open), top=open.indexOf(most), topAt=wrap(top*STEP+turn);
+    /* neighbours lean away from the petal that is opening */
+    function shove(at){var d=wrap(at-topAt)/24;return most*13*d*Math.exp(.5-d*d/2)}
+    function wind(n){return calm?0:Math.sin(t*.0011+n*1.7)*.7}
+    for(var i=0;i<RING.length;i++){
+      var p=RING[i], at=wrap(p.at+turn);
+      if(Math.abs(at)>128)continue;                         // below the bottom edge
+      if(i===N){ground()}
+      petal((p.back?dark:plain)[p.img], at+shove(at)*.6, shove(at)*.6+flex*p.give+wind(i), L*p.len*(p.back?1.05:1), p.flip);
+    }
+    ITEMS.map(function(_,i){return i}).sort(function(a,b){return open[a]-open[b]}).forEach(function(i){
+      var at=wrap(i*STEP+turn), o=open[i];
+      if(Math.abs(at)>128)return;
+      petal(photo[i], at, flex*(.55-.2*o)+wind(i+60)*(1-o*.6), L*1.0+(g.open-L*1.0)*o, false);
+    });
+    seeds();
+  }
+  /* depth between the rings and under the seed head */
+  function ground(){glow(g.disc*.8,g.disc*1.75,.42)}
+  function glow(a,b,k){
+    var f=ctx.createRadialGradient(g.x,g.y,a,g.x,g.y,b);
+    f.addColorStop(0,'rgba(74,26,0,'+k+')'); f.addColorStop(1,'rgba(74,26,0,0)');
+    ctx.fillStyle=f; ctx.beginPath(); ctx.arc(g.x,g.y,b,0,7); ctx.fill();
+  }
+  function seeds(){
+    glow(g.disc*.88,g.disc*1.22,.6);
+    var r=g.disc*1.08;
+    ctx.save(); ctx.translate(g.x,g.y); ctx.rotate((turn+flex*.2)*RAD); ctx.imageSmoothingQuality='high';
+    ctx.drawImage(head,-r,-r,r*2,r*2); ctx.restore();
+  }
+
+  /* ---------- words ---------- */
+  function nearest(a){return ((Math.round(-a/STEP)%ITEMS.length)+ITEMS.length)%ITEMS.length}
+  function tell(i){
+    if(i===shown)return; shown=i;
+    what.textContent=ITEMS[i][0]; line.textContent=ITEMS[i][1];
+    cv.setAttribute('aria-valuenow',i+1); cv.setAttribute('aria-valuetext',ITEMS[i][0]+'. '+ITEMS[i][1]);
+  }
+  var said=0;
+  function settle(){if(said!==shown){said=shown; if(document.activeElement!==cv)live.textContent=ITEMS[shown][0]+'. '+ITEMS[shown][1]}}
+
+  /* ---------- weight ---------- */
+  var last=0, raf=0;
+  function frame(now){
+    raf=0; var dt=Math.min((now-last)/1000,.034)||.016; last=now;
+    for(var k=0;k<2;k++){                                   // two small steps keep the spring steady
+      var h=dt/2;
+      if(!held){speed+=((goal-turn)*26-speed*6.6)*h; turn+=speed*h}
+      var want=Math.max(-15,Math.min(15,-speed*.085));
+      flexSpeed+=((want-flex)*120-flexSpeed*11)*h; flex+=flexSpeed*h;
+    }
+    if(held)speed*=.9;                                      // a hand holding still stops the flower
+    tell(nearest(turn));
+    if(!held&&Math.abs(goal-turn)<.4&&Math.abs(speed)<3)settle();
+    draw(now);
+    if(seen)raf=requestAnimationFrame(frame);
+  }
+  function go(to){
+    goal=to;
+    if(calm){turn=to;speed=0;tell(nearest(turn));settle();draw(0)}
+  }
+  function step(n){go(Math.round(goal/STEP)*STEP-n*STEP)}
+  document.getElementById('next').onclick=function(){step(1)};
+  document.getElementById('prev').onclick=function(){step(-1)};
+  cv.addEventListener('keydown',function(e){
+    var n={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];
+    if(n){e.preventDefault();step(n)}
+  });
+
+  /* ---------- hand ---------- */
+  var start=null, prevA=0, prevT=0;
+  function polar(e){var b=cv.getBoundingClientRect(),x=e.clientX-b.left-g.x,y=e.clientY-b.top-g.y;return {a:Math.atan2(x,-y)/RAD,r:Math.hypot(x,y)}}
+  function onFlower(p){return p.r<g.tip*1.02||(p.r<g.disc*.7+g.open&&Math.abs(p.a)<17)}
+  cv.addEventListener('pointerdown',function(e){
+    var p=polar(e); if(!onFlower(p)||e.button)return;
+    start={x:e.clientX,y:e.clientY,moved:false,p:p}; prevA=p.a; prevT=e.timeStamp;
+    try{cv.setPointerCapture(e.pointerId)}catch(_){}
+  });
+  cv.addEventListener('pointermove',function(e){
+    var p=polar(e);
+    if(!start){cv.classList.toggle('over',onFlower(p));return}
+    if(!start.moved&&Math.hypot(e.clientX-start.x,e.clientY-start.y)<5)return;
+    start.moved=held=true; cv.classList.add('held');
+    var d=wrap(p.a-prevA)*Math.min(1,p.r/(g.disc*.9)), dt=Math.max((e.timeStamp-prevT)/1000,.004);
+    turn+=d; goal=turn; speed=speed*.6+Math.max(-620,Math.min(620,d/dt))*.4;
+    prevA=p.a; prevT=e.timeStamp;
+    if(calm){tell(nearest(turn));draw(0)}
+  });
+  function drop(e){
+    if(!start)return; var s=start; start=null; held=false; cv.classList.remove('held');
+    if(s.moved){go(Math.round((turn+speed*.26)/STEP)*STEP);return}
+    if(e.type!=='pointerup')return;
+    /* a tap on a photo petal brings that one to the top */
+    var hit=ITEMS.map(function(_,i){return wrap(i*STEP+turn-s.p.a)}).reduce(function(b,d,i){return Math.abs(d)<Math.abs(b.d)?{d:d,i:i}:b},{d:99});
+    if(Math.abs(hit.d)<19&&s.p.r>g.disc)go(Math.round((turn-wrap(hit.i*STEP+turn))/STEP)*STEP);
+  }
+  cv.addEventListener('pointerup',drop); cv.addEventListener('pointercancel',drop);
+
+  /* sideways wheel or trackpad only, so an ordinary scroll always moves the page */
+  var wheelEnd=0;
+  cv.addEventListener('wheel',function(e){
+    var dx=e.deltaX||(e.shiftKey?e.deltaY:0);
+    if(Math.abs(dx)<=Math.abs(e.shiftKey?0:e.deltaY)||!onFlower(polar(e)))return;
+    e.preventDefault(); held=true; turn-=dx*.16; goal=turn; speed=-dx*2; if(calm)draw(0);
+    clearTimeout(wheelEnd); wheelEnd=setTimeout(function(){held=false;go(Math.round(turn/STEP)*STEP)},110);
+  },{passive:false});
+
+  /* ---------- start ---------- */
+  var files=PLAIN.concat(ITEMS.map(function(i){return i[2]}),['img/seedhead.webp']);
+  Promise.all(files.map(function(f){return new Promise(function(ok){var m=new Image();m.onload=function(){raw[f]=m;ok()};m.onerror=ok;m.src=f})}))
+  .then(function(){return document.fonts?document.fonts.ready:0})
+  .then(function(){
+    ready=true; measure();
+    if(calm)draw(0); else {last=performance.now();raf=requestAnimationFrame(frame)}
+  });
+  var oldW=0,oldH=0;
+  new ResizeObserver(function(){
+    if(hero.clientWidth===oldW&&Math.abs(hero.clientHeight-oldH)<2)return;
+    oldW=hero.clientWidth;oldH=hero.clientHeight; measure(); if(calm)draw(0);
+  }).observe(hero);
+  new IntersectionObserver(function(en){
+    seen=en[0].isIntersecting;
+    if(seen&&ready&&!calm&&!raf){last=performance.now();raf=requestAnimationFrame(frame)}
+  }).observe(hero);
+})();
+</script>
+</body>
+</html>

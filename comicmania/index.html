@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Comicmania, comic and card shop in Wilmington, DE</title>
+<meta name="description" content="Comics, back issues, trade paperbacks, statues and trading cards at 4381 Kirkwood Hwy in Wilmington, Delaware. Write a comic strip set in the shop, then come see it.">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{
+  --blue:#1f4a86; --blue-deep:#153661;   /* the metal awning */
+  --curb:#f3c54e;                        /* the painted curb */
+  --peach:#efc3a3;                       /* the shop walls */
+  --ink:#121318; --white:#fff;
+  --g:14px;                              /* gutter between panels */
+  --line:3px;                            /* inked panel border */
+  --ease:cubic-bezier(.23,1,.32,1);
+  --display:"Dela Gothic One",sans-serif; --letter:"Comic Neue",cursive; --text:"Atkinson Hyperlegible",sans-serif;
+}
+*{box-sizing:border-box}
+html{scrollbar-color:var(--blue) #fff;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:var(--ink);font:400 18px/1.55 var(--text);overflow-x:hidden}
+img{display:block;max-width:100%}
+h1,h2,p,ul,figure{margin:0;padding:0}
+h2{font:400 clamp(30px,3.7vw,54px)/1.12 var(--display);letter-spacing:-.01em;text-wrap:balance}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:2px}
+button,input,textarea{font:inherit;color:inherit}
+::selection{background:var(--curb);color:var(--ink)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 3px var(--curb)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.panel{border:var(--line) solid var(--ink);overflow:hidden;position:relative;background:var(--ink)}
+.panel>img{width:100%;height:100%;object-fit:cover}
+/* caption boxes: the narrator's voice in a comic */
+.box{background:var(--curb);border:var(--line) solid var(--ink);padding:.5em .8em;font:700 17px/1.35 var(--letter);width:fit-content}
+
+/* ---------- 1. the strip you can write ---------- */
+.page{position:relative;height:calc(100svh - 84px);min-height:600px;max-height:1000px;overflow:hidden;isolation:isolate}
+.cell{position:absolute}
+.cell img,.cell canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cell canvas{transition:opacity .22s ease,clip-path .7s cubic-bezier(.77,0,.175,1);clip-path:inset(0 0 0 0)}
+.cell canvas.dry{clip-path:inset(0 100% 0 0)}
+@media (hover:hover){.cell:hover canvas{opacity:0}}
+.cell.peek canvas,.cell:focus-within canvas{opacity:0}
+.swap{position:absolute;width:44px;height:44px;border:var(--line) solid var(--ink);background:var(--white);padding:0;cursor:pointer;display:grid;place-items:center;transition:transform .14s var(--ease),background-color .14s ease}
+.swap svg{width:24px;height:24px}
+.swap:active{transform:scale(.95)}
+@media (hover:hover){.swap:hover{background:var(--curb)}}
+/* name panel: the shop's ribbed blue awning */
+.name{background:repeating-linear-gradient(90deg,#1b437a 0 3px,#28579a 3px 6px,var(--blue) 6px 40px,#173b6d 40px 46px);color:var(--white);container-type:size}
+.name-in{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:4% 13% 4% 6%;gap:clamp(8px,3cqh,22px)}
+h1{font:400 min(22.5cqw,29cqh)/.9 var(--display);letter-spacing:-.02em;--d:max(1px,.012em);
+  text-shadow:var(--d) var(--d) 0 #0b1a30,calc(2*var(--d)) calc(2*var(--d)) 0 #0b1a30,calc(3*var(--d)) calc(3*var(--d)) 0 #0b1a30,calc(4*var(--d)) calc(4*var(--d)) 0 #0b1a30}
+h1 span{display:block;width:max-content}
+.name p{font-size:clamp(15px,3.3cqw,19px);line-height:1.4;max-width:27em;background:var(--blue-deep);padding:.55em .8em;width:fit-content}
+.name p a{white-space:nowrap}
+@container (max-height:170px){.name p .more{display:none}}
+.ink{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+/* gutters */
+.gut{position:absolute;height:36px;margin:-18px 0 0;transform-origin:0 50%;touch-action:none;background:none;border:0;padding:0;outline-offset:-10px}
+.gut i{position:absolute;left:50%;top:50%;width:44px;height:22px;margin:-11px 0 0 -22px;background:var(--curb);border:var(--line) solid var(--ink);transition:transform .14s var(--ease)}
+.gut i::before,.gut i::after{content:"";position:absolute;left:50%;margin-left:-5px;border:5px solid transparent}
+.gut i::before{top:-3px;border-bottom:6px solid var(--ink)}
+.gut i::after{bottom:-3px;border-top:6px solid var(--ink)}
+.gut.h{cursor:ns-resize}.gut.v{cursor:ew-resize}
+@media (hover:hover){.gut:hover i{transform:scale(1.15)}}
+.gut:focus-visible{outline:none;box-shadow:none}.gut:focus-visible i{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 3px #fff}
+/* balloons and sounds */
+.ink~div{position:static}
+.say{position:absolute;transform:translate(-50%,-50%);touch-action:none;cursor:grab;padding:12px 14px;user-select:none;-webkit-user-select:none;transition:opacity .25s ease}
+.say.held{cursor:grabbing}
+.say.soon{opacity:0}
+.words{font:700 var(--say,18px)/1.14 var(--letter);text-transform:uppercase;text-align:center;width:max-content;max-width:var(--wide,190px);min-width:3ch;outline:none;cursor:text;overflow-wrap:anywhere;user-select:text;-webkit-user-select:text;caret-color:var(--blue)}
+.held .words{cursor:grabbing}
+.words:empty::before{content:"Type here";color:#5b5e68}
+.say.caption .words{text-align:left}
+.say.sfx{padding:0;line-height:0}
+.say.sfx svg{overflow:visible;display:block}
+.say.sfx:focus-visible{outline-offset:6px}
+.say.on{z-index:5}
+.tools{display:none;position:absolute;left:50%;bottom:calc(100% + 12px);transform:translateX(calc(-50% + var(--nudge,0px)));border:var(--line) solid var(--ink);background:var(--white);width:max-content}
+.tools.under{bottom:auto;top:calc(100% + 14px)}
+.on .tools{display:flex}
+.tools button{height:44px;padding:0 12px;border:0;border-left:2px solid var(--ink);background:none;cursor:pointer;font:700 15px/1 var(--text)}
+.tools button:first-child{border-left:0}
+@media (hover:hover){.tools button:hover{background:var(--curb)}}
+.tip{display:none;position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;touch-action:none;cursor:grab;padding:0;border:0;background:none}
+.tip::after{content:"";position:absolute;inset:13px;border-radius:50%;background:var(--curb);border:var(--line) solid var(--ink)}
+.on .tip{display:block}
+/* picture tray */
+.tray{position:absolute;z-index:9;display:grid;grid-template-columns:repeat(4,76px);gap:6px;padding:8px;background:var(--white);border:var(--line) solid var(--ink)}
+.tray[hidden]{display:none}
+.tray button{padding:0;border:0;cursor:pointer;background:var(--ink);height:76px}
+.tray img{width:100%;height:100%;object-fit:cover}
+.tray [aria-pressed=true]{outline:4px solid var(--blue);outline-offset:-1px}
+/* the desk under the page */
+.desk{min-height:84px;display:flex;align-items:center;gap:10px 22px;padding:0 var(--g) 6px;flex-wrap:wrap}
+.desk output{flex:1 1 240px;font:700 17px/1.3 var(--letter);max-width:25em;text-wrap:balance}
+.group{display:flex;gap:8px}
+.key{height:48px;padding:0 16px;border:var(--line) solid var(--ink);background:var(--white);cursor:pointer;font:700 16px/1 var(--text);white-space:nowrap;transition:transform .14s var(--ease),background-color .14s ease}
+.key:active{transform:scale(.97)}
+.key.save{background:var(--blue);color:var(--white)}
+.key.snd{font:400 16px/1 var(--display);padding:0 12px;background:var(--curb);touch-action:none;cursor:grab}
+@media (hover:hover){.key:hover{background:var(--curb)}.key.snd:hover{background:var(--white)}.key.save:hover{background:var(--blue-deep)}}
+
+/* ---------- 2. splash page ---------- */
+.splash{position:relative;height:min(100svh,75vw);min-height:640px;background:var(--ink);margin-top:var(--g);overflow:hidden}
+.splash>img{width:100%;height:100%;object-fit:cover;object-position:40% 88%;max-width:1800px;margin:auto}
+.splash .big{position:absolute;right:4vw;top:0;border-top:0;background:var(--white);padding:26px 30px 28px;width:min(500px,42vw);font:inherit}
+.splash .big p{margin-top:12px}
+.splash .small{position:absolute;left:0;bottom:0;border-left:0;border-bottom:0;max-width:430px}
+
+/* ---------- 3. the racks ---------- */
+.racks{padding:clamp(64px,9vw,130px) var(--g);display:grid;grid-template-columns:minmax(0,940fr) minmax(0,470fr);gap:var(--g);max-width:1500px;margin:auto}
+.racks .floor{aspect-ratio:4/3}
+.racks .right{display:grid;grid-template-rows:1fr auto;gap:var(--g)}
+.racks .right>div{padding:0 clamp(8px,1.6vw,26px) 28px}
+.racks p{margin-top:16px}
+.racks .left{display:flex;flex-direction:column;gap:var(--g)}
+.wall{flex:1;position:relative;padding-bottom:54px}
+.wall .panel{aspect-ratio:880/158;max-width:886px}
+.racks .wall .box{margin:-3px 0 0}
+.kids{aspect-ratio:1}
+.kids .box{position:absolute;left:0;bottom:0;border-left:0;border-bottom:0}
+
+/* ---------- 4. statues ---------- */
+.statues{background:var(--peach);padding:clamp(56px,7vw,100px) var(--g) var(--g)}
+.statues .in{max-width:1500px;margin:auto;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.62fr) minmax(0,1fr);gap:var(--g)}
+.statues h2{grid-column:1/-1;font-size:clamp(40px,8.1vw,122px);line-height:1;letter-spacing:-.03em;margin:0 0 clamp(18px,2.5vw,40px)}
+.statues .gold{aspect-ratio:3/4}
+.statues .gold img{object-position:50% 40%}
+.statues .case img{object-position:50% 40%}
+.statues .rest{display:flex;flex-direction:column;justify-content:space-between;gap:26px;padding-left:clamp(8px,2vw,34px)}
+.statues .rest p+p{margin-top:14px}
+.sign{display:flex;gap:18px;align-items:end}
+.sign .panel{width:min(220px,46%);flex:none}
+.web{width:100%;max-width:512px;aspect-ratio:1/.86}
+
+/* ---------- 5. the Rat's Nest ---------- */
+.nest{background:var(--ink);color:var(--white);padding:clamp(70px,9vw,130px) var(--g)}
+.nest .in{max-width:1180px;margin:auto;display:grid;grid-template-columns:minmax(0,640px) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.nest h2{font-size:clamp(38px,5.2vw,74px);line-height:1.02}
+.nest p{margin-top:18px;max-width:34em}
+.leaf{position:relative;aspect-ratio:4/3;overflow:hidden;border:var(--line) solid var(--white);background:var(--ink)}
+.leaf img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.leaf .box{position:absolute;left:0;top:0;border-left:0;border-top:0;color:var(--ink)}
+.leaf svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.leaf button{position:absolute;right:0;bottom:0;width:170px;height:130px;background:none;border:0;cursor:pointer;z-index:2;outline-offset:-6px}
+.leaf-under{margin-top:12px;display:flex;justify-content:flex-end}
+.nest .key{background:var(--ink);color:var(--white);border-color:var(--white)}
+@media (hover:hover){.nest .key:hover{background:var(--curb);color:var(--ink)}}
+
+/* ---------- 6. cards ---------- */
+.cards{background:var(--ink);color:var(--white);padding:0 var(--g) clamp(70px,9vw,130px)}
+.cards .in{max-width:1180px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,500px);gap:clamp(24px,4vw,64px);align-items:end}
+.cards ul{list-style:none;font:400 clamp(24px,3.1vw,44px)/1.2 var(--display)}
+.cards li+li{margin-top:.32em}
+.cards p{margin-top:24px;max-width:32em}
+.cards .panel{border-color:var(--white);aspect-ratio:640/500}
+
+/* ---------- 7. pull list, on newsprint ---------- */
+.list{padding:clamp(76px,10vw,150px) var(--g);max-width:1180px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px);gap:clamp(30px,6vw,90px);align-items:center}
+.list h2+p{margin-top:18px}.list p+p{margin-top:12px}
+.coupon{position:relative;background:#e9e2d0;padding:30px 34px 34px;transform:rotate(-1.4deg);box-shadow:0 22px 34px -18px rgb(18 19 24/.5);
+  background-image:radial-gradient(rgb(90 70 40/.11) .7px,transparent 1px),radial-gradient(rgb(90 70 40/.08) .6px,transparent 1px);background-size:5px 5px,7px 9px}
+.coupon::before{content:"";position:absolute;inset:14px;border:2px dashed #4a4336;pointer-events:none}
+.coupon>*{position:relative}
+.coupon strong{display:block;font:400 25px/1.15 var(--display);margin:6px 4px 14px}
+.coupon label{display:block;font:700 17px/1.3 var(--letter);margin:12px 4px 0}
+.coupon input,.coupon textarea{display:block;width:100%;border:0;border-bottom:2px solid var(--ink);border-radius:0;background:none;padding:6px 0;font:700 20px/34px var(--letter);outline-offset:4px}
+.coupon textarea{border:0;height:142px;resize:none;background:repeating-linear-gradient(transparent 0 32px,#4a4336 32px 34px);background-attachment:local;padding:0}
+.coupon ::placeholder{color:#5c5342;opacity:1}
+.coupon .key{margin:22px 4px 0;background:var(--ink);color:var(--white)}
+@media (hover:hover){.coupon .key:hover{background:var(--blue)}}
+.coupon output{display:block;min-height:1.4em;margin:10px 4px 0;font:700 16px/1.4 var(--letter)}
+
+/* ---------- 8. what people say ---------- */
+.talk{background:var(--blue);color:var(--ink);padding:clamp(70px,9vw,130px) var(--g) clamp(80px,9vw,140px)}
+.talk .in{max-width:1080px;margin:auto}
+.talk blockquote{margin:0;position:relative;background:var(--white);border:4px solid var(--ink);border-radius:50%/50%;padding:clamp(64px,8vw,110px) clamp(56px,11vw,160px);text-align:center;font:700 clamp(23px,3.2vw,42px)/1.22 var(--letter);text-wrap:balance}
+.talk .tail{display:block;width:120px;height:92px;margin:-13px 0 0 24%;position:relative}
+.talk .by{color:var(--white);margin:-34px 0 0 calc(24% + 130px);max-width:30em}
+
+/* ---------- 9. finding the door ---------- */
+.find{padding:clamp(76px,9vw,130px) var(--g) 0;max-width:1500px;margin:auto}
+.find h2{margin:0 0 26px;max-width:17em}
+.walk{display:grid;grid-template-columns:minmax(0,1100fr) minmax(0,420fr) minmax(0,620fr);gap:var(--g);height:min(500px,36vw)}
+.walk .box{position:absolute;left:0;top:0;border-left:0;border-top:0;max-width:92%}
+.walk .far img{object-position:50% 47%}
+.where{display:grid;grid-template-columns:auto 1fr auto;gap:20px clamp(24px,5vw,80px);align-items:end;padding:34px 0 0}
+.where address{font-style:normal;font-size:20px;line-height:1.45}
+.tel{font:400 clamp(32px,4.6vw,66px)/1 var(--display);text-decoration:none;letter-spacing:-.02em;white-space:nowrap}
+@media (hover:hover){.tel:hover{color:var(--blue)}}
+.go{display:inline-flex;align-items:center;height:54px;padding:0 22px;background:var(--blue);color:var(--white);border:var(--line) solid var(--ink);font-weight:700;text-decoration:none;white-space:nowrap}
+@media (hover:hover){.go:hover{background:var(--blue-deep)}}
+
+/* ---------- 10. the week as a strip: longer days get wider panels ---------- */
+.week{padding:clamp(70px,8vw,120px) var(--g) clamp(60px,7vw,100px);max-width:1500px;margin:auto}
+.week-top{display:flex;justify-content:space-between;align-items:end;gap:20px 40px;flex-wrap:wrap;margin-bottom:24px}
+.week ul{list-style:none;display:grid;grid-template-columns:5fr 5fr 7fr 5fr 5fr 7fr 4fr;gap:var(--g)}
+.week li{border:var(--line) solid var(--ink);height:236px;display:flex;flex-direction:column;justify-content:space-between;position:relative;
+  background:linear-gradient(var(--blue) 0 0) 0 100%/100% 54px no-repeat,var(--peach)}
+.week li b{background:var(--white);border:solid var(--ink);border-width:0 var(--line) var(--line) 0;padding:.35em .6em;width:fit-content;font:700 17px/1.2 var(--letter)}
+.week li span{text-wrap:balance;font:400 clamp(17px,1.65vw,24px)/1.2 var(--display);padding:0 12px 66px}
+.week li.today{background:linear-gradient(var(--blue) 0 0) 0 100%/100% 54px no-repeat,var(--curb)}
+.week li.today b::after{content:", today"}
+.week li.call{background:var(--white)}
+.week li.call span{padding-bottom:18px}
+.week li.off{background:var(--ink);color:var(--white)}
+.week li.off b{color:var(--ink)}
+.week li.off span{padding-bottom:18px}
+
+footer{background:var(--ink);color:var(--white);padding:34px var(--g);font-size:15px}
+footer p{max-width:1472px;margin:auto}
+
+/* ---------- phone ---------- */
+@media (max-width:820px){
+  :root{--g:10px}
+  body{font-size:17px}
+  .page{height:960px;max-height:none}
+  h1{font-size:min(21.5cqw,33cqh)}.name p{font-size:15px;padding:.45em .7em}
+  .name-in{padding:6px 24px 14px 14px;gap:10px}
+  .desk{padding:6px var(--g) 0;gap:12px}
+  .desk output{flex:1 0 100%;max-width:none;min-height:2.6em}
+  .group{width:100%;flex-wrap:wrap}.group .key{flex:1 1 auto}
+  #sounds{display:grid;grid-template-columns:1fr 1fr}
+  .swap{width:40px;height:40px}
+  .tools button{padding:0 10px}
+  .tray{grid-template-columns:repeat(4,68px)}.tray button{height:68px}
+  .splash{height:auto;min-height:0;margin-top:26px;display:flex;flex-direction:column}
+  .splash>img{height:600px;order:1;object-position:36% 50%}
+  .splash .big{position:static;width:auto;border-width:0 0 var(--line);padding:24px 18px 26px;order:0}
+  .splash .big{border-top:var(--line) solid var(--ink)}
+  .splash .small{left:0;right:auto;margin-right:48px}
+  .racks,.statues .in,.nest .in,.cards .in,.list{grid-template-columns:minmax(0,1fr)}
+  .racks .right{display:contents}
+  .racks .right>div{order:-1;padding:0 8px 18px}
+  .wall .panel{aspect-ratio:2.6}
+  .wall .panel img{object-position:0 50%}
+  .statues h2{font-size:14.2vw;padding-left:6px}
+  .statues .in{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .statues .gold,.statues .rest{grid-column:1/-1}
+  .statues .gold{aspect-ratio:4/5}
+  .statues .case{aspect-ratio:1/2}
+  .statues .rest{display:contents}
+  .statues .rest>*{min-width:0}
+  .statues .copy{grid-column:1/-1;order:3;padding:16px 8px 24px}
+  .statues .sign{flex-direction:column;align-items:stretch;justify-content:space-between;gap:var(--g)}
+  .statues .sign .panel{width:100%;max-width:220px}
+  .statues .web{grid-column:1/-1;order:4}
+  .nest .text,.cards .text{padding:0 8px}
+  .cards .in{gap:34px}
+  .cards ul{font-size:29px}
+  .list>div{padding:0 8px}
+  .coupon{padding:26px 26px 30px}
+  .talk{padding-inline:8px}
+  .talk blockquote{border-radius:150px/170px;padding:64px 30px;font-size:24px}
+  .talk .tail{margin-left:14%}
+  .talk .by{margin:14px 12px 0}
+  .walk{grid-template-columns:42fr 62fr;height:auto}
+  .walk .far{grid-column:1/-1;aspect-ratio:1.15}
+  .walk .near{height:200px}
+  .walk .near .box{font-size:15px;padding:.35em .6em}
+  .find h2{padding:0 8px}
+  .where{grid-template-columns:1fr;padding:24px 8px 0}
+  .tel{font-size:10vw}
+  .go{justify-content:center}
+  .week-top{padding:0 8px}
+  .week ul{grid-template-columns:repeat(24,1fr)}
+  .week li{height:150px;grid-column:span 12}
+  .week li:nth-child(3){grid-column:span 14}.week li:nth-child(4){grid-column:span 10}
+  .week li:nth-child(5){grid-column:span 10}.week li:nth-child(6){grid-column:span 14}
+  .week li:nth-child(7){grid-column:span 24;height:76px;flex-direction:row;align-items:center}
+  .week li:nth-child(7) b{align-self:start}.week li:nth-child(7) span{padding:0 16px}
+  .week li span{font-size:19px;padding-bottom:42px}
+  .week li,.week li.today{background-size:100% 32px,auto}
+}
+/* the splash page opens out to a full bleed as it arrives */
+@media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){
+  .splash>img{animation:bleed linear both;animation-timeline:view();animation-range:entry 0% cover 38%}
+  @keyframes bleed{from{clip-path:polygon(9% 14%,86% 6%,93% 90%,5% 96%)}to{clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}}
+}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<section aria-label="Write a comic strip set in the shop">
+  <div class="page" id="page">
+    <div class="cell name" data-cell="0">
+      <div class="name-in">
+        <h1><span>Comic</span><span>mania</span></h1>
+        <p><span class="more">Comics, back issues, cards and statues in Wilmington, Delaware since 1989. </span><a href="tel:+13029951971">(302) 995-1971</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="desk">
+    <output id="say" role="status" aria-live="polite">Tap a balloon and type. Drag balloons, sounds and the yellow handles between panels.</output>
+    <div class="group" role="group" aria-label="Drop a sound effect" id="sounds"></div>
+    <div class="group">
+      <button class="key" id="add">Add a balloon</button>
+      <button class="key" id="reset">Start over</button>
+      <button class="key save" id="save">Save my strip</button>
+    </div>
+  </div>
+</section>
+
+<section class="splash">
+  <img src="img/back-issues.jpg" width="1800" height="1350" alt="Long rows of white-boxed back issues with black divider tabs, statues standing on the shelf above them">
+  <div class="box big"><h2>Back issues, row after row after row</h2><p>Bagged, boarded and filed by title behind black divider tabs. Start at A and see how far you get.</p></div>
+  <p class="box small">Tabs you can read in this photo include Aquaman, Avengers, Batgirl, Birds of Prey and Bloodshot.</p>
+</section>
+
+<section class="racks">
+  <div class="left">
+  <div class="panel floor"><img loading="lazy" src="img/shop-floor.jpg" width="1600" height="1200" alt="The shop floor: new comics on tiered black racks, older issues bagged on the wall, graphic novels on a center stand"></div>
+  <div class="wall">
+    <div class="panel"><img loading="lazy" src="img/close-wall.jpg" width="880" height="158" alt="Two shelves of older issues in clear bags with price stickers"></div>
+    <p class="box">Older issues, up on the wall behind the new ones.</p>
+  </div>
+  </div>
+  <div class="right">
+    <div><h2>New comics face out, trades close by</h2>
+      <p>New issues sit on tiered racks along the wall. Trade paperbacks have their own shelves, with sections labeled for DC and Marvel.</p>
+      <p>There are toys and T-shirts too.</p></div>
+    <figure class="panel kids"><img loading="lazy" src="img/close-kids.jpg" width="640" height="640" alt="A shelf marked Kids filled with children's comics and books"><figcaption class="box">The kids' shelf</figcaption></figure>
+  </div>
+</section>
+
+<section class="statues"><div class="in">
+  <h2>Look, don't touch.</h2>
+  <div class="panel gold"><img loading="lazy" src="img/gold-statue.jpg" width="1100" height="1467" alt="A large blue and gold armored statue on a skull-studded base, priced $899 by its stand"></div>
+  <div class="panel case"><img loading="lazy" src="img/glass-case.jpg" width="875" height="1800" alt="A life-size Predator figure holding a spear inside a tall glass case"></div>
+  <div class="rest">
+    <div class="copy"><p>The statues stand along the tops of the back-issue boxes, most with a price card at their feet. The Predator gets a glass case to himself.</p>
+      <p>What's on the shelf changes. If you're after a particular piece, <a href="tel:+13029951971">call first</a>.</p></div>
+    <figure class="sign"><div class="panel"><img loading="lazy" src="img/close-sign.jpg" width="220" height="330" alt="Yellow sign on the shelf: Warning, touching my collectibles may cause serious injury or death"></div><figcaption class="box">They did warn you.</figcaption></figure>
+    <div class="panel web"><img loading="lazy" src="img/web-statue.jpg" width="512" height="512" alt="A Spider-Man statue leaping off a steel girder in front of the comic wall"></div>
+  </div>
+</div></section>
+
+<section class="nest"><div class="in">
+  <div>
+    <div class="leaf" id="leaf">
+      <img loading="lazy" src="img/game-night.jpg" alt="The same room with most of the game tables full of players" id="leaf-back">
+      <div id="leaf-front" style="position:absolute;inset:0"><img loading="lazy" src="img/rats-nest.jpg" alt="The game room with rows of empty tables and chairs, Rat's Nest lettered on the wall"><p class="box">Before.</p></div>
+      <svg aria-hidden="true"><defs><linearGradient id="fold" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#b9b2a2"/><stop offset=".25" stop-color="#fbf8f0"/><stop offset="1" stop-color="#d9d2c2"/></linearGradient></defs><polygon id="flap" fill="url(#fold)" stroke="#121318" stroke-width="2"/></svg>
+      <button id="corner" aria-hidden="true" tabindex="-1"></button>
+    </div>
+    <div class="leaf-under"><button class="key" id="turn" aria-pressed="false">Turn the page</button></div>
+    <p class="sr" role="status" aria-live="polite" id="leaf-say"></p>
+  </div>
+  <div class="text">
+    <h2>The Rat's Nest</h2>
+    <p>That's the sign on the wall of the game room: long tables, wooden chairs, a clock you'll forget to look at.</p>
+    <p>The shop runs Magic: The Gathering tournaments and events, and Heroclix games. For what's on this week, <a href="tel:+13029951971">call and ask</a>.</p>
+  </div>
+</div></section>
+
+<section class="cards"><div class="in">
+  <div class="text">
+    <h2 class="sr">Cards and supplies</h2>
+    <ul><li>Magic: The Gathering</li><li>Pokemon packs</li><li>Yu-Gi-Oh packs</li><li>Sleeves</li><li>Play mats</li><li>Card boxes</li></ul>
+    <p>Everything to open a deck, and everything to keep it from getting chewed up in your bag.</p>
+  </div>
+  <div class="panel"><img loading="lazy" src="img/card-supplies.jpg" width="640" height="500" alt="A supply corner with hanging card sleeves, rolled play mats, Magic gift packs and white storage boxes"></div>
+</div></section>
+
+<section class="list">
+  <div><h2>Tell the counter what you read</h2>
+    <p>Comicmania does comic subscriptions, so you don't have to chase every issue.</p>
+    <p>Fill in the slip and it turns into an email to the shop. Or read your list out over the phone at <a href="tel:+13029951971">(302) 995-1971</a>.</p></div>
+  <form class="coupon" id="coupon" novalidate>
+    <strong>Comics I want to follow</strong>
+    <label for="titles">Titles, one on each line</label>
+    <textarea id="titles" rows="4" maxlength="600"></textarea>
+    <label for="who">Your name</label>
+    <input id="who" autocomplete="name" maxlength="60">
+    <button class="key">Write the email</button>
+    <output role="status" aria-live="polite" id="coupon-say"></output>
+  </form>
+</section>
+
+<section class="talk"><div class="in">
+  <h2 class="sr">What customers say</h2>
+  <blockquote>Friendly staff, a polite room, a good selection of comics and cards, and good prices on sealed Magic.</blockquote>
+  <svg class="tail" viewBox="0 0 120 92" aria-hidden="true"><path d="M22 0C26 34 18 62 4 88 44 74 74 42 84 0" fill="#fff" stroke="#121318" stroke-width="4" stroke-linejoin="round"/></svg>
+  <p class="by">Google reviewers, paraphrased. The shop is rated 4.6 from 218 reviews.</p>
+</div></section>
+
+<section class="find" id="find">
+  <h2>Follow the yellow curb to 4381</h2>
+  <div class="walk">
+    <figure class="panel far"><img loading="lazy" src="img/storefront.jpg" width="1100" height="1467" alt="Kirkwood Plaza: a long blue metal awning over the shops and a yellow curb along the sidewalk"><figcaption class="box">Kirkwood Plaza, under the long blue awning.</figcaption></figure>
+    <figure class="panel near"><img loading="lazy" src="img/close-shopsign.jpg" width="420" height="420" alt="White Comicmania letters on the blue awning"><figcaption class="box">Look up.</figcaption></figure>
+    <figure class="panel near"><img loading="lazy" src="img/close-door.jpg" width="620" height="530" alt="Shop windows and the glass door numbered 4381, with a neon Open sign"><figcaption class="box">Look for the neon.</figcaption></figure>
+  </div>
+  <div class="where">
+    <address>4381 Kirkwood Hwy<br>Wilmington, DE 19808<br>Curbside pickup available</address>
+    <a class="tel" href="tel:+13029951971">(302) 995-1971</a>
+    <a class="go" href="https://www.google.com/maps/dir/?api=1&amp;destination=Comicmania%2C+4381+Kirkwood+Hwy%2C+Wilmington%2C+DE+19808">Get directions</a>
+  </div>
+</section>
+
+<section class="week">
+  <div class="week-top"><h2>Doors open at noon</h2><p><b data-now></b></p></div>
+  <ul data-hours></ul>
+</section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Comicmania site yet. Photos were posted on Google Maps.</p></footer>
+
+<script>window.HOURS=[null,[[12,17]],[[12,17]],[[12,19]],'Call for hours','Call for hours',[[12,19]]] /* Sunday first */</script>
+<script src="hours.js"></script>
+<script>
+document.querySelectorAll('[data-hours] li').forEach(li => { if (/call/i.test(li.textContent)) li.classList.add('call'); });
+</script>
+<script>
+/* ===== The strip =====
+   A page of slanted panels. Panels, balloons, sounds and gutters are plain DOM; balloon outlines and panel
+   borders share one path language with the canvas that makes the PNG, so what you see is what you save. */
+(() => {
+const $ = s => document.querySelector(s), page = $('#page'), status = $('#say');
+const calm = matchMedia('(prefers-reduced-motion:reduce)').matches, narrow = matchMedia('(max-width:820px)');
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v)), lerp = (a, b, t) => a + (b - a) * t;
+const INK = '#121318', CURB = '#f3c54e';
+const tell = t => { status.textContent = t; };
+
+/* w,h: photo size. fx,fy: which part stays in view when the panel crops it. */
+const PHOTOS = {
+  'back-issues':  {w:1800,h:1350,fx:.12,fy:.22,label:'back-issue boxes with statues'},
+  'green-statue': {w:1100,h:1467,fx:.5, fy:.06,label:'green statue'},
+  'grin-statue':  {w:1100,h:1467,fx:.4, fy:.28,label:'grinning statue'},
+  'gold-statue':  {w:1100,h:1467,fx:.5, fy:.24, label:'blue and gold statue'},
+  'shop-floor':   {w:1600,h:1200,fx:.5, fy:.5, label:'shop floor'},
+  'glass-case':   {w:875, h:1800,fx:.5, fy:.27,label:'figure in the glass case'},
+  'storefront':   {w:1100,h:1467,fx:.5, fy:.3, label:'storefront'},
+  'game-night':   {w:910, h:607, fx:.6, fy:.5, label:'game room'}
+};
+/* Gutters. a and b are the two ends of each line, as a share of the page, which is what makes them slant. */
+const LAYOUT = {
+  wide:  {rows:[[0,1],[2,3,4]], across:[{a:.575,b:.525}], down:[[{a:.415,b:.375}],[{a:.325,b:.355},{a:.675,b:.655}]]},
+  phone: {rows:[[0],[1],[2,3],[4]], across:[{a:.252,b:.228},{a:.49,b:.512},{a:.752,b:.73}], down:[[],[],[{a:.52,b:.48}],[]]}
+};
+/* x,y: balloon centre inside its panel. tip: the speaker's mouth, as a point in the photo. */
+const OPENING = {
+  photos: [null,'back-issues','green-statue','grin-statue','gold-statue'],
+  items: [
+    {kind:'caption',p:1,x:.8, y:.1, text:'Kirkwood Plaza, 11:59 a.m.', phone:{x:.74,y:.12}},
+    {kind:'shout',  p:1,x:.53,y:.3, tip:[.18,.2],  text:'Who filed this under "good ones"?', phone:{x:.69,y:.44}},
+    {kind:'sfx',    p:1,x:.8, y:.8, text:'FLUMP!', phone:{x:.72,y:.84}},
+    {kind:'speech', p:2,x:.2, y:.25,tip:[.415,.155],text:'They\'re ALL good ones!', phone:{x:.36,y:.7}},
+    {kind:'speech', p:3,x:.76,y:.8, tip:[.435,.24],text:'I file mine under "mine".', phone:{x:.42,y:.72}},
+    {kind:'speech', p:4,x:.24,y:.3, tip:[.47,.2], text:'Quiet. Doors open at noon. Nobody move.', phone:{x:.24,y:.3}}
+  ]
+};
+const SOUNDS = [['KRINKLE!','#fff'],['FLUMP!',CURB],['RIFFLE!','#8fc0ff'],['DING!','#efc3a3']];
+
+let W, H, G, M, mode, layouts, photos, items = [], quads = [], active = 1, wet = false;
+const cells = [page.querySelector('[data-cell="0"]')];
+
+/* ----- build the fixed parts ----- */
+const NS = 'http://www.w3.org/2000/svg';
+const svg = document.createElementNS(NS, 'svg'); svg.setAttribute('class', 'ink'); svg.setAttribute('aria-hidden', 'true');
+const swapIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="M3 5h12v10H3zM9 19h12V9M3 12l4-3 3 3 2-2 3 3"/></svg>';
+for (let i = 1; i < 5; i++) {
+  const c = document.createElement('div');
+  c.className = 'cell'; c.dataset.cell = i; c.setAttribute('role', 'group');
+  c.innerHTML = `<img alt=""><canvas class="dry" aria-hidden="true"></canvas><button class="swap">${swapIcon}</button>`;
+  page.append(c); cells.push(c);
+  c.querySelector('.swap').onclick = e => openTray(i, e.currentTarget);
+}
+const gutBox = document.createElement('div'); page.append(svg, gutBox);
+const sayBox = document.createElement('div'); page.append(sayBox);
+const tray = document.createElement('div'); tray.className = 'tray'; tray.hidden = true;
+tray.setAttribute('role', 'group'); tray.setAttribute('aria-label', 'Pick a photo for this panel'); page.append(tray);
+
+/* ----- geometry ----- */
+const lineAt = (l, t) => lerp(l.a, l.b, t);
+function measure() {
+  const L = layouts[mode], n = L.rows.length; quads = [];
+  // y of the gutter above row r, at page x
+  const yAt = (r, x) => r === 0 ? null : lineAt(L.across[r - 1], x / W) * H;
+  L.rows.forEach((row, r) => {
+    const top = x => r === 0 ? M : yAt(r, x) + G / 2, bot = x => r === n - 1 ? H - (mode === 'wide' ? 4 : M) : yAt(r + 1, x) - G / 2;
+    row.forEach((p, c) => {
+      const l = c ? L.down[r][c - 1] : null, rt = c < row.length - 1 ? L.down[r][c] : null;
+      const tl = l ? l.a * W + G / 2 : M, bl = l ? l.b * W + G / 2 : M, tr = rt ? rt.a * W - G / 2 : W - M, br = rt ? rt.b * W - G / 2 : W - M;
+      quads[p] = [[tl, top(tl)], [tr, top(tr)], [br, bot(br)], [bl, bot(bl)]];
+    });
+  });
+}
+const bounds = q => { const x = q.map(p => p[0]), y = q.map(p => p[1]), l = Math.min(...x), t = Math.min(...y); return {l, t, w: Math.max(...x) - l, h: Math.max(...y) - t}; };
+/* where the whole photo sits so that it covers the panel */
+function cover(p) {
+  const b = bounds(quads[p]), f = PHOTOS[photos[p]], s = Math.max(b.w / f.w, b.h / f.h);
+  return {x: b.l + (b.w - f.w * s) * f.fx, y: b.t + (b.h - f.h * s) * f.fy, w: f.w * s, h: f.h * s, b, f};
+}
+const inside = (q, x, y) => q.every((a, i) => { const b = q[(i + 1) % 4]; return (b[0] - a[0]) * (y - a[1]) - (b[1] - a[1]) * (x - a[0]) >= 0; });
+function panelAt(x, y) {
+  let best = 0, d = 1e9;
+  quads.forEach((q, i) => { if (inside(q, x, y)) { best = i; d = -1; } else if (d > 0) { const b = bounds(q), e = Math.hypot(b.l + b.w / 2 - x, b.t + b.h / 2 - y); if (e < d) { d = e; best = i; } } });
+  return best;
+}
+
+/* ----- balloon outlines (SVG path text, also used by the canvas) ----- */
+const pt = (x, y) => x.toFixed(1) + ' ' + y.toFixed(1);
+function outline(it) {
+  const {cx, cy, w, h} = it, rx = w / 2 + 3, ry = h / 2 + 2, pts = [];
+  if (it.kind === 'caption') return `M${pt(cx - w / 2, cy - h / 2)}h${w.toFixed(1)}v${h.toFixed(1)}h${(-w).toFixed(1)}z`;
+  const ring = (t, k) => { const c = Math.cos(t), s = Math.sin(t), e = 2 / 2.7; return [cx + Math.sign(c) * Math.abs(c) ** e * rx * k, cy + Math.sign(s) * Math.abs(s) ** e * ry * k]; };
+  let d = '';
+  if (it.kind === 'thought') {
+    const n = 11, dot = (x, y, r) => `M${pt(x - r, y)}a${r} ${r} 0 1 1 ${2 * r} 0a${r} ${r} 0 1 1 ${-2 * r} 0z`;
+    d = `M${Array.from({length: 40}, (_, i) => pt(...ring(i / 40 * 6.283, .96))).join('L')}z`;
+    for (let i = 0; i < n; i++) { const [x, y] = ring(i / n * 6.283 + .2, .88); d += dot(x, y, Math.round(Math.min(rx, ry) * (.36 + .07 * (i % 3)))); }
+    const [tx, ty] = tipOf(it); [[.62, 8], [.8, 6], [.95, 4]].forEach(([t, r]) => { const [ex, ey] = ring(Math.atan2((ty - cy) / ry, (tx - cx) / rx), 1.12); d += dot(lerp(ex, tx, (t - .62) * 2.6), lerp(ey, ty, (t - .62) * 2.6), r); });
+    return d;
+  }
+  if (it.kind === 'shout') for (let i = 0; i < 26; i++) pts.push(ring(i / 26 * 6.283, i % 2 ? 1.0 : 1.2 + .13 * Math.abs(Math.sin(i * 7.3))));
+  else for (let i = 0; i < 56; i++) pts.push(ring(i / 56 * 6.283, 1));
+  d = 'M' + pts.map(p => pt(...p)).join('L') + 'z';
+  // tail: a bent wedge from the middle of the balloon to the speaker
+  const [tx, ty] = tipOf(it), a = Math.atan2(ty - cy, tx - cx), b = Math.min(13, ry * .5), nx = -Math.sin(a) * b, ny = Math.cos(a) * b;
+  const mx = lerp(cx, tx, .6) + nx * 1.1, my = lerp(cy, ty, .6) + ny * 1.1;
+  // wound the same way round as the balloon, so the two shapes merge
+  return d + `M${pt(cx - nx, cy - ny)}Q${pt(mx - nx * .5, my - ny * .5)} ${pt(tx, ty)}Q${pt(mx + nx * .5, my + ny * .5)} ${pt(cx + nx, cy + ny)}z`;
+}
+/* The tip stays on the speaker's mouth while the panel is resized; a balloon dragged far off pulls it along. */
+function tipOf(it) {
+  let x, y; const b = bounds(quads[it.p]);
+  if (photos[it.p]) { const c = cover(it.p); x = c.x + it.tip[0] * c.w; y = c.y + it.tip[1] * c.h; } else { x = b.l + it.tip[0] * b.w; y = b.t + it.tip[1] * b.h; }
+  x = clamp(x, b.l + 8, b.l + b.w - 8); y = clamp(y, b.t + 8, b.t + b.h - 8);
+  const dx = x - it.cx, dy = y - it.cy, d = Math.hypot(dx, dy) || 1, far = Math.max(it.w, it.h) / 2 + W * .13, near = Math.hypot(it.w / 2 * dx / d, it.h / 2 * dy / d) + 20;
+  const k = clamp(d, near, Math.max(near, far)) / d;
+  return [it.cx + dx * k, it.cy + dy * k];
+}
+function setTip(it, x, y) {
+  if (photos[it.p]) { const c = cover(it.p); it.tip = [(x - c.x) / c.w, (y - c.y) / c.h]; } else { const b = bounds(quads[it.p]); it.tip = [(x - b.l) / b.w, (y - b.t) / b.h]; }
+}
+
+/* ----- sound effects: hand-set letters, each a little off ----- */
+const ruler = document.createElement('canvas').getContext('2d');
+function letters(word) {
+  const size = clamp(W * .058, 44, 84), out = []; let x = 0;
+  [...word].forEach((ch, i) => {
+    const s = size * (.92 + .07 * i / word.length * 3 - (i % 2) * .06); ruler.font = `${s}px "Dela Gothic One"`;
+    const w = ruler.measureText(ch).width; out.push({ch, s, x: x + w / 2, y: size * (1 + (i % 2 ? .07 : -.03)), r: (i % 2 ? 5 : -5) + (i % 3) * 2}); x += w * 1.01;
+  });
+  return {out, w: x, h: size * 1.32};
+}
+function drawSound(it) {
+  const L = letters(it.text), t = (dx, dy, css) => L.out.map(l => `<text x="0" y="0" text-anchor="middle" font-size="${l.s.toFixed(1)}" transform="translate(${(l.x + dx).toFixed(1)} ${(l.y + dy).toFixed(1)}) rotate(${l.r})" ${css}>${l.ch}</text>`).join('');
+  const face = 'font-family="Dela Gothic One"';
+  it.svg.innerHTML = `<svg width="${L.w}" height="${L.h}" transform="rotate(-7)" aria-hidden="true">${t(5, 6, `${face} fill="${INK}" stroke="${INK}" stroke-width="9" stroke-linejoin="round"`)}${t(0, 0, `${face} fill="${INK}" stroke="${INK}" stroke-width="9" stroke-linejoin="round"`)}${t(0, 0, `${face} fill="${it.color}"`)}</svg>`;
+}
+
+/* ----- lay everything out ----- */
+function lay() {
+  measure();
+  cells.forEach((c, i) => {
+    const q = quads[i], b = bounds(q);
+    c.style.cssText = `left:${b.l}px;top:${b.t}px;width:${b.w}px;height:${b.h}px;clip-path:polygon(${q.map(p => `${p[0] - b.l}px ${p[1] - b.t}px`).join(',')})`;
+    const s = c.querySelector('.swap'); if (s) { s.style.right = b.l + b.w - Math.min(q[1][0], q[2][0]) - 3 + 'px'; s.style.bottom = b.t + b.h - Math.min(q[2][1], q[3][1]) - 3 + 'px'; }
+    c.querySelectorAll('img,canvas').forEach(m => { const f = PHOTOS[photos[i]]; if (f) m.style.objectPosition = `${f.fx * 100}% ${f.fy * 100}%`; });
+  });
+  let lines = quads.map(q => `<polygon points="${q.map(p => p.join(',')).join(' ')}" fill="none" stroke="${INK}" stroke-width="6" style="clip-path:none"/>`).join('');
+  items.forEach(it => {
+    const b = bounds(quads[it.p]); it.w = it.el.offsetWidth; it.h = it.el.offsetHeight;
+    const pad = it.kind === 'caption' ? 6 : it.kind === 'sfx' ? 16 : 18;
+    it.cx = clamp(b.l + it.x * b.w, it.w / 2 + pad, W - it.w / 2 - pad); it.cy = clamp(b.t + it.y * b.h, it.h / 2 + pad, H - it.h / 2 - pad);
+    it.el.style.left = it.cx + 'px'; it.el.style.top = it.cy + 'px';
+    if (it.kind !== 'sfx' && !it.el.classList.contains('soon')) {
+      const d = outline(it), fill = it.kind === 'caption' ? CURB : '#fff';
+      lines += `<path d="${d}" fill="none" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/><path d="${d}" fill="${fill}"/>`;
+    }
+    const tools = it.el.querySelector('.tools'), tw = tools.offsetWidth;
+    if (tw) { const l = it.cx - tw / 2; tools.style.setProperty('--nudge', clamp(l, 6, W - tw - 6) - l + 'px'); tools.classList.toggle('under', it.cy - it.h / 2 < 76); }
+    const tip = it.el.querySelector('.tip'); if (tip && it.tip) { tip.hidden = it.kind === 'caption'; tip.style.display = tip.hidden ? 'none' : ''; const [x, y] = tipOf(it); tip.style.left = x - it.cx + it.w / 2 + 'px'; tip.style.top = y - it.cy + it.h / 2 + 'px'; }
+  });
+  svg.innerHTML = lines;
+  layGutters();
+}
+function makeGutters() {
+  gutBox.innerHTML = ''; const L = layouts[mode], add = (l, kind, name, r, c) => {
+    const e = document.createElement('div'); e.className = 'gut ' + kind; e.innerHTML = '<i></i>'; e.tabIndex = 0;
+    e.setAttribute('role', 'separator'); e.setAttribute('aria-label', name); e.setAttribute('aria-orientation', kind === 'h' ? 'horizontal' : 'vertical');
+    e.setAttribute('aria-valuemin', 0); e.setAttribute('aria-valuemax', 100);
+    Object.assign(e, {l, kind, r, c}); gutBox.append(e);
+    const shift = d => { // keep every panel at a workable size
+      const mid = (l.a + l.b) / 2, set = kind === 'h' ? L.across : L.down[r], i = kind === 'h' ? r : c, at = k => k < 0 ? 0 : k >= set.length ? 1 : (set[k].a + set[k].b) / 2;
+      const gap = kind === 'h' ? (mode === 'wide' ? .28 : .14) : (mode === 'wide' ? .19 : .3), to = clamp(mid + d, at(i - 1) + gap, at(i + 1) - gap) - mid; l.a += to; l.b += to; lay();
+    };
+    e.onpointerdown = ev => { if (ev.button) return; ev.preventDefault(); e.focus({preventScroll: true}); let was = kind === 'h' ? ev.clientY : ev.clientX, start = (l.a + l.b) / 2, first = was;
+      follow(ev, m => { const now = kind === 'h' ? m.clientY : m.clientX, want = start + (now - first) / (kind === 'h' ? H : W); shift(want - (l.a + l.b) / 2); }, () => { reprint(); tell('Panels resized.'); }); };
+    e.onkeydown = ev => { const d = {ArrowUp: kind === 'h' && -.02, ArrowDown: kind === 'h' && .02, ArrowLeft: kind === 'v' && -.02, ArrowRight: kind === 'v' && .02}[ev.key]; if (d) { ev.preventDefault(); shift(d); reprint(); } };
+  };
+  L.across.forEach((l, i) => add(l, 'h', `Gutter under row ${i + 1}`, i)); L.down.forEach((row, r) => row.forEach((l, c) => add(l, 'v', `Gutter between panels, row ${r + 1}`, r, c)));
+}
+function layGutters() {
+  const L = layouts[mode];
+  [...gutBox.children].forEach(e => {
+    let x1, y1, x2, y2; const l = e.l;
+    if (e.kind === 'h') { x1 = 0; y1 = l.a * H; x2 = W; y2 = l.b * H; }
+    else { const q = quads[L.rows[e.r][e.c]]; x1 = l.a * W; y1 = q[1][1]; x2 = l.b * W; y2 = q[2][1]; }
+    e.style.cssText = `left:${x1}px;top:${y1}px;width:${Math.hypot(x2 - x1, y2 - y1)}px;transform:rotate(${Math.atan2(y2 - y1, x2 - x1)}rad)`;
+    const at = e.kind === 'h' ? (mode === 'wide' ? .5 : .5) : .5; e.firstChild.style.left = at * 100 + '%';
+    e.setAttribute('aria-valuenow', Math.round((l.a + l.b) * 50));
+  });
+}
+function follow(start, move, end) {
+  const id = start.pointerId, m = e => { if (e.pointerId === id) move(e); }, u = e => { if (e.pointerId !== id) return; removeEventListener('pointermove', m); removeEventListener('pointerup', u); removeEventListener('pointercancel', u); end && end(e); };
+  addEventListener('pointermove', m); addEventListener('pointerup', u); addEventListener('pointercancel', u);
+}
+
+/* ----- balloons, captions, sounds ----- */
+const KINDS = ['speech', 'thought', 'shout', 'caption'], KNAME = {speech: 'speech balloon', thought: 'thought balloon', shout: 'shout balloon', caption: 'caption box', sfx: 'sound effect'};
+function addItem(o) {
+  const it = {tip: [.5, .5], ...o}, el = it.el = document.createElement('div');
+  el.className = 'say ' + it.kind; const sfx = it.kind === 'sfx';
+  el.innerHTML = (sfx ? '<span class="art"></span>' : '<div class="words" contenteditable="true" role="textbox" spellcheck="false" enterkeyhint="done"></div><button class="tip" aria-label="Point the tail. Use the arrow keys."></button>')
+    + `<div class="tools">${sfx ? '' : '<button data-do="move" aria-label="Move with the arrow keys">Move</button><button data-do="shape">Shape</button>'}<button data-do="cut">Remove</button></div>`;
+  sayBox.append(el); items.push(it);
+  if (sfx) { it.svg = el.querySelector('.art'); it.color = it.color || (SOUNDS.find(s => s[0] === it.text) || SOUNDS[1])[1]; el.tabIndex = 0; el.setAttribute('role', 'img'); el.setAttribute('aria-label', `Sound effect: ${it.text} Arrow keys move it, Delete removes it.`); drawSound(it); }
+  const words = el.querySelector('.words');
+  const nudge = (e, fn) => { const d = {ArrowUp: [0, -10], ArrowDown: [0, 10], ArrowLeft: [-10, 0], ArrowRight: [10, 0]}[e.key]; if (d) { e.preventDefault(); fn(...d); lay(); } };
+  const place = (x, y) => { it.cx = clamp(x, 0, W); it.cy = clamp(y, 0, H); const p = panelAt(it.cx, it.cy); if (p !== it.p && it.kind !== 'sfx') { const t = tipOf(it); it.p = p; setTip(it, ...t); } it.p = p; const b = bounds(quads[p]); it.x = (it.cx - b.l) / b.w; it.y = (it.cy - b.t) / b.h; };
+  it.drag = e => { const dx = it.cx - (e.clientX - page.getBoundingClientRect().left), dy = it.cy - (e.clientY - page.getBoundingClientRect().top); el.classList.add('held');
+    return m => { const r = page.getBoundingClientRect(); place(m.clientX - r.left + dx, m.clientY - r.top + dy); lay(); }; };
+  it.drop = () => { el.classList.remove('held'); active = it.p || active; tell(`${KNAME[it.kind][0].toUpperCase() + KNAME[it.kind].slice(1)} moved to ${it.p ? 'panel ' + it.p : 'the name panel'}.`); };
+  el.addEventListener('pointerdown', e => {
+    if (e.button || e.target.closest('.tools,.tip')) return;
+    if (words && document.activeElement === words && e.target === words) return; // already typing: let the caret move
+    let go = null; const sx = e.clientX, sy = e.clientY; pick(it);
+    follow(e, m => { if (!go && Math.hypot(m.clientX - sx, m.clientY - sy) > 6) { go = it.drag(m); getSelection().removeAllRanges(); } if (go) go(m); }, () => { if (go) { it.drop(); it.moved = true; setTimeout(() => it.moved = false, 60); } });
+  });
+  el.addEventListener('mousedown', e => { if (words && document.activeElement !== words && !e.target.closest('.tools,.tip')) e.preventDefault(); });
+  el.addEventListener('click', e => { if (it.moved || e.target.closest('.tools,.tip')) return; if (words) { if (document.activeElement !== words) type(it); } else el.focus(); });
+  el.addEventListener('focusin', () => pick(it));
+  el.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { document.activeElement.blur(); pick(null); }
+    if (sfx && e.target === el) { nudge(e, (x, y) => place(it.cx + x, it.cy + y)); if (e.key === 'Delete' || e.key === 'Backspace') { e.preventDefault(); cut(it); } }
+  });
+  if (words) {
+    words.textContent = it.text; words.setAttribute('aria-label', `Words in the ${KNAME[it.kind]}, panel ${it.p || 1}`);
+    words.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); words.blur(); pick(null); } });
+    words.addEventListener('beforeinput', e => { if (/^insert/.test(e.inputType) && e.inputType !== 'insertFromPaste' && words.textContent.length >= 90 && getSelection().isCollapsed) e.preventDefault(); });
+    words.addEventListener('paste', e => { e.preventDefault(); document.execCommand('insertText', false, e.clipboardData.getData('text/plain').replace(/\s+/g, ' ').slice(0, Math.max(0, 90 - words.textContent.length))); });
+    words.addEventListener('input', () => { if (!words.textContent.trim()) words.textContent = ''; it.text = words.textContent; lay(); });
+    words.addEventListener('focus', () => { it.before = it.text; });
+    words.addEventListener('blur', () => { if (it.before !== it.text) tell(it.text ? `Now it says: ${it.text}` : 'That balloon is empty.'); });
+    const tip = el.querySelector('.tip'); const tipTo = (x, y) => { setTip(it, x, y); };
+    tip.onpointerdown = e => { e.preventDefault(); tip.focus({preventScroll: true}); follow(e, m => { const r = page.getBoundingClientRect(); tipTo(m.clientX - r.left, m.clientY - r.top); lay(); }); };
+    tip.onkeydown = e => nudge(e, (x, y) => { const t = tipOf(it); tipTo(t[0] + x, t[1] + y); });
+    const move = el.querySelector('[data-do=move]');
+    move.onkeydown = e => nudge(e, (x, y) => place(it.cx + x, it.cy + y));
+    move.onclick = () => tell('Use the arrow keys, or just drag the balloon.');
+    el.querySelector('[data-do=shape]').onclick = () => { it.kind = KINDS[(KINDS.indexOf(it.kind) + 1) % 4]; el.className = 'say on ' + it.kind; lay(); tell(`Changed to a ${KNAME[it.kind]}.`); };
+  }
+  el.querySelector('[data-do=cut]').onclick = () => cut(it);
+  return it;
+}
+function pick(it) { items.forEach(o => o.el.classList.toggle('on', o === it)); if (it) lay(); }
+function type(it) { const w = it.el.querySelector('.words'); w.focus({preventScroll: true}); getSelection().selectAllChildren(w); }
+function cut(it) { const i = items.indexOf(it); items.splice(i, 1); it.el.remove(); lay(); tell('Removed.'); const next = items[Math.min(i, items.length - 1)]; if (next) (next.el.querySelector('.words') || next.el).focus({preventScroll: true}); else $('#add').focus(); }
+addEventListener('pointerdown', e => {
+  if (!e.target.closest('.say')) pick(null);
+  if (!e.target.closest('.tray,.swap')) tray.hidden = true;
+  const c = e.target.closest('.cell'); cells.forEach(o => o.classList.toggle('peek', o === c && e.pointerType === 'touch'));
+  if (c && +c.dataset.cell) active = +c.dataset.cell;
+});
+
+/* ----- swapping photos ----- */
+function setPhoto(p, name) {
+  const tips = items.filter(i => i.p === p && i.kind !== 'sfx').map(i => [i, tipOf(i)]); photos[p] = name;
+  const c = cells[p], img = c.querySelector('img'); img.src = `img/${name}.jpg`;
+  c.setAttribute('aria-label', `Panel ${p}: ${PHOTOS[name].label}`); c.querySelector('.swap').setAttribute('aria-label', `Swap the photo in panel ${p}, now the ${PHOTOS[name].label}`);
+  tips.forEach(([i, t]) => { if (i.placed) setTip(i, ...t); });
+}
+function openTray(p, from) {
+  if (!tray.hidden && tray.p === p) { tray.hidden = true; return; }
+  active = tray.p = p; tray.from = from; tray.innerHTML = '';
+  Object.keys(PHOTOS).forEach(n => { const b = document.createElement('button'); b.setAttribute('aria-label', PHOTOS[n].label); b.setAttribute('aria-pressed', photos[p] === n); b.innerHTML = `<img src="img/${n}.jpg" alt="" style="object-position:${PHOTOS[n].fx * 100}% ${PHOTOS[n].fy * 100}%">`;
+    b.onclick = () => { setPhoto(p, n); lay(); reprint(p); tray.hidden = true; from.focus({preventScroll: true}); tell(`Panel ${p} now shows the ${PHOTOS[n].label}.`); }; tray.append(b); });
+  tray.hidden = false; const r = from.getBoundingClientRect(), o = page.getBoundingClientRect(), x = r.right - o.left, y = r.top - o.top;
+  tray.style.left = clamp(x - tray.offsetWidth, 6, W - tray.offsetWidth - 6) + 'px'; tray.style.top = Math.max(6, y - tray.offsetHeight - 6) + 'px';
+  tray.querySelector('[aria-pressed=true]').focus({preventScroll: true});
+}
+tray.addEventListener('keydown', e => {
+  if (e.key === 'Escape') { tray.hidden = true; tray.from.focus({preventScroll: true}); }
+  const d = {ArrowRight: 1, ArrowLeft: -1, ArrowDown: 4, ArrowUp: -4}[e.key], b = [...tray.children]; if (d) { e.preventDefault(); const n = b[b.indexOf(document.activeElement) + d]; if (n) n.focus({preventScroll: true}); }
+});
+
+/* ----- the printing press: four halftone screens, plates slightly out of line ----- */
+const sources = {};
+function source(name) { // an image the canvas is allowed to read
+  return sources[name] = sources[name] || (window.localReady || Promise.resolve()).then(() => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = (window.LOCAL_PHOTOS || {})[name] || `img/${name}.jpg`; }));
+}
+const WAVE = Float32Array.from({length: 1024}, (_, i) => Math.cos(i / 1024 * 2 * Math.PI) / 4);
+// the shop has a black ceiling, so open up the shadows before printing or the faces fill in
+const LIFT = Uint8ClampedArray.from({length: 256}, (_, i) => 255 * (i / 255) ** .66);
+function press(img, w, h, cell) {
+  const cv = document.createElement('canvas'); w = cv.width = Math.round(w); h = cv.height = Math.round(h);
+  const x2 = cv.getContext('2d', {willReadFrequently: true}); x2.drawImage(img, 0, 0, w, h);
+  const im = x2.getImageData(0, 0, w, h), s = im.data.map(n => LIFT[n]), out = new Uint8ClampedArray(s.length), off = Math.max(1, Math.round(cell * .42));
+  // each plate: which source channel, how far it slipped, screen angle
+  const plates = [[0, off, 0, 15], [1, -off, off >> 1, 75], [2, 0, 0, 0]].map(([ch, dx, dy, deg]) => ({ch, dx, dy, c: Math.cos(deg * Math.PI / 180) / cell * 1024, s: Math.sin(deg * Math.PI / 180) / cell * 1024}));
+  const kc = Math.SQRT1_2 / cell * 1024 * 1.15, edge = clamp(cell * .62, 2.2, 6), v = [0, 0, 0];
+  for (let y = 0; y < h; y++) for (let x = 0, o = y * w * 4; x < w; x++, o += 4) {
+    const r = s[o], g = s[o + 1], b = s[o + 2], dark = 1 - Math.max(r, g, b) / 255, k = dark < .42 ? 0 : (dark - .42) / .58;
+    for (let i = 0; i < 3; i++) {
+      const p = plates[i], xx = x + p.dx < 0 ? 0 : x + p.dx >= w ? w - 1 : x + p.dx, yy = y + p.dy >= h ? h - 1 : y + p.dy, q = (yy * w + xx) * 4;
+      const mx = Math.max(s[q], s[q + 1], s[q + 2]), mn = Math.min(s[q], s[q + 1], s[q + 2]), own = s[q + p.ch];
+      let ink = (mx - own) / 255 * 1.4 + (1 - mx / 255) * .34; // colour first, a little grey underneath
+      const a = x * p.c + y * p.s, c2 = y * p.c - x * p.s, t = .5 + WAVE[a & 1023] + WAVE[c2 & 1023];
+      const dot = (ink - t) * edge + .5; v[i] = .62 * (dot < 0 ? 0 : dot > 1 ? 1 : dot) + .38 * (ink > 1 ? 1 : ink);
+    }
+    const t = .5 + WAVE[((x + y) * kc) & 1023] + WAVE[((y - x) * kc) & 1023]; let kd = (k * 1.12 - t) * edge + .5; kd = kd < 0 ? 0 : kd > 1 ? 1 : kd; kd = .62 * kd + .38 * k;
+    const [c, m, ye] = v, kk = 1 - .92 * kd; // multiply the inks onto white paper
+    out[o] = 255 * (1 - c * .95) * (1 - m * .08) * kk; out[o + 1] = 253 * (1 - c * .32) * (1 - m * .9) * (1 - ye * .07) * kk; out[o + 2] = 247 * (1 - c * .1) * (1 - m * .42) * (1 - ye * .88) * kk; out[o + 3] = 255;
+  }
+  x2.putImageData(new ImageData(out, w, h), 0, 0); return cv;
+}
+const cellSize = () => mode === 'wide' ? 4.6 : 3.8;
+let queue = 0;
+function reprint(only) { // redraw the dots at the new size, one panel at a time
+  clearTimeout(queue); queue = setTimeout(async () => {
+    const dpr = Math.min(2, devicePixelRatio || 1);
+    for (let i = 1; i < 5; i++) { if (only && i !== only) continue;
+      try {
+        const img = await source(photos[i]), c = cover(i), cv = cells[i].querySelector('canvas'), done = press(img, c.w * dpr, c.h * dpr, cellSize() * dpr);
+        cv.width = done.width; cv.height = done.height; cv.getContext('2d').drawImage(done, 0, 0); cv.classList.remove('dry');
+      } catch (e) { cells[i].querySelector('canvas').classList.add('dry'); }
+      await new Promise(r => setTimeout(r, wet || calm ? 0 : 110));
+    }
+    wet = true;
+  }, only ? 0 : 60);
+}
+
+/* ----- save as PNG ----- */
+function linesOf(node) { // the browser's own line breaks, so the PNG wraps the same way
+  const t = node.firstChild, out = []; if (!t) return out; const r = document.createRange(), base = page.getBoundingClientRect();
+  for (let i = 0; i < t.length; i++) { r.setStart(t, i); r.setEnd(t, i + 1); const b = r.getClientRects()[0]; if (!b) continue; const last = out[out.length - 1];
+    if (last && Math.abs(last.y - b.top) < 4) { last.s += t.data[i]; last.r = b.right; } else out.push({s: t.data[i], y: b.top, l: b.left, r: b.right, h: b.height}); }
+  return out.map(l => ({s: l.s.trim().toUpperCase(), x: (l.l + l.r) / 2 - base.left, y: l.y + l.h / 2 - base.top}));
+}
+async function render() {
+  const S = 2, foot = 44, cv = document.createElement('canvas'); cv.width = W * S; cv.height = (H + foot) * S; const x = cv.getContext('2d'); x.scale(S, S);
+  x.fillStyle = '#fff'; x.fillRect(0, 0, W, H + foot);
+  const poly = q => { x.beginPath(); q.forEach((p, i) => x[i ? 'lineTo' : 'moveTo'](...p)); x.closePath(); };
+  for (let i = 0; i < 5; i++) {
+    x.save(); poly(quads[i]); x.clip();
+    if (i) { const c = cover(i); x.drawImage(press(await source(photos[i]), c.w * S, c.h * S, cellSize() * S), c.x, c.y, c.w, c.h); }
+    else { const b = bounds(quads[0]); for (let sx = b.l; sx < b.l + b.w; sx += 46) [['#1b437a', 0, 3], ['#28579a', 3, 3], ['#1f4a86', 6, 34], ['#173b6d', 40, 6]].forEach(([c, o, w]) => { x.fillStyle = c; x.fillRect(sx + o, b.t, w + .5, b.h); });
+      const o = page.getBoundingClientRect(), fs = parseFloat(getComputedStyle($('h1')).fontSize); x.font = `${fs}px "Dela Gothic One"`; x.letterSpacing = -.02 * fs + 'px'; x.textBaseline = 'middle';
+      document.querySelectorAll('h1 span').forEach(sp => { const r = sp.getBoundingClientRect(); for (let d = 4; d >= 0; d--) { x.fillStyle = d ? '#0b1a30' : '#fff'; x.fillText(sp.textContent, r.left - o.left + d * fs * .012, r.top - o.top + r.height / 2 + d * fs * .012); } }); x.letterSpacing = '0px'; }
+    x.restore(); poly(quads[i]); x.lineWidth = 6; x.strokeStyle = INK; x.stroke();
+  }
+  items.filter(i => i.kind !== 'sfx').forEach(it => { const p = new Path2D(outline(it)); x.lineJoin = 'round'; x.lineWidth = 6; x.strokeStyle = INK; x.stroke(p); x.fillStyle = it.kind === 'caption' ? CURB : '#fff'; x.fill(p);
+    const w = it.el.querySelector('.words'); x.fillStyle = INK; x.font = `700 ${getComputedStyle(w).fontSize} "Comic Neue"`; x.textAlign = 'center'; x.textBaseline = 'middle'; linesOf(w).forEach(l => x.fillText(l.s, l.x, l.y)); });
+  items.filter(i => i.kind === 'sfx').forEach(it => { const L = letters(it.text); x.save(); x.translate(it.cx, it.cy); x.rotate(-7 * Math.PI / 180); x.translate(-L.w / 2, -L.h / 2); x.textAlign = 'center'; x.textBaseline = 'alphabetic'; x.lineJoin = 'round'; x.lineWidth = 9;
+    [[5, 6, 1], [0, 0, 1], [0, 0, 0]].forEach(([dx, dy, back]) => L.out.forEach(l => { x.save(); x.translate(l.x + dx, l.y + dy); x.rotate(l.r * Math.PI / 180); x.font = `${l.s}px "Dela Gothic One"`; x.fillStyle = x.strokeStyle = back ? INK : it.color; if (back) x.strokeText(l.ch, 0, 0); x.fillText(l.ch, 0, 0); x.restore(); })); x.restore(); });
+  x.fillStyle = INK; x.textAlign = 'left'; x.textBaseline = 'middle'; x.font = '700 16px "Atkinson Hyperlegible"'; x.fillText(W < 500 ? 'Comicmania, 4381 Kirkwood Hwy, Wilmington, DE' : 'Set in Comicmania, 4381 Kirkwood Hwy, Wilmington, Delaware', M, H + foot / 2);
+  return cv;
+}
+$('#save').onclick = async () => {
+  tell('Printing your strip.'); await new Promise(r => setTimeout(r, 30));
+  try {
+    const blob = await render().then(c => new Promise((ok, no) => c.toBlob(b => b ? ok(b) : no(), 'image/png'))), a = document.createElement('a');
+    a.href = URL.createObjectURL(blob); a.download = 'comicmania-strip.png'; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    tell('Saved as comicmania-strip.png. Check your downloads.');
+  } catch (e) { tell('This browser would not save the picture. A screenshot works too.'); }
+};
+
+/* ----- the desk ----- */
+SOUNDS.forEach(([word]) => {
+  const b = document.createElement('button'); b.className = 'key snd'; b.textContent = word; b.setAttribute('aria-label', `Add sound effect ${word}`); $('#sounds').append(b);
+  const make = (x, y) => { const p = panelAt(x, y), q = bounds(quads[p]), it = addItem({kind: 'sfx', text: word, p, x: (x - q.l) / q.w, y: (y - q.t) / q.h}); pick(it); return it; };
+  b.onpointerdown = e => { let it, go; const sx = e.clientX, sy = e.clientY; b.dragged = false;
+    follow(e, m => { if (!it && Math.hypot(m.clientX - sx, m.clientY - sy) > 8) { const r = page.getBoundingClientRect(); it = make(m.clientX - r.left, Math.min(H, m.clientY - r.top)); it.cx = m.clientX - r.left; it.cy = m.clientY - r.top; go = it.drag(m); b.dragged = true; } if (go) go(m); }, () => { if (it) { it.drop(); setTimeout(() => b.dragged = false, 60); } }); };
+  b.onclick = () => { if (b.dragged) return; const q = bounds(quads[active]), n = items.filter(i => i.kind === 'sfx' && i.p === active).length; make(q.l + q.w * (.4 + .12 * (n % 3)), q.t + q.h * (.72 - .17 * (n % 4))); tell(`${word} dropped in panel ${active}. Drag it where you want it.`); };
+});
+$('#add').onclick = () => { const it = addItem({kind: 'speech', p: active, x: .5, y: .5, text: '', tip: [.5, .75]}); it.placed = true; lay(); const b = bounds(quads[active]); setTip(it, b.l + b.w * .6, b.t + b.h * .85); lay(); type(it); tell(`New balloon in panel ${active}. Type away.`); if (page.getBoundingClientRect().bottom < 260) it.el.scrollIntoView({block: 'center'}); };
+$('#reset').onclick = () => { start(false); tell('Back to the first strip.'); };
+
+/* ----- start, and restart ----- */
+function size() { W = page.clientWidth; H = page.clientHeight; G = narrow.matches ? 10 : 14; M = G; mode = narrow.matches ? 'phone' : 'wide'; page.style.setProperty('--say', clamp(W * .0135, 15, 21) + 'px'); page.style.setProperty('--wide', mode === 'wide' ? clamp(W * .135, 130, 210) + 'px' : '132px'); }
+function start(intro) {
+  layouts = JSON.parse(JSON.stringify(LAYOUT)); photos = [...OPENING.photos]; sayBox.innerHTML = ''; items = []; active = 1; size(); measure();
+  for (let i = 1; i < 5; i++) setPhoto(i, photos[i]);
+  OPENING.items.forEach((o, i) => { const it = addItem({...o, ...(mode === 'phone' ? o.phone : {})}); if (intro) { it.el.classList.add('soon'); setTimeout(() => { it.el.classList.remove('soon'); lay(); }, 520 + i * 150); } });
+  makeGutters(); lay(); reprint(); items.forEach(i => { i.placed = true; });
+}
+start(!calm);
+document.fonts.load('40px "Dela Gothic One"').then(() => document.fonts.ready).then(() => { items.forEach(i => i.kind === 'sfx' && drawSound(i)); lay(); });
+let lastW = W; new ResizeObserver(() => { const was = mode; size(); if (was !== mode) makeGutters(); items.forEach(i => i.kind === 'sfx' && drawSound(i)); lay(); if (lastW !== W || was !== mode) { lastW = W; reprint(); } }).observe(page);
+window.stripRender = render;
+})();
+
+/* ===== The page that turns in the Rat's Nest ===== */
+(() => {
+const box = document.getElementById('leaf'), front = document.getElementById('leaf-front'), flap = document.getElementById('flap'), fold = document.getElementById('fold'), btn = document.getElementById('turn');
+const calm = matchMedia('(prefers-reduced-motion:reduce)').matches, REST = .17; let t = REST, goal = REST, raf = 0;
+const nx = Math.cos(.62), ny = Math.sin(.62); // direction the corner lifts from
+function draw() {
+  const w = box.clientWidth, h = box.clientHeight, d = (w * nx + h * ny) * (1 - t), pts = [[0, 0], [w, 0], [w, h], [0, h]], keep = [], lift = [];
+  pts.forEach((p, i) => { const q = pts[(i + 1) % 4], a = p[0] * nx + p[1] * ny - d, b = q[0] * nx + q[1] * ny - d; (a <= 0 ? keep : lift).push(p); if (a * b < 0) { const k = a / (a - b), c = [p[0] + (q[0] - p[0]) * k, p[1] + (q[1] - p[1]) * k]; keep.push(c); lift.push(c); } });
+  front.style.clipPath = keep.length > 2 ? `polygon(${keep.map(p => p.map(v => v.toFixed(1) + 'px').join(' ')).join(',')})` : 'polygon(0 0,0 0,0 0)';
+  // the lifted part, mirrored over the fold, is the back of the page
+  const back = lift.map(([x, y]) => { const a = x * nx + y * ny - d; return [x - 2 * a * nx, y - 2 * a * ny]; });
+  flap.setAttribute('points', back.map(p => p.map(v => v.toFixed(1)).join(',')).join(' ')); flap.style.display = t > .995 ? 'none' : '';
+  const reach = (w * nx + h * ny) * t; [['x1', d * nx], ['y1', d * ny], ['x2', (d - reach) * nx], ['y2', (d - reach) * ny]].forEach(([k, v]) => fold.setAttribute(k, v));
+}
+function run() { const d = goal - t; if (Math.abs(d) < .003) { t = goal; draw(); raf = 0; return; } t += d * .13; draw(); raf = requestAnimationFrame(run); }
+function to(v) { goal = v; if (calm) { t = v; draw(); } else if (!raf) raf = requestAnimationFrame(run); }
+function turn() { const open = goal !== 1; to(open ? 1 : REST); btn.setAttribute('aria-pressed', open); btn.textContent = open ? 'Turn it back' : 'Turn the page'; document.getElementById('leaf-say').textContent = open ? 'The same room with most of the tables full of players.' : 'The game room, empty.'; }
+btn.onclick = turn; const corner = document.getElementById('corner'); corner.onclick = turn;
+if (matchMedia('(hover:hover)').matches) { corner.onpointerenter = () => goal !== 1 && to(.25); corner.onpointerleave = () => goal !== 1 && to(REST); }
+new ResizeObserver(draw).observe(box); draw();
+})();
+
+/* ===== The slip turns into an email ===== */
+document.getElementById('coupon').onsubmit = e => {
+  e.preventDefault(); const t = document.getElementById('titles'), n = document.getElementById('who').value.trim(), say = document.getElementById('coupon-say'), list = t.value.split('\n').map(s => s.trim()).filter(Boolean);
+  if (!list.length) { say.textContent = 'Write at least one title first.'; t.focus(); return; }
+  say.textContent = 'Opening your email app. Nothing is sent until you press send there.';
+  location.href = 'mailto:mycomicmania@gmail.com?subject=' + encodeURIComponent('Comic subscription list') + '&body=' + encodeURIComponent(`Hi Comicmania,\n\nI'd like to set up a comic subscription for:\n\n${list.join('\n')}\n\n${n ? 'Thanks,\n' + n : 'Thanks'}`);
+};
+</script>
+</body>
+</html>
