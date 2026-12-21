@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Pete's Cheesesteaks · Quakertown Farmers Market</title>
+<meta name="description" content="Pete's Cheesesteaks inside the Quakertown Farmers Market, 201 Station Road. Cheesesteaks, buffalo chicken steaks, big burgers and fries. Friday and Saturday 9 to 9, Sunday 10 to 5.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+:root{--blue:#1d4aa0;--blue2:#123173;--red:#d9342b;--mustard:#f4b915;--paper:#fffdf5;--bun:#f1dfb8;--steel:#dfe3e8;--ink:#14171c;--mute:#5d6470;
+--disp:"Anton",Impact,sans-serif;--mono:"Courier Prime",ui-monospace,monospace;--sans:"Barlow",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}:focus-visible{outline:3px solid var(--mustard);outline-offset:3px}
+.m-progress{background:var(--mustard)}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:.92;margin:0;text-transform:uppercase}
+h2{font-size:clamp(48px,7vw,104px)}
+.kick{font:700 14px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.12em;color:var(--red);margin:0 0 14px}
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 18px/1 var(--sans);text-decoration:none;padding:17px 26px;background:var(--red);color:#fff;border-radius:6px;box-shadow:0 5px 0 #8f1d17;transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 7px 0 #8f1d17}.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #8f1d17}
+.btn.y{background:var(--mustard);color:var(--ink);box-shadow:0 5px 0 #a87a00}
+/* top strip */
+.strip{background:var(--ink);color:var(--mustard);overflow:hidden;white-space:nowrap;font:700 15px/1 var(--mono);padding:12px 0}
+.strip div{display:inline-block;animation:tick 26s linear infinite}
+.strip span{margin:0 28px}
+@keyframes tick{to{transform:translateX(-50%)}}
+/* hero */
+.hero{background:var(--blue);color:#fff;position:relative;overflow:hidden;padding:70px 0 90px}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 46px,#ffffff10 46px 48px),repeating-linear-gradient(90deg,transparent 0 46px,#ffffff10 46px 48px)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(90px,15vw,220px);color:var(--mustard);text-shadow:6px 6px 0 var(--red)}
+.hero h1 small{display:block;font-size:.34em;color:#fff;text-shadow:none;letter-spacing:.02em;margin-top:8px}
+.hero p{font-size:21px;max-width:28em;color:#dfe7f7;margin:24px 0 32px}
+.plate{position:relative}
+.plate img{border-radius:50%;aspect-ratio:1;object-fit:cover;border:14px solid #fff;box-shadow:0 30px 60px #0007;transform:rotate(-8deg)}
+.burst{position:absolute;right:-10px;top:-10px;width:150px;height:150px;background:var(--red);color:#fff;display:grid;place-items:center;text-align:center;font:400 22px/1 var(--disp);text-transform:uppercase;clip-path:polygon(50% 0,61% 13%,77% 6%,80% 22%,97% 25%,90% 40%,100% 52%,88% 63%,94% 79%,77% 81%,72% 97%,58% 89%,45% 100%,36% 86%,19% 93%,17% 76%,2% 70%,11% 55%,0 42%,13% 33%,9% 16%,26% 16%,33% 2%);animation:spin 18s linear infinite}
+.burst span{animation:spin 18s linear infinite reverse;display:block}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* order ticket */
+.order{padding:110px 0;background:var(--steel);position:relative}
+.order .wrap{display:grid;grid-template-columns:1fr 420px;gap:60px;align-items:start}
+.order p.sub{max-width:32em;color:var(--mute)}
+.opt{margin:28px 0 0}
+.opt h3{font-size:24px;margin-bottom:12px;letter-spacing:.02em}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{appearance:none;border:2px solid var(--ink);background:#fff;border-radius:999px;padding:11px 18px;font:600 16px/1 var(--sans);cursor:pointer;transition:transform .15s,background .15s}
+.chip:hover{transform:translateY(-2px)}.chip:active{transform:scale(.96)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--mustard)}
+.ticket{background:#fff;font:400 17px/1.5 var(--mono);padding:30px 26px 40px;position:sticky;top:30px;box-shadow:0 20px 40px #0002;transform:rotate(1.5deg)}
+.ticket:after{content:"";position:absolute;left:0;right:0;bottom:-12px;height:12px;background:linear-gradient(135deg,#fff 50%,transparent 50%) 0 0/16px 12px,linear-gradient(-135deg,#fff 50%,transparent 50%) 0 0/16px 12px}
+.ticket .tt{text-align:center;border-bottom:2px dashed #999;padding-bottom:14px;margin-bottom:16px}
+.ticket .tt b{font:400 34px/1 var(--disp);text-transform:uppercase;display:block}
+.ticket .say{font:400 38px/1.05 var(--disp);text-transform:uppercase;color:var(--red);margin:6px 0 14px;min-height:80px}
+.ticket .say.pop{animation:stamp .35s cubic-bezier(.2,1.6,.4,1)}
+@keyframes stamp{from{transform:scale(1.25);opacity:.3}}
+.ticket .ln{display:flex;justify-content:space-between;border-bottom:1px dotted #bbb;padding:4px 0}
+.ticket .foot{margin-top:18px;font-size:14px;color:#666}
+/* photo board */
+.board{background:var(--ink);color:#fff;padding:110px 0}
+.board .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+.board h2{grid-column:1/-1;color:var(--mustard);margin-bottom:24px}
+.board figure{margin:0;position:relative;overflow:hidden;border-radius:8px}
+.board figure img{width:100%;height:100%;object-fit:cover}
+.f1{grid-column:span 7;aspect-ratio:4/3}.f2{grid-column:span 5;aspect-ratio:4/5}.f3{grid-column:span 5;aspect-ratio:1}.f4{grid-column:span 7;aspect-ratio:7/5}
+.board figcaption{position:absolute;left:0;bottom:16px;background:var(--mustard);color:var(--ink);font:400 22px/1 var(--disp);text-transform:uppercase;padding:8px 14px}
+/* reviews as order slips */
+.slips{padding:110px 0;background:var(--paper)}
+.slips .row{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.slip{background:#fff;border:2px solid var(--ink);border-radius:6px;padding:26px;box-shadow:8px 8px 0 var(--blue);font-size:18px}
+.slip:nth-child(2){transform:rotate(-1.5deg);box-shadow:8px 8px 0 var(--red)}
+.slip:nth-child(3){transform:rotate(1deg);box-shadow:8px 8px 0 var(--mustard)}
+.slip p{margin:0 0 14px}.slip span{font:700 13px/1 var(--mono);text-transform:uppercase;color:var(--mute)}
+/* find */
+.find{background:var(--red);color:#fff;padding:110px 0;position:relative;overflow:hidden}
+.find .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.find h2{color:#fff}
+.days{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:30px 0}
+.day{background:#fff;color:var(--ink);border-radius:8px;padding:20px 14px;text-align:center}
+.day b{display:block;font:400 40px/1 var(--disp);text-transform:uppercase;color:var(--blue)}
+.day span{font:700 16px/1.2 var(--mono)}
+.day.on{outline:4px solid var(--mustard);outline-offset:3px}
+.find .ph img{border-radius:8px;aspect-ratio:4/3;object-fit:cover;width:100%;border:8px solid #fff}
+.find p{color:#ffe1dc}
+footer{background:var(--blue2);color:#c5d1ea;padding:40px 0;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{font:400 26px/1 var(--disp);text-transform:uppercase;color:var(--mustard)}
+@media (max-width:900px){
+ .hero .wrap,.order .wrap,.find .wrap{grid-template-columns:1fr}
+ .plate{max-width:420px}
+ .board .wrap>figure{grid-column:1/-1}
+ .slips .row{grid-template-columns:1fr}
+ .ticket{position:static}
+}
+@media (max-width:520px){.burst{width:110px;height:110px;font-size:17px}.days{gap:8px}.day b{font-size:30px}}
+</style>
+</head>
+<body>
+<div class="m-progress"></div>
+<div class="strip" aria-hidden="true"><div><span>★ Inside the Quakertown Farmers Market</span><span>Fri 9–9</span><span>Sat 9–9</span><span>Sun 10–5</span><span>201 Station Road</span><span>★ Inside the Quakertown Farmers Market</span><span>Fri 9–9</span><span>Sat 9–9</span><span>Sun 10–5</span><span>201 Station Road</span></div></div>
+
+<header class="hero">
+ <div class="wrap">
+  <div data-m="hero-copy">
+   <p class="kick" style="color:var(--mustard)">Quakertown Farmers Market</p>
+   <h1>Pete's<small>Cheesesteaks</small></h1>
+   <p>Soft rolls with a little chew, chicken that isn't dry, and burgers bigger than the bun. Find the blue counter at the market and tell Pete how you want it.</p>
+   <a class="btn y" href="#order">Build your order</a> &nbsp; <a class="btn" href="#find">Market hours</a>
+  </div>
+  <div class="plate">
+   <img data-m="hero-img" src="img/p2.jpg" alt="A cheesesteak loaded with chopped meat on a soft roll" width="1600" height="1200">
+   <div class="burst" aria-hidden="true"><span>Fri<br>Sat<br>Sun</span></div>
+  </div>
+ </div>
+</header>
+
+<section class="order" id="order"><div class="wrap">
+ <div>
+  <p class="kick">Say it like a local</p>
+  <h2>Build the ticket.</h2>
+  <p class="sub">Pick what you're craving and we'll write it the way you'd call it out at the counter. It's a practice run: what's on the grill that day is up to Pete.</p>
+  <div class="opt"><h3>1. What are we making?</h3><div class="chips" data-g="item">
+   <button class="chip" aria-pressed="true" data-v="cheesesteak">Cheesesteak</button>
+   <button class="chip" aria-pressed="false" data-v="chicken cheesesteak">Chicken cheesesteak</button>
+   <button class="chip" aria-pressed="false" data-v="buffalo chicken steak">Buffalo chicken</button>
+   <button class="chip" aria-pressed="false" data-v="cheeseburger">Cheeseburger</button>
+  </div></div>
+  <div class="opt"><h3>2. Onions?</h3><div class="chips" data-g="onion">
+   <button class="chip" aria-pressed="true" data-v="wit">Wit (with)</button>
+   <button class="chip" aria-pressed="false" data-v="witout">Witout (without)</button>
+  </div></div>
+  <div class="opt"><h3>3. On the side</h3><div class="chips" data-g="side">
+   <button class="chip" aria-pressed="false" data-v="fries">Fries</button>
+   <button class="chip" aria-pressed="true" data-v="">Just the sandwich</button>
+  </div></div>
+  <div class="opt"><h3>4. How many?</h3><div class="chips" data-g="qty">
+   <button class="chip" aria-pressed="true" data-v="1">One</button>
+   <button class="chip" aria-pressed="false" data-v="2">Two</button>
+   <button class="chip" aria-pressed="false" data-v="3">Three</button>
+  </div></div>
+ </div>
+ <div class="ticket" aria-live="polite">
+  <div class="tt"><b>Pete's</b>Quakertown Farmers Market</div>
+  <div>At the counter, say:</div>
+  <div class="say" id="say">One cheesesteak, wit.</div>
+  <div class="ln"><span>Item</span><span id="t-item">Cheesesteak</span></div>
+  <div class="ln"><span>Onions</span><span id="t-on">Yes</span></div>
+  <div class="ln"><span>Side</span><span id="t-side">None</span></div>
+  <div class="ln"><span>Qty</span><span id="t-q">1</span></div>
+  <div class="foot">Ask at the counter for today's prices.<br>(484) 904-5686</div>
+ </div>
+</div></section>
+
+<section class="board"><div class="wrap">
+ <h2 data-m="rise">Off the grill</h2>
+ <figure class="f1" data-m="reveal"><img src="img/p4.jpg" alt="A cheesesteak with peppers and melted cheese" width="1200" height="1600" loading="lazy"><figcaption>Cheesesteaks</figcaption></figure>
+ <figure class="f2" data-m="reveal"><img src="img/p3.jpg" alt="Fries in a paper boat" width="1200" height="1600" loading="lazy"><figcaption>Fries</figcaption></figure>
+ <figure class="f3" data-m="reveal"><img src="img/p5.jpg" alt="The aisle of the Quakertown Farmers Market" width="1200" height="1600" loading="lazy"><figcaption>The market</figcaption></figure>
+ <figure class="f4" data-m="reveal"><img src="img/p1.jpg" alt="Pete's blue counter at the market" width="1600" height="1200" loading="lazy"><figcaption>The blue counter</figcaption></figure>
+</div></section>
+
+<section class="slips"><div class="wrap">
+ <p class="kick">Overheard at the market</p>
+ <h2 data-m="rise">The verdict</h2>
+ <div class="row">
+  <div class="slip" data-m="rise"><p>Among the better buffalo chicken cheesesteaks they've had. The roll was soft with a bit of chew and the chicken wasn't dry.</p><span>Google review, paraphrased</span></div>
+  <div class="slip" data-m="rise"><p>The cheeseburger was big, and for once the burger was as big as the bun.</p><span>Google review, paraphrased</span></div>
+  <div class="slip" data-m="rise"><p>One visitor said these cheesesteaks beat the ones they get at the Reading Terminal in Philly.</p><span>Google review, paraphrased</span></div>
+ </div>
+</div></section>
+
+<section class="find" id="find"><div class="wrap">
+ <div>
+  <p class="kick" style="color:var(--mustard)">Find us</p>
+  <h2>Market days only.</h2>
+  <div class="days">
+   <div class="day" data-d="5"><b>Fri</b><span>9 AM – 9 PM</span></div>
+   <div class="day" data-d="6"><b>Sat</b><span>9 AM – 9 PM</span></div>
+   <div class="day" data-d="0"><b>Sun</b><span>10 AM – 5 PM</span></div>
+  </div>
+  <p>Inside the Quakertown Farmers Market, 201 Station Road, Quakertown, PA 18951. Closed Monday to Thursday. Holiday hours can change.</p>
+  <a class="btn y" href="tel:+14849045686">(484) 904-5686</a> &nbsp; <a class="btn" style="background:var(--blue);box-shadow:0 5px 0 var(--blue2)" href="https://www.google.com/maps/search/?api=1&query=Pete%27s+Cheesesteaks+201+Station+Rd+Quakertown+PA" target="_blank" rel="noopener">Directions</a>
+ </div>
+ <div class="ph" data-m="reveal"><img src="img/p1.jpg" alt="Pete's counter inside the market" width="1600" height="1200" loading="lazy"></div>
+</div></section>
+
+<footer><div class="wrap">
+ <div><b>Pete's Cheesesteaks</b><br>201 Station Rd, Quakertown, PA 18951 · (484) 904-5686</div>
+ <div style="max-width:30em">Preview concept by Clearpath Web Design. Not the official Pete's Cheesesteaks site yet. Photos were posted on Google Maps by visitors.</div>
+</div></footer>
+
+<script>
+(function(){
+ var st={item:'cheesesteak',onion:'wit',side:'',qty:'1'},num={1:'One',2:'Two',3:'Three'};
+ function render(){
+  var q=+st.qty,it=st.item+(q>1?'s':''),s=num[q]+' '+it;
+  if(st.item!=='cheeseburger')s+=', '+st.onion;else s+=st.onion==='wit'?', wit onions':', no onions';
+  if(st.side)s+=', and '+(q>1?num[q].toLowerCase()+' ':'')+'fries';
+  var say=document.getElementById('say');say.textContent=s.charAt(0).toUpperCase()+s.slice(1)+'.';
+  say.classList.remove('pop');void say.offsetWidth;say.classList.add('pop');
+  document.getElementById('t-item').textContent=st.item.replace(/\b\w/g,function(c){return c.toUpperCase()});
+  document.getElementById('t-on').textContent=st.onion==='wit'?'Yes':'No';
+  document.getElementById('t-side').textContent=st.side?'Fries':'None';
+  document.getElementById('t-q').textContent=q;
+ }
+ document.querySelectorAll('.chips').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;
+  g.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed',c===b)});st[g.dataset.g]=b.dataset.v;render()})});
+ var d=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'})).getDay();
+ var el=document.querySelector('.day[data-d="'+d+'"]');if(el)el.classList.add('on');
+})();
+</script>
+<script src="motion.js"></script>
+</body>
+</html>

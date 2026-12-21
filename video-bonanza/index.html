@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Video Bonanza · Quakertown Farmers Market</title>
+<meta name="description" content="Video Bonanza inside the Quakertown Farmers Market. Aisles of new and used DVDs, Blu-rays, VHS and games. Friday and Saturday 9 to 9, Sunday 10 to 5. Call (215) 536-7702.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+:root{--black:#0b0b0d;--ink:#16161b;--orange:#ff7a1a;--hot:#ff2e63;--yel:#ffd23f;--blue:#2f6bff;--crt:#9dff9d;--paper:#f2efe8;--mute:#9a98a3;
+--disp:"Archivo Black",Impact,sans-serif;--px:"VT323",ui-monospace,monospace;--sans:"Archivo",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:clip}
+body{margin:0;background:var(--black);color:var(--paper);font:400 18px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+.m-progress{background:linear-gradient(90deg,var(--yel),var(--orange),var(--hot))}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:.95;margin:0;text-transform:uppercase}
+h2{font-size:clamp(42px,6vw,88px)}
+.kick{font:400 24px/1 var(--px);color:var(--crt);margin:0 0 14px;letter-spacing:.04em}
+.kick:before{content:"▶ "}
+.btn{display:inline-flex;align-items:center;gap:10px;font:700 17px/1 var(--sans);text-decoration:none;padding:17px 24px;background:var(--yel);color:var(--black);border-radius:4px;transition:transform .15s,box-shadow .15s;box-shadow:5px 5px 0 var(--hot)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--hot)}.btn:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--hot)}
+.btn.o{background:transparent;color:var(--paper);box-shadow:inset 0 0 0 2px var(--paper)}
+/* hero */
+.hero{position:relative;min-height:92vh;display:grid;align-items:end;overflow:hidden;padding:0 0 70px}
+.hero .bg{position:absolute;inset:0}
+.hero .bg img{width:100%;height:100%;object-fit:cover;filter:saturate(1.2) contrast(1.05)}
+.hero .bg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0b0b0d55,#0b0b0d 92%),repeating-linear-gradient(0deg,#0003 0 2px,transparent 2px 4px)}
+.osd{position:absolute;top:26px;left:30px;right:30px;display:flex;justify-content:space-between;font:400 30px/1 var(--px);color:#fff;text-shadow:2px 2px 0 #000;z-index:2}
+.osd .rec:before{content:"";display:inline-block;width:14px;height:14px;border-radius:50%;background:var(--hot);margin-right:10px;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero .wrap{position:relative;z-index:2}
+.hero h1{font-size:clamp(64px,12vw,190px);letter-spacing:-.02em;background:linear-gradient(180deg,var(--yel) 0 38%,var(--orange) 38% 62%,var(--hot) 62%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 0 #000)}
+.hero p{font-size:21px;max-width:30em;margin:18px 0 30px;color:#dad7de}
+/* stripes */
+.stripes{height:22px;background:linear-gradient(180deg,var(--yel) 0 33%,var(--orange) 33% 66%,var(--hot) 66%)}
+/* shelf + tv */
+.pick{padding:110px 0;background:var(--ink);position:relative}
+.pick .g{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.shelf{display:flex;align-items:flex-end;gap:6px;padding:18px 18px 0;background:linear-gradient(#2b2219,#1b1510);border-radius:6px;border-bottom:16px solid #5a4430;height:360px;box-shadow:inset 0 20px 40px #0009}
+.tape{appearance:none;border:0;cursor:pointer;flex:1;height:300px;border-radius:3px 3px 0 0;position:relative;color:#000;font:400 22px/1 var(--disp);writing-mode:vertical-rl;transform:rotate(180deg);display:flex;align-items:center;justify-content:space-between;padding:14px 0;transition:transform .35s cubic-bezier(.2,.8,.2,1),filter .2s}
+.tape:hover{filter:brightness(1.12)}
+.tape small{font:400 20px/1 var(--px);opacity:.8}
+.tape[aria-pressed="true"]{transform:rotate(180deg) translateY(46px)}
+.t1{background:var(--yel)}.t2{background:var(--orange)}.t3{background:var(--hot);color:#fff}.t4{background:var(--blue);color:#fff}.t5{background:var(--crt)}
+.tape:nth-child(2){height:280px}.tape:nth-child(4){height:290px}.tape:nth-child(5){height:270px}
+.tv{background:#2a2a30;border-radius:26px;padding:22px 22px 54px;box-shadow:0 30px 60px #000a,inset 0 -6px 0 #0006;position:relative}
+.tv:after{content:"";position:absolute;right:30px;bottom:18px;width:16px;height:16px;border-radius:50%;background:var(--hot);box-shadow:-30px 0 0 #555,-56px 0 0 #555}
+.scr{position:relative;aspect-ratio:4/3;border-radius:22px/30px;overflow:hidden;background:#06140a;color:var(--crt);font:400 28px/1.15 var(--px);padding:28px 30px;box-shadow:inset 0 0 60px #000}
+.scr:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,#0006 0 2px,transparent 2px 4px);pointer-events:none;z-index:2}
+.scr:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 55%,#0009);pointer-events:none;z-index:2}
+.scr h3{font:400 54px/1 var(--px);text-transform:uppercase;color:#fff;text-shadow:0 0 12px var(--crt);margin:6px 0 12px}
+.scr p{margin:0;font-size:26px;color:#c8ffc8}
+.scr .ch{position:absolute;right:26px;top:22px;font-size:34px;color:#fff}
+.scr.glitch{animation:gl .45s steps(3)}
+@keyframes gl{0%{filter:blur(2px) brightness(2);transform:translateX(-6px) skewX(4deg)}50%{filter:hue-rotate(90deg);transform:translateX(6px)}100%{filter:none;transform:none}}
+.hint{font:400 22px/1.2 var(--px);color:var(--mute);margin-top:14px}
+/* aisles gallery: filmstrip */
+.aisles{padding:110px 0;background:var(--black)}
+.film{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:26px 0;margin-top:30px;background:#000;border-block:14px dashed #222;scrollbar-width:thin}
+.film figure{flex:0 0 min(420px,80vw);margin:0 0 0 16px;scroll-snap-align:start;position:relative}
+.film figure:last-child{margin-right:16px}
+.film img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.film figcaption{font:400 22px/1 var(--px);color:var(--yel);margin-top:10px}
+/* deals marquee */
+.deal{background:var(--yel);color:var(--black);overflow:hidden;white-space:nowrap;padding:18px 0;font:400 34px/1 var(--disp);text-transform:uppercase}
+.deal div{display:inline-block;animation:mq 22s linear infinite}
+.deal span{margin:0 30px}.deal i{font-style:normal;color:var(--hot)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* reviews */
+.revs{padding:110px 0;background:var(--ink)}
+.revs .g{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.card{border:2px solid #333;border-radius:8px;padding:26px;background:#1d1d24}
+.card .st{font:400 26px/1 var(--px);color:var(--yel);margin-bottom:12px}
+.card p{margin:0 0 14px}.card span{font:400 20px/1 var(--px);color:var(--mute)}
+/* visit */
+.visit{padding:110px 0;background:linear-gradient(180deg,var(--black),#1a0b14)}
+.visit .g{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.sched{font:400 30px/1.4 var(--px);margin:26px 0;border:2px solid #333;border-radius:8px;padding:18px 24px;background:#000}
+.sched div{display:flex;justify-content:space-between;color:#cfcfd6}
+.sched div.on{color:var(--crt)}.sched div.on:before{content:"▶";margin-right:10px}
+.sched div.x{color:#555}
+.visit .ph img{border-radius:8px;aspect-ratio:4/3;object-fit:cover;width:100%;border:3px solid #333}
+footer{background:#000;color:#8d8b96;padding:40px 0;font-size:15px;border-top:1px solid #222}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{font:400 22px/1 var(--disp);text-transform:uppercase;color:var(--yel)}
+@media (max-width:900px){
+ .pick .g,.visit .g{grid-template-columns:1fr}
+ .revs .g{grid-template-columns:1fr}
+ .shelf{height:300px}.tape{height:250px;font-size:18px}.tape:nth-child(2){height:230px}.tape:nth-child(4){height:240px}.tape:nth-child(5){height:220px}
+ .osd{font-size:22px;left:18px;right:18px}
+}
+@media (max-width:520px){.scr{padding:18px}.scr h3{font-size:38px}.scr p{font-size:21px}.sched{font-size:24px}}
+</style>
+</head>
+<body>
+<div class="m-progress"></div>
+<header class="hero">
+ <div class="bg"><img data-m="hero-img" src="img/p1.jpg" alt="A long aisle of DVD and Blu-ray racks inside Video Bonanza" width="1600" height="1200"></div>
+ <div class="osd" aria-hidden="true"><span class="rec">PLAY</span><span>SP 0:00:00</span></div>
+ <div class="wrap" data-m="hero-copy">
+  <p class="kick">Quakertown Farmers Market</p>
+  <h1>Video<br>Bonanza</h1>
+  <p>Aisle after aisle of new and used DVDs, Blu-rays, a good stack of VHS, and games. It's a real video store, and it's worth the trip for any movie lover.</p>
+  <a class="btn" href="#pick">Pick a tape</a> &nbsp; <a class="btn o" href="#visit">When we're open</a>
+ </div>
+</header>
+<div class="stripes" aria-hidden="true"></div>
+
+<section class="pick" id="pick"><div class="wrap g">
+ <div>
+  <p class="kick">Choose a section</p>
+  <h2 style="margin-bottom:28px">Pull one off the shelf.</h2>
+  <div class="shelf" role="group" aria-label="Sections of the store">
+   <button class="tape t1" aria-pressed="true" data-i="0">DVD<small>01</small></button>
+   <button class="tape t2" aria-pressed="false" data-i="1">Blu-ray<small>02</small></button>
+   <button class="tape t3" aria-pressed="false" data-i="2">VHS<small>03</small></button>
+   <button class="tape t4" aria-pressed="false" data-i="3">Games<small>04</small></button>
+   <button class="tape t5" aria-pressed="false" data-i="4">Deals<small>05</small></button>
+  </div>
+  <p class="hint">Tap a tape to play it on the TV.</p>
+ </div>
+ <div class="tv">
+  <div class="scr" id="scr" aria-live="polite"><span class="ch" id="ch">CH 01</span><div id="tvc"></div></div>
+ </div>
+</div></section>
+
+<div class="deal" aria-hidden="true"><div><span>New & used movies</span><i>★</i><span>DVD</span><i>★</i><span>Blu-ray</span><i>★</i><span>VHS</span><i>★</i><span>Games</span><i>★</i><span>Ask about sales</span><i>★</i><span>New & used movies</span><i>★</i><span>DVD</span><i>★</i><span>Blu-ray</span><i>★</i><span>VHS</span><i>★</i><span>Games</span><i>★</i><span>Ask about sales</span><i>★</i></div></div>
+
+<section class="aisles"><div class="wrap">
+ <p class="kick">Now showing</p>
+ <h2 data-m="rise">The aisles.</h2>
+</div>
+ <div class="film" tabindex="0" aria-label="Photos of the store, scroll sideways">
+  <figure><img src="img/p2.jpg" alt="Shelves of movies with cases facing out" width="1600" height="1200" loading="lazy"><figcaption>Scene 1 · Wall of titles</figcaption></figure>
+  <figure><img src="img/p3.jpg" alt="Racks of DVDs" width="1600" height="1200" loading="lazy"><figcaption>Scene 2 · Racks on racks</figcaption></figure>
+  <figure><img src="img/p6.jpg" alt="Blu-rays and DVDs on a shelf" width="1600" height="1200" loading="lazy"><figcaption>Scene 3 · Blu-ray</figcaption></figure>
+  <figure><img src="img/p4.jpg" alt="Movie cases displayed on a shelf" width="1600" height="719" loading="lazy"><figcaption>Scene 4 · Face-out favorites</figcaption></figure>
+  <figure><img src="img/p7.jpg" alt="Classic cop movies section" width="1600" height="719" loading="lazy"><figcaption>Scene 5 · Cop movies</figcaption></figure>
+  <figure><img src="img/p5.jpg" alt="More shelves of movies" width="1200" height="1600" loading="lazy"><figcaption>Scene 6 · Keep digging</figcaption></figure>
+ </div>
+</section>
+
+<section class="revs"><div class="wrap">
+ <p class="kick">Reviews</p>
+ <h2 data-m="rise">Two thumbs.</h2>
+ <div class="g">
+  <div class="card" data-m="rise"><div class="st">REVIEW 01</div><p>Incredible people. They held onto a shirt a customer left behind, and they run good deals, like buy 2 get 2 on used movies.</p><span>Google review, paraphrased</span></div>
+  <div class="card" data-m="rise"><div class="st">REVIEW 02</div><p>This place has it all: plenty of VHS, and lots of new and used DVD and Blu-ray. Definitely worth a trip for any movie buff.</p><span>Google review, paraphrased</span></div>
+  <div class="card" data-m="rise"><div class="st">REVIEW 03</div><p>Good stock and lots of options. Watch for the sales to get the best prices.</p><span>Google reviews, paraphrased</span></div>
+ </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap g">
+ <div>
+  <p class="kick">Showtimes</p>
+  <h2>Open market weekends.</h2>
+  <div class="sched" id="sched">
+   <div data-d="5"><span>FRI</span><span>9 AM – 9 PM</span></div>
+   <div data-d="6"><span>SAT</span><span>9 AM – 9 PM</span></div>
+   <div data-d="0"><span>SUN</span><span>10 AM – 5 PM</span></div>
+   <div class="x"><span>MON–THU</span><span>CLOSED</span></div>
+  </div>
+  <p style="color:#b9b7c1">Inside the Quakertown Farmers Market, 201 Station Road, Quakertown, PA 18951. Holiday hours can change.</p>
+  <a class="btn" href="tel:+12155367702">(215) 536-7702</a> &nbsp; <a class="btn o" href="https://www.google.com/maps/search/?api=1&query=Video+Bonanza+201+Station+Rd+Quakertown+PA" target="_blank" rel="noopener">Directions</a>
+ </div>
+ <div class="ph" data-m="reveal"><img src="img/p3.jpg" alt="Rows of DVD racks" width="1600" height="1200" loading="lazy"></div>
+</div></section>
+
+<footer><div class="wrap">
+ <div><b>Video Bonanza</b><br>201 Station Rd, Quakertown, PA 18951 · (215) 536-7702</div>
+ <div style="max-width:30em">Preview concept by Clearpath Web Design. Not the official Video Bonanza site yet. Photos were posted on Google Maps by visitors.</div>
+</div></footer>
+
+<script>
+(function(){
+ var S=[
+  ['DVD','New and used, aisle after aisle. Old favorites, new releases and the one you forgot existed.'],
+  ['Blu-ray','A big Blu-ray selection, new and used, for the best picture on the big TV.'],
+  ['VHS','Yes, real tapes. A good amount of VHS for collectors and anyone with a VCR in the basement.'],
+  ['Games','Video games on the shelves too. Ask at the counter for what came in.'],
+  ['Deals','Watch for sales. Customers mention deals like buy 2 get 2 on used movies. Ask what is running this weekend.']
+ ];
+ var scr=document.getElementById('scr'),tvc=document.getElementById('tvc'),ch=document.getElementById('ch');
+ function show(i){
+  tvc.innerHTML='';var h=document.createElement('h3');h.textContent=S[i][0];var p=document.createElement('p');p.textContent=S[i][1];tvc.appendChild(h);tvc.appendChild(p);
+  ch.textContent='CH 0'+(i+1);scr.classList.remove('glitch');void scr.offsetWidth;scr.classList.add('glitch');
+  document.querySelectorAll('.tape').forEach(function(t){t.setAttribute('aria-pressed',+t.dataset.i===i)});
+ }
+ document.querySelectorAll('.tape').forEach(function(t){t.onclick=function(){show(+t.dataset.i)}});
+ show(0);
+ var d=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'})).getDay();
+ var el=document.querySelector('#sched [data-d="'+d+'"]');if(el)el.classList.add('on');
+})();
+</script>
+<script src="motion.js"></script>
+</body>
+</html>

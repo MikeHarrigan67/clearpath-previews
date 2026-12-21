@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Pete and Bob's Wooden Furniture · Bensalem, PA</title>
+<meta name="description" content="Pete and Bob's Wooden Furniture on Kasmir Avenue in Bensalem. Handmade outdoor wood furniture: picnic tables, double chairs with a center table, benches and coffee tables. Call (267) 246-9980.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+:root{--pine:#ecd6a6;--pine2:#d9b97c;--saw:#faf4e6;--blue:#1c4f8f;--blue2:#123a6c;--line:#cfe0f5;--red:#d8432c;--ink:#231b12;--mute:#6e604d;
+--slab:"Zilla Slab",Georgia,serif;--sans:"Inter Tight",system-ui,sans-serif;--mono:"Space Mono",ui-monospace,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:clip}
+body{margin:0;background:var(--saw);color:var(--ink);font:400 18px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.m-progress{background:var(--red)}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--slab);font-weight:700;line-height:.98;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(42px,5.6vw,80px)}
+.kick{font:400 13px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--red);margin:0 0 14px}
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 17px/1 var(--sans);text-decoration:none;padding:17px 24px;background:var(--red);color:#fff;border-radius:3px;transition:transform .18s,background .2s;border:0;cursor:pointer}
+.btn:hover{background:#b8351f;transform:translateY(-2px)}.btn:active{transform:scale(.97)}
+.btn.b{background:var(--ink)}
+/* hero: wood plank + photo */
+.hero{position:relative;background:var(--pine);overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(180deg,transparent 0 118px,#b8925a55 118px 121px),repeating-radial-gradient(ellipse 600px 40px at 30% 50%,transparent 0 14px,#c8a1661c 14px 16px);pointer-events:none}
+.nav{position:relative;display:flex;justify-content:space-between;align-items:center;padding:24px 0}
+.nav b{font:700 22px/1 var(--slab)}.nav a{font-weight:600;text-decoration:none;margin-left:22px;font-size:15px}
+.hero .g{position:relative;display:grid;grid-template-columns:1fr 1.05fr;gap:50px;align-items:center;padding:30px 0 100px}
+.hero h1{font-size:clamp(58px,7.4vw,112px)}
+.hero h1 .amp{color:var(--red);font-style:italic;font-weight:500}
+.hero p{font-size:21px;max-width:28em;margin:22px 0 30px}
+.stamp{display:inline-block;font:400 14px/1.3 var(--mono);border:2px solid var(--red);color:var(--red);padding:8px 12px;transform:rotate(-3deg);margin-bottom:20px;text-transform:uppercase}
+.shot{position:relative}
+.shot img{width:100%;aspect-ratio:16/10;object-fit:cover;border:12px solid var(--saw);box-shadow:0 30px 60px #3a2a1433;transform:rotate(1.5deg)}
+.tape{position:absolute;width:130px;height:34px;background:#fff8;top:-14px;left:40%;transform:rotate(-4deg);backdrop-filter:blur(2px)}
+/* blueprint */
+.bp{background:var(--blue);color:var(--line);padding:120px 0;position:relative;overflow:hidden}
+.bp:before{content:"";position:absolute;inset:0;background:linear-gradient(#ffffff14 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#ffffff14 1px,transparent 1px) 0 0/24px 24px,linear-gradient(#ffffff22 1px,transparent 1px) 0 0/120px 120px,linear-gradient(90deg,#ffffff22 1px,transparent 1px) 0 0/120px 120px}
+.bp .g{position:relative;display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:center}
+.bp h2{color:#fff}.bp p{color:#c4d6ef;max-width:28em}
+.bp .kick{color:#ffcf9e}
+.sheet{position:relative;border:2px solid #cfe0f5aa;padding:20px}
+.sheet svg{width:100%;height:auto;display:block}
+.sheet .tb{position:absolute;right:20px;top:20px;border:1.5px solid #cfe0f5aa;font:400 12px/1.5 var(--mono);padding:8px 12px;text-transform:uppercase}
+.drw path,.drw rect,.drw line{fill:none;stroke:#eaf2fc;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}
+.drw .thin{stroke-width:1.2;stroke:#cfe0f5aa}
+.hot{cursor:pointer}
+.hot circle{fill:var(--red);stroke:#fff;stroke-width:2;transition:r .2s}
+.hot:hover circle,.hot:focus circle{r:16}
+.hot text{fill:#fff;font:700 13px var(--mono);text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.note{min-height:96px;margin-top:22px;border-left:3px solid var(--red);padding:6px 0 6px 18px}
+.note b{display:block;font:700 26px/1.2 var(--slab);color:#fff}
+.note span{color:#c4d6ef}
+@supports (animation-timeline:view()){
+ @media (prefers-reduced-motion:no-preference){
+  .drw path,.drw rect,.drw line{stroke-dasharray:1200;stroke-dashoffset:1200;animation:draw linear both;animation-timeline:view();animation-range:entry 10% cover 45%}
+  @keyframes draw{to{stroke-dashoffset:0}}
+ }
+}
+/* catalog */
+.cat{padding:120px 0}
+.cat .head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{font:400 14px/1 var(--mono);text-transform:uppercase;padding:12px 16px;border:2px solid var(--ink);background:transparent;cursor:pointer;border-radius:3px}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--pine)}
+.items{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.it{background:#fff;padding:12px 12px 18px;position:relative;transition:transform .3s cubic-bezier(.2,.8,.2,1),opacity .3s}
+.it.hide{display:none}
+.it:hover{transform:translateY(-5px)}
+.it img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.it h3{font-size:24px;margin:14px 4px 4px}
+.it p{margin:0 4px;color:var(--mute);font-size:15px}
+.it .tag{position:absolute;top:24px;right:-8px;background:var(--pine);font:400 12px/1 var(--mono);text-transform:uppercase;padding:8px 12px 8px 16px;clip-path:polygon(10px 0,100% 0,100% 100%,10px 100%,0 50%)}
+/* custom */
+.custom{background:var(--ink);color:var(--pine);padding:110px 0}
+.custom .g{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.custom h2{color:var(--pine)}
+.custom p{color:#d9c9a8}
+.custom ul{list-style:none;padding:0;margin:24px 0;display:grid;gap:12px}
+.custom li{display:flex;gap:14px;align-items:baseline;font-size:19px}
+.custom li:before{content:"✓";font:700 18px var(--mono);color:var(--red)}
+.custom .ph img{aspect-ratio:4/3;object-fit:cover;width:100%;border:10px solid var(--pine)}
+/* hours */
+.hours{padding:110px 0;background:var(--pine)}
+.hours .g{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.ruler{display:grid;grid-template-columns:repeat(7,1fr);border:2px solid var(--ink);background:#f6e7c4;margin:26px 0;position:relative}
+.ruler div{border-right:1px solid var(--ink);padding:14px 6px 18px;text-align:center;font:400 13px/1.3 var(--mono);position:relative}
+.ruler div:last-child{border-right:0}
+.ruler div:before{content:"";position:absolute;left:50%;top:0;width:1px;height:10px;background:var(--ink)}
+.ruler b{display:block;font:700 20px/1 var(--slab);margin:6px 0}
+.ruler .on{background:var(--red);color:#fff}
+.ruler .x{color:#9b8a6c}
+footer{background:var(--blue2);color:#bcd0ea;padding:40px 0;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{font:700 22px/1 var(--slab);color:#fff}
+@media (max-width:900px){
+ .hero .g,.bp .g,.custom .g,.hours .g{grid-template-columns:1fr}
+ .items{grid-template-columns:1fr 1fr}
+ .nav a{display:none}
+}
+@media (max-width:560px){.items{grid-template-columns:1fr}.ruler{grid-template-columns:repeat(4,1fr)}.ruler div:nth-child(4){border-right:0}.ruler div:nth-child(n+5){border-top:1px solid var(--ink)}}
+</style>
+</head>
+<body>
+<div class="m-progress"></div>
+<header class="hero">
+ <div class="wrap nav"><b>Pete &amp; Bob's</b><div><a href="#plan">The build</a><a href="#cat">Furniture</a><a href="#hours">Hours</a></div></div>
+ <div class="wrap g">
+  <div data-m="hero-copy">
+   <span class="stamp">Built by hand · Bensalem, PA</span>
+   <h1>Pete <span class="amp">&amp;</span> Bob's Wooden Furniture</h1>
+   <p>Sturdy outdoor furniture built from solid lumber. Picnic tables, double chairs with a table in the middle, benches and coffee tables, ready for the backyard.</p>
+   <a class="btn" href="#cat">See the furniture</a> &nbsp; <a class="btn b" href="tel:+12672469980">(267) 246-9980</a>
+  </div>
+  <div class="shot"><img data-m="hero-img" src="img/p1.jpg" alt="A long wooden picnic table with two matching benches" width="1600" height="900"><div class="tape" aria-hidden="true"></div></div>
+ </div>
+</header>
+
+<section class="bp" id="plan"><div class="wrap g">
+ <div>
+  <p class="kick">Shop drawing no. 01</p>
+  <h2>The double chair.</h2>
+  <p>A piece that shows up again and again in their photos: two chairs joined by a table in the middle, so you've got a spot for your drink and your company. Tap the red markers to see the details.</p>
+  <div class="note" id="note" aria-live="polite"><b>Pick a marker</b><span>Each one points out part of the build.</span></div>
+ </div>
+ <div class="sheet" data-m="rise">
+  <svg viewBox="0 0 640 400" class="drw" aria-hidden="false" role="group" aria-label="Line drawing of a double chair with a center table">
+   <!-- ground -->
+   <line class="thin" x1="20" y1="350" x2="620" y2="350"/>
+   <!-- left chair -->
+   <rect x="80" y="230" width="170" height="20"/>
+   <path d="M90 250v100M240 250v100"/>
+   <path d="M85 230l-15-150h40l15 150"/><path d="M125 230l-10-150h40l10 150"/><path d="M165 230l-5-150h40l5 150"/><path d="M205 230l0-150h40l0 150"/>
+   <rect x="70" y="190" width="30" height="12"/><path d="M70 202v148"/>
+   <!-- center table -->
+   <rect x="250" y="210" width="140" height="18"/>
+   <path d="M262 228v122M378 228v122"/>
+   <rect x="262" y="290" width="116" height="10" class="thin"/>
+   <!-- right chair -->
+   <rect x="390" y="230" width="170" height="20"/>
+   <path d="M400 250v100M550 250v100"/>
+   <path d="M395 230l0-150h40l0 150"/><path d="M435 230l5-150h40l-5 150"/><path d="M475 230l10-150h40l-10 150"/><path d="M515 230l15-150h40l-15 150"/>
+   <rect x="540" y="190" width="30" height="12"/><path d="M570 202v148"/>
+   <!-- dimension lines -->
+   <line class="thin" x1="80" y1="375" x2="560" y2="375"/><line class="thin" x1="80" y1="368" x2="80" y2="382"/><line class="thin" x1="560" y1="368" x2="560" y2="382"/>
+   <line class="thin" x1="605" y1="80" x2="605" y2="350"/><line class="thin" x1="598" y1="80" x2="612" y2="80"/><line class="thin" x1="598" y1="350" x2="612" y2="350"/>
+   <g class="hot" tabindex="0" role="button" aria-label="Center table" data-n="0"><circle cx="320" cy="200" r="13"/><text x="320" y="200">1</text></g>
+   <g class="hot" tabindex="0" role="button" aria-label="Slatted backs" data-n="1"><circle cx="160" cy="130" r="13"/><text x="160" y="130">2</text></g>
+   <g class="hot" tabindex="0" role="button" aria-label="Wide armrests" data-n="2"><circle cx="555" cy="180" r="13"/><text x="555" y="180">3</text></g>
+   <g class="hot" tabindex="0" role="button" aria-label="Solid legs" data-n="3"><circle cx="400" cy="320" r="13"/><text x="400" y="320">4</text></g>
+  </svg>
+  <div class="tb">P&amp;B · Double chair<br>Scale: not to scale</div>
+ </div>
+</div></section>
+
+<section class="cat" id="cat"><div class="wrap">
+ <div class="head"><div><p class="kick">From the shop</p><h2>Out in the lot.</h2></div>
+  <div class="filters" role="group" aria-label="Filter furniture">
+   <button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="chairs">Chairs</button><button aria-pressed="false" data-f="tables">Tables</button><button aria-pressed="false" data-f="benches">Benches</button>
+  </div></div>
+ <div class="items" id="items">
+  <div class="it" data-c="tables" data-m="rise"><span class="tag">Tables</span><img src="img/p1.jpg" alt="Picnic table with two benches" width="1600" height="900" loading="lazy"><h3>Picnic table set</h3><p>A long table with two separate benches.</p></div>
+  <div class="it" data-c="chairs" data-m="rise"><span class="tag">Chairs</span><img src="img/p2.jpg" alt="Double chair with a center table" width="960" height="540" loading="lazy"><h3>Double chair</h3><p>Two seats with a table built in between.</p></div>
+  <div class="it" data-c="chairs" data-m="rise"><span class="tag">Chairs</span><img src="img/p7.jpg" alt="Double chair with a lidded center box" width="1600" height="900" loading="lazy"><h3>Double chair with center box</h3><p>A lidded center section between the seats.</p></div>
+  <div class="it" data-c="tables" data-m="rise"><span class="tag">Tables</span><img src="img/p5.jpg" alt="A wooden coffee table" width="960" height="540" loading="lazy"><h3>Coffee table</h3><p>Chunky legs and a plank top.</p></div>
+  <div class="it" data-c="benches" data-m="rise"><span class="tag">Benches</span><img src="img/p6.jpg" alt="Two benches painted orange" width="1600" height="900" loading="lazy"><h3>Painted benches</h3><p>Shown here in a bright orange finish.</p></div>
+  <div class="it" data-c="chairs" data-m="rise"><span class="tag">Chairs</span><img src="img/p8.jpg" alt="A single chair with two side tables" width="960" height="540" loading="lazy"><h3>Chair &amp; side tables</h3><p>A single seat flanked by two small tables.</p></div>
+  <div class="it" data-c="benches" data-m="rise"><span class="tag">Benches</span><img src="img/p9.jpg" alt="A long bench with a table in the middle" width="1600" height="900" loading="lazy"><h3>Bench with center table</h3><p>A three-part bench for the patio.</p></div>
+  <div class="it" data-c="chairs" data-m="rise"><span class="tag">Chairs</span><img src="img/p3.jpg" alt="Double chair on a lawn" width="960" height="540" loading="lazy"><h3>Double chair, lawn ready</h3><p>Sits right on the grass.</p></div>
+  <div class="it" data-c="benches" data-m="rise"><span class="tag">Benches</span><img src="img/p10.jpg" alt="Three benches lined up in front of a garage" width="1600" height="900" loading="lazy"><h3>Bench lineup</h3><p>Different sizes for porches and patios.</p></div>
+ </div>
+</div></section>
+
+<section class="custom"><div class="wrap g">
+ <div>
+  <p class="kick" style="color:#ffb59d">Why solid wood</p>
+  <h2>Made to sit outside.</h2>
+  <ul>
+   <li>Built locally in Bensalem</li>
+   <li>Made from solid lumber</li>
+   <li>Natural wood or a painted finish</li>
+   <li>Come see the pieces in person before you buy</li>
+  </ul>
+  <a class="btn" href="tel:+12672469980">Ask what's ready now</a>
+ </div>
+ <div class="ph" data-m="reveal"><img src="img/p4.jpg" alt="A double chair with a center table on a lawn" width="960" height="540" loading="lazy"></div>
+</div></section>
+
+<section class="hours" id="hours"><div class="wrap g">
+ <div>
+  <p class="kick">Shop hours</p>
+  <h2>Come take a seat.</h2>
+  <p>1030 Kasmir Avenue, Bensalem, PA 19020. Sit on the furniture before you take it home.</p>
+  <a class="btn b" href="https://www.google.com/maps/search/?api=1&query=Pete+and+Bobs+Wooden+Furniture+1030+Kasmir+Ave+Bensalem+PA" target="_blank" rel="noopener">Directions</a> &nbsp; <a class="btn" href="tel:+12672469980">(267) 246-9980</a>
+ </div>
+ <div>
+  <div class="ruler" id="ruler">
+   <div data-d="1">Mon<b>11–5</b></div><div data-d="2">Tue<b>11–5</b></div><div data-d="3">Wed<b>10–5</b></div><div data-d="4">Thu<b>11–5</b></div><div data-d="5">Fri<b>10–5</b></div><div data-d="6">Sat<b>11–5</b></div><div data-d="0" class="x">Sun<b>Closed</b></div>
+  </div>
+  <p style="color:var(--mute);font-size:15px">Holiday hours can change. Call ahead around Christmas.</p>
+ </div>
+</div></section>
+
+<footer><div class="wrap">
+ <div><b>Pete and Bob's Wooden Furniture</b><br>1030 Kasmir Ave, Bensalem, PA 19020 · (267) 246-9980</div>
+ <div style="max-width:30em">Preview concept by Clearpath Web Design. Not the official Pete and Bob's site yet. Photos were posted on Google Maps.</div>
+</div></footer>
+
+<script>
+(function(){
+ var N=[['Center table','A flat tabletop between the two seats, for drinks, plates or a phone.'],['Slatted backs','Wide back boards angled for leaning back and relaxing.'],['Wide armrests','Flat arms with room to set something down.'],['Solid legs','Thick lumber legs that stand steady on grass or a patio.']];
+ var note=document.getElementById('note');
+ document.querySelectorAll('.hot').forEach(function(h){function go(){var n=N[+h.dataset.n];note.innerHTML='<b></b><span></span>';note.querySelector('b').textContent=(+h.dataset.n+1)+'. '+n[0];note.querySelector('span').textContent=n[1]}
+  h.addEventListener('click',go);h.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
+ document.querySelectorAll('.filters button').forEach(function(b){b.onclick=function(){var f=b.dataset.f;document.querySelectorAll('.filters button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+  document.querySelectorAll('.it').forEach(function(it){it.classList.toggle('hide',f!=='all'&&it.dataset.c!==f)})}});
+ var d=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'})).getDay();
+ var el=document.querySelector('#ruler [data-d="'+d+'"]');if(el&&!el.classList.contains('x'))el.classList.add('on');
+})();
+</script>
+<script src="motion.js"></script>
+</body>
+</html>

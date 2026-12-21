@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>She Boutique · Doylestown, PA</title>
+<meta name="description" content="She Boutique at 296 North Main Street in Doylestown. Dresses, tops, kimonos and accessories, with new pieces on the pink door every week. Call (215) 345-5808.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+:root{--pink:#e2336b;--pink2:#b81f52;--blush:#f8e6e3;--felt:#1c1b1d;--gold:#c8a15a;--ivory:#fffaf6;--ink:#211a1d;--mute:#7a6a6f;
+--disp:"Italiana",Didot,serif;--sans:"Jost",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:clip}
+body{margin:0;background:var(--ivory);color:var(--ink);font:400 18px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}:focus-visible{outline:2px solid var(--pink);outline-offset:3px}
+.m-progress{background:var(--pink)}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1;margin:0}
+h2{font-size:clamp(46px,6.4vw,96px);letter-spacing:-.01em}
+.kick{font:600 12px/1.3 var(--sans);letter-spacing:.34em;text-transform:uppercase;color:var(--pink);margin:0 0 16px}
+.btn{display:inline-flex;align-items:center;gap:10px;font:500 15px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:18px 28px;background:var(--ink);color:#fff;transition:background .25s,transform .2s;border:0;cursor:pointer}
+.btn:hover{background:var(--pink)}.btn:active{transform:scale(.97)}
+.btn.ln{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.btn.ln:hover{background:var(--ink);color:#fff}
+/* hero: the pink door */
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:100vh}
+.hero .l{padding:34px 6vw 60px;display:flex;flex-direction:column;justify-content:space-between;background:var(--blush)}
+.top{display:flex;justify-content:space-between;align-items:center;font:500 14px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase}
+.top a{text-decoration:none;margin-left:22px}
+.hero h1{font-size:clamp(84px,11vw,180px);line-height:.85;margin:40px 0 0}
+.hero h1 i{font-style:normal;color:var(--pink);display:block;padding-left:.5em}
+.hero p{font-size:20px;max-width:26em;margin:30px 0}
+.door{position:relative;background:var(--pink);overflow:hidden}
+.door img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vsign{position:absolute;right:5%;top:8%;bottom:8%;width:74px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px #0003}
+.vsign span{writing-mode:vertical-rl;font:400 40px/1 var(--disp);letter-spacing:.3em;color:var(--ink)}
+/* letterboard */
+.board{background:var(--ink);color:#fff;padding:120px 0}
+.board .g{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:center}
+.board h2{color:#fff}.board p{color:#cdbfc4;max-width:28em}
+.lb{background:var(--felt);border:16px solid #3a2a22;border-radius:6px;padding:26px 22px;box-shadow:0 30px 60px #0009,inset 0 0 30px #000;
+ background-image:repeating-linear-gradient(0deg,#ffffff07 0 1px,transparent 1px 22px)}
+.lb .ln{display:flex;justify-content:center;flex-wrap:wrap;gap:4px;min-height:58px;margin:6px 0}
+.lb .ch{display:inline-block;font:500 clamp(24px,3vw,40px)/1 "Jost",sans-serif;color:#f5f2ee;text-transform:uppercase;width:.78em;text-align:center;text-shadow:0 2px 0 #0008;animation:in .35s cubic-bezier(.3,1.6,.5,1) both;animation-delay:var(--d)}
+.lb .sp{width:.6em}
+@keyframes in{from{transform:translateY(-14px) rotate(-12deg);opacity:0}}
+.lbf{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
+.lbf input{flex:1;min-width:0;font:500 17px/1 var(--sans);padding:16px;border:1px solid #ffffff44;background:transparent;color:#fff;text-transform:uppercase;letter-spacing:.1em}
+.presets{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.presets button{font:500 13px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;background:transparent;color:#fff;border:1px solid #ffffff44;padding:10px 14px;cursor:pointer}
+.presets button:hover{border-color:var(--pink);color:var(--pink)}
+/* rack */
+.rack{padding:120px 0 100px;background:var(--ivory);overflow:hidden}
+.rack .head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.rack .head p{max-width:26em;margin:0;color:var(--mute)}
+.rail{position:relative;margin-top:60px}
+.rail:before{content:"";position:absolute;left:0;right:0;top:14px;height:6px;background:linear-gradient(var(--gold),#8f6f34);border-radius:3px}
+.hangers{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 20px 30px;scrollbar-width:none}
+.hangers::-webkit-scrollbar{display:none}
+.hg{flex:0 0 min(300px,72vw);scroll-snap-align:center;position:relative;padding-top:50px;transform-origin:50% 14px;transition:transform .6s cubic-bezier(.3,1.5,.5,1)}
+.hg:hover{transform:rotate(-2deg)}
+.hg:before{content:"";position:absolute;left:50%;top:0;width:30px;height:46px;border:4px solid var(--gold);border-bottom:0;border-radius:15px 15px 0 0;transform:translateX(-50%)}
+.hg img{aspect-ratio:3/4;object-fit:cover;width:100%;box-shadow:0 20px 40px #2113}
+.hg span{display:block;font:400 26px/1.1 var(--disp);margin-top:14px}
+.rnav{display:flex;gap:10px;justify-content:flex-end;margin-top:10px}
+.rnav button{width:54px;height:54px;border-radius:50%;border:1px solid var(--ink);background:transparent;font-size:22px;cursor:pointer;transition:background .2s}
+.rnav button:hover{background:var(--ink);color:#fff}
+/* inside */
+.inside{display:grid;grid-template-columns:1.2fr .8fr;min-height:80vh}
+.inside .ph{position:relative;overflow:hidden}.inside .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.inside .tx{background:var(--pink);color:#fff;padding:80px 6vw;display:flex;flex-direction:column;justify-content:center}
+.inside .tx h2{color:#fff}.inside .tx p{color:#ffe1ea;font-size:20px}
+.inside .tx .kick{color:#fff}
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}
+.mini img{aspect-ratio:1;object-fit:cover;width:100%}
+/* visit */
+.visit{padding:120px 0}
+.visit .g{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+.hrs{list-style:none;padding:0;margin:20px 0;font-size:18px}
+.hrs li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #2112}
+.hrs li.on{color:var(--pink);font-weight:600}
+.addr{font:400 44px/1.1 var(--disp);margin:0 0 20px}
+.note{font-size:15px;color:var(--mute)}
+footer{background:var(--ink);color:#bfaeb4;padding:40px 0;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{font:400 26px/1 var(--disp);color:#fff}
+@media (max-width:900px){
+ .hero,.inside{grid-template-columns:1fr}.door{min-height:70vh}.inside .ph{min-height:60vh}
+ .board .g,.visit .g{grid-template-columns:1fr}
+ .top a{display:none}.vsign{width:58px}.vsign span{font-size:30px}
+}
+@media (max-width:520px){.lb{border-width:10px;padding:16px 10px}.lb .ch{font-size:22px}.lb .ln{min-height:40px}}
+</style>
+</head>
+<body>
+<div class="m-progress"></div>
+<header class="hero">
+ <div class="l">
+  <div class="top"><span>She Boutique</span><span><a href="#rack">New in</a><a href="#visit">Visit</a></span></div>
+  <div data-m="hero-copy">
+   <h1>She<i>Boutique</i></h1>
+   <p>A little shop on North Main Street in Doylestown, where new dresses hang on the pink door and the letterboard always has something to say.</p>
+   <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center"><a class="btn" href="#rack">See the rack</a><a class="btn ln" href="tel:+12153455808">(215) 345-5808</a></div>
+  </div>
+ </div>
+ <div class="door">
+  <img data-m="hero-img" src="img/p7.jpg" alt="A yellow sundress hanging on the boutique's hot pink front door" width="1080" height="1350">
+ </div>
+</header>
+
+<section class="board"><div class="wrap g">
+ <div>
+  <p class="kick" style="color:#ff8fb0">Leave a message</p>
+  <h2>Write on the letterboard.</h2>
+  <p>The shop's letterboard greets everyone who walks in. Try your own message, up to three short lines.</p>
+  <form class="lbf" id="lbf"><label for="msg" style="position:absolute;left:-9999px">Your message</label><input id="msg" maxlength="42" placeholder="Type a message" autocomplete="off"><button class="btn" style="background:var(--pink)" type="submit">Post it</button></form>
+  <div class="presets"><button data-v="Hello|New arrivals|are in">New arrivals</button><button data-v="Treat|Yourself">Treat yourself</button><button data-v="See you|on Main St">Main St</button></div>
+ </div>
+ <div class="lb" id="lb" aria-live="polite" role="img" aria-label="Letterboard"></div>
+</div></section>
+
+<section class="rack" id="rack"><div class="wrap">
+ <div class="head"><div><p class="kick">On the door this week</p><h2>Off the rack.</h2></div><p>Florals, slip dresses, kimonos and easy tops. Swipe the rail, then come try them on.</p></div>
+ <div class="rail">
+  <div class="hangers" id="hangers">
+   <div class="hg"><img src="img/p7.jpg" alt="Yellow sundress with thin straps" width="1080" height="1350" loading="lazy"><span>Sunny slip dress</span></div>
+   <div class="hg"><img src="img/p8.jpg" alt="Black kimono with a bold floral print" width="1080" height="1288" loading="lazy"><span>Floral kimono</span></div>
+   <div class="hg"><img src="img/p5.jpg" alt="Navy floral dress on a mannequin" width="1080" height="1350" loading="lazy"><span>Navy florals</span></div>
+   <div class="hg"><img src="img/p4.jpg" alt="White blouse styled on a mannequin" width="1080" height="1350" loading="lazy"><span>Easy white top</span></div>
+   <div class="hg"><img src="img/p6.jpg" alt="A wall of tops, dresses and handbags" width="960" height="720" loading="lazy"><span>The full wall</span></div>
+  </div>
+  <div class="rnav"><button aria-label="Previous" id="pv">←</button><button aria-label="Next" id="nx">→</button></div>
+ </div>
+</div></section>
+
+<section class="inside">
+ <div class="ph" data-m="reveal"><img src="img/p3.jpg" alt="Inside the boutique with racks of clothing and handbags" width="926" height="638" loading="lazy"></div>
+ <div class="tx">
+  <p class="kick">Step inside</p>
+  <h2>Small shop, big closet.</h2>
+  <p>Racks of tops and dresses, handbags on the wall and a few surprises by the register. Find it at the house with the pink door on North Main Street.</p>
+  <div class="mini"><img src="img/p2.jpg" alt="A table of folded tops with a chalkboard sign" width="960" height="720" loading="lazy"><img src="img/p1.jpg" alt="The sign out front on North Main Street" width="960" height="720" loading="lazy"></div>
+ </div>
+</section>
+
+<section class="visit" id="visit"><div class="wrap g">
+ <div>
+  <p class="kick">Visit</p>
+  <p class="addr">296 N. Main Street<br>Doylestown, PA</p>
+  <p>Look for the house with the pink door and the She Boutique sign out front.</p>
+  <a class="btn" href="https://www.google.com/maps/search/?api=1&query=She+Boutique+296+N+Main+St+Doylestown+PA" target="_blank" rel="noopener">Get directions</a> &nbsp; <a class="btn ln" href="tel:+12153455808">Call (215) 345-5808</a>
+ </div>
+ <div>
+  <p class="kick">Hours</p>
+  <ul class="hrs" id="hrs">
+   <li data-d="1"><span>Monday</span><span>Closed</span></li>
+   <li data-d="2"><span>Tuesday</span><span>9 – 6</span></li>
+   <li data-d="3"><span>Wednesday</span><span>10 – 8</span></li>
+   <li data-d="4"><span>Thursday</span><span>9 – 8</span></li>
+   <li data-d="5"><span>Friday</span><span>9 – 6</span></li>
+   <li data-d="6"><span>Saturday</span><span>9 – 4</span></li>
+   <li data-d="0"><span>Sunday</span><span>10 – 5</span></li>
+  </ul>
+  <p class="note">Hours as listed on Google. Holiday hours can change, so call ahead to confirm.</p>
+ </div>
+</div></section>
+
+<footer><div class="wrap">
+ <div><b>She Boutique</b><br>296 N Main St, Doylestown, PA 18901 · (215) 345-5808</div>
+ <div style="max-width:30em">Preview concept by Clearpath Web Design. Not the official She Boutique site yet. Photos were posted on Google Maps.</div>
+</div></footer>
+
+<script>
+(function(){
+ var lb=document.getElementById('lb');
+ function post(txt){
+  var lines=txt.split('|').map(function(s){return s.trim()}).filter(Boolean);
+  if(lines.length===1){var w=lines[0].split(' '),out=[''];w.forEach(function(x){if((out[out.length-1]+' '+x).trim().length>14&&out.length<3)out.push(x);else out[out.length-1]=(out[out.length-1]+' '+x).trim()});lines=out}
+  lines=lines.slice(0,3);while(lines.length<3)lines.push('');
+  lb.innerHTML='';var k=0;
+  lines.forEach(function(l){var d=document.createElement('div');d.className='ln';
+   l.slice(0,16).split('').forEach(function(c){var s=document.createElement('span');s.className=c===' '?'ch sp':'ch';s.textContent=c;s.style.setProperty('--d',(k++*0.03)+'s');d.appendChild(s)});
+   lb.appendChild(d)});
+  lb.setAttribute('aria-label','Letterboard reads: '+lines.join(' ').trim());
+ }
+ post('Hello|New arrivals|are in');
+ document.getElementById('lbf').onsubmit=function(e){e.preventDefault();var v=document.getElementById('msg').value;if(v.trim())post(v)};
+ document.querySelectorAll('.presets button').forEach(function(b){b.onclick=function(){post(b.dataset.v)}});
+ var h=document.getElementById('hangers');
+ document.getElementById('nx').onclick=function(){h.scrollBy({left:320,behavior:'smooth'})};
+ document.getElementById('pv').onclick=function(){h.scrollBy({left:-320,behavior:'smooth'})};
+ var d=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'})).getDay();
+ var el=document.querySelector('#hrs [data-d="'+d+'"]');if(el)el.classList.add('on');
+})();
+</script>
+<script src="motion.js"></script>
+</body>
+</html>

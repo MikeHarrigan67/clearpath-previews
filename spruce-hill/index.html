@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Spruce Hill Growers · Greenhouse in Ottsville, PA</title>
+<meta name="description" content="Spruce Hill Growers, a greenhouse on Spruce Hill Road in Ottsville. Beautiful flowers, a great selection and real value compared to the big stores. Tuesday to Saturday, 9 to 5. Call (267) 718-8461.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+:root{--glass:#e3efe6;--fern:#2d5a44;--fern2:#1d3d2e;--petal:#ef8fa8;--mari:#f0a23a;--sky:#bcd9e6;--soil:#4b3527;--cream:#fbf8f1;--ink:#1c2a22;--mute:#5d6c62;
+--disp:"Gilda Display",Georgia,serif;--sans:"Mulish",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:clip}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 18px/1.7 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}:focus-visible{outline:3px solid var(--mari);outline-offset:3px}
+.m-progress{background:var(--petal)}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1.02;margin:0}
+h2{font-size:clamp(42px,5.6vw,78px)}
+.kick{font:700 12px/1.3 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--fern);margin:0 0 16px}
+.btn{display:inline-flex;align-items:center;gap:10px;font:700 16px/1 var(--sans);text-decoration:none;padding:17px 26px;border-radius:999px;background:var(--fern);color:#fff;transition:transform .2s cubic-bezier(.2,.8,.2,1),background .2s}
+.btn:hover{background:var(--fern2);transform:translateY(-2px)}.btn:active{transform:scale(.97)}
+.btn.p{background:var(--petal);color:var(--ink)}
+/* hero: greenhouse arch */
+.hero{position:relative;padding:28px 0 0;background:linear-gradient(180deg,var(--sky),var(--glass) 60%);overflow:hidden}
+.nav{display:flex;justify-content:space-between;align-items:center}
+.nav b{font:400 24px/1 var(--disp)}.nav a{text-decoration:none;font-weight:700;font-size:15px;margin-left:22px}
+.hero .g{display:grid;grid-template-columns:1fr 1.05fr;gap:40px;align-items:end;margin-top:40px}
+.hero h1{font-size:clamp(64px,8.4vw,124px)}
+.hero h1 em{font-style:italic;color:var(--fern)}
+.hero p{font-size:21px;max-width:27em;margin:24px 0 32px;color:#2f4238}
+.hero .copy{padding-bottom:90px}
+.house{position:relative;aspect-ratio:1/1;max-height:640px}
+.house svg{width:100%;height:100%;display:block}
+/* fog wipe */
+.fog{background:var(--fern2);color:var(--cream);padding:120px 0}
+.fog .g{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.fog h2{color:var(--cream)}.fog p{color:#c5d6cb;max-width:28em}
+.fog .kick{color:var(--petal)}
+.pane{position:relative;border-radius:200px 200px 16px 16px;overflow:hidden;border:14px solid #e9efe9;box-shadow:0 30px 60px #0007;aspect-ratio:5/4;background:#f6efe2;touch-action:none}
+.pane svg,.pane canvas{position:absolute;inset:0;width:100%;height:100%}
+.pane canvas{cursor:crosshair}
+.pane .mull{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,transparent calc(50% - 7px),#e9efe9 calc(50% - 7px) calc(50% + 7px),transparent calc(50% + 7px)),linear-gradient(180deg,transparent calc(55% - 7px),#e9efe9 calc(55% - 7px) calc(55% + 7px),transparent calc(55% + 7px))}
+.meter{display:flex;align-items:center;gap:14px;margin-top:24px;font-weight:700}
+.meter i{flex:1;height:8px;border-radius:4px;background:#ffffff22;position:relative;overflow:hidden;max-width:280px}
+.meter i b{position:absolute;inset:0 auto 0 0;width:0;background:var(--petal);border-radius:4px;transition:width .2s}
+.reset{background:none;border:1.5px solid #ffffff55;color:#fff;border-radius:999px;padding:10px 16px;font:700 14px/1 var(--sans);cursor:pointer}
+/* what */
+.what{padding:120px 0}
+.what .g{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:46px}
+.pot{background:#fff;border-radius:26px;padding:30px;position:relative;overflow:hidden}
+.pot svg{width:90px;height:90px;margin-bottom:12px}
+.pot h3{font-size:30px;margin-bottom:8px}.pot p{margin:0;color:var(--mute)}
+/* quote */
+.quote{background:var(--petal);padding:120px 0;text-align:center;position:relative;overflow:hidden}
+.quote blockquote{margin:0 auto;max-width:18em;font:400 clamp(36px,4.6vw,66px)/1.12 var(--disp)}
+.quote cite{display:block;font:700 13px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;margin-top:26px;font-style:normal}
+.quote svg{position:absolute;width:180px;opacity:.5}
+/* visit */
+.visit{padding:120px 0}
+.visit .g{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.wk{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin:28px 0}
+.wk div{border-radius:999px 999px 18px 18px;background:var(--glass);text-align:center;padding:16px 4px 14px;font:700 13px/1.3 var(--sans)}
+.wk div b{display:block;font:400 24px/1 var(--disp);margin-bottom:6px}
+.wk div.x{background:#eee9df;color:#9a9486}
+.wk div.on{background:var(--fern);color:#fff}
+.card{background:var(--fern);color:var(--cream);border-radius:30px;padding:40px}
+.card h3{font-size:40px;margin-bottom:10px}
+.card a.tel{display:block;font:400 42px/1 var(--disp);color:var(--petal);text-decoration:none;margin:20px 0}
+footer{background:var(--ink);color:#aab8ae;padding:40px 0;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{font:400 24px/1 var(--disp);color:var(--cream)}
+@media (max-width:900px){
+ .hero .g,.fog .g,.visit .g{grid-template-columns:1fr}.hero .copy{padding-bottom:10px}
+ .what .g{grid-template-columns:1fr}.nav a{display:none}
+}
+@media (max-width:520px){.wk{gap:4px}.wk div{font-size:10px;padding:12px 2px}.wk div b{font-size:18px}.card{padding:28px}.card a.tel{font-size:32px}}
+</style>
+</head>
+<body>
+<div class="m-progress"></div>
+<header class="hero">
+ <div class="wrap nav"><b>Spruce Hill Growers</b><div><a href="#glass">The greenhouse</a><a href="#visit">Visit</a></div></div>
+ <div class="wrap g">
+  <div class="copy" data-m="hero-copy">
+   <p class="kick">Greenhouse · Ottsville, PA</p>
+   <h1>Grown on <em>Spruce Hill.</em></h1>
+   <p>A greenhouse up on Spruce Hill Road with beautiful flowers, a great selection, and prices that beat the big stores. Come meet Elizabeth and pick out something blooming.</p>
+   <a class="btn" href="#visit">Plan a visit</a> &nbsp; <a class="btn p" href="tel:+12677188461">(267) 718-8461</a>
+  </div>
+  <div class="house" aria-hidden="true">
+   <svg viewBox="0 0 600 600">
+    <defs><linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".7"/><stop offset="1" stop-color="#dff0e5" stop-opacity=".35"/></linearGradient></defs>
+    <path d="M60 600V300a240 240 0 0 1 480 0v300z" fill="url(#gl)" stroke="#fff" stroke-width="10"/>
+    <path d="M300 60v540M180 92v508M420 92v508M60 420h480M60 300h480" stroke="#fff" stroke-width="6"/>
+    <rect x="80" y="500" width="440" height="22" fill="#4b3527"/><path d="M100 522v78M500 522v78" stroke="#4b3527" stroke-width="10"/>
+    <g id="pots"></g>
+   </svg>
+  </div>
+ </div>
+</header>
+
+<section class="fog" id="glass"><div class="wrap g">
+ <div>
+  <p class="kick">It's warm in here</p>
+  <h2>Wipe the glass.</h2>
+  <p>Greenhouse windows fog up on a cold day. Drag your finger or mouse across the pane to see what's growing on the benches inside.</p>
+  <div class="meter"><span id="pct">0%</span><i><b id="bar"></b></i><button class="reset" id="reset">Fog it up</button></div>
+ </div>
+ <div class="pane" id="pane">
+  <svg viewBox="0 0 500 400" preserveAspectRatio="xMidYMid slice" aria-label="Illustration of flowers on greenhouse benches" role="img">
+   <rect width="500" height="400" fill="#f6efe2"/>
+   <rect y="250" width="500" height="150" fill="#e7dcc6"/>
+   <rect x="20" y="236" width="460" height="16" fill="#4b3527"/>
+   <g id="bench"></g>
+  </svg>
+  <canvas id="cv" aria-hidden="true"></canvas>
+  <div class="mull"></div>
+ </div>
+</div></section>
+
+<section class="what"><div class="wrap">
+ <p class="kick">On the benches</p>
+ <h2 data-m="rise">Fresh from the greenhouse.</h2>
+ <div class="g">
+  <div class="pot" data-m="rise"><svg viewBox="0 0 90 90"><circle cx="45" cy="34" r="14" fill="#ef8fa8"/><circle cx="45" cy="34" r="6" fill="#f0a23a"/><path d="M45 48v22" stroke="#2d5a44" stroke-width="4"/><path d="M28 68h34l-5 18H33z" fill="#b5653a"/></svg><h3>Flowers</h3><p>Customers call the flowers amazing. Come see what's in bloom this week.</p></div>
+  <div class="pot" data-m="rise"><svg viewBox="0 0 90 90"><path d="M45 70c-20-10-24-34-10-46 4 14 10 20 10 46zM45 70c20-10 24-34 10-46-4 14-10 20-10 46z" fill="#2d5a44"/><path d="M28 68h34l-5 18H33z" fill="#b5653a"/></svg><h3>Selection</h3><p>A great selection under one roof, so you can fill a whole garden in one trip.</p></div>
+  <div class="pot" data-m="rise"><svg viewBox="0 0 90 90"><circle cx="45" cy="40" r="26" fill="#f0a23a"/><text x="45" y="48" text-anchor="middle" font-family="Gilda Display" font-size="24" fill="#1c2a22">$</text><path d="M28 68h34l-5 18H33z" fill="#b5653a"/></svg><h3>Value</h3><p>Shoppers say it's a better deal than the big retailers.</p></div>
+ </div>
+</div></section>
+
+<section class="quote">
+ <svg viewBox="0 0 100 100" style="left:-40px;top:20px" aria-hidden="true"><g fill="#fff"><circle cx="50" cy="26" r="18"/><circle cx="26" cy="50" r="18"/><circle cx="74" cy="50" r="18"/><circle cx="50" cy="74" r="18"/></g><circle cx="50" cy="50" r="12" fill="#f0a23a"/></svg>
+ <svg viewBox="0 0 100 100" style="right:-30px;bottom:10px" aria-hidden="true"><g fill="#fff"><circle cx="50" cy="26" r="18"/><circle cx="26" cy="50" r="18"/><circle cx="74" cy="50" r="18"/><circle cx="50" cy="74" r="18"/></g><circle cx="50" cy="50" r="12" fill="#f0a23a"/></svg>
+ <div class="wrap"><blockquote data-m="rise">“Elizabeth is wonderful. Amazing flowers and selection.”</blockquote><cite>Google review · 5.0 stars</cite></div>
+</section>
+
+<section class="visit" id="visit"><div class="wrap g">
+ <div>
+  <p class="kick">Hours</p>
+  <h2>Tuesday to Saturday.</h2>
+  <div class="wk" id="wk">
+   <div class="x" data-d="0"><b>S</b>Closed</div><div class="x" data-d="1"><b>M</b>Closed</div><div data-d="2"><b>T</b>9–5</div><div data-d="3"><b>W</b>9–5</div><div data-d="4"><b>T</b>9–5</div><div data-d="5"><b>F</b>9–5</div><div data-d="6"><b>S</b>9–5</div>
+  </div>
+  <p style="color:var(--mute)">Holiday hours can change, so call ahead around Christmas.</p>
+ </div>
+ <div class="card" data-m="rise">
+  <p class="kick" style="color:var(--petal)">Find the greenhouse</p>
+  <h3>3635 Spruce Hill Road</h3>
+  <p>Ottsville, PA 18942</p>
+  <a class="tel" href="tel:+12677188461">(267) 718-8461</a>
+  <a class="btn p" href="https://www.google.com/maps/search/?api=1&query=Spruce+Hill+Growers+3635+Spruce+Hill+Rd+Ottsville+PA" target="_blank" rel="noopener">Get directions</a>
+ </div>
+</div></section>
+
+<footer><div class="wrap">
+ <div><b>Spruce Hill Growers</b><br>3635 Spruce Hill Rd, Ottsville, PA 18942 · (267) 718-8461</div>
+ <div style="max-width:30em">Preview concept by Clearpath Web Design. Not the official Spruce Hill Growers site yet. Illustrations stand in for photos.</div>
+</div></footer>
+
+<script>
+(function(){
+ var NS='http://www.w3.org/2000/svg';
+ var cols=['#ef8fa8','#f0a23a','#ffffff','#c86bb0','#f6d04d','#e85a5a'];
+ function flower(x,y,s,c){var g=document.createElementNS(NS,'g');g.setAttribute('transform','translate('+x+' '+y+') scale('+s+')');
+  var h='<path d="M0 0v34" stroke="#2d5a44" stroke-width="3"/><path d="M0 22c-10-2-14-10-12-16 6 2 12 8 12 16z" fill="#3f7a5a"/>';
+  for(var i=0;i<6;i++){var a=i*60;h+='<ellipse cx="0" cy="-9" rx="6" ry="10" fill="'+c+'" transform="rotate('+a+')"/>'}
+  h+='<circle r="5" fill="#f0a23a"/>';g.innerHTML=h;return g}
+ function pot(x,y,s){var g=document.createElementNS(NS,'g');g.setAttribute('transform','translate('+x+' '+y+') scale('+s+')');g.innerHTML='<path d="M-18 0h36l-5 26h-26z" fill="#b5653a"/><rect x="-20" y="-4" width="40" height="7" rx="2" fill="#c97a4d"/>';return g}
+ var pots=document.getElementById('pots');
+ [[130,470,1.2,0],[200,476,1,1],[270,468,1.3,3],[340,474,1.1,4],[410,470,1.2,5],[470,476,1,2]].forEach(function(p){pots.appendChild(flower(p[0],p[1]-40,p[2],cols[p[3]]));pots.appendChild(pot(p[0],p[1]-6,p[2]))});
+ var bench=document.getElementById('bench');
+ for(var r=0;r<2;r++)for(var i=0;i<9;i++){var x=40+i*52+(r?26:0),y=r?222:170,s=r?1.15:.9;bench.appendChild(flower(x,y-36*s,s,cols[(i+r*3)%6]));bench.appendChild(pot(x,y,s))}
+ // fog
+ var pane=document.getElementById('pane'),cv=document.getElementById('cv'),ctx=cv.getContext('2d'),pct=document.getElementById('pct'),bar=document.getElementById('bar'),W,H,dpr=Math.min(2,devicePixelRatio||1);
+ function fogUp(){var r=pane.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+  ctx.globalCompositeOperation='source-over';var g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'rgba(236,242,238,.97)');g.addColorStop(1,'rgba(222,232,226,.97)');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  ctx.fillStyle='rgba(255,255,255,.35)';for(var i=0;i<140;i++){ctx.beginPath();ctx.arc(Math.random()*W,Math.random()*H,Math.random()*3+1,0,7);ctx.fill()}
+  ctx.fillStyle='rgba(45,90,68,.55)';ctx.font='600 '+Math.max(16,W/24)+'px Mulish, sans-serif';ctx.textAlign='center';ctx.fillText('wipe me',W*.25,H*.3);
+  pct.textContent='0%';bar.style.width='0'}
+ var down=false,last=null,cleared=0;
+ function wipe(x,y){ctx.globalCompositeOperation='destination-out';ctx.lineCap='round';ctx.lineJoin='round';ctx.lineWidth=Math.max(44,W/9);
+  ctx.beginPath();if(last){ctx.moveTo(last[0],last[1])}else{ctx.moveTo(x,y)}ctx.lineTo(x+.1,y+.1);ctx.stroke();last=[x,y]}
+ function measure(){var d=ctx.getImageData(0,0,cv.width,cv.height).data,n=0,t=0;for(var i=3;i<d.length;i+=160){t++;if(d[i]<40)n++}var p=Math.round(n/t*100);pct.textContent=p+'%';bar.style.width=p+'%'}
+ function pos(e){var r=cv.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top]}
+ cv.addEventListener('pointerdown',function(e){down=true;last=null;var p=pos(e);wipe(p[0],p[1])});
+ cv.addEventListener('pointermove',function(e){if(!down&&e.pointerType!=='mouse')return;if(e.pointerType==="mouse"&&!down&&!(e.buttons===0))return;var p=pos(e);wipe(p[0],p[1]);if(++cleared%15===0)measure()});
+ addEventListener('pointerup',function(){down=false;last=null;measure()});
+ cv.addEventListener('pointerleave',function(){last=null;measure()});
+ document.getElementById('reset').onclick=fogUp;
+ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fogUp);else fogUp();
+ addEventListener('resize',function(){clearTimeout(window.__t);window.__t=setTimeout(fogUp,200)});
+ var d=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'})).getDay();
+ var el=document.querySelector('#wk [data-d="'+d+'"]');if(el&&!el.classList.contains('x'))el.classList.add('on');
+})();
+</script>
+<script src="motion.js"></script>
+</body>
+</html>
