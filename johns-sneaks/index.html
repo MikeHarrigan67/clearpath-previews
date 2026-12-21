@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>John's Sneaks, Ardmore, PA</title>
+<meta name="description" content="Discount sneakers, floor to ceiling, at 698 Pont Reading Rd, Ardmore, Pennsylvania. Open Wednesday to Sunday. Call (610) 642-9995.">
+<meta name="theme-color" content="#e9edef">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{
+  --side:#eef1f2;   /* white siding */
+  --glass:#12181d;
+  --blue:#7dbbe6;   /* JOHN'S on the window */
+  --deep:#17588f;   /* shoebox blue */
+  --orange:#e8733a; /* SNEAKS on the window */
+  --steel:#4b5156;  /* the shelves */
+  --ink:#14191d;
+  --sign:'Londrina Solid',sans-serif;
+  --text:'Hanken Grotesk',sans-serif;
+  --out:cubic-bezier(.23,1,.32,1);
+  --pad:clamp(20px,4.2vw,68px);
+  --boards:repeating-linear-gradient(#f8fafa 0,#eef1f2 34px,#dfe4e6 43px,#b4bcc0 45px,#c9cfd2 47px,#f8fafa 48px);
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+main{overflow-x:clip}
+body{font:400 18.500px/1.5 var(--text);color:var(--ink);background:var(--side)}
+img,canvas{display:block}
+img{width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em}
+h1,h2{font-family:var(--sign);font-weight:900;line-height:.86;letter-spacing:-.005em;text-wrap:balance}
+h2{font-size:clamp(62px,9.4vw,158px)}
+p{text-wrap:pretty}
+button,input{font:inherit;color:inherit}
+button{border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--deep);outline-offset:3px;border-radius:3px}
+
+/* ---------- 1. the shop window, with a shoe in front of it ---------- */
+.front{position:relative;height:max(100svh,740px);max-height:1060px;background:var(--boards)}
+.top{position:absolute;z-index:4;left:var(--pad);right:var(--pad);top:14px;display:flex;justify-content:space-between;font-weight:700;font-size:17px}
+.top a{padding:6px 0;margin:-6px 0}.top nav{display:flex;gap:26px}
+.pane{position:absolute;left:var(--pad);right:var(--pad);top:58px;height:46%;border:12px solid #fbfcfc;outline:1px solid #aeb6ba;box-shadow:0 5px 0 #c3cacd,0 14px 22px -8px rgba(20,30,40,.4);background:var(--glass);overflow:hidden}
+.pane::before{content:"";position:absolute;inset:-8px;background:url(img/inside.jpg) 50% 45%/cover;filter:brightness(.44) saturate(.8) blur(2px)}
+.pane::after{content:"";position:absolute;inset:0;background:linear-gradient(112deg,rgba(190,215,235,.24) 0 13%,transparent 13.200% 19%,rgba(190,215,235,.13) 19.200% 25%,transparent 25.200%),linear-gradient(rgba(10,14,18,.1),rgba(10,14,18,.5))}
+.bar{position:absolute;left:50%;top:0;bottom:0;width:12px;margin-left:-6px;background:#fbfcfc;z-index:1}
+h1{position:absolute;inset:0;z-index:2;font-size:min(10.700vw,21vh,176px)}
+h1 span{position:absolute;top:50%;translate:0 -60%}
+h1 .j{left:2.600%;color:var(--blue)}h1 .s{right:2.600%;color:var(--orange)}
+.motto{position:absolute;z-index:2;bottom:12px;left:2.600%;font:400 clamp(20px,2.200vw,32px)/1 var(--sign);letter-spacing:.09em;color:var(--blue);transform:skewX(-10deg)}
+#shoe{position:absolute;z-index:3;left:50%;top:22px;height:min(calc(100% - 20px),60vw);aspect-ratio:600/1150;transform:translateX(-50%) rotate(4deg);touch-action:pan-y}
+.pick,.how{background:#fff;padding:20px 22px 22px;box-shadow:0 2px 0 #d5dbde,0 12px 20px -10px rgba(20,30,40,.55)}
+/* taped up like the notices in their window */
+.pick::before,.how::before{content:"";position:absolute;top:-11px;left:50%;width:96px;height:24px;margin-left:-48px;background:rgba(222,212,170,.86);rotate:-2deg;box-shadow:0 1px 2px rgba(0,0,0,.2)}
+.pick{position:absolute;z-index:4;left:var(--pad);top:calc(46% + 98px);width:min(32vw,480px);rotate:-.6deg}
+.pick p{font:400 clamp(30px,2.700vw,42px)/1 var(--sign)}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.opts button{min-height:62px;padding:8px 14px;text-align:left;font-weight:700;line-height:1.2;background:#fff;border-radius:3px;box-shadow:inset 0 0 0 2px var(--ink);transition:background .15s,color .15s,transform .12s var(--out)}
+.opts button:active{transform:scale(.97)}
+.opts button[aria-pressed=true]{background:var(--ink);color:#fff}
+@media (hover:hover){.opts button:not([aria-pressed=true]):hover{background:#d8e9f6}}
+.how{position:absolute;z-index:4;right:var(--pad);top:calc(46% + 98px);width:min(31vw,430px);rotate:.5deg}
+.how b{display:block;font:400 clamp(30px,2.700vw,42px)/1 var(--sign)}
+.how p{margin-top:10px;min-height:7.500em;font-size:17px}
+.how mark{background:none;color:#b3480f;font-weight:700}
+.scrub{display:block;margin-top:8px;font-weight:700;font-size:16px}
+.scrub input{display:block;width:100%;height:36px;margin:0;appearance:none;background:none;cursor:grab}
+.scrub input::-webkit-slider-runnable-track{height:10px;border-radius:6px;background:repeating-linear-gradient(115deg,#fff 0 7px,#c9d0d4 7px 9px);box-shadow:0 0 0 1.500px var(--ink)}
+.scrub input::-moz-range-track{height:10px;border-radius:6px;background:repeating-linear-gradient(115deg,#fff 0 7px,#c9d0d4 7px 9px);box-shadow:0 0 0 1.500px var(--ink)}
+.scrub input::-webkit-slider-thumb{appearance:none;width:44px;height:20px;margin-top:-5px;border-radius:4px;background:var(--orange);box-shadow:0 0 0 1.500px var(--ink)}
+.scrub input::-moz-range-thumb{width:44px;height:20px;border:0;border-radius:4px;background:var(--orange);box-shadow:0 0 0 1.500px var(--ink)}
+
+/* ---------- 2. the wall ---------- */
+.wall{position:relative;background:var(--steel)}
+.wall img{height:min(74vw,1080px);object-fit:cover;object-position:60% 50%}
+/* a strip of label tape, as on their shelves */
+.tape{position:absolute;left:0;bottom:clamp(30px,5vw,80px);background:#f6f3e8;padding:clamp(18px,2vw,30px) clamp(30px,5vw,84px) clamp(16px,1.800vw,26px) var(--pad);rotate:-1.200deg;transform-origin:0 100%;margin-left:-6px;box-shadow:0 8px 16px -6px rgba(0,0,0,.6);clip-path:polygon(0 0,calc(100% - 9px) 0,100% 12%,calc(100% - 7px) 25%,100% 38%,calc(100% - 9px) 52%,100% 66%,calc(100% - 7px) 80%,100% 91%,calc(100% - 9px) 100%,0 100%)}
+
+/* ---------- 3. John and Steve ---------- */
+.men{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));background:var(--deep);color:#fff}
+.men .txt{grid-column:1/8;padding:clamp(76px,9vw,160px) clamp(20px,4vw,60px) clamp(76px,9vw,160px) var(--pad);align-self:center}
+.men h2{color:#fff}
+.men p{margin-top:30px;font-size:21px;max-width:28em}.men p+p{margin-top:16px}
+.men img{grid-column:8/13;height:100%;max-height:1150px;object-fit:cover}
+
+/* ---------- 4. size ---------- */
+.size{background:var(--side);padding:clamp(80px,9vw,160px) 0 0;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:end}
+.size h2{grid-column:1/8;padding-left:var(--pad);color:var(--orange);font-size:clamp(76px,13.500vw,226px);-webkit-text-stroke:0}
+.size .txt{grid-column:8/13;padding:0 var(--pad) 10px 0;font-size:20px}
+.size .txt p+p{margin-top:14px}
+.size figure{margin:clamp(44px,5vw,84px) 0 0}
+.size .f1{grid-column:1/9}.size .f2{grid-column:9/13;padding-left:clamp(12px,1.600vw,26px)}
+.size .f1 img{height:min(50vw,760px);object-fit:cover}.size .f2 img{height:min(38vw,580px);object-fit:cover;object-position:30% 50%}
+.call{display:inline-flex;align-items:center;min-height:54px;padding:0 24px;margin-top:22px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none;border-radius:3px;transition:background .15s,transform .12s var(--out)}
+.call:active{transform:scale(.97)}
+@media (hover:hover){.call:hover{background:var(--deep)}}
+
+/* ---------- 5. find it ---------- */
+.find{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);background:var(--ink);color:#fff}
+.find img{height:100%;max-height:1000px;object-fit:cover;object-position:50% 60%}
+.find .txt{align-self:end;padding:clamp(70px,8vw,140px) var(--pad) clamp(54px,6vw,100px) clamp(28px,4vw,64px)}
+.find h2{color:var(--blue)}
+address{font-style:normal;font-size:21px;margin-top:28px}
+address a{display:inline-block;padding:5px 0;font-weight:700}
+
+/* ---------- 6. the week, as boxes on their steel shelf ---------- */
+.week{background:linear-gradient(rgba(20,14,8,.5),rgba(20,14,8,.18) 40%,rgba(20,14,8,.5)),repeating-linear-gradient(92deg,#8a5e36 0 9px,#7d532e 9px 14px,#936740 14px 31px,#80562f 31px 36px);padding:clamp(60px,7vw,110px) var(--pad) 0;border-top:26px solid var(--steel);position:relative}
+.week .now{font:400 clamp(34px,4.400vw,68px)/1 var(--sign);color:#fff}
+.week ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0 clamp(5px,.7vw,11px);align-items:end;margin-top:clamp(50px,6vw,90px)}
+.week li{--c:#17588f;position:relative;height:clamp(150px,14vw,214px);background:linear-gradient(rgba(255,255,255,.1),rgba(0,0,0,.18)),var(--c);box-shadow:0 0 22px rgba(0,0,0,.5);display:flex;align-items:flex-end;padding:0 9px 11px}
+/* lid */
+.week li::before{content:"";position:absolute;left:-3px;right:-3px;top:-4px;height:31%;background:linear-gradient(rgba(255,255,255,.2),rgba(0,0,0,.06)),var(--c);box-shadow:0 3px 4px rgba(0,0,0,.45);border-radius:2px 2px 0 0}
+.week li:nth-child(2){--c:#c9421f}.week li:nth-child(3){--c:#e0662c}.week li:nth-child(4){--c:#17588f;height:clamp(162px,15.400vw,236px)}.week li:nth-child(5){--c:#23282c}.week li:nth-child(6){--c:#e0662c;height:clamp(140px,13vw,200px)}.week li:nth-child(7){--c:#c9421f}
+/* the size label on the end of the box */
+.week li>div{width:100%}
+.week li b,.week li span{display:block;background:#fff;color:var(--ink);width:100%}
+.week li{flex-direction:column;justify-content:flex-end;align-items:stretch}
+.week li b{font:900 clamp(24px,2.500vw,38px)/1 var(--sign);padding:8px 9px 0}
+.week li span{font-weight:700;font-size:clamp(14px,1.150vw,17px);line-height:1.25;padding:3px 9px 9px;border-bottom:7px solid #fff;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,#fff 2px 4px,var(--ink) 4px 5px,#fff 5px 9px) 9px 100%/54px 8px no-repeat #fff}
+.week li.off{opacity:1;--c:#7c8388}
+.week li.today{z-index:1;box-shadow:0 0 0 4px #fff,0 6px 26px rgba(0,0,0,.75)}
+.week .steel{height:34px;margin:0 calc(var(--pad)*-1);background:linear-gradient(#7b8287,#4b5156 30%,#33383c);position:relative;z-index:1}
+.week .steel::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,#1a1d20 0 3.500px,transparent 4px) 0 0/62px 100%}
+footer{background:var(--side);padding:30px var(--pad);font-size:15px}
+
+@media (max-width:860px){
+  .front{height:auto;max-height:none;padding:52px 14px 26px;display:grid;gap:18px}
+  .top{left:16px;right:16px;top:12px;font-size:16px}.top [data-now]{display:none}.top nav{width:100%;justify-content:space-between}
+  .pane{position:relative;left:0;right:0;top:0;height:37vw;border-width:8px}
+  .bar{width:8px;margin-left:-4px}h1{font-size:14.600vw}h1 .j{left:2.500%}h1 .s{right:2.500%}
+  .motto{font-size:16px;letter-spacing:.05em;bottom:8px}
+  .pick,.how{position:relative;left:0;right:0;top:0;width:auto;padding:18px 16px}
+  .pick p,.how b{font-size:31px}.opts{margin-top:12px;gap:8px}.opts button{min-height:52px;font-size:17px;padding:6px 12px}
+  #shoe{position:relative;left:auto;top:0;height:auto;width:min(66vw,300px);justify-self:center;transform:rotate(4deg);margin:0}
+  .how p{min-height:0;font-size:18px}
+  h2{font-size:18.500vw}
+  .wall img{height:125vw}.tape{bottom:26px;padding-right:44px}
+  .men .txt,.men img{grid-column:1/13}.men img{max-height:120vw}.men .txt{padding:64px var(--pad) 50px}
+  .size{display:block;padding-top:70px}.size h2{font-size:27vw;padding-right:14px}.size .txt{padding:22px var(--pad) 0}.size .f1 img{height:88vw}.size .f2{margin:12px 0 0 28%;padding:0}.size .f2 img{height:76vw}
+  .find{grid-template-columns:minmax(0,1fr)}.find .txt{padding:56px var(--pad) 60px}
+  .week ul{grid-template-columns:1fr 1fr;gap:16px 10px}.week li,.week li:nth-child(n){height:136px}.week li:nth-child(7){grid-column:1/3}.week li b{font-size:32px}.week li span{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="front" aria-label="John's Sneaks">
+  <div class="top"><span data-now></span><nav aria-label="Contact"><a href="#visit">Hours and address</a><a href="tel:+16106429995">(610) 642-9995</a></nav></div>
+  <div class="pane"><i class="bar"></i><h1 aria-label="John's Sneaks"><span class="j" aria-hidden="true">JOHN'S</span><span class="s" aria-hidden="true">SNEAKS</span></h1><p class="motto">PRICE DOES MATTER</p></div>
+  <div class="pick"><p id="q">What's wrong with your shoe?</p>
+    <div class="opts" id="opts" role="group" aria-labelledby="q"><button type="button" data-k="plain" aria-pressed="true">Nothing, lace it</button><button type="button" data-k="heel" aria-pressed="false">My heel slips</button><button type="button" data-k="wide" aria-pressed="false">My foot is wide</button><button type="button" data-k="arch" aria-pressed="false">My arch is high</button></div></div>
+  <canvas id="shoe" width="1200" height="2300" role="img" aria-label="A blue running shoe seen from above, laced in a plain criss-cross"></canvas>
+  <div class="how"><div aria-live="polite"><b id="name">Plain criss-cross</b><p id="text"></p></div>
+    <label class="scrub">Drag to pull the lace through<input id="scrub" type="range" min="0" max="1000" value="1000"></label></div>
+</section>
+
+<section class="wall">
+  <img src="img/wall.jpg" width="1800" height="1350" alt="A steel-shelved wall inside the shop, packed to the ceiling with sneakers sitting on their boxes, with a rolling ladder" loading="lazy">
+  <div class="tape"><h2>You'll need the ladder</h2></div>
+</section>
+
+<section class="men">
+  <div class="txt"><h2>Ask John. Or ask Steve.</h2><p>They're father and son. Tell them how you run, what hurts and what you want to spend, and they'll go get a few boxes.</p><p>Google reviewers say the two of them know the stock cold and tell you straight. Some have been buying here for more than 20 years. The shop has 4.7 out of 5 from 130 reviews.</p></div>
+  <img src="img/shelf.jpg" width="1012" height="1800" alt="Kids' running and basketball shoes on their boxes, on shelves with handwritten tape labels that read 6 Boys" loading="lazy">
+</section>
+
+<section class="size">
+  <h2>Big feet welcome</h2>
+  <div class="txt"><p>Reviewers send people here for large sizes that are hard to find elsewhere. There are running shoes, court shoes and everyday pairs, for kids too.</p><p>Stock changes, so call with your size before you drive over.</p><a class="call" href="tel:+16106429995">Call (610) 642-9995</a></div>
+  <figure class="f1"><img src="img/door.jpg" width="1600" height="1200" alt="The sales floor, with a long bench, two rolling ladders and shoes stacked around the stockroom door" loading="lazy"></figure>
+  <figure class="f2"><img src="img/side.jpg" width="1500" height="1125" alt="Rows of running shoes on steel shelves beside a rolling ladder" loading="lazy"></figure>
+</section>
+
+<section class="find" id="visit">
+  <img src="img/corner.jpg" width="1300" height="1337" alt="The corner building on Pont Reading Road, with white siding and the painted window" loading="lazy">
+  <div class="txt"><h2>White siding, painted window</h2><address>698 Pont Reading Rd<br>Ardmore, PA 19003<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=John%27s+Sneaks%2C+698+Pont+Reading+Rd%2C+Ardmore%2C+PA+19003">Get directions</a><br><a href="mailto:johnssneaksardmore@gmail.com">Email the shop</a></address></div>
+</section>
+
+<section class="week" aria-label="Hours"><p class="now" data-now></p><ul data-hours></ul><div class="steel"></div></section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official John's Sneaks site yet. Photos were posted on Google Maps. The laced shoe is a drawing, not a pair in stock.</p></footer>
+<script>window.HOURS=[[[12,16]],null,null,[[10,17]],'Call for hours','Call for hours',[[10,17]]] /* Sunday first */</script>
+<script src="hours.js"></script>
+<script>
+/* A shoe from the wearer's view. It is two still layers: the tongue and sole below, the upper with its eyelets above.
+   The lace is drawn between and over them, so it really goes under the flaps and comes up through the holes. */
+(() => {
+const $ = id => document.getElementById(id), cv = $('shoe'), g = cv.getContext('2d'), W = 600, H = 1150, calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const CX = 282, eye = (i, s) => ({x: CX + s * (62 + i * 6), y: 372 + i * 58}), edge = i => 32 + i * 4.5;
+const layer = () => { const c = document.createElement('canvas'); c.width = W * 2; c.height = H * 2; const x = c.getContext('2d'); x.scale(2, 2); return [c, x]; };
+const sole = (x, k = 0) => { x.beginPath(); x.moveTo(290, 22 + k); x.bezierCurveTo(420 - k, 22 + k, 492 - k, 170, 488 - k, 330); x.bezierCurveTo(484 - k, 470, 440 - k, 560, 436 - k, 680); x.bezierCurveTo(434 - k, 780, 452 - k, 850, 440 - k, 930); x.bezierCurveTo(424 - k, 1040 - k, 350, 1082 - k, 280, 1082 - k); x.bezierCurveTo(206, 1082 - k, 138 + k, 1040 - k, 126 + k, 930); x.bezierCurveTo(116 + k, 850, 132 + k, 770, 122 + k, 670); x.bezierCurveTo(112 + k, 560, 62 + k, 470, 64 + k, 330); x.bezierCurveTo(66 + k, 160, 160 + k, 22 + k, 290, 22 + k); x.closePath(); };
+/* the opening: a throat between the flaps that widens into the ankle */
+const mouth = (x, k = 0) => { x.beginPath(); x.moveTo(CX, 316 - k); x.bezierCurveTo(CX + 26 + k, 316 - k, CX + 31 + k, 340, CX + edge(0) + k, 372); x.lineTo(CX + edge(6) + k, 726); x.bezierCurveTo(CX + 72 + k, 770, CX + 98 + k, 800, CX + 98 + k, 880); x.bezierCurveTo(CX + 98 + k, 968 + k, CX + 50, 1012 + k, CX, 1012 + k); x.bezierCurveTo(CX - 50, 1012 + k, CX - 98 - k, 968 + k, CX - 98 - k, 880); x.bezierCurveTo(CX - 98 - k, 800, CX - 72 - k, 770, CX - edge(6) - k, 726); x.lineTo(CX - edge(0) - k, 372); x.bezierCurveTo(CX - 31 - k, 340, CX - 26 - k, 316 - k, CX, 316 - k); x.closePath(); };
+function grain(x, n, a) { const c = document.createElement('canvas'); c.width = c.height = 160; const q = c.getContext('2d'); let s = 9; const r = () => (s = s * 16807 % 2147483647) / 2147483647; for (let i = 0; i < n; i++) { q.fillStyle = r() > .5 ? `rgba(255,255,255,${a * r()})` : `rgba(0,0,0,${a * r()})`; q.fillRect(r() * 160, r() * 160, 1.6, 1.6); } return x.createPattern(c, 'repeat'); }
+function knit(x) { const c = document.createElement('canvas'); c.width = 16; c.height = 14; const q = c.getContext('2d'); q.fillStyle = 'rgba(4,24,48,.55)'; for (const [a, b] of [[4, 3.5], [12, 10.5]]) { q.beginPath(); q.ellipse(a, b, 2.5, 1.8, 0, 0, 7); q.fill(); } q.fillStyle = 'rgba(190,225,250,.26)'; for (const [a, b] of [[4, 6.4], [12, 13.4]]) q.fillRect(a - 2.6, b, 5.2, 1); const p = x.createPattern(c, 'repeat'); p.setTransform(new DOMMatrix([.56, 0, 0, .56, 0, 0])); return p; }
+const stitch = (x, col = 'rgba(255,255,255,.75)') => { x.setLineDash([6, 4]); x.lineWidth = 1.7; x.strokeStyle = col; x.stroke(); x.setLineDash([]); };
+const [low, l] = layer(), [up, u] = layer();
+(function under() {
+  l.save(); l.shadowColor = 'rgba(16,26,36,.55)'; l.shadowBlur = 40; l.shadowOffsetX = 24; l.shadowOffsetY = 26; sole(l); l.fillStyle = '#f7f6f1'; l.fill(); l.restore();
+  l.save(); sole(l); l.clip(); const m = l.createLinearGradient(60, 0, 490, 0); m.addColorStop(0, '#fffefa'); m.addColorStop(.8, '#ecebe4'); m.addColorStop(1, '#bfc2c0'); l.fillStyle = m; l.fillRect(0, 0, W, H); l.fillStyle = grain(l, 900, .2); l.fillRect(0, 0, W, H); sole(l, 3); l.strokeStyle = '#e8733a'; l.lineWidth = 5; l.stroke(); l.restore();
+  // inside of the shoe
+  mouth(l, 14); l.fillStyle = '#0c1b2a'; l.fill(); l.save(); mouth(l, 10); l.clip(); const f = l.createRadialGradient(CX, 915, 10, CX, 900, 120); f.addColorStop(0, '#d2632f'); f.addColorStop(.65, '#8b3916'); f.addColorStop(1, '#1a1310'); l.fillStyle = f; l.fillRect(150, 770, 260, 260); l.fillStyle = grain(l, 1500, .22); l.fillRect(150, 770, 260, 260); l.restore();
+  // tongue
+  l.save(); l.shadowColor = 'rgba(0,0,0,.6)'; l.shadowBlur = 16; l.shadowOffsetY = 8; l.beginPath(); l.moveTo(CX - 46, 300); l.lineTo(CX - 74, 760); l.bezierCurveTo(CX - 76, 830, CX - 40, 846, CX, 846); l.bezierCurveTo(CX + 40, 846, CX + 76, 830, CX + 74, 760); l.lineTo(CX + 46, 300); l.closePath(); const t = l.createLinearGradient(CX - 72, 0, CX + 72, 0); t.addColorStop(0, '#0f3c66'); t.addColorStop(.3, '#2a71ad'); t.addColorStop(.6, '#2c75b2'); t.addColorStop(1, '#0f3c66'); l.fillStyle = t; l.fill(); l.restore(); l.fillStyle = knit(l); l.fill();
+  l.beginPath(); l.moveTo(CX - 60, 772); l.bezierCurveTo(CX - 60, 822, CX - 32, 832, CX, 832); l.bezierCurveTo(CX + 32, 832, CX + 60, 822, CX + 60, 772); stitch(l, 'rgba(210,232,250,.8)');
+})();
+(function upper() {
+  sole(u, 20); const b = u.createLinearGradient(80, 0, 480, 0); b.addColorStop(0, '#10406d'); b.addColorStop(.2, '#2570ae'); b.addColorStop(.42, '#3a89c9'); b.addColorStop(.7, '#256fac'); b.addColorStop(1, '#0d3459'); u.fillStyle = b; u.fill(); u.fillStyle = knit(u); u.fill();
+  u.save(); sole(u, 20); u.clip();
+  let r = u.createRadialGradient(262, 190, 10, 276, 210, 210); r.addColorStop(0, 'rgba(205,232,252,.5)'); r.addColorStop(.6, 'rgba(120,180,225,.08)'); r.addColorStop(1, 'rgba(4,22,44,.42)'); u.fillStyle = r; u.fillRect(0, 0, W, 430);
+  // flex creases over the toes
+  for (let i = 0; i < 3; i++) { u.beginPath(); u.moveTo(104 + i * 12, 268 + i * 16); u.quadraticCurveTo(200, 300 + i * 6, 236, 306 + i * 4); u.moveTo(456 - i * 12, 268 + i * 16); u.quadraticCurveTo(370, 300 + i * 6, 330, 306 + i * 4); u.strokeStyle = 'rgba(4,22,44,.3)'; u.lineWidth = 4; u.stroke(); }
+  const panel = (draw, col) => { u.save(); u.shadowColor = 'rgba(2,14,28,.6)'; u.shadowBlur = 9; u.shadowOffsetY = 3; draw(); u.fillStyle = col; u.fill(); u.restore(); draw(); u.fillStyle = grain(u, 700, .1); u.fill(); };
+  // toe guard, side wings, heel counter
+  const toe = () => { u.beginPath(); u.moveTo(40, 0); u.lineTo(540, 0); u.lineTo(540, 270); u.bezierCurveTo(440, 262, 432, 92, 290, 88); u.bezierCurveTo(150, 92, 128, 262, 20, 280); u.closePath(); };
+  let k = u.createLinearGradient(60, 0, 490, 0); k.addColorStop(0, '#1b2b3b'); k.addColorStop(.4, '#33495d'); k.addColorStop(1, '#101b26'); panel(toe, k); u.beginPath(); u.moveTo(62, 262); u.bezierCurveTo(150, 236, 160, 100, 290, 97); u.bezierCurveTo(424, 100, 424, 234, 510, 252); stitch(u);
+  for (const s of [-1, 1]) { const w = () => { u.beginPath(); u.moveTo(CX + s * 104, 560); u.bezierCurveTo(CX + s * 140, 590, CX + s * 170, 560, CX + s * 230, 470); u.lineTo(CX + s * 240, 720); u.bezierCurveTo(CX + s * 170, 740, CX + s * 140, 760, CX + s * 118, 800); u.closePath(); }; k = u.createLinearGradient(CX + s * 100, 0, CX + s * 200, 0); k.addColorStop(0, '#1d5f97'); k.addColorStop(1, '#0d3358'); panel(w, k); u.beginPath(); u.moveTo(CX + s * 116, 578); u.bezierCurveTo(CX + s * 146, 598, CX + s * 172, 572, CX + s * 226, 492); stitch(u, 'rgba(200,228,250,.75)'); }
+  const heel = () => { u.beginPath(); u.moveTo(60, 860); u.bezierCurveTo(170, 850, 160, 1046, CX, 1050); u.bezierCurveTo(404, 1046, 396, 850, 500, 860); u.lineTo(500, 1100); u.lineTo(60, 1100); u.closePath(); }; k = u.createLinearGradient(120, 0, 450, 0); k.addColorStop(0, '#c2531f'); k.addColorStop(.45, '#ee7f46'); k.addColorStop(1, '#a34316'); panel(heel, k);
+  // eyestay, one strip round the throat
+  const stay = () => { u.beginPath(); u.moveTo(CX, 270); u.bezierCurveTo(CX + 64, 270, CX + 78, 316, CX + 84, 350); u.lineTo(CX + 124, 742); u.bezierCurveTo(CX + 120, 772, CX + 100, 776, CX + 84, 768); u.lineTo(CX - 84, 768); u.bezierCurveTo(CX - 100, 776, CX - 120, 772, CX - 124, 742); u.lineTo(CX - 84, 350); u.bezierCurveTo(CX - 78, 316, CX - 64, 270, CX, 270); u.closePath(); };
+  k = u.createLinearGradient(CX - 124, 0, CX + 124, 0); k.addColorStop(0, '#d2622c'); k.addColorStop(.3, '#f08a52'); k.addColorStop(.7, '#e8733a'); k.addColorStop(1, '#b44e1c'); panel(stay, k);
+  u.beginPath(); u.moveTo(CX - 114, 742); u.lineTo(CX - 76, 352); u.bezierCurveTo(CX - 70, 318, CX - 56, 280, CX, 280); u.bezierCurveTo(CX + 56, 280, CX + 70, 318, CX + 76, 352); u.lineTo(CX + 114, 742); stitch(u, 'rgba(255,240,228,.85)');
+  // padded collar
+  u.beginPath(); u.moveTo(CX + 62, 752); u.bezierCurveTo(CX + 116, 790, CX + 114, 850, CX + 113, 884); u.bezierCurveTo(CX + 110, 980, CX + 54, 1028, CX, 1028); u.bezierCurveTo(CX - 54, 1028, CX - 110, 980, CX - 113, 884); u.bezierCurveTo(CX - 114, 850, CX - 116, 790, CX - 62, 752); u.lineCap = 'round'; u.strokeStyle = '#0b2238'; u.lineWidth = 40; u.stroke(); u.strokeStyle = '#24507a'; u.lineWidth = 31; u.stroke(); u.strokeStyle = 'rgba(150,195,230,.4)'; u.lineWidth = 8; u.stroke(); u.lineCap = 'butt';
+  u.restore();
+  u.save(); u.globalCompositeOperation = 'destination-out'; mouth(u); u.fill(); u.restore();
+  mouth(u); u.strokeStyle = 'rgba(30,10,2,.5)'; u.lineWidth = 2.5; u.stroke();
+  for (let i = 0; i < 7; i++) for (const s of [-1, 1]) { const e = eye(i, s); u.fillStyle = '#7d8890'; u.beginPath(); u.arc(e.x, e.y, 10.5, 0, 7); u.fill(); u.fillStyle = '#dfe5e8'; u.beginPath(); u.arc(e.x - .8, e.y - 1, 9, 0, 7); u.fill(); u.fillStyle = '#0b0f13'; u.beginPath(); u.arc(e.x, e.y, 6, 0, 7); u.fill(); }
+})();
+/* lace pieces. z 0 = below the flaps, 1 = above. hot = the part that differs from a plain criss-cross */
+const mix = (a, b, t) => ({x: a.x + (b.x - a.x) * t, y: a.y + (b.y - a.y) * t}), line = (a, b, bow = 0) => { const p = []; for (let i = 0; i <= 12; i++) { const t = i / 12, q = mix(a, b, t); p.push({x: q.x + Math.sin(t * Math.PI) * bow, y: q.y + Math.sin(t * Math.PI) * 5}); } return p; };
+const curve = (a, b, c, d) => { const p = []; for (let i = 0; i <= 26; i++) { const t = i / 26, m = 1 - t; p.push({x: m * m * m * a.x + 3 * m * m * t * b.x + 3 * m * t * t * c.x + t * t * t * d.x, y: m * m * m * a.y + 3 * m * m * t * b.y + 3 * m * t * t * c.y + t * t * t * d.y}); } return p; };
+const KNOT = {x: CX, y: 792};
+function pattern(kind) {
+  const steps = [[{z: 0, p: line(eye(0, -1), eye(0, 1))}]];
+  const cross = (i, top = true) => { const a = []; for (const s of i % 2 ? [1, -1] : [-1, 1]) { const A = eye(i, s), B = eye(i + 1, -s), p = line(A, B); a.push({z: 0, p, a: 0, b: 1}); if (top) { const k = (Math.abs(A.x - CX) - edge(i) + 7) / Math.abs(B.x - A.x); a.push({z: 1, p, a: 0, b: k, cut: true}); } } steps.push(a); };
+  const side = (i, hot = true) => steps.push([-1, 1].map(s => ({z: 1, hot, p: line(eye(i, s), eye(i + 1, s), s * 7)}))), hid = () => steps.push([]);
+  if (kind === 'plain') for (let i = 0; i < 6; i++) cross(i);
+  if (kind === 'wide') { side(0); hid(); for (let i = 2; i < 6; i++) cross(i); }
+  if (kind === 'arch') { cross(0); cross(1); side(2); hid(); cross(4); cross(5); }
+  if (kind === 'heel') { for (let i = 0; i < 5; i++) cross(i); const loop = [-1, 1].map(s => curve(eye(5, s), {x: eye(5, s).x + s * 25, y: eye(5, s).y + 8}, {x: eye(6, s).x + s * 25, y: eye(6, s).y - 8}, eye(6, s))); steps.push(loop.map(p => ({z: 1, hot: true, p})));
+    const mid = s => ({x: eye(5, s).x + s * 17, y: (eye(5, s).y + eye(6, s).y) / 2 + 3}); steps.push([-1, 1].flatMap(s => { const p = line(eye(6, s), mid(-s)); return [{z: 0, hot: true, p}, {z: 1, hot: true, p, a: .5, b: 1}]; }).concat(loop.map(p => ({z: 1, hot: true, p, still: true}))));
+    steps.push([-1, 1].map(s => ({z: 1, hot: true, p: curve(mid(s), {x: mid(s).x + s * 12, y: mid(s).y + 40}, {x: CX + s * 60, y: 790}, KNOT)})));
+  } else steps.push([-1, 1].map(s => ({z: 1, p: curve(eye(6, s), {x: eye(6, s).x - s * 4, y: 758}, {x: CX + s * 50, y: 786}, KNOT)})));
+  const K = KNOT; steps.push([-1, 1].map(s => ({z: 1, p: curve(K, {x: CX + s * 60, y: 800}, {x: CX + s * 92, y: 900}, {x: CX + s * (s > 0 ? 74 : 60), y: 968})}))); // tails
+  steps.push([-1, 1].map(s => ({z: 1, p: curve(K, {x: CX + s * 130, y: 690}, {x: CX + s * 235, y: 800}, {x: CX + s * 150, y: 852}).concat(curve({x: CX + s * 150, y: 852}, {x: CX + s * 100, y: 880}, {x: CX + s * 50, y: 830}, K))}))); return steps;
+}
+function rope(seg, t) {
+  const A = seg.a || 0, B = seg.b ?? 1, n = seg.p.length - 1, a = A * n, b = Math.min(B, t) * n; if (b <= a + .02) return; const at = v => { const i = Math.min(n - 1, Math.floor(v)); return mix(seg.p[i], seg.p[i + 1], v - i); };
+  const path = () => { g.beginPath(); let q = at(a); g.moveTo(q.x, q.y); for (let i = Math.floor(a) + 1; i < b; i++) g.lineTo(seg.p[i].x, seg.p[i].y); q = at(b); g.lineTo(q.x, q.y); };
+  g.lineJoin = 'round'; g.lineCap = seg.cut && t >= B ? 'butt' : 'round'; g.save(); g.shadowColor = 'rgba(6,14,24,.6)'; g.shadowBlur = 8; g.shadowOffsetX = 5; g.shadowOffsetY = 9; path(); g.strokeStyle = seg.hot ? '#8a3208' : '#8d9499'; g.lineWidth = 16; g.stroke(); g.restore();
+  path(); g.strokeStyle = seg.hot ? '#ffb02e' : '#f7f8f6'; g.lineWidth = 13.5; g.stroke(); g.lineCap = 'butt'; g.setLineDash([2.2, 3.6]); path(); g.strokeStyle = seg.hot ? 'rgba(150,70,0,.34)' : 'rgba(70,84,94,.26)'; g.lineWidth = 11; g.stroke(); g.setLineDash([]); path(); g.strokeStyle = 'rgba(255,255,255,.55)'; g.lineWidth = 3; g.stroke();
+}
+let kind = 'plain', steps = pattern(kind), pos = 0, raf = 0, from = 0, start = 0;
+function draw() {
+  g.setTransform(cv.width / W, 0, 0, cv.height / H, 0, 0); g.clearRect(0, 0, W, H); g.drawImage(low, 0, 0, W, H);
+  const at = pos * steps.length; for (const z of [0, 1]) { steps.forEach((st, i) => { const t = Math.max(0, Math.min(1, at - i)); if (t > 0) for (const s of st) if (s.z === z) rope(s, s.still ? 1 : t); }); if (!z) g.drawImage(up, 0, 0, W, H); }
+  if (at >= steps.length - 1.98) { g.save(); g.shadowColor = 'rgba(6,14,24,.6)'; g.shadowBlur = 8; g.shadowOffsetY = 6; g.translate(KNOT.x, KNOT.y); g.fillStyle = '#8d9499'; g.beginPath(); g.roundRect(-17, -15, 34, 30, 10); g.fill(); g.restore(); g.fillStyle = '#fbfcfa'; g.beginPath(); g.roundRect(KNOT.x - 15.5, KNOT.y - 13.5, 31, 27, 9); g.fill(); g.strokeStyle = 'rgba(70,84,94,.35)'; g.lineWidth = 1.6; for (let i = -9; i < 12; i += 5) { g.beginPath(); g.moveTo(KNOT.x + i - 3, KNOT.y - 11); g.lineTo(KNOT.x + i + 2, KNOT.y + 11); g.stroke(); } }
+  $('scrub').value = Math.round(pos * 1000);
+}
+const LEN = 2600; function run(now) { const t = (now - start) / LEN; pos = Math.min(1, t); draw(); raf = t < 1 ? requestAnimationFrame(run) : 0; }
+const TEXT = {
+  plain: ['Plain criss-cross', 'Up through every hole, crossing as you go. It pulls evenly from toe to ankle.', 'laced in a plain criss-cross'],
+  heel: ['Heel lock', '<mark>The yellow part is what changes.</mark> Make a small loop on each side with the last two holes. Pass each end through the opposite loop, pull down, then tie.', 'with a heel lock at the last two holes'],
+  wide: ['Open at the toes', '<mark>The yellow part is what changes.</mark> Run the lace straight up both sides past the first holes. Start crossing at the third pair, so the widest part of your foot has room.', 'with the first holes left uncrossed'],
+  arch: ['Open over the arch', '<mark>The yellow part is what changes.</mark> Cross near the toes, go straight up the sides over the arch, then cross again near the ankle. Nothing presses on the high spot.', 'with no crossing over the arch']};
+function pick(k, play = true) { kind = k; steps = pattern(k); const [n, t, a] = TEXT[k]; $('name').textContent = n; $('text').innerHTML = t; cv.setAttribute('aria-label', 'A blue running shoe seen from above, ' + a); [...$('opts').children].forEach(b => b.setAttribute('aria-pressed', b.dataset.k === k)); cancelAnimationFrame(raf); raf = 0; if (calm || !play) { pos = 1; draw(); } else { start = performance.now(); raf = requestAnimationFrame(run); } }
+$('opts').onclick = e => { const b = e.target.closest('button'); if (b) pick(b.dataset.k); };
+$('scrub').oninput = e => { cancelAnimationFrame(raf); raf = 0; pos = e.target.value / 1000; draw(); };
+pick('plain');
+})();
+</script>
+</body>
+</html>
