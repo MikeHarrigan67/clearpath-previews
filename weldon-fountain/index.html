@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>The Weldon Fountain, Glenside, PA</title>
+<meta name="description" content="Homemade ice cream, sundaes, shakes and handmade sodas at The Weldon Fountain, 293 N Keswick Ave, Glenside, Pennsylvania. Call (215) 886-0757.">
+<meta name="theme-color" content="#12110e">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{
+  --black:#12110e;   /* the lettering plaque and the menu board */
+  --gold:#e3b94f;    /* gold leaf on the window */
+  --pale:#f8e5a6;
+  --mint:#c3e8d6;    /* the wall behind the counter */
+  --cobalt:#1c3f94;  /* the W in the glass and in the doorstep */
+  --door:#463937;
+  --chalk:#f4f0e6;
+  --show:'Rye',serif;
+  --text:'Alegreya Sans',sans-serif;
+  --leaf:linear-gradient(176deg,#fbeab0 4%,#e6bd55 38%,#a87423 62%,#edc865 84%);
+  --out:cubic-bezier(.23,1,.32,1);
+  --pad:clamp(20px,4.6vw,76px);
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+main{overflow-x:clip}
+body{font:400 21px/1.45 var(--text);color:var(--black);background:var(--mint)}
+img,canvas{display:block}
+img{width:100%;height:auto}
+a{color:inherit;text-underline-offset:.18em}
+h1,h2,h3{font-family:var(--show);font-weight:400;text-wrap:balance}
+h2{font-size:clamp(38px,5.3vw,86px);line-height:1.02}
+p{text-wrap:pretty}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:3px}
+::selection{background:var(--gold);color:var(--black)}
+.leaf{background:var(--leaf);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* ---------- 1. the shop window ---------- */
+.window{position:relative;height:max(100svh,780px);max-height:1120px;padding:12px;background:linear-gradient(90deg,#2c2321,var(--door) 40%,#332927)}
+.glass{position:relative;height:100%;overflow:hidden;background:linear-gradient(100deg,rgba(18,17,14,.86) 0 34%,rgba(18,17,14,.62) 60%,rgba(18,17,14,.8)),url(img/glass.jpg) 50%/cover;box-shadow:inset 0 0 0 2px #0a0908,inset 0 14px 40px rgba(0,0,0,.7);color:var(--chalk)}
+/* two raking reflections */
+.glass::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(112deg,transparent 40%,rgba(255,255,255,.055) 40.2% 47%,transparent 47.2% 49%,rgba(255,255,255,.04) 49.2% 51.5%,transparent 51.7%)}
+.edge{position:absolute;inset:18px;pointer-events:none;border:3px solid var(--gold);z-index:1}
+.edge::after{content:"";position:absolute;inset:6px;border:1px solid var(--gold)}
+.edge svg{position:absolute;width:clamp(76px,9.4vw,150px);height:auto;fill:none;stroke:var(--gold);stroke-linecap:round;z-index:2}
+.edge svg:nth-child(1){left:9px;top:9px}.edge svg:nth-child(2){right:9px;top:9px;transform:scaleX(-1)}.edge svg:nth-child(3){left:9px;bottom:9px;transform:scaleY(-1)}.edge svg:nth-child(4){right:9px;bottom:9px;transform:scale(-1)}
+.name{position:absolute;z-index:3;left:clamp(56px,7vw,118px);top:clamp(96px,17vh,176px);width:min(44vw,680px)}
+h1{line-height:.96}
+h1 span{display:block;filter:drop-shadow(0 2px 0 #3d2708)}
+h1 .the{font-size:clamp(24px,2.6vw,42px);margin:0 0 .1em .1em}
+h1 .w{font-size:min(8vw,15vh,128px)}
+h1 .f{font-size:min(6.1vw,11.4vh,98px);letter-spacing:.004em}
+.name>p{margin-top:18px;font-size:clamp(21px,1.75vw,28px);font-weight:500}
+.play{margin-top:clamp(24px,5vh,54px);max-width:460px}
+.play output{display:block;min-height:5.2em;font-size:21px;line-height:1.4}
+.play output b{display:block;font:400 clamp(24px,2.1vw,32px)/1.15 var(--show);color:var(--pale);margin-bottom:6px}
+.drop{margin-top:12px;min-height:60px;padding:0 28px;background:var(--leaf);color:#241603;font:400 22px/1 var(--show);border-radius:3px;box-shadow:0 0 0 2px var(--black),0 0 0 4px var(--gold);transition:transform .13s var(--out),filter .15s;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.drop:active{transform:scale(.97)}
+@media (hover:hover){.drop:hover{filter:brightness(1.12)}}
+#cone{position:absolute;z-index:2;left:46%;top:27px;width:31.500%;height:calc(100% - 54px);cursor:pointer;touch-action:manipulation}
+/* the narrow flavor board beside the menu */
+.flavors{position:absolute;z-index:3;right:clamp(46px,5.4vw,88px);top:clamp(90px,14vh,140px);bottom:clamp(44px,6vh,96px);width:clamp(236px,17vw,262px);background:#191815;box-shadow:0 0 0 5px #0c0b0a,0 20px 30px rgba(0,0,0,.5);padding:16px 0 10px;display:flex;flex-direction:column}
+.flavors h2{font-size:22px;line-height:1.1;text-align:center;color:var(--pale);padding:0 12px 10px}
+.flavors div{flex:1;display:flex;flex-direction:column;overflow:auto;scrollbar-width:thin;scrollbar-color:#6b5a2c transparent}
+.fl{flex:1 0 32px;display:flex;align-items:center;gap:10px;padding:0 14px 0 18px;text-align:left;font-size:19px;line-height:1.05;white-space:nowrap;transition:background .15s,color .15s}
+.fl i{width:15px;height:15px;border-radius:50%;flex:none;box-shadow:0 0 0 1.500px #00000080}
+.fl[aria-pressed=true]{background:var(--gold);color:#1d1303;font-weight:800}
+.fl:focus-visible{outline-offset:-3px;outline-color:#fff}
+@media (hover:hover){.fl:hover:not([aria-pressed=true]){background:#2e2a20}}
+.top{position:absolute;z-index:4;left:clamp(150px,13.500vw,220px);right:clamp(150px,13.500vw,220px);top:44px;display:flex;justify-content:space-between;gap:20px;font-weight:500;font-size:20px;color:var(--pale)}
+.top nav{display:flex;gap:28px}.top a{white-space:nowrap;padding:6px 0;margin:-6px 0}
+
+/* ---------- 2. tin ceiling and the board ---------- */
+.menu{background:var(--black);color:var(--chalk)}
+.menu .tin{height:clamp(120px,17vw,260px);object-fit:cover;object-position:50% 40%;filter:saturate(.8)}
+.menu .in{padding:clamp(54px,6vw,100px) var(--pad) clamp(64px,8vw,130px)}
+.menu .head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:clamp(34px,4vw,62px)}
+.menu .head p{max-width:21em;padding-bottom:.4em}
+.cols{display:grid;grid-template-columns:1.16fr 1fr .92fr;gap:0 clamp(32px,4.4vw,76px)}
+.menu h3{color:var(--gold);font-size:clamp(27px,2.3vw,37px);line-height:1.1;padding-bottom:4px}
+.menu h3 small{display:block;font:400 18px/1.3 var(--text);color:#cfc7b4}
+.menu dl{margin-bottom:38px}
+.menu dt{display:flex;align-items:baseline;gap:9px;font-weight:800;font-size:22px;line-height:1.15;padding-top:12px}
+.menu dt::before{content:"";order:1;flex:1;border-bottom:2px dotted #746b56;min-width:18px}
+.menu dt b{order:2;color:var(--pale);font-variant-numeric:tabular-nums;white-space:nowrap}
+.menu dd{margin:1px 0 0;font-size:18.500px;line-height:1.35;color:#d9d2c1;max-width:25em}
+.menu .plain{font-size:19px;color:#d9d2c1;margin:10px 0 36px}
+
+/* ---------- 3. the favorite ---------- */
+.fav{position:relative;background:#0d0d10;color:var(--chalk);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.98fr)}
+.fav img{height:100%;max-height:1080px;object-fit:cover;object-position:50% 78%}
+.fav div{align-self:end;padding:clamp(56px,7vw,120px) var(--pad) clamp(56px,8vw,130px) clamp(28px,4.4vw,70px)}
+.fav h2{font-size:clamp(46px,7.6vw,124px);line-height:.92}
+.fav p{margin-top:24px;max-width:24em}
+
+/* ---------- 4. the counter ---------- */
+.counter{position:relative;background:var(--mint)}
+.counter .wide{height:min(64vw,960px);object-fit:cover;object-position:50% 40%;filter:contrast(1.12) saturate(1.12)}
+.counter .txt{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px clamp(30px,6vw,100px);padding:clamp(38px,5vw,80px) var(--pad) clamp(70px,8vw,130px);align-items:end}
+.counter h2{color:var(--cobalt)}
+
+/* ---------- 5. inside and out ---------- */
+.pair{background:var(--mint);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 24px;padding:0 0 clamp(70px,9vw,150px) var(--pad)}
+.pair figure{margin:0}
+.pair .a{grid-column:1/6}.pair .b{grid-column:6/13;margin-top:clamp(60px,10vw,170px)}
+.pair .a img{aspect-ratio:3/3.7;object-fit:cover}.pair .b img{aspect-ratio:1/.93;object-fit:cover;object-position:50% 72%}
+.pair figcaption{margin-top:14px;max-width:25em;padding-right:20px}
+.pair figcaption b{display:block;font:400 clamp(26px,2.600vw,42px)/1.08 var(--show);color:var(--cobalt);margin-bottom:6px}
+
+/* ---------- 6. the doorstep ---------- */
+.step{position:relative;background:#e9e7e0}
+#tiles{width:100%;height:clamp(640px,62vw,900px)}
+.doorway{position:absolute;right:clamp(20px,7vw,130px);top:0;bottom:0;margin:auto 0;height:max-content;width:min(470px,86vw);background:var(--door);padding:20px;box-shadow:0 26px 40px -12px rgba(20,16,30,.6),inset 0 0 0 2px #2a2120}
+.pane{position:relative;background:linear-gradient(118deg,#1c1b17 40%,#2b2a24 40.300% 52%,#1a1915 52.300%);padding:34px 34px 28px;color:var(--pale);box-shadow:inset 0 0 0 2px #0b0a09,inset 0 0 0 9px #1a1915,inset 0 0 0 11px var(--gold)}
+.pane h2{font-size:clamp(29px,2.600vw,39px);text-align:center}
+.pane address{font-style:normal;text-align:center;font-size:21px;line-height:1.3;margin-top:8px}
+.pane ul{list-style:none;padding:0;margin:16px 0 14px}
+.pane li{display:flex;justify-content:space-between;padding:4px 0;font-size:20px;font-variant-numeric:tabular-nums}
+.pane li b{font-weight:500}.pane li.off{color:#b3a477}.pane li.today,.pane li.today b{font-weight:800;color:#fff}
+.now{text-align:center;font-weight:800;margin-top:14px;color:#fff}
+.pane .ways{display:flex;justify-content:space-between;gap:8px 18px;flex-wrap:wrap;font-weight:800;border-top:1px solid var(--gold);padding-top:12px}
+.pane .ways a{padding:7px 0}
+footer{background:var(--black);color:#cfc7b4;padding:24px var(--pad);font-size:16px}
+
+@media (max-width:900px){
+  body{font-size:19px}
+  .window{height:auto;max-height:none;min-height:0;padding:7px}
+  .glass{height:auto;padding:58px 24px 24px;display:flex;flex-direction:column}
+  .edge{inset:8px;border-width:2px}.edge::after{inset:4px}.edge svg{width:62px}.edge svg:nth-child(1){left:6px;top:6px}.edge svg:nth-child(2){right:6px;top:6px}.edge svg:nth-child(3),.edge svg:nth-child(4){display:none}
+  .top{left:0;right:0;top:24px;justify-content:center;font-size:18px}.top [data-now],.top a:first-child{display:none}
+  .name{display:contents}
+  h1{order:1;text-align:center;position:relative;z-index:2}h1 .the{font-size:19px;margin:0}h1 .w{font-size:15.500vw}h1 .f{font-size:11.900vw}
+  .name>p{order:2;text-align:center;font-size:18px;margin-top:4px;position:relative;z-index:2}
+  #cone{order:3;position:relative;left:0;top:0;width:100%;height:min(54svh,430px);margin:0}
+  .flavors{order:4;position:relative;inset:auto;width:auto;margin:0 -4px;padding:0}
+  .flavors h2{display:none}
+  .flavors div{flex-direction:row;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none}
+  .fl{flex:none;min-height:48px;padding:0 15px;font-size:18px;scroll-snap-align:center}
+  .play{order:5;max-width:none;margin:14px 0 0;position:relative;z-index:3;display:flex;flex-direction:column-reverse}
+  .drop{width:100%;margin:0 0 16px}.play output{min-height:6.400em;text-align:center;font-size:18px}
+  h2{font-size:11vw}
+  .menu .head{display:block}.menu .head p{margin-top:16px}
+  .cols,.fav,.counter .txt{grid-template-columns:minmax(0,1fr)}
+  .fav div{padding:38px var(--pad) 60px}.fav img{max-height:118vw}.fav h2{font-size:17vw}
+  .counter .wide{height:92vw}
+  .pair{display:block;padding:0 0 60px}.pair .a{padding:0 18% 0 0}.pair .b{margin:44px 0 0;padding-left:0}.pair figcaption{padding:0 var(--pad)}
+  #tiles{height:1030px}
+  .doorway{right:0;left:0;margin:0 auto;top:auto;bottom:30px;width:calc(100% - 32px);padding:13px}.pane{padding:28px 24px 22px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="scroll" viewBox="0 0 150 150">
+  <g stroke-width="5"><path d="M4 146C6 96 20 62 52 52 78 44 90 62 78 76 68 86 54 78 60 68"/><path d="M146 4C96 6 62 20 52 52 44 78 62 90 76 78 86 68 78 54 68 60"/></g>
+  <g stroke-width="3.500"><path d="M8 100C10 76 6 58 20 48 32 40 42 50 34 58 28 64 20 58 25 53"/><path d="M100 8C76 10 58 6 48 20 40 32 50 42 58 34 64 28 58 20 53 25"/><path d="M22 118c14-4 26-14 24-26M118 22c-4 14-14 26-26 24"/></g>
+  <g stroke-width="8"><path d="M12 12 34 34"/></g><g fill="#e3b94f" stroke="none"><circle cx="8" cy="8" r="6"/><circle cx="46" cy="90" r="4.500"/><circle cx="90" cy="46" r="4.500"/><circle cx="98" cy="98" r="5"/></g></symbol></svg>
+<main>
+<section class="window" aria-label="The Weldon Fountain">
+  <div class="glass">
+    <div class="edge" aria-hidden="true"><svg viewBox="0 0 150 150"><use href="#scroll"/></svg><svg viewBox="0 0 150 150"><use href="#scroll"/></svg><svg viewBox="0 0 150 150"><use href="#scroll"/></svg><svg viewBox="0 0 150 150"><use href="#scroll"/></svg></div>
+    <div class="top"><span data-now></span><nav aria-label="Contact"><a href="#visit">Hours and address</a><a href="tel:+12158860757">(215) 886-0757</a></nav></div>
+    <div class="name">
+      <h1 aria-label="The Weldon Fountain"><span class="the leaf" aria-hidden="true">The</span><span class="w leaf" aria-hidden="true">Weldon</span><span class="f leaf" aria-hidden="true">Fountain</span></h1>
+      <p>Homemade ice cream in Glenside, Pennsylvania</p>
+      <div class="play"><output id="tab" aria-live="polite"></output><button class="drop" id="drop" type="button">Drop the scoop</button></div>
+    </div>
+    <canvas id="cone" aria-hidden="true"></canvas>
+    <div class="flavors"><h2>Ice cream flavors</h2><div id="list" role="group" aria-label="Pick the next flavor"></div></div>
+  </div>
+</section>
+
+<section class="menu">
+  <img class="tin" src="img/tin.jpg" width="1000" height="640" alt="The shop's pressed-tin ceiling" loading="lazy">
+  <div class="in">
+    <div class="head"><h2>From the wall board</h2><p>Most of what is written on the wall behind the counter. Prices and flavors may have changed since the photo.</p></div>
+    <div class="cols">
+      <div>
+        <h3>Sundaes<small>All with homemade whipped cream and a cherry</small></h3>
+        <dl>
+          <dt>Sundae Your Wae<b>$8</b></dt><dd>2 scoops, any flavor, any 2 toppings</dd>
+          <dt>Hot Fudge<b>$7.25</b></dt><dd>2 scoops, any flavor, hot fudge</dd>
+          <dt>Weldon Brownie<b>$8.50</b></dt><dd>2 scoops and chocolate sauce on a fudgy brownie</dd>
+          <dt>Cookie Monster<b>$9</b></dt><dd>2 scoops of cookie smash with Oreos and hot fudge on a fresh-baked cookie</dd>
+          <dt>Ice Cream Nachos<b>$9.25</b></dt><dd>2 scoops and any 2 toppings on homemade waffle chips</dd>
+          <dt>Banana Split<b>$9.50</b></dt><dd>Vanilla, chocolate and strawberry, chocolate and strawberry sauce, crushed pineapple, a fresh banana</dd>
+        </dl>
+        <h3>Homemade scoops</h3>
+        <dl><dt>Small, one scoop<b>$4.25</b></dt><dt>Medium, two scoops<b>$6.75</b></dt><dt>Large, three scoops<b>$7.50</b></dt></dl>
+      </div>
+      <div>
+        <h3>Shakes</h3>
+        <dl><dt>Classic<b>$8.25</b></dt><dd>Any flavor. Malt is $1 more.</dd><dt>Thin Mint<b>$9</b></dt><dt>Mocha Mudslide<b>$9</b></dt><dt>Peanutty Buddy<b>$9</b></dt><dt>Elvis<b>$9</b></dt><dt>Tutti Fruitti<b>$9</b></dt><dt>Dirty Shake<b>$11.50</b></dt><dd>Any flavor with 2 shots of espresso</dd></dl>
+        <h3>Sodas and floats</h3>
+        <dl><dt>Handmade soda<b>$2.50</b></dt><dt>Root beer float<b>$5.75</b></dt><dt>Soda float<b>$5.75</b></dt><dt>Cold coffee float<b>$6.50</b></dt></dl>
+        <h3>Affogato</h3>
+        <dl><dt>Weldon's Double Double<b>$8.50</b></dt></dl>
+      </div>
+      <div>
+        <h3>Hot</h3>
+        <dl><dt>Espresso<b>$2 / 3.25</b></dt><dt>Coffee<b>$2.75 / 3.25</b></dt><dt>Hot chocolate<b>$4 / 4.75 / 5.50</b></dt><dt>Apple cider<b>$3.50 / 4 / 4.50</b></dt></dl>
+        <h3>Cold</h3>
+        <dl><dt>Iced coffee<b>$3.50</b></dt><dt>Iced latte<b>$6</b></dt><dt>Lemonade<b>$3.50</b></dt></dl>
+        <h3>Toppings<small>$1 each</small></h3>
+        <p class="plain">Sprinkles, gummies, Oreos, M&amp;M's, Reese's Pieces, chocolate chips, peanuts, whipped cream, wet walnuts, peanut butter cups, Fruity Pebbles, mini marshmallows, malt powder, crushed pineapple, sliced banana</p>
+        <h3>Dairy-free<small>99 cents more</small></h3>
+        <p class="plain" style="margin-bottom:0">Cookies n' cream and black raz were on the board</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="fav">
+  <img src="img/cup.jpg" width="1280" height="1700" alt="A hand holding up a full cup of nut-studded ice cream at night, with street lights behind" loading="lazy">
+  <div><h2 class="leaf">Butter pecan first</h2><p>That's the flavor reviewers name most. They rate the shop 4.7 out of 5 across 292 Google reviews.</p><p>All the ice cream is made in the shop. There's soft serve and homemade water ice too.</p></div>
+</section>
+
+<section class="counter">
+  <img class="wide" src="img/counter.jpg" width="1700" height="1275" alt="The marble soda counter with a tall draft tap, a jar of striped straws and rows of bottles in a wooden back bar against a mint wall" loading="lazy">
+  <div class="txt"><h2>Sodas are made at the counter</h2><p>The straws are striped, the root beer float has its own sign, and the plants are winning on the top shelf. The Keswick Theatre is close by if you want a show with it.</p></div>
+</section>
+
+<section class="pair">
+  <figure class="a"><img src="img/door.jpg" width="1275" height="1700" alt="Afternoon sun through the front door, with a stained-glass W above it and a cartoon sundae painted on the wall" loading="lazy"><figcaption><b>Look up at the W</b>It's in blue stained glass over the door.</figcaption></figure>
+  <figure class="b"><img src="img/table.jpg" width="1275" height="1700" alt="A picnic table outside the shop beside potted palms, under a hanging cone sign" loading="lazy"><figcaption><b>Dogs can sit out front</b>So can you, at the picnic tables. There's a big parking lot behind the shop.</figcaption></figure>
+</section>
+
+<section class="step" id="visit">
+  <canvas id="tiles" role="img" aria-label="A white penny-tile floor with WELDON set in cobalt tiles, like the shop's doorstep"></canvas>
+  <div class="doorway"><div class="pane">
+    <h2 class="leaf">293 N Keswick Ave</h2>
+    <address>Glenside, PA 19038</address>
+    <p class="now" data-now></p>
+    <ul data-hours></ul>
+    <div class="ways"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=The+Weldon+Fountain%2C+293+N+Keswick+Ave%2C+Glenside%2C+PA+19038">Get directions</a><a href="tel:+12158860757">(215) 886-0757</a></div>
+  </div></div>
+</section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Weldon Fountain site yet. Photos were posted on Google Maps.</p></footer>
+<script>window.HOURS=[[[13,21]],null,null,[[15,21]],'Call for hours','Call for hours',[[13,22]]] /* Sunday first */</script>
+<script src="hours.js"></script>
+<script>
+/* Stack the flavors. Every scoop and the cone are engraved the way the shop's window cone is:
+   flat color, then ink lines that thicken as the surface turns from the light. */
+(() => {
+const $ = id => document.getElementById(id), calm = matchMedia('(prefers-reduced-motion:reduce)').matches, narrow = matchMedia('(max-width:900px)');
+const INK = '#1a1206';
+// name, base color, lumps [color, size, count], ribbon color
+const FL = [
+  ['Vanilla', '#f6e2a4'], ['Chocolate', '#93603c'], ['Mint chip', '#aedcae', ['#3a2214', 9, 16]], ['Strawberry', '#f0a5a2', ['#c33a45', 12, 9]], ['Coffee', '#cda071'],
+  ["Cookies n' cream", '#f3ead6', ['#2d2623', 15, 14]], ['Butter pecan', '#ecc27a', ['#8b4f20', 17, 11]], ['Cookie smash', '#e4bc88', ['#6a4022', 17, 12]], ['Brownie batter', '#7a4a2f', ['#3a1f12', 16, 11]],
+  ['Cinnamon honey', '#e8b067', null, '#b5651d'], ['Cookie dough', '#f1d8a4', ['#c08a4b', 19, 9]], ['Salty caramel pretzel', '#dda257', ['#83471b', 15, 11]], ['Vanilla p.b.', '#f4dd9d', null, '#b9782f'],
+  ['Chocolate marshmallow', '#845138', null, '#f5ead8'], ['Egg nog', '#f4dd93', ['#a5682c', 4, 28]], ['Pistachio', '#c3d186', ['#66823a', 13, 13]], ['Mexican chocolate', '#824a2c', ['#c2502a', 5, 26]]
+];
+const R = 150, rand = s => () => (s = (s * 16807) % 2147483647) / 2147483647, cache = {};
+const shape = seed => { const p = new Path2D(), rnd = rand(seed * 7919 + 13), ph = rnd() * 6, n = 140; for (let i = 0; i <= n; i++) { const a = i / n * 6.2832, dn = Math.max(0, Math.sin(a) - .12); let r = R * (1 + .012 * Math.sin(a * 5 + ph)); r += R * dn * (.05 + .13 * Math.abs(Math.sin(a * 6.5 + ph))) ; const x = 200 + Math.cos(a) * r * 1.02, y = 176 + Math.sin(a) * r * (Math.sin(a) > 0 ? .86 : 1); i ? p.lineTo(x, y) : p.moveTo(x, y); } p.closePath(); return p; };
+/* ink line whose width follows the shade under it */
+function engrave(c, pts, shade, max) { c.strokeStyle = INK; c.lineCap = 'round'; for (let i = 1; i < pts.length; i++) { const w = shade(pts[i][0], pts[i][1]) * max; if (w < .55) continue; c.lineWidth = w; c.beginPath(); c.moveTo(...pts[i - 1]); c.lineTo(...pts[i]); c.stroke(); } }
+function scoop(k, seed) {
+  const id = k + '.' + seed % 3; if (cache[id]) return cache[id];
+  const cv = document.createElement('canvas'); cv.width = 400; cv.height = 380; const c = cv.getContext('2d'), [, col, lump, rib] = FL[k], p = shape(seed % 3 + 1), rnd = rand(k * 97 + seed % 3 * 31 + 5);
+  c.save(); c.clip(p); c.fillStyle = col; c.fillRect(0, 0, 400, 380);
+  let g = c.createRadialGradient(140, 96, 10, 200, 180, 210); g.addColorStop(0, 'rgba(255,250,225,.75)'); g.addColorStop(.35, 'rgba(255,240,200,.12)'); g.addColorStop(1, 'rgba(60,30,8,.42)'); c.fillStyle = g; c.fillRect(0, 0, 400, 380);
+  if (rib) { c.strokeStyle = rib; c.lineCap = 'round'; for (let i = 0; i < 4; i++) { c.lineWidth = 11 - i; c.beginPath(); const y = 78 + i * 56; c.moveTo(30, y + rnd() * 30); c.bezierCurveTo(130, y - 46 + rnd() * 40, 220, y + 66, 372, y - 6 + rnd() * 30); c.stroke(); } }
+  if (lump) for (let i = 0; i < lump[2]; i++) { const a = rnd() * 6.3, d = Math.sqrt(rnd()) * 132, x = 200 + Math.cos(a) * d, y = 172 + Math.sin(a) * d * .95, s = lump[1] * (.7 + rnd() * .6); c.save(); c.translate(x, y); c.rotate(rnd() * 6); c.beginPath(); for (let j = 0; j < 6; j++) { const q = j / 6 * 6.283, rr = s * (.62 + rnd() * .5); c.lineTo(Math.cos(q) * rr * 1.25, Math.sin(q) * rr * .8); } c.closePath(); c.fillStyle = lump[0]; c.fill(); if (s > 7) { c.lineWidth = 2.4; c.strokeStyle = INK; c.stroke(); c.strokeStyle = 'rgba(255,240,200,.55)'; c.lineWidth = 2; c.beginPath(); c.moveTo(-s * .5, -s * .28); c.lineTo(s * .3, -s * .34); c.stroke(); } c.restore(); }
+  // light comes from the upper left
+  const sh = (x, y) => { const nx = (x - 200) / R, ny = (y - 176) / R, nz = Math.sqrt(Math.max(0, 1 - nx * nx - ny * ny)), l = -nx * .52 - ny * .62 + nz * .58; return Math.max(0, .74 - l) * .95; };
+  for (let i = 0; i < 25; i++) { const y0 = 30 + i * 13.2, pts = []; for (let x = 36; x <= 366; x += 9) { const nx = (x - 200) / R; pts.push([x, y0 + (1 - nx * nx) * (y0 - 150) * .2 + Math.sin(x * .09 + i * 1.7) * 1.8]); } engrave(c, pts, sh, 7.6); }
+  // second set crosses it in the deep shade
+  for (let i = 0; i < 15; i++) { const pts = []; for (let t = 0; t <= 20; t++) pts.push([210 + i * 14 + t * 4 - t * t * .32, 130 + t * 12]); engrave(c, pts, (x, y) => Math.max(0, sh(x, y) - .5) * 1.5, 5); }
+  // ragged ridges left by the scoop
+  c.strokeStyle = INK; [[62, 208, 118], [176, 232, 150], [96, 262, 200], [210, 128, 96]].forEach(([x, y, w], j) => { c.beginPath(); c.moveTo(x, y); for (let q = 1; q <= 9; q++) c.lineTo(x + w * q / 9, y + (rnd() - .5) * 15 + Math.sin(q / 9 * 3.1) * 9); c.lineWidth = j < 3 ? 5 : 3; c.lineJoin = 'round'; c.stroke(); c.save(); c.translate(0, 6); c.strokeStyle = 'rgba(255,246,214,.7)'; c.lineWidth = 3; c.stroke(); c.restore(); c.strokeStyle = INK; });
+  c.restore(); c.lineWidth = 8; c.lineJoin = 'round'; c.strokeStyle = INK; c.stroke(p); return cache[id] = cv;
+}
+/* the gold cone from the front door */
+const coneArt = (() => { const cv = document.createElement('canvas'); cv.width = 340; cv.height = 620; const c = cv.getContext('2d');
+  const g = c.createLinearGradient(20, 0, 320, 0); g.addColorStop(0, '#c99a37'); g.addColorStop(.28, '#ffeeb0'); g.addColorStop(.6, '#e2b64a'); g.addColorStop(1, '#8a5c17');
+  const cup = new Path2D('M28 14Q170 48 312 14L292 150Q170 186 48 150Z'), taper = new Path2D('M60 160Q170 194 280 160L184 598Q170 618 156 598Z');
+  [taper, cup].forEach((p, k) => { c.save(); c.clip(p); c.fillStyle = g; c.fillRect(0, 0, 340, 620); c.strokeStyle = INK;
+    if (k) { for (let x = 30; x < 316; x += 13) { c.lineWidth = Math.max(1.2, (x - 90) / 38); c.beginPath(); c.moveTo(x, 20); c.lineTo(170 + (x - 170) * .86, 190); c.stroke(); } c.lineWidth = 4; for (const y of [44, 54]) { c.beginPath(); c.moveTo(20, y - 14); c.quadraticCurveTo(170, y + 22, 320, y - 14); c.stroke(); } }
+    else { for (let i = -9; i < 22; i++) { c.lineWidth = 4.6; c.beginPath(); c.moveTo(-120 + i * 34, 130); c.lineTo(100 + i * 20, 640); c.stroke(); c.beginPath(); c.moveTo(460 - i * 34, 130); c.lineTo(240 - i * 20, 640); c.stroke(); } for (let i = 0; i < 74; i++) { const y = 176 + i * 6, h = (598 - y) / 438 * 110; c.lineWidth = 2.6; c.beginPath(); c.moveTo(170 + h * .42, y - 3); c.lineTo(170 + h + 8, y + 7); c.stroke(); } }
+    c.restore(); c.lineWidth = 8; c.lineJoin = 'round'; c.strokeStyle = INK; c.stroke(p); });
+  return cv; })();
+
+/* ---------- the game ---------- */
+const cv = $('cone'), ctx = cv.getContext('2d'), STEP = 1.2;     // how far up each scoop sits, in radii
+let stack = [], loose = [], next = 6, seed = 1, t = 0, fall = null, cam = 0, over = false, raf = 0, last = 0, seen = true, W = 1, H = 1, r = 60, base = 1, busy = 0, best = 0;
+const PRICE = ['', '$4.25', '$6.75', '$7.50'], SIZE = ['', 'a small', 'a medium', 'a large'];
+const speed = () => 1.5 + Math.min(1.5, stack.length * .13), swing = () => calm ? 0 : Math.sin(t * speed()) * Math.min(W * .5 - r * 1.05, r * 1.6);
+FL.forEach((f, k) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'fl'; b.innerHTML = `<i style="background:${f[1]}"></i>${f[0]}`; b.onclick = () => { next = k; pick(); if (narrow.matches) b.scrollIntoView({block: 'nearest', inline: 'center', behavior: calm ? 'auto' : 'smooth'}); }; $('list').append(b); });
+function pick() { [...$('list').children].forEach((b, k) => b.setAttribute('aria-pressed', k === next)); $('drop').textContent = over ? 'Get a new cone' : 'Drop the ' + FL[next][0].replace(/^[A-Z](?!g)/, c => c.toLowerCase()).replace('mexican', 'Mexican').replace(/^E/, 'e'); wake(); }
+function tell(b, s) { $('tab').innerHTML = `<b>${b}</b>${s}`; }
+function tally() { const n = stack.length; if (!n) return tell('How high can it go?', 'Pick a flavor, then drop the scoop when it swings over the cone.');
+  if (n <= 3) return tell(`${n === 1 ? 'One scoop' : n === 2 ? 'Two scoops' : 'Three scoops'}, ${PRICE[n]}`, `${stack.map((s, i) => i ? FL[s.k][0].toLowerCase().replace('mexican', 'Mexican') : FL[s.k][0]).join(', ')}. That's ${SIZE[n]} on the board.` + (n === 3 ? ' They stop there. You don\'t have to.' : ''));
+  tell(`${n} scoops high`, `The board has no price for this. It ends in ${FL[stack[n - 1].k][0].toLowerCase().replace('mexican', 'Mexican')}.`); }
+function drop() {
+  if (over) { stack = []; loose = []; over = false; tally(); pick(); return; }
+  if (fall) return; fall = {k: next, seed: seed++, x: swing(), y: -(stack.length * STEP + 3.1) * r - 0, vy: 0}; wake();
+}
+const topY = i => -(i * STEP + .56) * r;         // centre of scoop i above the rim
+function land() {
+  const n = stack.length, under = n ? stack[n - 1].x : 0, dx = fall.x / r - under;
+  const lim = n ? .92 : .8;
+  if (Math.abs(dx) > lim) { loose.push({...fall, x: fall.x, y: fall.y, vx: Math.sign(dx) * r * 2.2, vy: -r * 1.2, a: 0, va: Math.sign(dx) * 3}); fall = null; tell('Off the side', n ? 'That one missed. The rest are still standing.' : 'The cone is still empty. Wait until the scoop is right over it.'); busy = 1.6; return; }
+  stack.push({k: fall.k, seed: fall.seed, x: n ? under + dx : dx * .4, sq: 1}); fall = null; busy = 1.6; tally();
+  // does any level now carry more weight to one side than it can hold?
+  for (let i = -1; i < stack.length - 1; i++) { const above = stack.slice(i + 1), c = above.reduce((s, q) => s + q.x, 0) / above.length, foot = i < 0 ? 0 : stack[i].x; if (Math.abs(c - foot) > (i < 0 ? .86 : .8)) return topple(i + 1, Math.sign(c - foot)); }
+}
+function topple(from, dir) { const count = stack.length; best = Math.max(best, count - 1); setTimeout(() => {
+  stack.splice(from).forEach((s, i) => loose.push({k: s.k, seed: s.seed, x: s.x * r, y: topY(from + i), vx: dir * r * (1.2 + i * .75), vy: -r * (1.4 + i * .3), a: 0, va: dir * (1.5 + i * .4)}));
+  over = true; tell(`Over it went, at ${count}`, `Your best so far is ${best} standing. In the shop a large is three scoops, and someone else holds it steady.`); pick(); busy = 3; }, calm ? 0 : 380); }
+function size() { const d = Math.min(2, devicePixelRatio || 1); W = cv.clientWidth; H = cv.clientHeight; cv.width = W * d; cv.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0); r = Math.min(W * .19, H * .108); base = H - r * 3.72; draw(); }
+function put(img, x, y, a = 0, sx = 1, sy = 1) { ctx.save(); ctx.translate(x, y); ctx.rotate(a); ctx.scale(r / R * sx, r / R * sy); ctx.drawImage(img, -200, -176); ctx.restore(); }
+function draw() {
+  ctx.clearRect(0, 0, W, H); const cx = W / 2, n = stack.length, lean = n ? stack.reduce((s, q) => s + q.x, 0) / n : 0, wob = calm ? 0 : Math.min(.03, n * .0036) * (1 + Math.abs(lean));
+  const cw = r * 1.72, cs = cw / 284; ctx.save(); ctx.translate(cx, base + cam); ctx.drawImage(coneArt, -170 * cs, -26 * cs, 340 * cs, 620 * cs); ctx.restore();
+  stack.forEach((s, i) => { const sway = Math.sin(t * 1.9 + i * .12) * wob * i * i * .5, q = 1 + s.sq * .13; put(scoop(s.k, s.seed), cx + (s.x + sway) * r, base + cam + topY(i) + s.sq * r * .08, sway * .16 + s.x * .06, q, 2 - q); });
+  // redraw the front rim of the cone's cup over the first scoop's skirt
+  if (n) { ctx.save(); ctx.translate(cx, base + cam); ctx.beginPath(); ctx.rect(-cw, r * .3, cw * 2, r * 2); ctx.clip(); ctx.drawImage(coneArt, -170 * cs, -26 * cs, 340 * cs, 620 * cs); ctx.restore(); }
+  loose.forEach(s => put(scoop(s.k, s.seed), cx + s.x, base + cam + s.y, s.a));
+  if (fall) put(scoop(fall.k, fall.seed), cx + fall.x, base + cam + fall.y, 0, .97, 1.04);
+  else if (!over) { const x = swing(), y = base + cam - (n * STEP + 3.1) * r; put(scoop(next, seed), cx + x, y, calm ? 0 : Math.cos(t * speed()) * -.13);
+    ctx.setLineDash([3, 9]); ctx.lineCap = 'round'; ctx.lineWidth = 2.5; ctx.strokeStyle = 'rgba(248,229,166,.65)'; ctx.beginPath(); ctx.moveTo(cx + x, y + r * 1.15); ctx.lineTo(cx + x, base + cam + topY(n) - r * .9); ctx.stroke(); ctx.setLineDash([]); }
+}
+function tick(now) {
+  raf = 0; const dt = Math.min(.034, (now - last) / 1000); last = now; t += dt; busy = Math.max(0, busy - dt);
+  if (fall) { fall.vy += r * 34 * dt; fall.y += fall.vy * dt; const goal = topY(stack.length); if (fall.y >= goal || calm) { fall.y = goal; land(); } }
+  stack.forEach(s => { s.sq *= Math.exp(-dt * 9) * 1; });
+  loose.forEach(s => { s.vy += r * 26 * dt; s.x += s.vx * dt; s.y += s.vy * dt; s.a += s.va * dt; }); loose = loose.filter(s => s.y + base + cam < H + r * 3);
+  const want = Math.max(0, (stack.length * STEP + (narrow.matches ? 4.3 : 4.2 + 62 / r)) * r - base); cam += (want - cam) * Math.min(1, dt * 5);
+  draw(); if (seen && (!calm || fall || busy || loose.length || Math.abs(want - cam) > .5)) raf = requestAnimationFrame(tick);
+}
+function wake() { if (!raf && seen) { last = performance.now(); raf = requestAnimationFrame(tick); } }
+$('drop').onclick = drop; cv.addEventListener('click', drop);
+new IntersectionObserver(([e]) => { seen = e.isIntersecting; if (seen) wake(); }).observe(cv); new ResizeObserver(size).observe(cv);
+size(); tally(); pick();
+document.fonts.ready.then(() => { [...$('list').children][next].scrollIntoView && narrow.matches && ($('list').scrollLeft = $('list').children[next].offsetLeft - 90); });
+window.weldon = {drop, get n() { return stack.length; }, get x() { return swing() / r; }, get top() { return stack.length ? stack[stack.length - 1].x : 0; }};
+
+/* ---------- penny tile, laid like the doorstep ---------- */
+const tl = $('tiles'); let tw = 0;
+function lay() {
+  const w = tl.clientWidth, h = tl.clientHeight, d = Math.min(2, devicePixelRatio || 1); if (!w || w === tw) return; tw = w; tl.width = w * d; tl.height = h * d; const c = tl.getContext('2d'); c.setTransform(d, 0, 0, d, 0, 0);
+  const p = w < 900 ? 11.4 : Math.max(13, w / 104), m = document.createElement('canvas'), cols = Math.ceil(w / p) + 2, rows = Math.ceil(h / (p * .866)) + 2; m.width = cols; m.height = Math.ceil(h / p) + 2; const k = m.getContext('2d', {willReadFrequently: true}); k.fillStyle = '#000'; k.lineCap = 'butt'; k.lineJoin = 'miter';
+  // letters are drawn as strokes on the tile grid: two tiles thick
+  const L = {W: [[0, 0, 1.6, 9], [1.6, 9, 3.5, 2.5], [3.500, 2.500, 5.400, 9], [5.400, 9, 7, 0]], E: [[0, 0, 0, 9], [0, 0, 5, 0], [0, 4.5, 4, 4.5], [0, 9, 5, 9]], L: [[0, 0, 0, 9], [0, 9, 5, 9]], D: [[0, 0, 0, 9], [0, 0, 3, 0], [3, 0, 5.300, 2.500], [5.300, 2.500, 5.300, 6.500], [5.300, 6.500, 3, 9], [3, 9, 0, 9]], O: [[1.500, 0, 4, 0], [4, 0, 5.500, 2], [5.500, 2, 5.500, 7], [5.500, 7, 4, 9], [4, 9, 1.500, 9], [1.500, 9, 0, 7], [0, 7, 0, 2], [0, 2, 1.500, 0]], N: [[0, 9, 0, 0], [0, 0, 5, 9], [5, 9, 5, 0]]};
+  const seg = []; const word = (txt, x, y, s) => { for (const ch of txt) { L[ch].forEach(q => seg.push([x + q[0] * s, y + q[1] * s, x + q[2] * s, y + q[3] * s])); x += (ch === 'W' ? 9 : 7.300) * s; } };
+  if (w < 900) { const s = (cols - 8) / 23.500; word('WEL', 4, 6, s); word('DON', 5.500, 6 + 11.500 * s, s); } else { const room = w - Math.min(470, w * .86) - Math.max(20, Math.min(130, w * .07)) - w * .05, s = room / p / 24; word('WEL', 5, m.height / 2 - 11 * s, s); word('DON', 7, m.height / 2 + 1.500 * s, s); }
+  const near = (x, y) => seg.some(([a, b, e, f]) => { const vx = e - a, vy = f - b, u = Math.max(0, Math.min(1, ((x - a) * vx + (y - b) * vy) / (vx * vx + vy * vy || 1))); return Math.hypot(x - a - u * vx, y - b - u * vy) < (w < 900 ? .82 : .98); });
+  c.fillStyle = '#b9b5aa'; c.fillRect(0, 0, w, h); const rnd = rand(77), hh = h / p;
+  for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) { const x = i + (j % 2 ? .5 : 0), y = j * .866 + .5, gx = x * p, gy = y * p; const line = Math.abs(y - 1.9) < .5 || Math.abs(y - (hh - 1.9)) < .5; const blue = line || near(x, y), v = rnd(); c.beginPath(); c.arc(gx, gy, p * .455, 0, 6.3); c.fillStyle = blue ? (v > .6 ? '#1b3c8e' : v > .2 ? '#234aa6' : '#17306f') : (v > .75 ? '#fbfaf5' : v > .12 ? '#f3f1ea' : '#e6e2d7'); c.fill(); c.beginPath(); c.arc(gx - p * .1, gy - p * .12, p * .2, 0, 6.3); c.fillStyle = blue ? 'rgba(170,196,255,.25)' : 'rgba(255,255,255,.75)'; c.fill(); }
+  const g = c.createLinearGradient(0, 0, w, h); g.addColorStop(0, 'rgba(30,26,40,.3)'); g.addColorStop(.35, 'rgba(255,250,230,.05)'); g.addColorStop(1, 'rgba(30,26,40,.16)'); c.fillStyle = g; c.fillRect(0, 0, w, h);
+}
+new ResizeObserver(lay).observe(tl); lay();
+})();
+</script>
+</body>
+</html>
