@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Mueller's General Store and Kitchen, Easton, PA</title>
+<meta name="description" content="Riverside general store, deli, kitchen and outdoor bar on the Delaware at 3205 S Delaware Dr, Easton, Pennsylvania. Store open daily 5 AM to 8 PM. Call (610) 252-8726.">
+<meta name="theme-color" content="#1f3a2a">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{
+  --pine:#1c3527;    /* the far bank */
+  --river:#5f8f8c;
+  --awning:#24459a;  /* storefront awnings */
+  --sign:#a8282c;    /* KITCHEN sign */
+  --plank:#c58d50;   /* the bar top */
+  --cream:#fbf3df;
+  --ink:#1a1f1a;
+  --show:'Shrikhand',serif;
+  --text:'Figtree',sans-serif;
+  --out:cubic-bezier(.23,1,.32,1);
+  --pad:clamp(20px,4.4vw,72px);
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+main{overflow-x:clip}
+body{font:400 18.500px/1.5 var(--text);color:var(--ink);background:var(--cream)}
+img,canvas{display:block}
+img{width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em}
+h1,h2{font-family:var(--show);font-weight:400;line-height:.92;text-wrap:balance}
+h2{font-size:clamp(50px,7.600vw,126px)}
+p{text-wrap:pretty}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:4px}
+
+/* ---------- 1. the river ---------- */
+.river{position:relative;height:max(100svh,720px);max-height:1080px;background:var(--pine);overflow:hidden;color:var(--cream)}
+#map{position:absolute;inset:0;width:100%;height:100%}
+.top{position:absolute;z-index:4;left:var(--pad);right:var(--pad);top:20px;display:flex;justify-content:space-between;gap:20px;font-weight:700;font-size:17px;text-shadow:0 1px 6px rgba(6,20,12,.9)}
+.top a{padding:6px 0;margin:-6px 0}.top nav{display:flex;gap:26px}
+h1{position:absolute;z-index:2;left:var(--pad);top:clamp(58px,9vh,96px);font-size:min(12.600vw,24vh,206px);line-height:.8;pointer-events:none;text-shadow:0 3px 0 rgba(12,30,20,.55),0 14px 34px rgba(6,20,12,.75)}
+h1 small{display:block;font-size:.292em;line-height:1;margin:.42em 0 0 .1em}
+/* the tube is a real slider laid on the map */
+#tube{position:absolute;z-index:3;left:0;top:0;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;cursor:grab;touch-action:none}
+#tube:active{cursor:grabbing}
+#tip{position:absolute;left:50%;bottom:calc(100% + 2px);translate:-50% 0;white-space:nowrap;background:var(--cream);color:var(--ink);font-weight:700;font-size:16.500px;line-height:1;padding:11px 14px;border-radius:4px;transition:opacity .25s;opacity:0}
+#tip::after{content:"";position:absolute;left:calc(50% - var(--dx,0px));top:100%;margin-left:-7px;border:7px solid transparent;border-top-color:var(--cream);border-bottom:0}
+#tip.on{opacity:1}
+.stopsign{position:absolute;z-index:2;translate:-50% -50%;padding:7px 13px 8px;font:400 19px/1 var(--show);color:var(--cream);background:linear-gradient(rgba(255,255,255,.1),rgba(0,0,0,.14)),#7b4d2a;border-radius:3px;box-shadow:0 2px 0 #4c2d16,0 8px 12px -3px rgba(4,14,8,.7);transition:background .2s,color .2s}
+.stopsign::before{content:"";position:absolute;inset:-10px}
+.stopsign[aria-current=true]{background:var(--cream);color:var(--sign)}
+/* what to pick up, on the bar's chalkboard */
+.board{position:absolute;z-index:3;right:var(--pad);bottom:clamp(26px,5vh,52px);width:min(430px,34vw);padding:20px 24px 24px;color:#f3f1e6;background:radial-gradient(90% 70% at 24% 20%,rgba(255,255,255,.09),transparent),#23282a;border:11px solid #7a4c29;border-image:linear-gradient(160deg,#a26b3c,#6b4122 45%,#8d5930) 1;box-shadow:0 20px 34px -12px rgba(4,14,8,.85)}
+.board time{font-weight:700;font-size:17px;color:#f4cf6a}
+.board h3{font:400 clamp(30px,2.700vw,42px)/1 var(--show);margin-top:3px}
+.board p{margin-top:10px;min-height:4.500em;font-size:17.500px}
+
+/* ---------- 2. the bar ---------- */
+.bar{position:relative;background:#3b2414;color:var(--cream)}
+.bar img{height:min(70vw,1020px);object-fit:cover;object-position:50% 70%}
+.bar .txt{position:absolute;right:0;top:clamp(30px,6vw,96px);width:min(44vw,640px);background:var(--sign);padding:clamp(26px,3vw,48px) var(--pad) clamp(26px,3vw,48px) clamp(24px,3vw,46px)}
+.bar h2{font-size:clamp(46px,5.800vw,96px)}
+.bar p{margin-top:18px}
+
+/* ---------- 3. the kitchen ---------- */
+.kitchen{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));background:linear-gradient(90deg,rgba(60,30,8,.14),transparent 30% 70%,rgba(60,30,8,.14)),repeating-linear-gradient(1.200deg,#cf9a5c 0 5px,#c78f50 5px 9px,#d5a267 9px 21px,#c18a4c 21px 24px,#cc9657 24px 158px,#b27c42 158px 160px);align-items:center;padding:clamp(40px,4vw,70px) 0}
+.kitchen .plate{grid-column:1/7;filter:drop-shadow(8px 22px 20px rgba(50,24,4,.55))}
+.kitchen .txt{grid-column:7/13;padding:clamp(40px,5vw,80px) var(--pad) clamp(40px,5vw,80px) clamp(24px,4vw,64px)}
+.kitchen h2{color:#5b1512}
+.kitchen p{margin-top:24px;font-size:20px;max-width:26em}
+.kitchen .room{margin-top:34px;width:min(100%,420px);aspect-ratio:1/1;object-fit:cover;object-position:50% 40%;border:10px solid #fffaf0;rotate:1.400deg;box-shadow:0 14px 22px -8px rgba(50,24,4,.6)}
+
+/* ---------- 4. everything else, painted across the tin ---------- */
+.goods{position:relative;color:var(--cream);background:linear-gradient(rgba(12,28,70,.12),rgba(12,28,70,.34)),repeating-linear-gradient(90deg,#1b3680 0,#2f55b4 14px,#2a4da6 20px,#17306f 34px);padding:clamp(76px,9vw,150px) var(--pad) clamp(70px,8vw,130px)}
+/* scalloped awning edge */
+.goods::before{content:"";position:absolute;left:0;right:0;top:-1px;height:26px;background:radial-gradient(circle at 23px 0,transparent 0,transparent 0),radial-gradient(circle at 50% -4px,#d5a267 23px,transparent 24px) 0 0/46px 26px}
+.goods p.all{font:400 clamp(35px,5.300vw,90px)/1.06 var(--show);text-wrap:balance;text-shadow:0 3px 0 rgba(8,18,52,.6)}
+.goods .all em{font-style:normal;color:#ffd35c}
+.goods .more{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:30px clamp(30px,6vw,110px);align-items:end;margin-top:clamp(40px,5vw,80px)}
+.goods .more p{font-size:21px;max-width:26em}
+.goods img{border:9px solid var(--cream);rotate:-1.500deg;box-shadow:0 18px 26px -10px rgba(4,10,34,.8)}
+.call{display:inline-flex;align-items:center;min-height:54px;padding:0 24px;margin-top:24px;background:var(--cream);color:var(--sign);font-weight:700;text-decoration:none;border-radius:4px;transition:transform .14s var(--out),background .15s}
+.call:active{transform:scale(.97)}
+@media (hover:hover){.call:hover{background:#ffd35c}}
+
+/* ---------- 5. the river gauge ---------- */
+.visit{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));color:var(--cream);background:var(--pine)}
+.visit .bg{position:absolute;inset:0}.visit .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.visit .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,32,22,.9),rgba(14,32,22,.72) 52%,rgba(14,32,22,.3))}
+.visit>*{position:relative}
+.visit .txt{grid-column:1/8;padding:clamp(76px,9vw,150px) 0 clamp(70px,8vw,130px) var(--pad)}
+address{font-style:normal;font-size:21px;margin-top:26px;display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center}
+address img{width:clamp(150px,17vw,250px);border:7px solid var(--cream)}
+address a{display:inline-block;padding:4px 0;font-weight:700}
+.now{font:400 clamp(26px,2.500vw,38px)/1.1 var(--show);margin-top:38px;color:#ffd35c}
+.visit ul{list-style:none;padding:0;margin-top:16px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 34px;max-width:620px}
+.visit li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:2px solid rgba(251,243,223,.28)}
+.visit li b{font-weight:700}.visit li.today{color:#ffd35c}
+.note{margin-top:18px;font-size:17px;max-width:32em}
+.staff{grid-column:9/13;align-self:end;justify-self:center;width:min(250px,74%);height:clamp(560px,50vw,740px);margin-top:70px}
+.staff .pole{position:absolute;left:0;width:138px;top:0;bottom:0;background:linear-gradient(90deg,#fffdf6,#f1ead6 70%,#d2c8ab);color:var(--ink);box-shadow:0 0 26px rgba(4,14,8,.6)}
+.tick{position:absolute;left:0;right:0;height:0;border-top:5px solid var(--ink);width:46px}
+.tick.h{width:24px;border-top-width:3px}
+.tick b{position:absolute;left:55px;top:-14px;font:400 23px/1 var(--show);white-space:nowrap}
+.staff .kit{position:absolute;left:138px;width:120px;padding:0 0 0 14px;border-left:12px solid var(--sign);display:flex;align-items:center;font-weight:700;font-size:16.500px;line-height:1.25;text-shadow:0 1px 6px #0b1d12}
+.water{position:absolute;left:-60px;right:-60px;bottom:0;height:40%;background:linear-gradient(rgba(130,180,178,.62),rgba(48,96,96,.86));mask:radial-gradient(circle at 20px -7px,transparent 13px,#000 14px) 0 0/40px 100%;transition:height 1.600s var(--out)}
+footer{background:#12231a;color:#cfd8cb;padding:24px var(--pad);font-size:15px}
+
+@media (max-width:860px){
+  .river{height:max(100svh,700px);max-height:940px}
+  .top{left:18px;right:18px;top:14px;font-size:16px;justify-content:flex-end}.top [data-now]{display:none}.top nav{width:100%;justify-content:space-between}
+  h1{left:16px;top:52px;font-size:18.4vw}h1 small{font-size:.3em}
+  .board{left:12px;right:12px;bottom:12px;width:auto;padding:13px 16px 15px;border-width:8px}
+  .board h3{font-size:28px}.board p{font-size:16.500px;min-height:4.500em;margin-top:6px}
+  .stopsign{font-size:16.500px;padding:6px 10px 7px}
+  #tube{width:80px;height:80px;margin:-40px 0 0 -40px}
+  h2{font-size:15vw}
+  .bar img{height:104vw;object-position:60% 50%}.bar .txt{position:static;width:auto;padding:34px var(--pad) 40px}.bar h2{font-size:14vw}
+  .kitchen{display:block;padding:40px 0 56px}.kitchen .plate{width:88%}.kitchen .txt{padding:30px var(--pad) 0}.kitchen .room{width:84%}
+  .goods p.all{font-size:10.800vw}.goods .more{grid-template-columns:minmax(0,1fr)}
+  .visit{display:block}.visit .bg::after{background:rgba(14,32,22,.84)}.visit .txt{padding:66px var(--pad) 0}
+  address{grid-template-columns:minmax(0,1fr)}address img{width:62%}
+  .visit ul{grid-template-columns:minmax(0,1fr)}
+  .staff{margin:60px 0 0 var(--pad);height:540px}.water{left:calc(var(--pad)*-1);right:-60vw}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="river" id="river" aria-label="Mueller's General Store and Kitchen">
+  <canvas id="map" aria-hidden="true"></canvas>
+  <div class="top"><span data-now></span><nav aria-label="Contact"><a href="#visit">Hours and address</a><a href="tel:+16102528726">(610) 252-8726</a></nav></div>
+  <h1>Mueller's <small>General Store and Kitchen</small></h1>
+  <div id="tube" role="slider" tabindex="0" aria-label="Time of day on the river" aria-valuemin="5" aria-valuemax="20" aria-valuenow="5"><span id="tip">Drag me down the river</span></div>
+  <div class="board" aria-live="polite"><time id="when">5 AM</time><h3 id="what">Coffee first</h3><p id="why"></p></div>
+</section>
+
+<section class="bar">
+  <img src="img/bar.jpg" width="1800" height="1350" alt="The covered outdoor bar: a long varnished plank counter, wooden stools, a chalkboard and a corrugated tin roof" loading="lazy">
+  <div class="txt"><h2>The bar's outside</h2><p>There's one long plank, a tin roof, gravel underfoot and a row of stools. Come straight up from the river.</p></div>
+</section>
+
+<section class="kitchen">
+  <img class="plate" src="img/plate.webp" width="1105" height="1300" alt="Eggs benedict over spinach, mushrooms, tomato and potatoes with an English muffin, on a hand-painted yellow plate" loading="lazy">
+  <div class="txt"><h2>Breakfast until two</h2><p>The indoor restaurant does omelets, scramblers and benedicts, Thursday to Sunday from 7 AM to 2 PM. You eat next to a wall of wine.</p><img class="room" src="img/room.jpg" width="1350" height="1800" alt="The dining room, with wooden chairs and a wall of wine bottles sorted by grape on chalkboard signs" loading="lazy"></div>
+</section>
+
+<section class="goods">
+  <p class="all">Hoagies, <em>giant cookies,</em> coffee cake, groceries, <em>beer and wine,</em> ice, propane, <em>live bait,</em> hunting and fishing licenses.</p>
+  <div class="more"><div><p>It's a general store, so it sells what you forgot. The deli makes hoagies and grab-and-go dinners. Google reviewers give it 4.5 out of 5 across 587 reviews.</p><a class="call" href="tel:+16102528726">Call (610) 252-8726</a></div><img src="img/deli.jpg" width="460" height="500" alt="The deli counter, with a glass case of salads and meats and a hand-chalked sign above" loading="lazy"></div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="bg"><img src="img/lawn.jpg" width="1800" height="831" alt="" loading="lazy"></div>
+  <div class="txt"><h2>Down by the Delaware</h2>
+    <address><img src="img/store.jpg" width="588" height="330" alt="The white store with its blue awnings and an Open flag" loading="lazy"><span>3205 S Delaware Dr<br>Easton, PA 18042<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Mueller%27s+General+Store+and+Kitchen%2C+3205+S+Delaware+Dr%2C+Easton%2C+PA+18042">Get directions</a></span></address>
+    <p class="now" data-now></p><ul data-hours></ul>
+    <p class="note">The kitchen inside runs Thursday to Sunday, 7 AM to 2 PM. Call for the outdoor bar's hours and for Christmas week.</p></div>
+  <div class="staff" aria-hidden="true"><div class="water" id="water"></div><div class="pole" id="pole"></div><div class="kit" id="kit">Kitchen,<br>Thu to Sun</div></div>
+</section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Mueller's General Store and Kitchen site yet. Photos were posted on Google Maps. The river map is a drawing, not a chart.</p></footer>
+<script>window.HOURS=[[[5,20]],[[5,20]],[[5,20]],[[5,20]],'Call for hours','Call for hours',[[5,20]]] /* Sunday first */</script>
+<script src="hours.js"></script>
+<script>
+/* A day on the river. The land is painted once per size; the light, tree shadows, water and tube are drawn live from one number: the hour. */
+(() => {
+const $ = id => document.getElementById(id), host = $('river'), cv = $('map'), g = cv.getContext('2d'), tube = $('tube'), calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const STOPS = [
+  [5, 'Coffee', 'Coffee first', 'The store opens at 5 AM. Get a hot coffee and a breakfast sandwich before the fog lifts.'],
+  [7.500, 'Bait', 'Then live bait', 'They sell live bait, ice and fishing licenses, so you can stop once and go fish.'],
+  [10, 'Breakfast', 'Sit down for eggs', 'Thursday to Sunday the kitchen inside makes omelets, scramblers and benedicts until 2 PM.'],
+  [12.500, 'Hoagies', 'Lunch on the grass', 'Pick up a deli hoagie and a giant cookie, then find a spot on the lawn by the water.'],
+  [15.500, 'The bar', 'Dry off at the bar', 'The outdoor bar has a tin roof, a gravel floor and a long plank counter. Call for its hours.'],
+  [18.500, 'Dinner', 'Take dinner home', 'Grab-and-go dinners are ready in the case. The store closes at 8 PM.']];
+const rng = s => () => (s = s * 16807 % 2147483647) / 2147483647, lerp = (a, b, t) => a + (b - a) * t, clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+let W = 0, H = 0, D = 1, path = [], land, crowns, shade, hour = 5, vis = true, raf = 0, last = 0, spin = 0, touched = false, tall = false, bw = 90, dirty = true;
+const mk = (w, h) => { const c = document.createElement('canvas'); c.width = w * D; c.height = h * D; const x = c.getContext('2d'); x.scale(D, D); return [c, x]; };
+/* smooth curve through points, resampled evenly */
+function curve(P) { const o = []; for (let i = 1; i < P.length - 2; i++) for (let k = 0; k < 40; k++) { const t = k / 40, [a, b, c, d] = [P[i - 1], P[i], P[i + 1], P[i + 2]], f = j => .5 * (2 * b[j] + (c[j] - a[j]) * t + (2 * a[j] - 5 * b[j] + 4 * c[j] - d[j]) * t * t + (3 * b[j] - a[j] - 3 * c[j] + d[j]) * t * t * t); o.push([f(0), f(1)]); }
+  let L = [0]; for (let i = 1; i < o.length; i++) L.push(L[i - 1] + Math.hypot(o[i][0] - o[i - 1][0], o[i][1] - o[i - 1][1])); const n = 420, r = []; let j = 0; for (let i = 0; i <= n; i++) { const q = L.at(-1) * i / n; while (j < L.length - 2 && L[j + 1] < q) j++; const u = (q - L[j]) / (L[j + 1] - L[j] || 1); r.push([lerp(o[j][0], o[j + 1][0], u), lerp(o[j][1], o[j + 1][1], u)]); } r.len = L.at(-1); return r; }
+const at = t => { const q = clamp(t, 0, 1) * 420, i = Math.min(419, Math.floor(q)), u = q - i, a = path[i], b = path[i + 1]; return {x: lerp(a[0], b[0], u), y: lerp(a[1], b[1], u), a: Math.atan2(b[1] - a[1], b[0] - a[0])}; };
+/* the usable part of the river: hour -> place */
+const A0 = .1, A1 = .9, place = h => at(lerp(A0, A1, (h - 5) / 15));
+const trace = (x, w, col, dx = 0, dy = 0) => { x.beginPath(); path.forEach((p, i) => i ? x.lineTo(p[0] + dx, p[1] + dy) : x.moveTo(p[0] + dx, p[1] + dy)); x.lineWidth = w; x.strokeStyle = col; x.lineJoin = x.lineCap = 'round'; x.stroke(); };
+const near = (x, y) => { let m = 1e9; for (let i = 0; i < path.length; i += 5) m = Math.min(m, (path[i][0] - x) ** 2 + (path[i][1] - y) ** 2); return Math.sqrt(m); };
+function crown(r, seed) { // one tree from above, built of leaf clumps from dark rim to lit top
+  const [c, x] = mk(r * 2.6, r * 2.6), q = rng(seed), hue = 96 + q() * 34, m = r * 1.3; for (let ring = 0; ring < 5; ring++) { const n = 26 - ring * 3, R = r * (.86 - ring * .17); for (let i = 0; i < n; i++) { const a = i / n * 6.283 + q(), d = R * (.82 + q() * .3), s = r * (.2 + q() * .1), px = m + Math.cos(a) * d - ring * r * .025, py = m + Math.sin(a) * d - ring * r * .035; x.fillStyle = `hsl(${hue - ring * 4 + q() * 8},${30 + ring * 3}%,${11 + ring * 5.2 + q() * 5}%)`; x.beginPath(); for (let k = 0; k <= 8; k++) { const b = k / 8 * 6.283, z = s * (.8 + q() * .4); x.lineTo(px + Math.cos(b) * z, py + Math.sin(b) * z); } x.fill(); } }
+  for (let i = 0; i < 60; i++) { const a = q() * 6.283, d = q() * r * .8; x.fillStyle = `hsla(${hue - 22},50%,${46 + q() * 16}%,.5)`; x.fillRect(m + Math.cos(a) * d - r * .1, m + Math.sin(a) * d - r * .14, 2.2, 1.8); } return c; }
+function build() {
+  const r = host.getBoundingClientRect(); W = r.width; H = r.height; D = Math.min(2, devicePixelRatio || 1); cv.width = W * D; cv.height = H * D; tall = W < 861; const w = W, h = H; bw = tall ? Math.max(84, W * .235) : clamp(H * .165, 118, 178);
+  path = curve(tall ? [[-.5 * w, .2 * h], [-.16 * w, .295 * h], [.2 * w, .315 * h], [.72 * w, .355 * h], [.77 * w, .455 * h], [.3 * w, .515 * h], [.22 * w, .625 * h], [.7 * w, .69 * h], [1.16 * w, .73 * h], [1.5 * w, .8 * h]] : [[-.2 * w, .9 * h], [-.06 * w, .8 * h], [.13 * w, .67 * h], [.3 * w, .83 * h], [.475 * w, .68 * h], [.555 * w, .37 * h], [.71 * w, .2 * h], [.83 * w, .36 * h], [1.05 * w, .42 * h], [1.25 * w, .4 * h]]);
+  const q = rng(77); let x; [land, x] = mk(W, H); x.fillStyle = '#54743c'; x.fillRect(0, 0, W, H);
+  for (let i = 0; i < W * H / 260; i++) { x.fillStyle = q() > .5 ? 'rgba(170,190,96,.13)' : 'rgba(20,50,24,.16)'; x.beginPath(); x.ellipse(q() * W, q() * H, 3 + q() * 16, 2 + q() * 8, q() * 3, 0, 7); x.fill(); }
+  // towpath and canal on the near bank, then the bank, stones and water
+  const off = bw * .5 + 34; const sideline = (d, wd, col) => { x.beginPath(); path.forEach((p, i) => { const b = path[Math.min(i + 3, 420)], a = path[Math.max(i - 3, 0)], n = Math.atan2(b[1] - a[1], b[0] - a[0]) + 1.571, u = p[0] + Math.cos(n) * d, v = p[1] + Math.sin(n) * d; i ? x.lineTo(u, v) : x.moveTo(u, v); }); x.lineWidth = wd; x.strokeStyle = col; x.lineJoin = 'round'; x.stroke(); };
+  sideline(off, 12, 'rgba(40,40,18,.35)'); sideline(off, 9, '#cdb98a'); trace(x, bw + 34, 'rgba(40,62,28,.5)'); trace(x, bw + 20, '#a99a70'); trace(x, bw + 9, '#80805e');
+  for (let i = 0; i < path.len / 5; i++) { const p = at(q()), s = q() > .5 ? 1 : -1, d = bw * .5 + (q() - .35) * 11, a = p.a + 1.571 * s, u = p.x + Math.cos(a) * d, v = p.y + Math.sin(a) * d, z = 1.5 + q() * 4.4; x.fillStyle = 'rgba(20,30,20,.35)'; x.beginPath(); x.ellipse(u + 1.5, v + 2, z, z * .8, 0, 0, 7); x.fill(); x.fillStyle = `hsl(${40 + q() * 20},${10 + q() * 10}%,${48 + q() * 28}%)`; x.beginPath(); x.ellipse(u, v, z, z * .76, q() * 3, 0, 7); x.fill(); }
+  for (const [k, c] of [[1, '#6b8a78'], [.93, '#5b8583'], [.8, '#4a7b80'], [.6, '#3d7079'], [.36, '#346670']]) { x.save(); x.shadowColor = c; x.shadowBlur = 16 * D; trace(x, bw * k - 6, c); x.restore(); }
+  // the lawn, the lot, the store
+  const st = place(5), sx = tall ? W * .19 : W * .115, sy = tall ? H * .415 : H * .905, sc = tall ? .54 : 1; x.save(); x.translate(sx, sy); x.rotate(tall ? -.05 : -.1); x.scale(sc, sc);
+  x.fillStyle = '#8d8f8a'; x.beginPath(); x.roundRect(-150, -58, 290, 132, 10); x.fill(); x.strokeStyle = 'rgba(255,255,255,.75)'; x.lineWidth = 2; for (let i = 0; i < 6; i++) { x.beginPath(); x.moveTo(-130 + i * 25, 40); x.lineTo(-130 + i * 25, 70); x.stroke(); }
+  for (const [u, c] of [[-118, '#a8282c'], [-68, '#e9e6dc'], [-18, '#2c4c72']]) { x.fillStyle = 'rgba(0,0,0,.35)'; x.beginPath(); x.roundRect(u - 7, 42, 18, 32, 5); x.fill(); x.fillStyle = c; x.beginPath(); x.roundRect(u - 9, 39, 18, 32, 5); x.fill(); x.fillStyle = 'rgba(16,26,34,.75)'; x.fillRect(u - 7, 47, 14, 6); x.fillRect(u - 7, 61, 14, 4); }
+  x.fillStyle = 'rgba(10,20,12,.5)'; x.fillRect(-112, -42, 236, 78); x.fillStyle = '#24459a'; x.fillRect(-120, 18, 150, 13); x.fillStyle = '#e9ebe8'; x.fillRect(-120, -50, 236, 70); x.fillStyle = 'rgba(90,104,110,.35)'; for (let i = 0; i < 30; i++) x.fillRect(-118 + i * 8, -50, 1.6, 70); x.fillStyle = '#b06f3a'; x.fillRect(62, -50, 54, 84); x.fillStyle = 'rgba(40,20,6,.35)'; for (let i = 0; i < 8; i++) x.fillRect(62 + i * 7, -50, 1.5, 84);
+  x.fillStyle = '#a8282c'; x.font = '400 27px Shrikhand'; x.textAlign = 'center'; x.fillText("Mueller's", -30, -6); x.restore();
+  // stops: which bank, and what's there
+  document.querySelectorAll('.stopsign').forEach(n => n.remove()); signs = STOPS.map((s, i) => { const p = place(s[0]), sd = tall ? [-1, -1, 1, -1, 1, -1][i] : [-1, -1, 1, 1, 1, 1][i], d = bw * .5 + (tall ? 20 : 32), b = document.createElement('button'); b.type = 'button'; b.className = 'stopsign'; b.textContent = s[1]; b.setAttribute('aria-label', `${label(s[0])}: ${s[2]}`); host.append(b); const hw = b.offsetWidth / 2, u = clamp(p.x + Math.cos(p.a + 1.571 * sd) * (d + hw * .5), hw + 10, W - hw - 10), v = p.y + Math.sin(p.a + 1.571 * sd) * d; b.style.left = u + 'px'; b.style.top = v + 'px'; b.onclick = () => { used(); go(s[0]); }; return {b, h: s[0], x: u, y: v, w: hw}; });
+  // forest
+  let y; const tr = Array.from({length: 7}, (_, i) => crown(38 * (tall ? .72 : 1), 31 + i * 17)); [crowns, x] = mk(W, H); [shade, y] = mk(W, H); const pts = [], keep = tall ? 27 : 37; for (let i = 0; i < 2600; i++) { const u = q() * (W + 80) - 40, v = q() * (H + 80) - 40, dd = near(u, v); if (dd < bw * .5 + 46 * (tall ? .72 : 1) + 16) continue; if (Math.abs(u - sx) < 190 * sc && Math.abs(v - sy) < 112 * sc) continue; if (signs.some(s => Math.abs(s.x - u) < s.w + 26 && Math.abs(s.y - v) < 40)) continue; const lawn = place(12.5); if (Math.hypot(u - lawn.x, v - lawn.y) < bw * 1.35 && v > lawn.y) continue; if (pts.some(p => Math.hypot(p[0] - u, p[1] - v) < keep)) continue; pts.push([u, v]); }
+  pts.sort((a, b) => a[1] - b[1]).forEach(([u, v]) => { const c = tr[Math.floor(q() * 7)], s = (38 * (tall ? .72 : 1)) * 2.6 * (.72 + q() * .5); for (const z of [x, y]) { z.save(); z.translate(u, v); z.rotate((q() - .5) * .8); z.drawImage(c, -s / 2, -s / 2, s, s); z.restore(); } });
+  y.globalCompositeOperation = 'source-in'; y.fillStyle = '#0a1f16'; y.fillRect(0, 0, W, H);
+  // picnic blankets on the lawn
+  const lw = place(12.5), [lc, lx] = [land, land.getContext('2d')]; for (const [u, v, c] of [[-.2, .98, '#a8282c'], [.34, 1.16, '#24459a']]) { lx.save(); lx.translate(lw.x + u * bw, lw.y + v * bw); lx.rotate(u); lx.fillStyle = 'rgba(0,0,0,.3)'; lx.fillRect(-13, -9, 30, 23); lx.fillStyle = '#f6efdf'; lx.fillRect(-15, -12, 30, 23); lx.fillStyle = c; lx.globalAlpha = .75; for (let i = 0; i < 4; i++) { lx.fillRect(-15 + i * 8, -12, 4, 23); lx.fillRect(-15, -12 + i * 6.4, 30, 3); } lx.restore(); }
+  set(hour); dirty = true; wake();
+}
+let signs = [];
+const label = h => { const m = Math.round(h * 4) / 4, a = Math.floor(m), k = Math.round((m - a) * 60); return `${(a + 11) % 12 + 1}${k ? ':' + String(k).padStart(2, '0') : ''} ${a < 12 ? 'AM' : 'PM'}`; };
+/* light through the day: [hour, multiply color, strength, glow color, glow strength] */
+const SKY = [[5, [92, 108, 160], .74, [255, 176, 130], .16], [6.5, [214, 170, 160], .5, [255, 190, 120], .3], [9, [255, 238, 206], .3, [255, 240, 200], .1], [12.5, [255, 255, 250], 0, [255, 255, 240], .05], [16, [255, 226, 176], .34, [255, 206, 120], .14], [18.5, [240, 146, 92], .56, [255, 150, 70], .3], [20, [70, 78, 138], .76, [255, 130, 90], .14]];
+const sky = h => { let i = 0; while (i < SKY.length - 2 && SKY[i + 1][0] < h) i++; const a = SKY[i], b = SKY[i + 1], t = clamp((h - a[0]) / (b[0] - a[0]), 0, 1), m = (p, q) => p.map((v, k) => Math.round(lerp(v, q[k], t))); return [m(a[1], b[1]), lerp(a[2], b[2], t), m(a[3], b[3]), lerp(a[4], b[4], t)]; };
+const DASH = (() => { const q = rng(5); return Array.from({length: 120}, () => [q(), (q() - .5) * .84, 9 + q() * 24, q()]); })();
+let cur = -1;
+function set(h) {
+  hour = clamp(h, 5, 20); let k = 0; STOPS.forEach((s, i) => { if (hour >= s[0] - .75) k = i; }); const p = place(hour); tube.style.left = p.x + 'px'; tube.style.top = p.y + 'px'; const tw = $('tip').offsetWidth / 2 + 10; $('tip').style.marginLeft = clamp(p.x, tw, W - tw) - p.x + 'px'; $('tip').style.setProperty('--dx', $('tip').style.marginLeft); tube.setAttribute('aria-valuenow', hour.toFixed(2)); tube.setAttribute('aria-valuetext', `${label(hour)}, ${STOPS[k][2]}`); $('when').textContent = label(hour);
+  if (k !== cur) { cur = k; $('what').textContent = STOPS[k][2]; $('why').textContent = STOPS[k][3]; } signs.forEach((s, i) => s.b.setAttribute('aria-current', i === k)); dirty = true; wake();
+}
+function frame(t) {
+  raf = 0; if (!land) return; const dt = Math.min(50, t - last); last = t; if (glide) { const u = clamp((t - glide.t) / glide.d, 0, 1), e = u < .5 ? 2 * u * u : 1 - (2 - 2 * u) ** 2 / 2; set(lerp(glide.a, glide.b, e)); if (u >= 1) { const f = glide.end; glide = null; f && f(); } }
+  g.setTransform(D, 0, 0, D, 0, 0); g.drawImage(land, 0, 0, W, H); const flow = calm ? 0 : t * .000012;
+  // moving water
+  g.lineCap = 'round'; for (const [s, o, l, z] of DASH) { const u = (s + flow * (1.3 - Math.abs(o)) * 1) % 1, p = at(u), n = p.a + 1.571, d = o * bw, x = p.x + Math.cos(n) * d, y = p.y + Math.sin(n) * d; g.strokeStyle = z > .4 ? `rgba(214,238,232,${.1 + z * .24})` : 'rgba(14,50,58,.2)'; g.lineWidth = 1 + z * 1.5; g.beginPath(); g.moveTo(x - Math.cos(p.a) * l, y - Math.sin(p.a) * l); g.quadraticCurveTo(x + Math.cos(n) * 3, y + Math.sin(n) * 3, x + Math.cos(p.a) * l, y + Math.sin(p.a) * l); g.stroke(); }
+  // long shadows at each end of the day, short at noon
+  const sun = (hour - 12.5) / 7.5, len = 8 + Math.abs(sun) ** 1.5 * 46, dx = sun * len, dy = 9 + Math.abs(sun) * 10; g.globalAlpha = .5; g.drawImage(shade, dx, dy, W, H); g.globalAlpha = .28; g.drawImage(shade, dx * .5, dy * .5, W, H); g.globalAlpha = 1;
+  // tube, with its cooler in tow
+  const p = place(hour), R = tall ? 25 : 34, bob = calm ? 0 : Math.sin(t / 700) * 2; if (!calm) spin += dt * .00022; const back = place(Math.max(5, hour - (tall ? 1.05 : .72))), ax = hour < 5.8 ? p.x - Math.cos(p.a) * R * 2.05 : back.x, ay = hour < 5.8 ? p.y - Math.sin(p.a) * R * 2.05 : back.y, ca = Math.atan2(p.y - ay, p.x - ax), qx = p.x - Math.cos(ca) * R * 2.05, qy = p.y - Math.sin(ca) * R * 2.05;
+  for (let i = 0; i < 3; i++) { const v = calm ? i / 3 : (t / 2600 + i / 3) % 1; g.strokeStyle = `rgba(226,244,240,${.42 * (1 - v)})`; g.lineWidth = 2; g.beginPath(); g.arc(p.x, p.y, R * (1.02 + v * .7), p.a + 1.9, p.a + 4.4); g.stroke(); }
+  g.strokeStyle = '#f2ead4'; g.lineWidth = 2; g.beginPath(); g.moveTo(p.x, p.y); g.lineTo(qx, qy); g.stroke(); g.save(); g.translate(qx, qy + bob * .6); g.rotate(ca + Math.sin(t / 900) * .06); g.scale(R / 34, R / 34); g.fillStyle = 'rgba(6,26,30,.4)'; g.beginPath(); g.roundRect(-14 + dx * .12, -8, 34, 26, 5); g.fill(); g.fillStyle = '#c02f30'; g.beginPath(); g.roundRect(-17, -13, 34, 26, 5); g.fill(); g.fillStyle = '#fbf6ea'; g.beginPath(); g.roundRect(-14, -10, 28, 20, 3); g.fill(); g.strokeStyle = '#8e9a9c'; g.lineWidth = 3; g.beginPath(); g.moveTo(0, -12); g.lineTo(0, 12); g.stroke(); g.restore();
+  g.save(); g.translate(p.x + dx * .14, p.y + 9); g.strokeStyle = 'rgba(6,26,30,.42)'; g.lineWidth = R * .56; g.beginPath(); g.arc(0, 0, R * .74, 0, 7); g.stroke(); g.restore();
+  g.save(); g.translate(p.x, p.y + bob); g.rotate(spin); const rim = R * .74, th = R * .56; for (let i = 0; i < 10; i++) { g.strokeStyle = i % 2 ? '#fbf6ea' : '#ffc52e'; g.lineWidth = th; g.beginPath(); g.arc(0, 0, rim, i / 10 * 6.283, (i + 1.03) / 10 * 6.283); g.stroke(); } g.rotate(-spin); g.lineWidth = th * .3; g.strokeStyle = 'rgba(120,60,0,.26)'; g.beginPath(); g.arc(0, 0, rim + th * .36, 0, 7); g.stroke(); g.strokeStyle = 'rgba(120,60,0,.22)'; g.beginPath(); g.arc(0, 0, rim - th * .36, 0, 7); g.stroke(); g.lineWidth = th * .22; g.lineCap = 'round'; g.strokeStyle = 'rgba(255,255,255,.85)'; g.beginPath(); g.arc(0, 0, rim + th * .04, 3.5 - sun * .8, 4.6 - sun * .8); g.stroke(); g.restore();
+  g.drawImage(crowns, 0, 0, W, H);
+  const [m, a, c, b] = sky(hour), ex = W * (.5 + sun * -.62), G = g.createRadialGradient(ex, tall ? H * .1 : -H * .05, 0, ex, 0, Math.max(W, H)); g.globalCompositeOperation = 'multiply'; g.fillStyle = `rgba(${m},${a})`; g.fillRect(0, 0, W, H); g.globalCompositeOperation = 'screen'; G.addColorStop(0, `rgba(${c},${b * 1.5})`); G.addColorStop(1, `rgba(${c},0)`); g.fillStyle = G; g.fillRect(0, 0, W, H); g.globalCompositeOperation = 'source-over';
+  dirty = false; if (vis && !calm || glide) wake();
+}
+const wake = () => { if (!raf) raf = requestAnimationFrame(frame); };
+let glide = null; const go = (h, d = 900, end) => { if (calm) { set(h); end && end(); return; } glide = {a: hour, b: h, t: performance.now(), d, end}; wake(); };
+const used = () => { touched = true; $('tip').classList.remove('on'); };
+/* drag: the tube goes to the nearest point on the river */
+let held = false; const follow = e => { const r = host.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top, c = clamp((lerp(A0, A1, (hour - 5) / 15)) * 420, 0, 420); let best = 1e12, k = c; for (let i = Math.floor(A0 * 420); i <= A1 * 420; i++) { const d = (path[i][0] - x) ** 2 + (path[i][1] - y) ** 2 + Math.abs(i - c) * bw * .35; if (d < best) best = d, k = i; } set(5 + (k / 420 - A0) / (A1 - A0) * 15); };
+tube.addEventListener('pointerdown', e => { glide = null; held = true; tube.setPointerCapture(e.pointerId); used(); e.preventDefault(); }); tube.addEventListener('pointermove', e => held && follow(e)); for (const n of ['pointerup', 'pointercancel']) tube.addEventListener(n, () => held = false);
+tube.addEventListener('keydown', e => { const s = {ArrowRight: .5, ArrowDown: .5, ArrowLeft: -.5, ArrowUp: -.5, PageDown: 2, PageUp: -2}[e.key]; if (s) set(hour + s); else if (e.key === 'Home') set(5); else if (e.key === 'End') set(20); else return; glide = null; used(); e.preventDefault(); });
+new IntersectionObserver(([e]) => { vis = e.isIntersecting; if (vis) wake(); }).observe(host);
+document.fonts.load('30px Shrikhand').then(() => { build(); let w = W, h = H; new ResizeObserver(() => { const r = host.getBoundingClientRect(); if (Math.abs(r.width - w) > 1 || Math.abs(r.height - h) > 90) { w = r.width; h = r.height; build(); } }).observe(host); set(5); const show = () => touched || $('tip').classList.add('on'); go(10, 4200, show); });
+/* the gauge: 5 AM at the bottom, 8 PM at the top, water at the time it is in Easton */
+const pole = $('pole'), y = h => 6 + (h - 5) / 15 * 88; for (let h = 5; h <= 20; h += .5) { const d = document.createElement('i'); d.className = 'tick' + (h % 1 ? ' h' : ''); d.style.bottom = y(h) + '%'; if (h % 3 === 2) d.innerHTML = `<b>${label(h)}</b>`; pole.append(d); }
+$('kit').style.bottom = y(7) + '%'; $('kit').style.height = y(14) - y(7) + '%'; const [hh, mm] = new Intl.DateTimeFormat('en-US', {timeZone: 'America/New_York', hour: 'numeric', minute: 'numeric', hourCycle: 'h23'}).format(new Date()).split(':').map(Number); $('water').style.height = y(clamp(hh + mm / 60, 5, 20)) + '%';
+})();
+</script>
+</body>
+</html>
