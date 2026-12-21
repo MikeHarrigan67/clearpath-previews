@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Personalized Studio Flowers, Bensalem, PA</title>
+<meta name="description" content="Rose bouquets with an initial set in white, arrangements, balloons, teddy bears and chocolates at 2339 Bristol Rd, Bensalem, Pennsylvania. Call (267) 201-8154.">
+<meta name="theme-color" content="#100d0d">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{
+  --wall:#141112;    /* the black wall */
+  --brass:#d9ae63;   /* the metal lettering on it */
+  --rose:#8f0f1e;
+  --deep:#4d0711;
+  --paper:#f4efe9;   /* the wrap */
+  --wood:#a8713c;
+  --script:'Imperial Script',cursive;
+  --caps:'Marcellus',serif;
+  --text:'Karla',sans-serif;
+  --out:cubic-bezier(.23,1,.32,1);
+  --metal:linear-gradient(172deg,#fff0c8 6%,#dcb066 34%,#8e642a 56%,#e9c684 80%,#b98a45);
+  --pad:clamp(20px,4.4vw,72px);
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+main{overflow-x:clip}
+body{font:400 18.500px/1.55 var(--text);color:var(--paper);background:var(--wall)}
+img,canvas{display:block}
+img{width:100%;height:auto}
+a{color:inherit;text-underline-offset:.22em}
+h1,h2{font-family:var(--script);font-weight:400}
+h2{font-size:clamp(66px,9.6vw,158px);line-height:.8;text-wrap:balance}
+p{text-wrap:pretty}
+button,input{font:inherit;color:inherit}
+button{border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:2px solid #fff;outline-offset:4px;border-radius:3px}
+::selection{background:var(--rose);color:#fff}
+.metal{background:var(--metal);-webkit-background-clip:text;background-clip:text;color:transparent;padding:.12em .16em .14em .1em;margin:-.12em -.16em -.14em -.1em}
+
+/* ---------- 1. the bouquet, in front of the shop's wood slats ---------- */
+.counter{position:relative;height:max(100svh,760px);max-height:1180px;overflow:hidden;background:url(img/slats.jpg) 50% 0/380px 100%}
+.counter::before{content:"";position:absolute;inset:0;background:radial-gradient(48% 62% at 67% 44%,rgba(20,10,8,.1),rgba(12,8,8,.84) 82%),linear-gradient(90deg,rgba(14,10,10,.86),rgba(14,10,10,.6) 40%,rgba(14,10,10,.1) 66%,rgba(14,10,10,.7))}
+#bouquet{position:absolute;right:max(-1.2vw,calc(26vw - 420px));top:50%;height:min(98%,64vw);aspect-ratio:1;transform:translateY(-50%);touch-action:pan-y}
+h1{position:absolute;inset:0;pointer-events:none;line-height:.8}
+h1 span{position:absolute;filter:drop-shadow(0 5px 4px rgba(0,0,0,.6))}
+h1 .a{left:calc(var(--pad) - 8px);top:clamp(76px,12vh,130px);font-size:min(10.400vw,20vh,186px)}
+h1 .b{left:calc(var(--pad) + 1.500vw);top:calc(clamp(76px,12vh,130px) + min(8.800vw,17vh,158px));font-size:min(8.200vw,16vh,148px)}
+h1 i{font-style:normal}
+.top{position:absolute;left:var(--pad);right:var(--pad);top:24px;display:flex;justify-content:flex-start;gap:34px;font-weight:700;font-size:17px;z-index:3}
+.top nav{display:flex;gap:26px}.top a{white-space:nowrap;padding:6px 0;margin:-6px 0}
+.where{position:absolute;left:calc(var(--pad) + 340px);bottom:clamp(34px,6vh,64px);font-size:17px;line-height:1.4;display:none}
+.make{position:absolute;z-index:3;left:var(--pad);bottom:clamp(34px,6vh,64px);width:300px}
+.make label{display:block;font:400 25px/1.15 var(--caps)}
+.make .row{display:flex;align-items:stretch;gap:12px;margin:12px 0 12px}
+.make input{width:136px;height:104px;text-align:center;font:400 70px/1 var(--script);color:var(--wall);background:var(--paper);border:0;border-radius:2px;outline:2px solid var(--brass);outline-offset:4px;padding:0 6px 0 0;caret-color:var(--rose)}
+.make input:focus{outline-color:#fff}
+.hues{display:flex;flex-direction:column;justify-content:space-between}
+.hues button{display:flex;align-items:center;gap:9px;min-height:32px;padding:0 6px;font-weight:700}
+.hues button i{width:22px;height:22px;border-radius:50%;box-shadow:0 0 0 2px var(--wall),0 0 0 3.500px transparent;transition:box-shadow .16s}
+.hues button[aria-pressed=true] i{box-shadow:0 0 0 2px var(--wall),0 0 0 4px var(--brass)}
+.ask{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;margin-top:6px;background:var(--metal);color:#221503;font-weight:700;text-decoration:none;border-radius:2px;transition:transform .14s var(--out),filter .15s}
+.ask:active{transform:scale(.97)}
+@media (hover:hover){.ask:hover{filter:brightness(1.1)}}
+.make small{display:block;margin-top:9px;font-size:15.500px;line-height:1.35;color:#e2d6c8}
+
+/* ---------- 2. it started with this one ---------- */
+.first{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:var(--deep)}
+.first img{height:100%;max-height:1180px;object-fit:cover;object-position:50% 46%}
+.first div{align-self:end;padding:clamp(70px,9vw,150px) var(--pad) clamp(60px,7vw,120px) clamp(28px,5vw,84px)}
+.first p{margin-top:30px;max-width:27em;font-size:20px}
+
+/* ---------- 3. other flowers: three heights on one wall ---------- */
+.others{background:var(--paper);color:var(--wall);padding:clamp(80px,10vw,170px) 0 clamp(70px,9vw,140px);display:grid;grid-template-columns:repeat(24,minmax(0,1fr));align-items:start}
+.others h2{grid-column:2/17;grid-row:1;color:var(--rose);font-size:clamp(66px,11vw,184px)}
+.others .say{grid-column:17/24;grid-row:1;align-self:end}
+.others figure{margin:0}
+.others .o1{grid-column:1/10;grid-row:2;margin-top:clamp(40px,5vw,80px)}
+.others .o2{grid-column:11/17;grid-row:2;margin-top:clamp(120px,17vw,290px)}
+.others .o3{grid-column:18/25;grid-row:2;margin-top:clamp(60px,8vw,130px)}
+.others .o1 img{aspect-ratio:3/4.15;object-fit:cover}.others .o2 img{aspect-ratio:9/14;object-fit:cover}.others .o3 img{aspect-ratio:3/4.300;object-fit:cover;object-position:50% 60%}
+.others figcaption{padding:12px 20px 0 0;max-width:20em;font-size:17px;line-height:1.4}.others .o1 figcaption{padding-left:var(--pad)}
+
+/* ---------- 4. the shop ---------- */
+.shop{position:relative;background:var(--wall)}
+.shop img{height:min(66vw,1000px);object-fit:cover;object-position:50% 60%}
+.shop .txt{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px clamp(30px,6vw,100px);align-items:end;padding:clamp(44px,5vw,80px) var(--pad) clamp(80px,9vw,150px)}
+.shop p{font-size:20px;max-width:27em}
+
+/* ---------- 5. the bear ---------- */
+.bear{position:relative;background:#c9a27f;color:#1d1210;display:grid;grid-template-columns:minmax(0,1.32fr) minmax(0,1fr)}
+.bear .photo{grid-column:2;grid-row:1}
+.bear .photo img{height:100%;max-height:1250px;object-fit:cover;object-position:50% 30%}
+.bear .txt{grid-column:1;grid-row:1;align-self:center;padding:clamp(70px,9vw,150px) clamp(28px,4vw,64px) clamp(70px,9vw,150px) var(--pad)}
+.bear h2{font-size:clamp(84px,14.500vw,246px);line-height:.72}
+.bear p{margin-top:34px;font-size:21px;max-width:25em}
+
+/* ---------- 6. window, prom ---------- */
+.win{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);background:var(--wall)}
+.win img{height:100%;max-height:1100px;object-fit:cover;object-position:50% 72%}
+.win .txt{padding:clamp(64px,8vw,140px) var(--pad) clamp(64px,8vw,140px) clamp(28px,5vw,84px);align-self:center}
+.win p{margin-top:28px;font-size:20px;max-width:26em}
+
+/* ---------- 7. the week: a card for each day, on picks among the roses ---------- */
+.week{position:relative;background:url(img/slats.jpg) 50% 0/380px 100%;padding:clamp(70px,8vw,130px) var(--pad) 0;overflow:hidden}
+.week::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(14,10,10,.9),rgba(14,10,10,.62))}
+.week>*{position:relative}
+.head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px clamp(30px,6vw,100px);align-items:end}
+address{font-style:normal;font-size:21px;line-height:1.5}
+address a{display:inline-block;padding:4px 0;font-weight:700}
+.now{font:400 27px/1.2 var(--caps);margin-bottom:12px}
+.week ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:clamp(8px,1.2vw,20px);margin-top:clamp(50px,6vw,96px);height:clamp(330px,29vw,440px)}
+.week li{position:relative;height:max-content;background:var(--paper);color:var(--wall);text-align:center;padding:20px 6px 18px;box-shadow:0 14px 18px -8px rgba(0,0,0,.7),inset 0 0 0 5px var(--paper),inset 0 0 0 6px var(--brass)}
+/* the clear plastic pick */
+.week li::after{content:"";position:absolute;z-index:-1;left:50%;top:-6px;width:8px;margin-left:-4px;height:460px;background:linear-gradient(90deg,rgba(255,255,255,.75),rgba(255,255,255,.2) 40%,rgba(255,255,255,.55));border-radius:4px}
+.week li:nth-child(1){margin-top:70px;rotate:-2deg}.week li:nth-child(2){margin-top:20px;rotate:1.500deg}.week li:nth-child(3){margin-top:82px;rotate:-1deg}.week li:nth-child(4){margin-top:6px;rotate:1deg}.week li:nth-child(5){margin-top:62px;rotate:-1.600deg}.week li:nth-child(6){margin-top:16px;rotate:2deg}.week li:nth-child(7){margin-top:76px;rotate:-1.200deg}
+.week li b{display:block;font:400 clamp(30px,3.200vw,50px)/.95 var(--script);color:var(--rose)}
+.week li span{display:block;font-weight:700;font-size:clamp(15px,1.150vw,17.500px);line-height:1.3;margin-top:8px}
+.week li.today{box-shadow:0 14px 18px -8px rgba(0,0,0,.7),inset 0 0 0 5px var(--paper),inset 0 0 0 9px var(--rose)}
+#hedge{position:absolute;left:0;bottom:0;width:100%;height:clamp(120px,13vw,190px)}
+footer{position:relative;background:var(--deep);color:#ecd9d2;padding:24px var(--pad);font-size:15px}
+
+@media (max-width:860px){
+  .counter{display:flex;flex-direction:column;height:auto;max-height:none;min-height:0;padding:0 18px 34px;background-size:300px 100%}
+  .counter::before{background:linear-gradient(rgba(14,10,10,.92),rgba(14,10,10,.84) 20%,rgba(14,10,10,.3) 40% 56%,rgba(14,10,10,.92) 74%)}
+  .top{left:18px;right:18px;top:16px;justify-content:center}.top [data-now],.top a:first-child{display:none}
+  h1{position:relative;inset:auto;order:1;padding-top:62px;z-index:2}
+  h1 span{position:static;display:block}
+  h1 .a{font-size:20.500vw}h1 .b{font-size:16vw;text-align:right;margin-top:0}
+  #bouquet{position:relative;order:2;right:auto;top:0;transform:none;width:calc(100% + 36px);height:auto;margin:-22px -18px -14px}
+  .make{position:relative;order:3;left:0;bottom:0;width:auto}
+  .make label{text-align:left}
+  .make .row{gap:20px}
+  .hues{flex:1}.hues button{min-height:36px}
+  .ask{width:100%}
+  .where{display:block;position:relative;order:4;left:0;bottom:0;margin-top:20px}
+  h2{font-size:21vw}
+  .first,.shop .txt,.bear,.win,.head{grid-template-columns:minmax(0,1fr)}
+  .first img{max-height:122vw}.first div{padding:44px var(--pad) 60px}
+  .others{display:block;padding:70px 0 60px}.others h2{padding:0 var(--pad);font-size:22vw}.others .say{padding:26px var(--pad) 0}
+  .others .o1{margin:36px 15% 0 0}.others .o2{margin:40px 0 0 34%}.others .o3{margin:40px 24% 0 0}.others .o3 figcaption{padding-left:var(--pad)}
+  .shop img{height:92vw}
+  .bear .photo,.bear .txt{grid-column:1;grid-row:auto}.bear h2{font-size:31vw}.bear .txt{padding:60px var(--pad) 44px}.bear .photo img{max-height:150vw}
+  .win img{max-height:120vw}
+  .week ul{grid-template-columns:1fr 1fr;height:auto;gap:16px 14px;padding-bottom:150px}
+  .week li,.week li:nth-child(n){margin-top:0;height:auto}.week li:nth-child(1){grid-column:1/3}.week li::after{display:none}.week li b{font-size:42px}.week li span{font-size:17px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="counter" aria-label="Personalized Studio Flowers">
+  <canvas id="bouquet" role="img" aria-label="A round bouquet of red roses with the letter R in white buds"></canvas>
+  <h1 aria-label="Personalized Studio Flowers"><span class="a" aria-hidden="true"><i class="metal">Personalized</i></span><span class="b" aria-hidden="true"><i class="metal">Studio Flowers</i></span></h1>
+  <div class="top"><span data-now></span><nav aria-label="Contact"><a href="#visit">Hours and address</a><a href="tel:+12672018154">(267) 201-8154</a></nav></div>
+  <div class="make">
+    <label for="letter">Whose initial goes in it?</label>
+    <div class="row">
+      <input id="letter" type="text" value="R" maxlength="3" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="note">
+      <div class="hues" id="hues" role="group" aria-label="Rose color"><button type="button" data-h="red" aria-pressed="true"><i style="background:#a3121f"></i>Red</button><button type="button" data-h="pink" aria-pressed="false"><i style="background:#ea9db0"></i>Pink</button><button type="button" data-h="peach" aria-pressed="false"><i style="background:#f1a57a"></i>Peach</button></div>
+    </div>
+    <a class="ask" id="ask" href="mailto:personalizedstudio.flower@gmail.com">Ask for a quote</a>
+    <small id="note">One letter. The button opens your own mail app with the details filled in.</small>
+  </div>
+  <p class="where">2339 Bristol Rd<br>Bensalem, Pennsylvania</p>
+</section>
+
+<section class="first">
+  <img src="img/initial.jpg" width="1275" height="1700" alt="A real bouquet from the shop: dark red roses in white paper with a script R and a heart made of small white buds" loading="lazy">
+  <div><h2 class="metal">The real one is even better</h2><p>This bouquet came from the shop. The R and the heart are tiny white blooms laid over the roses, and the inner wrap is edged with pearls.</p><p>The flowers in the preview above were cut from this photo, then tinted for the pink and peach.</p></div>
+</section>
+
+<section class="others">
+  <h2>Not only roses</h2>
+  <p class="say">Ask for something loose and garden-like, something for a vase, or something for prom. Say the color and the day, and get a quote before you order.</p>
+  <figure class="o1"><img src="img/orange.jpg" width="1162" height="1700" alt="A hand-tied bouquet of peach garden roses, orange spider mums and green snapdragons in cream paper" loading="lazy"><figcaption>Garden roses, spider mums and snapdragons</figcaption></figure>
+  <figure class="o2"><img src="img/peach.jpg" width="720" height="1280" alt="Peach roses and carnations wrapped in burgundy mesh with a satin ribbon" loading="lazy"><figcaption>Peach roses in burgundy mesh</figcaption></figure>
+  <figure class="o3"><img src="img/vase.jpg" width="1275" height="1700" alt="Red roses, baby's breath and fern in a glass vase against a black wall with brass lettering" loading="lazy"><figcaption>Red roses and baby's breath in a vase</figcaption></figure>
+</section>
+
+<section class="shop">
+  <img src="img/shop.jpg" width="1700" height="1275" alt="Inside the studio: black walls, green velvet chairs, a wood-slat counter, a cooler of flowers and shelves of teddy bears" loading="lazy">
+  <div class="txt"><h2 class="metal">Sit down and pick</h2><p>There are green velvet chairs, a cooler of fresh stems and a wall of teddy bears. There are balloons, chocolates and other gifts too.</p></div>
+</section>
+
+<section class="bear">
+  <div class="photo"><img src="img/bear.jpg" width="921" height="1700" alt="Someone in a teddy bear costume with a black apron and bow, holding a wrapped bouquet outside the shop" loading="lazy"></div>
+  <div class="txt"><h2>Yes, a bear</h2><p>This teddy bear was photographed outside the shop, in an apron, with a bouquet. The shop delivers. <a href="tel:+12672018154">Call and ask</a> if the bear is free on your day.</p></div>
+</section>
+
+<section class="win">
+  <img src="img/window.jpg" width="1275" height="1700" alt="Two round arrangements of pink, peach and cream flowers on gold stands in the shop window at night" loading="lazy">
+  <div class="txt"><h2 class="metal">A pair for the big day</h2><p>These two stood in the window on gold legs. The shop has 4.9 out of 5 from 56 Google reviews.</p></div>
+</section>
+
+<section class="week" id="visit">
+  <div class="head"><h2 class="metal">Come in on a good day</h2>
+    <div><p class="now" data-now></p><address>2339 Bristol Rd, Bensalem, PA 19020<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Personalized+Studio+Flowers%2C+2339+Bristol+Rd%2C+Bensalem%2C+PA+19020">Get directions</a><br><a href="tel:+12672018154">(267) 201-8154</a></address></div></div>
+  <ul data-hours></ul>
+  <canvas id="hedge" aria-hidden="true"></canvas>
+</section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Personalized Studio Flowers site yet. Photos were posted on Google Maps.</p></footer>
+<script>window.HOURS=[[[10,17]],null,[[12,17]],[[12,17]],'Call for hours','Call for hours',[[10,19]]] /* Sunday first */</script>
+<script src="hours.js"></script>
+<script>
+/* The bouquet. Every rose and bud is a cutout from the shop's own photo of its R bouquet.
+   Roses fill a dome from the middle out; the letter is drawn in script, then buds are packed inside it. */
+(() => {
+const $ = id => document.getElementById(id), calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const cv = $('bouquet'), ctx = cv.getContext('2d'), N = 1000, T = 240, B = 64;
+const load = src => new Promise(ok => { const i = new Image(); i.onload = () => ok(i); i.src = src; });
+const rand = s => () => (s = (s * 16807) % 2147483647) / 2147483647, back = t => 1 + 2.2 * (t - 1) ** 3 + 1.2 * (t - 1) ** 2;
+let sheet, budArt, tinted = {}, hue = 'red', text = 'R', roses = [], buds = [], t0 = 0, tb = 0, raf = 0, tiltX = 0, tiltY = 0, aimX = 0, aimY = 0, under = null, paper = null, rosesDone = false;
+/* recolor the red cutouts: keep their light and dark, change the pigment */
+const RAMP = {pink: [[70, 14, 34], [226, 128, 152], [255, 226, 230]], peach: [[104, 34, 14], [240, 150, 104], [255, 228, 200]]};
+function dye(h) {
+  if (h === 'red') return sheet; if (tinted[h]) return tinted[h];
+  const c = document.createElement('canvas'); c.width = sheet.width; c.height = sheet.height; const x = c.getContext('2d', {willReadFrequently: true}); x.drawImage(sheet, 0, 0);
+  const d = x.getImageData(0, 0, c.width, c.height), p = d.data, [a, m, z] = RAMP[h];
+  for (let i = 0; i < p.length; i += 4) { if (!p[i + 3]) continue; let l = Math.min(1, (p[i] * .82 + p[i + 1] * .5 + p[i + 2] * .3) / 235); l = Math.pow(l, .78); const lo = l < .55, k = lo ? l / .55 : (l - .55) / .45, u = lo ? a : m, v = lo ? m : z; for (let j = 0; j < 3; j++) p[i + j] = u[j] + (v[j] - u[j]) * k; }
+  x.putImageData(d, 0, 0); return tinted[h] = c;
+}
+function plant() {
+  const rnd = rand(11), n = 50; roses = [];
+  for (let i = 0; i < n; i++) { const q = Math.sqrt((i + .6) / n), a = i * 2.39996 + .4, z = Math.sqrt(1 - q * q * .86); roses.push({x: Math.cos(a) * q * 312 + (rnd() - .5) * 10, y: Math.sin(a) * q * 308 + (rnd() - .5) * 10, q, z, a, r: 101 * (.7 + .34 * z) * (.93 + rnd() * .14), rot: rnd() * 6.283, k: i % 8, d: q * 620 + rnd() * 120}); }
+}
+/* white wrap: folded sheets with a gathered, pearl-edged layer inside */
+function wrap() {
+  const c = document.createElement('canvas'); c.width = c.height = N; const x = c.getContext('2d'), rnd = rand(5); x.translate(500, 500);
+  const sheets = 13; for (let i = 0; i < sheets; i++) { const a = i / sheets * 6.283 + .1, len = 468 - (i % 3) * 14, w = .33 + rnd() * .05; x.save(); x.rotate(a + (rnd() - .5) * .08);
+    x.shadowColor = 'rgba(30,14,10,.45)'; x.shadowBlur = 16; x.shadowOffsetY = 4; const g = x.createLinearGradient(200, -170, 460, 150); g.addColorStop(0, '#fffdf9'); g.addColorStop(.5, '#efe8e0'); g.addColorStop(1, '#cdc2b8'); x.fillStyle = g;
+    x.beginPath(); x.moveTo(140, -Math.tan(w) * 330); x.lineTo(332, -Math.tan(w) * 400); x.lineTo(len, 8); x.lineTo(340, Math.tan(w) * 400); x.lineTo(140, Math.tan(w) * 330); x.closePath(); x.fill(); x.shadowColor = 'transparent';
+    x.strokeStyle = 'rgba(120,96,84,.28)'; x.lineWidth = 1.5; x.beginPath(); x.moveTo(300, -30); x.lineTo(len - 6, 8); x.stroke(); x.restore(); }
+  const ring = (r, amp, f) => { x.beginPath(); for (let i = 0; i <= 360; i++) { const a = i / 360 * 6.283, q = r + Math.sin(a * f) * amp + Math.sin(a * 7 + 1) * 5; x.lineTo(Math.cos(a) * q, Math.sin(a) * q); } x.closePath(); };
+  ring(372, 8, 27); x.fillStyle = 'rgba(255,253,250,.82)'; x.shadowColor = 'rgba(40,20,16,.5)'; x.shadowBlur = 14; x.fill(); x.shadowColor = 'transparent';
+  for (let i = 0; i < 150; i++) { const a = i / 150 * 6.283; x.strokeStyle = i % 2 ? 'rgba(150,128,118,.22)' : 'rgba(255,255,255,.7)'; x.lineWidth = 2; x.beginPath(); x.moveTo(Math.cos(a) * 300, Math.sin(a) * 300); x.lineTo(Math.cos(a) * 372, Math.sin(a) * 372); x.stroke(); }
+  for (let i = 0; i < 330; i++) { const a = i / 330 * 6.283, q = 372 + Math.sin(a * 27) * 8 + Math.sin(a * 7 + 1) * 5, u = Math.cos(a) * q, v = Math.sin(a) * q; x.fillStyle = '#d9cfc4'; x.beginPath(); x.arc(u + .6, v + 1, 3.6, 0, 7); x.fill(); x.fillStyle = '#fffefb'; x.beginPath(); x.arc(u - .4, v - .5, 2.7, 0, 7); x.fill(); }
+  x.shadowColor = 'transparent'; ring(330, 0, 1); x.fillStyle = hue === 'red' ? '#2a0408' : hue === 'pink' ? '#5c1c30' : '#6b2a14'; x.fill(); return c;
+}
+/* pack buds inside the script letter */
+function letter() {
+  const m = document.createElement('canvas'); m.width = m.height = 620; const x = m.getContext('2d', {willReadFrequently: true}); buds = []; if (!text.trim()) return;
+  x.textBaseline = 'alphabetic'; x.lineJoin = 'round';
+  const font = s => x.font = `400 ${s}px "Imperial Script"`; font(520); let b = x.measureText(text); const w = b.actualBoundingBoxLeft + b.actualBoundingBoxRight, h = b.actualBoundingBoxAscent + b.actualBoundingBoxDescent;
+    font(520 * Math.min(500 / w, 440 / h, 1.35)); b = x.measureText(text); const ox = 310 - (b.actualBoundingBoxRight - b.actualBoundingBoxLeft) / 2, oy = 310 + (b.actualBoundingBoxAscent - b.actualBoundingBoxDescent) / 2; x.lineWidth = 13; x.strokeText(text, ox, oy); x.fillText(text, ox, oy);
+  const d = x.getImageData(0, 0, 620, 620).data, rnd = rand(text.charCodeAt(0) * 31 + 7), pts = [], gap = 11.5, cell = new Map(), key = (a, c) => a * 1000 + c;
+  for (let i = 0; i < 60000 && pts.length < 900; i++) { const px = rnd() * 620, py = rnd() * 620; if (d[(Math.floor(py) * 620 + Math.floor(px)) * 4 + 3] < 128) continue; const cx = Math.floor(px / gap), cy = Math.floor(py / gap); let ok = true; for (let u = -1; u < 2 && ok; u++) for (let v = -1; v < 2 && ok; v++) for (const q of cell.get(key(cx + u, cy + v)) || []) if (Math.hypot(q[0] - px, q[1] - py) < gap) { ok = false; break; } if (!ok) continue; const c = key(cx, cy); cell.has(c) || cell.set(c, []); cell.get(c).push([px, py]); pts.push([px, py]); }
+  pts.sort((a, c) => a[0] - c[0]); buds = pts.map((p, i) => ({x: p[0] - 310, y: p[1] - 310, s: (text.length > 1 ? 19 : 22) * (.86 + rnd() * .3), k: Math.floor(rnd() * 8), rot: rnd() * 6.283, d: i / pts.length * 780, lit: rnd()}));
+}
+function drawRose(x, art, o, g) { const px = o.x + tiltX * o.z * 16, py = o.y + tiltY * o.z * 16, s = o.r * 2 * g; if (s < 1) return; x.save(); x.translate(500 + px, 500 + py); x.save(); x.rotate(o.a); const sq = .76 + .24 * o.z; x.scale(sq, 1); x.rotate(o.rot - o.a); x.drawImage(art, (o.k % 4) * T, Math.floor(o.k / 4) * T, T, T, -s / 2, -s / 2, s, s); x.restore(); x.restore(); }
+function shade(x) { const g = x.createRadialGradient(430, 400, 60, 500, 500, 392); g.addColorStop(0, 'rgba(255,220,200,.14)'); g.addColorStop(.5, 'rgba(0,0,0,0)'); g.addColorStop(1, hue === 'red' ? 'rgba(16,0,4,.62)' : 'rgba(70,16,20,.46)'); x.globalCompositeOperation = 'source-atop'; x.fillStyle = g; x.fillRect(0, 0, N, N); x.globalCompositeOperation = 'source-over'; }
+const layer = document.createElement('canvas'); layer.width = layer.height = N; const lx = layer.getContext('2d');
+function frame(now) {
+  raf = 0; const px = Math.round(cv.clientWidth * Math.min(2, devicePixelRatio || 1)); if (cv.width !== px) cv.width = cv.height = px;
+  tiltX += (aimX - tiltX) * .1; tiltY += (aimY - tiltY) * .1; const s = px / N, e = calm ? 1e6 : now - t0, eb = calm ? 1e6 : now - tb, art = dye(hue);
+  lx.setTransform(1, 0, 0, 1, 0, 0); lx.clearRect(0, 0, N, N);
+  for (let i = roses.length - 1; i >= 0; i--) { const o = roses[i], t = Math.min(1, Math.max(0, (e - o.d) / 460)); if (t > 0) { if (t >= 1 || t > .3) { lx.shadowColor = 'rgba(20,0,4,.5)'; lx.shadowBlur = 9; lx.shadowOffsetY = 3; } drawRose(lx, art, o, back(t)); } } lx.shadowColor = 'transparent'; shade(lx);
+  ctx.setTransform(s, 0, 0, s, 0, 0); ctx.clearRect(0, 0, N, N); ctx.drawImage(paper, 0, 0); ctx.drawImage(layer, 0, 0);
+  // the letter lies on the dome, so it bends and moves with it
+  for (const pass of [0, 1]) for (const o of buds) { const t = Math.min(1, Math.max(0, (eb - o.d) / 260)); if (t <= 0) continue; const z = 1.06 - (o.x * o.x + o.y * o.y) / 420000, x = 500 + o.x * (.98 + .05 * z) + tiltX * z * 20, y = 492 + o.y * (.98 + .05 * z) + tiltY * z * 20, w = o.s * back(t);
+    if (!pass) { ctx.fillStyle = 'rgba(22,0,4,.36)'; ctx.beginPath(); ctx.arc(x + 4, y + 7, w * .56, 0, 7); ctx.fill(); } else { ctx.save(); ctx.translate(x, y); ctx.rotate(o.rot); ctx.drawImage(budArt, o.k * B, 0, B, B, -w / 2, -w / 2, w, w); ctx.restore(); if (o.lit > .45) { ctx.fillStyle = 'rgba(255,255,250,.82)'; ctx.beginPath(); ctx.arc(x - w * .1, y - w * .14, w * .2, 0, 7); ctx.fill(); } } }
+  if (e < 1400 || eb < 1200 || Math.abs(aimX - tiltX) + Math.abs(aimY - tiltY) > .004) raf = requestAnimationFrame(frame);
+}
+const wake = () => { if (!raf && paper) raf = requestAnimationFrame(frame); };
+function say() {
+  const l = text.trim(), h = hue; cv.setAttribute('aria-label', `A round bouquet of ${h} roses${l ? ` with ${l} in white buds` : ''}`);
+  $('ask').href = 'mailto:personalizedstudio.flower@gmail.com?subject=' + encodeURIComponent('Quote for an initial bouquet') + '&body=' + encodeURIComponent(`Hi, I'd like a quote for a bouquet of ${h} roses${l ? ` with ${l} in white` : ''}.\n\nDay I need it:\nPickup or delivery:\nMy phone number:\n`);
+}
+$('letter').addEventListener('input', e => { const v = e.target.value.toUpperCase().replace(/[^A-ZÀ-Þ]/g, ''); const next = v.slice(-1); e.target.value = next; text = next; letter(); tb = performance.now(); say(); wake(); });
+$('letter').addEventListener('focus', e => e.target.select());
+$('hues').onclick = e => { const b = e.target.closest('button'); if (!b) return; hue = b.dataset.h; [...$('hues').children].forEach(x => x.setAttribute('aria-pressed', x === b)); paper = wrap(); t0 = performance.now(); tb = t0 + 520; say(); wake(); hedge(); };
+if (!calm) document.querySelector('.counter').addEventListener('pointermove', e => { if (e.pointerType !== 'mouse') return; const r = cv.getBoundingClientRect(); aimX = Math.max(-1, Math.min(1, (e.clientX - r.left - r.width / 2) / r.width * 1.4)); aimY = Math.max(-1, Math.min(1, (e.clientY - r.top - r.height / 2) / r.height * 1.4)); wake(); });
+/* a bank of roses under the week's cards */
+function hedge() { const h = $('hedge'), w = h.clientWidth, y = h.clientHeight, d = Math.min(2, devicePixelRatio || 1); if (!w || !sheet) return; h.width = w * d; h.height = y * d; const x = h.getContext('2d'), rnd = rand(21), art = dye(hue), s = Math.max(84, Math.min(136, w * .088)); x.scale(d, d); x.shadowColor = 'rgba(20,0,4,.6)'; x.shadowBlur = 8; let i = 0; for (let row = 0; row < 4; row++) for (let u = -s / 2 + (row % 2) * s * .3; u < w + s; u += s * .62) { const q = s * (.92 + rnd() * .2), v = y - s * .1 - (3 - row) * s * .4 + (rnd() - .5) * s * .24 + s * .1, k = i++ * 5 % 8; x.save(); x.translate(u + (rnd() - .5) * 12, Math.max(q * .52, v)); x.rotate(rnd() * 6.283); x.drawImage(art, (k % 4) * T, Math.floor(k / 4) * T, T, T, -q / 2, -q / 2, q, q); x.restore(); } }
+Promise.all([load('img/roses.webp'), load('img/buds.webp'), document.fonts.load('400 200px "Imperial Script"', 'R')]).then(([a, b]) => { sheet = a; budArt = b; plant(); letter(); paper = wrap(); t0 = performance.now() + 60; tb = t0 + 760; say(); wake(); hedge(); new ResizeObserver(() => { wake(); }).observe(cv); let hw = 0; new ResizeObserver(() => { if ($('hedge').clientWidth !== hw) { hw = $('hedge').clientWidth; hedge(); } }).observe($('hedge')); });
+})();
+</script>
+</body>
+</html>
