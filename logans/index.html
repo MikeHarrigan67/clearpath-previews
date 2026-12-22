@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Logans Sports Collectibles, Easton, PA</title>
+<meta name="description" content="Family-owned sports cards, autographs, helmets and die-cast cars in the Palmer Park Mall. Sign the ball, then come see the real ones.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+/* The mall sign: blue block letters on white over a black and yellow band, in a maple doorway. The first screen is the case under it. */
+:root{--blue:#1c3f9f;--ink:#101114;--yellow:#f5c62c;--maple:#c98a47;--white:#f7f7f4;--slab:"Alfa Slab One",Rockwell,serif;--pad:clamp(18px,4.4vw,76px)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;background:var(--ink)}
+body{font:400 20px/1.5 "Archivo Narrow",sans-serif;color:var(--white);background:var(--ink);overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}a{color:inherit;text-underline-offset:.2em}
+h1,h2{font:400 1em/1 var(--slab);text-wrap:balance}button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.hero{min-height:100svh;display:grid;grid-template-rows:auto 1fr;background:var(--ink)}
+.sign{background:linear-gradient(#fff,#e7e8ea);color:var(--ink);padding:10px var(--pad) 0;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:0 24px}
+.sign nav{display:flex;justify-content:flex-end;gap:22px;font-weight:700;font-size:18px}.sign>span{font-weight:700;font-size:18px}
+h1{grid-column:2;text-align:center;color:var(--blue)}
+h1 b{display:block;font-weight:400;font-size:clamp(58px,min(9vw,16svh),160px);line-height:.92;letter-spacing:.02em;-webkit-text-stroke:.012em #fff;filter:drop-shadow(.028em .028em 0 #0d2261) drop-shadow(.02em .03em .02em #0005)}
+.band{grid-column:1/-1;margin:8px calc(var(--pad)*-1) 0;background:var(--ink);color:var(--yellow);text-align:center;font:400 clamp(17px,2vw,34px)/1 var(--slab);padding:.42em 0 .5em;letter-spacing:.09em}
+/* glass case */
+.case{position:relative;overflow:hidden;min-height:480px;background:linear-gradient(90deg,#0000 0 4%,#ffffff0d 4% 13%,#0000 13% 16%,#ffffff08 16% 19%,#0000 19%),radial-gradient(70% 90% at 50% 0,#4d5a74,#1b2130 55%,#0d1018)}
+.case:before{content:"";position:absolute;left:0;right:0;bottom:0;height:24%;background:linear-gradient(#c5cad6,#6e7686 45%,#31384a);clip-path:polygon(7% 0,93% 0,100% 100%,0 100%)}
+.case:after{content:"";position:absolute;inset:0;pointer-events:none;border:clamp(8px,1vw,16px) solid var(--maple);border-top-width:6px;box-shadow:inset 0 0 0 2px #7a4b1c,inset 0 14px 40px #0008}
+#ball{position:absolute;left:50%;top:0;transform:translateX(-50%);height:100%;aspect-ratio:1;max-width:100%;touch-action:none;cursor:crosshair}
+.ask{position:absolute;z-index:2;left:var(--pad);top:clamp(26px,6vh,72px);width:min(24vw,340px)}.ask h2{font-size:clamp(30px,3.5vw,60px);color:#fff}.ask p{margin-top:12px}
+.pens{position:absolute;z-index:2;right:var(--pad);top:clamp(26px,6vh,72px);display:grid;gap:10px;width:min(20vw,230px)}
+.pens button{display:flex;align-items:center;gap:12px;min-height:48px;padding:8px 14px;background:#0e1220e6;border:2px solid #ffffff55;font-weight:700;cursor:pointer;text-align:left;transition:border-color .15s,transform .15s,background .15s}
+.pens button:active{transform:scale(.97)}.pens button[aria-pressed=true]{border-color:var(--yellow)}
+.pens i{width:34px;height:9px;border-radius:5px;background:var(--c);box-shadow:0 0 0 1.500px #fff9}.pens .act{background:var(--yellow);color:var(--ink);border-color:var(--yellow);justify-content:center}.pens .act+.act{background:none;color:#fff;border-color:#ffffff55}
+@media(hover:hover){.pens button:hover{border-color:#fff}}
+
+.door img{height:min(56.25vw,96vh);object-position:50% 40%}
+.stock{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);background:var(--blue)}
+.stock .t{padding:clamp(46px,6.4vw,116px) var(--pad);align-self:center}.stock h2{font-size:clamp(40px,5.2vw,96px)}.stock p{max-width:32em;margin-top:1.1em}
+.stock .hel{min-height:min(76vw,92vh)}.stock .hel img{object-position:40% 20%}
+/* checklist, like the back of a set card */
+.check{background:var(--maple);padding:clamp(40px,5.4vw,96px) var(--pad);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(28px,5vw,90px);align-items:center;color:var(--ink)}
+.check .pic{transform:rotate(-2deg);border:clamp(9px,1vw,16px) solid #fff;box-shadow:0 22px 30px #0005;aspect-ratio:4/5}.check .pic img{object-position:38% 50%}
+.back{background:#f4eddb;padding:clamp(20px,2.6vw,44px);border:3px solid var(--ink);box-shadow:0 22px 30px #0004}
+.back h2{font-size:clamp(32px,3.7vw,68px);color:var(--blue);padding-bottom:.35em;border-bottom:8px solid var(--yellow)}
+.back ul{list-style:none;padding:12px 0 0;columns:2;column-gap:34px}.back li{break-inside:avoid;padding:9px 0;border-bottom:1px solid #1011144d;font-weight:700;font-size:clamp(18px,1.5vw,25px);line-height:1.2}
+.back p{margin-top:18px}
+.cars{background:#0c0d10}.cars img{height:min(75vw,96vh);object-position:50% 62%}
+.cars p{padding:18px var(--pad) 24px;font-size:22px}
+/* the week as a line score */
+.visit{background:#17402b radial-gradient(#ffffff0a 1px,#0000 1.500px) 0 0/7px 7px;padding:clamp(46px,6vw,100px) var(--pad) clamp(50px,6vw,100px)}
+.visit h2{font-size:clamp(38px,5.2vw,96px)}.now{font-weight:700;font-size:24px;margin-top:10px;color:var(--yellow)}
+.score{width:100%;border-collapse:collapse;margin:clamp(24px,3vw,46px) 0;table-layout:fixed}
+.score th,.score td{border:3px solid #e9efe6;text-align:center;padding:clamp(8px,1.1vw,20px) 4px;font:400 clamp(17px,2.2vw,42px)/1.05 var(--slab)}
+.score thead th{font-size:clamp(14px,1.35vw,25px);background:#0f2f1f}.score tbody th{font-size:clamp(14px,1.35vw,25px)}
+.score .t{background:var(--yellow);color:var(--ink)}.score .no{color:#c9d8cc;font-size:clamp(14px,1.35vw,25px)}
+.info{display:flex;flex-wrap:wrap;gap:8px 44px;font-size:22px}
+footer{padding:20px var(--pad);font-size:16px;color:#b9bcc4}
+@media(max-width:800px){
+  .sign{grid-template-columns:minmax(0,1fr);padding:10px 16px 0}.sign>span{display:none}.sign nav{justify-content:space-between;order:-1}h1{grid-column:1}h1 b{font-size:18.6vw;margin-top:8px}.band{margin:6px -16px 0;font-size:5.2vw;letter-spacing:.04em}
+  .case{display:flex;flex-direction:column;padding:18px 18px 26px;min-height:0}.ask,.pens{position:relative;inset:auto;width:auto}.ask h2{font-size:9vw}.ask p{margin-top:4px;font-size:19px}
+  #ball{position:relative;left:auto;transform:none;width:100%;height:auto;align-self:center;margin:4px 0 0}.pens{grid-template-columns:repeat(3,1fr);gap:8px}.pens button{padding:8px;justify-content:center;gap:8px}.pens i{width:20px}.pens .act{grid-column:span 2}.pens .act+.act{grid-column:auto}
+  .case:before{height:36%}
+  .door img{height:78vw}.stock,.check{grid-template-columns:minmax(0,1fr)}.stock h2,.visit h2{font-size:11.6vw}.stock .hel{min-height:0;height:88vw}.back h2{font-size:10vw}.back li{font-size:19px}.back ul{column-gap:18px}.check .pic{aspect-ratio:1.05}
+  .cars img{height:92vw}
+  .score,.score tbody,.score tr,.score td{display:block}.score thead{display:none}.score{display:grid;grid-template-columns:repeat(2,1fr);border:0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero">
+  <div class="sign"><span data-now></span><h1><b>LOGANS</b></h1><nav aria-label="Contact"><a href="#visit">Hours and address</a><a href="tel:+16104384544">(610) 438-4544</a></nav><p class="band">SPORTS COLLECTIBLES</p></div>
+  <div class="case">
+    <div class="ask"><h2>Sign the ball</h2><p id="tip">Write your name on it with a finger or the mouse.</p></div>
+    <canvas id="ball" role="img" aria-label="A baseball on a stand that you can sign by drawing on it"></canvas>
+    <div class="pens" role="group" aria-label="Pen and ball">
+      <button type="button" data-c="#1d3ba8" aria-pressed="true" style="--c:#1d3ba8"><i></i>Blue</button><button type="button" data-c="#17171a" aria-pressed="false" style="--c:#17171a"><i></i>Black</button><button type="button" data-c="#b3202c" aria-pressed="false" style="--c:#b3202c"><i></i>Red</button>
+      <button type="button" class="act" id="save">Save the picture</button><button type="button" class="act" id="new">New ball</button></div>
+  </div>
+</section>
+
+<section class="door"><img src="img/entrance.jpg" width="1440" height="810" alt="The mall entrance: LOGANS in blue block letters over a maple doorway, walls of collectibles on both sides"></section>
+
+<section class="stock"><div class="t"><h2>Helmets to the ceiling</h2><p>Logans is a family-owned, woman-owned store in the Palmer Park Mall. The glass cases run the whole length of the room, so give yourself some time.</p><p>Google reviewers rate it 4.4 out of 5 across 138 reviews.</p><p>After a certain card or player? Call first and ask: <a href="tel:+16104384544">(610) 438-4544</a></p></div><div class="hel" data-m="reveal"><img src="img/helmets.jpg" width="1600" height="1200" alt="Rows of full-size and mini football helmets on glass shelves under hanging banners" loading="lazy"></div></section>
+
+<section class="check"><div class="pic"><img src="img/aisle.jpg" width="1200" height="1600" alt="A long glass case running down the side of the store" loading="lazy"></div>
+  <div class="back"><h2>Checklist</h2><ul><li>Sports cards</li><li>Card supplies</li><li>Licensed autographs</li><li>Framed pictures</li><li>Jerseys</li><li>Helmets</li><li>Caps</li><li>Figures</li><li>WWE</li><li>Die-cast cars</li></ul></div></section>
+
+<section class="cars"><img src="img/cars.jpg" width="1600" height="1200" alt="Three shelves of die-cast cars and trucks in a glass case, with framed photos above" loading="lazy"><p>Three shelves of die-cast, parked nose out.</p></section>
+
+<section class="visit" id="visit"><h2>This week's line score</h2><p class="now" data-now></p>
+  <table class="score" id="score"><caption hidden>Opening hours</caption></table>
+  <div class="info"><span>124 Palmer Park Mall, Easton, PA 18045</span><a href="https://www.google.com/maps/search/?api=1&query=Logans+Sports+Collectibles+124+Palmer+Park+Mall+Easton+PA+18045">Get directions</a><a href="tel:+16104384544">(610) 438-4544</a><a href="mailto:loganscollectibles@rcn.com">loganscollectibles@rcn.com</a></div></section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Logans Sports Collectibles site yet. Photos were posted on Google Maps. The ball is a drawing, and names and logos in the photos belong to their owners.</p></footer>
+<script>window.HOURS=[[[11,16]],null,[[11,19]],[[11,19]],'Call for hours','Call for hours',[[10,19]]] /* Sunday first */</script>
+<script src="hours.js"></script><script src="motion.js"></script>
+<script>
+// line score: one column a day, opening on the top row and closing on the bottom
+(() => { const D = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], t = document.getElementById('score'), H = window.HOURS, today = new Date(new Date().toLocaleString('en-US', {timeZone: 'America/New_York'})).getDay(), O = [1, 2, 3, 4, 5, 6, 0], h = x => (x % 12 || 12) + (x < 12 ? ' AM' : ' PM');
+  if (matchMedia('(max-width:800px)').matches) { t.innerHTML = '<caption hidden>Opening hours</caption><tbody style="display:contents">' + O.map(d => `<tr style="border:3px solid #e9efe6;margin:-1.500px;padding:10px 12px${d === today ? ';background:#f5c62c;color:#101114' : ''}${d ? '' : ';grid-column:span 2'}"><th scope="row" style="border:0;padding:0;display:block;text-align:left">${D[d]}</th><td style="border:0;padding:4px 0 0;text-align:left;font-size:19px">${Array.isArray(H[d]) ? h(H[d][0][0]) + ' to ' + h(H[d][0][1]) : H[d] || 'Closed'}</td></tr>`).join('') + '</tbody>'; return; }
+  const c = d => d === today ? ' class="t"' : '';
+  t.innerHTML = '<caption hidden>Opening hours</caption><thead><tr><td></td>' + O.map(d => `<th scope="col"${c(d)}>${D[d]}</th>`).join('') + '</tr></thead><tbody><tr><th scope="row">Open</th>' + O.map(d => Array.isArray(H[d]) ? `<td${c(d)}>${h(H[d][0][0])}</td>` : `<td rowspan="2" class="${d === today ? 't' : 'no'}">${H[d] || 'Closed'}</td>`).join('') + '</tr><tr><th scope="row">Close</th>' + O.map(d => Array.isArray(H[d]) ? `<td${c(d)}>${h(H[d][0][1])}</td>` : '').join('') + '</tr></tbody>';
+})();
+// The ball. Ink is kept as strokes on a unit disc, so it survives a resize, and it thins toward the edge where the leather turns away.
+const cv = document.getElementById('ball'), ctx = cv.getContext('2d'), tip = document.getElementById('tip'); let S = 0, base, pen = '#1d3ba8', ink = [], cur = null;
+const rnd = (s => () => (s = (s * 16807) % 2147483647) / 2147483647)(77);
+function geo() { return {x: S / 2, y: S * .452, r: S * .385}; }
+function build() { // everything but the ink, painted once per size
+  base = document.createElement('canvas'); base.width = base.height = S; const c = base.getContext('2d'), {x, y, r} = geo();
+  // clear stand and its shadow
+  c.save(); c.filter = `blur(${S * .014}px)`; c.fillStyle = '#05070daa'; c.beginPath(); c.ellipse(x, S * .925, r * .8, S * .026, 0, 0, 7); c.fill(); c.restore();
+  let g = c.createLinearGradient(0, S * .8, 0, S * .93); g.addColorStop(0, '#ffffff30'); g.addColorStop(.5, '#dfe8f59c'); g.addColorStop(1, '#8c97ab'); c.fillStyle = g; c.beginPath(); c.moveTo(x - r * .52, S * .79); c.quadraticCurveTo(x, S * .9, x + r * .52, S * .79); c.lineTo(x + r * .66, S * .925); c.lineTo(x - r * .66, S * .925); c.closePath(); c.fill(); c.strokeStyle = '#fff9'; c.lineWidth = S * .003; c.stroke();
+  // leather
+  c.save(); c.beginPath(); c.arc(x, y, r, 0, 7); c.clip(); g = c.createRadialGradient(x - r * .32, y - r * .42, r * .1, x, y, r * 1.04); g.addColorStop(0, '#fffefa'); g.addColorStop(.5, '#f6f1e5'); g.addColorStop(.8, '#d9d0bf'); g.addColorStop(1, '#8a8273'); c.fillStyle = g; c.fillRect(x - r, y - r, r * 2, r * 2);
+  for (let i = 0; i < 2600; i++) { const a = rnd() * 6.283, d = Math.sqrt(rnd()) * r; c.fillStyle = i % 2 ? '#6b5f4a14' : '#ffffff40'; c.beginPath(); c.arc(x + Math.cos(a) * d, y + Math.sin(a) * d, S * .0016 * (1 + rnd()), 0, 7); c.fill(); }
+  // two seams curving round the sweet spot, with paired red stitches
+  for (const s of [-1, 1]) { const ox = x + s * r * 1.42, R = r * 1.02, a0 = s < 0 ? -.86 : Math.PI - .86; c.strokeStyle = '#9d917c88'; c.lineWidth = r * .012; c.beginPath(); c.arc(ox, y, R, a0, a0 + 1.72); c.stroke();
+    for (let i = 0; i <= 25; i++) { const a = a0 + .06 + i * .0645, px = ox + Math.cos(a) * R, py = y + Math.sin(a) * R, dir = i < 13 ? 1 : 1; for (const k of [-1, 1]) { const l = r * .078, nx = Math.cos(a) * k, ny = Math.sin(a) * k, tx = -Math.sin(a) * dir, ty = Math.cos(a) * dir, sx = px + nx * r * .012, sy = py + ny * r * .012; c.lineCap = 'round'; c.strokeStyle = '#5a0d1255'; c.lineWidth = r * .03; c.beginPath(); c.moveTo(sx, sy + r * .012); c.lineTo(sx + nx * l + tx * l * .55 * -s, sy + ny * l + ty * l * .55 * -s + r * .012); c.stroke(); c.strokeStyle = '#c3202b'; c.lineWidth = r * .021; c.beginPath(); c.moveTo(sx, sy); c.lineTo(sx + nx * l + tx * l * .55 * -s, sy + ny * l + ty * l * .55 * -s); c.stroke(); } } }
+  c.restore();
+}
+function draw(target = ctx) { const {x, y, r} = geo(); target.clearRect(0, 0, S, S); target.drawImage(base, 0, 0); target.save(); target.beginPath(); target.arc(x, y, r, 0, 7); target.clip(); target.globalCompositeOperation = 'multiply'; target.lineCap = target.lineJoin = 'round';
+  for (const s of ink) { target.strokeStyle = target.fillStyle = s.c; const p = s.p; if (p.length === 1) { target.beginPath(); target.arc(x + p[0].x * r, y + p[0].y * r, r * .016, 0, 7); target.fill(); }
+    for (let i = 1; i < p.length; i++) { const a = p[i - 1], b = p[i], z = Math.sqrt(Math.max(.08, 1 - b.x * b.x - b.y * b.y)); target.lineWidth = r * b.w * (.45 + .55 * z); const m = p[i - 2] || a; target.beginPath(); target.moveTo(x + (m.x + a.x) / 2 * r, y + (m.y + a.y) / 2 * r); target.quadraticCurveTo(x + a.x * r, y + a.y * r, x + (a.x + b.x) / 2 * r, y + (a.y + b.y) / 2 * r); target.stroke(); } }
+  target.restore();
+  // case light on top of the ink
+  const g = target.createRadialGradient(x - r * .4, y - r * .55, 0, x - r * .4, y - r * .55, r * .5); g.addColorStop(0, '#ffffff8c'); g.addColorStop(1, '#ffffff00'); target.fillStyle = g; target.beginPath(); target.arc(x, y, r, 0, 7); target.fill();
+}
+const at = e => { const b = cv.getBoundingClientRect(), {x, y, r} = geo(), k = S / b.width; return {x: ((e.clientX - b.left) * k - x) / r, y: ((e.clientY - b.top) * k - y) / r}; };
+cv.addEventListener('pointerdown', e => { const p = at(e); if (Math.hypot(p.x, p.y) > 1) return; cv.setPointerCapture(e.pointerId); cur = {c: pen, p: [{...p, w: .03}]}; ink.push(cur); draw(); e.preventDefault(); });
+cv.addEventListener('pointermove', e => { if (!cur) return; for (const q of e.getCoalescedEvents ? (e.getCoalescedEvents().length ? e.getCoalescedEvents() : [e]) : [e]) { const p = at(q), l = cur.p.at(-1), d = Math.hypot(p.x - l.x, p.y - l.y); if (d < .006) continue; const w = Math.max(.017, .04 - d * .22); cur.p.push({...p, w: l.w * .7 + w * .3}); } draw(); });
+const end = () => { if (cur) { cur = null; tip.textContent = 'That one goes in the case. Save it, or take a new ball.'; } }; cv.addEventListener('pointerup', end); cv.addEventListener('pointercancel', end);
+document.querySelectorAll('[data-c]').forEach(b => b.onclick = () => { pen = b.dataset.c; document.querySelectorAll('[data-c]').forEach(x => x.setAttribute('aria-pressed', x === b)); });
+document.getElementById('new').onclick = () => { ink = []; draw(); tip.textContent = 'Fresh ball. Write your name on it with a finger or the mouse.'; };
+document.getElementById('save').onclick = () => { const c = document.createElement('canvas'); c.width = c.height = S; draw(c.getContext('2d')); const x = c.getContext('2d'); x.globalCompositeOperation = 'destination-over'; x.fillStyle = '#1b2130'; x.fillRect(0, 0, S, S); const a = document.createElement('a'); a.download = 'my-signed-ball.png'; a.href = c.toDataURL('image/png'); a.click(); tip.textContent = 'Saved to your downloads.'; };
+new ResizeObserver(() => { const n = Math.round(Math.min(cv.clientWidth, cv.clientHeight || 1e4) * Math.min(2, devicePixelRatio || 1)); if (n && Math.abs(n - S) > 2) { cv.width = cv.height = S = n; build(); draw(); } }).observe(cv);
+</script>
+</body>
+</html>
