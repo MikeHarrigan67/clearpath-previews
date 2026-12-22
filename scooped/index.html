@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Scooped Homemade Ice Cream, Media</title>
+<meta name="description" content="Homemade ice cream at 25 West State Street, Media. About 16 flavors on the board, vegan options and gluten free cones.">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{
+  --wall:#f3e4bb;     /* the cream wall behind the board */
+  --chalk:#1d1c1f;
+  --aqua:#8fd6da;     /* the S on their sign */
+  --awning:#0b7d84;
+  --waffle:#d39a4e;
+  --pink:#f58fa8;
+  --head:"Galindo","Arial Rounded MT Bold",sans-serif;
+  --hand:"Schoolbell","Comic Sans MS",cursive;
+  --pad:clamp(20px,4.400vw,84px);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wall);color:var(--chalk);font:400 20px/1.550 "Lexend",system-ui,sans-serif}
+main{overflow-x:clip}
+h1,h2,p,ul{margin:0}
+h1,h2{font-family:var(--head);font-weight:400;line-height:.98;text-wrap:balance}
+h2{font-size:clamp(46px,6.200vw,112px)}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration-thickness:2px;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:4px}
+button{font:inherit;color:inherit}
+:focus-visible{outline:4px solid var(--awning);outline-offset:3px;border-radius:4px}
+
+/* ---------- 1. the board and the tub ---------- */
+.hero{position:relative;height:max(680px,min(100svh,1060px));overflow:hidden;background:radial-gradient(70% 80% at 20% 10%,rgba(255,255,255,.6),transparent),var(--wall)}
+.freezer{position:absolute;right:0;top:0;bottom:0;width:47%;background:linear-gradient(90deg,#8b9698,#dfe6e7 3%,#fff 6%,#e9f1f2 60%,#cfdcde)}
+.freezer::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 46% at 50% 54%,rgba(120,190,200,.5),transparent)}
+#cv{position:absolute;right:0;top:0;width:58%;height:100%;touch-action:pan-y;cursor:none}
+.top{position:absolute;z-index:4;left:var(--pad);right:var(--pad);top:22px;display:flex;justify-content:space-between;gap:20px;font-weight:700;font-size:17.500px}
+.top nav{display:flex;gap:26px}.top a{padding:7px 0;margin:-7px 0}
+.hero h1{position:absolute;left:var(--pad);top:clamp(66px,10vh,104px);font-size:min(9.900vw,18vh,172px);line-height:.9;color:var(--aqua);-webkit-text-stroke:.09em var(--chalk);paint-order:stroke fill;letter-spacing:.01em;filter:drop-shadow(0 .035em 0 var(--chalk));z-index:2;pointer-events:none}
+.hero h1 small{display:block;width:max-content;font:700 .155em/1 "Lexend",sans-serif;background:var(--chalk);color:#fff;-webkit-text-stroke:0;letter-spacing:.01em;padding:.5em .9em .5em;border-radius:99px;margin:.55em 0 0 .3em}
+.rack{position:absolute;z-index:2;left:var(--pad);bottom:clamp(20px,3.600vh,40px);width:min(45vw,740px);list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.700vh,26px) 12px}
+.rack li{position:relative}
+.rack li::before,.rack li::after{content:"";position:absolute;top:-11px;width:7px;height:13px;border:2.500px solid #77756c;border-bottom:0;border-radius:6px 6px 0 0}
+.rack li::before{left:20%}.rack li::after{right:20%}
+.tile{width:100%;height:clamp(50px,9vh,92px);border:0;border-radius:3px;background:radial-gradient(80% 90% at 30% 20%,rgba(255,255,255,.12),transparent 60%),#1d1c1f;color:var(--c);font-family:var(--hand);font-size:clamp(19px,1.530vw,27px);line-height:.92;padding:3px 8px 0;cursor:pointer;box-shadow:0 6px 8px rgba(90,64,10,.38),inset 0 -3px 0 rgba(0,0,0,.6);transform-origin:50% -10px;transition:rotate .5s cubic-bezier(.3,2.400,.4,1),background .15s}
+.tile:hover{rotate:-2.500deg}.tile:active{rotate:3deg}
+.tile[aria-pressed=true]{background:#f8f4e8;color:#1d1c1f;box-shadow:0 6px 8px rgba(90,64,10,.38),inset 0 0 0 4px var(--c)}
+.say{position:absolute;z-index:3;right:var(--pad);bottom:clamp(20px,3.600vh,40px);display:flex;align-items:center;gap:14px}
+.say p{font-family:var(--hand);font-size:27px;line-height:1;text-align:right}
+.btn{border:0;background:var(--awning);color:#fff;font-weight:700;font-size:18px;line-height:1;padding:17px 22px;border-radius:99px;cursor:pointer;text-decoration:none;display:inline-block;transition:background .15s,translate .15s;white-space:nowrap}
+.btn:hover{background:#0a646a;translate:0 -2px}
+
+/* ---------- 2. Kyle ---------- */
+.kyle{background:var(--awning);color:#fff;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));position:relative}
+.kyle::before{content:"";position:absolute;z-index:2;left:0;right:0;top:-1px;height:34px;background:radial-gradient(circle at 50% 0,var(--wall) 30px,transparent 31px) 50% 0/72px 34px repeat-x}
+.kyle img{grid-column:8/13;width:100%;height:min(66vw,1080px);object-fit:cover;object-position:50% 66%}
+.kyle div{grid-column:1/8;grid-row:1;align-self:center;padding:90px clamp(26px,5vw,90px) 60px var(--pad)}
+.kyle p,.vin p{margin-top:24px;font-size:22px;max-width:25em}
+
+/* ---------- 3. the lower board ---------- */
+.more{padding:clamp(50px,6vw,100px) var(--pad)}
+.board{background:radial-gradient(60% 50% at 24% 20%,rgba(255,255,255,.09),transparent),radial-gradient(50% 60% at 82% 80%,rgba(255,255,255,.07),transparent),#1b1a1d;border:16px solid #e9e3e6;border-radius:4px;box-shadow:inset 0 0 0 2px #a8a0a5,0 18px 24px -6px rgba(90,64,10,.45);color:#fff;font-family:var(--hand);display:grid;grid-template-columns:.85fr 1.150fr 1fr;gap:20px clamp(24px,4vw,70px);padding:clamp(30px,3.600vw,60px) clamp(22px,3.600vw,64px) clamp(30px,3.600vw,56px)}
+.board h2{grid-column:1/-1;font-family:var(--hand);font-size:clamp(50px,6.800vw,118px);line-height:.9;color:#9be7c2;margin-bottom:.1em}
+.board h3{margin:0 0 8px;font-weight:400;font-size:clamp(31px,2.700vw,46px);line-height:1;text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:9px;padding-bottom:12px}
+.board ul{list-style:none;padding:0;font-size:clamp(26px,2vw,34px);line-height:1.260}
+.board .a{color:#f8a0b4}.board .a ul{color:#c8f08b}.board .b{color:#a7ecc6}.board .b ul{color:#f3a8e6}.board .c{color:#d9b0f2}.board .c ul{color:#9edcf4}
+.more .fine{margin-top:26px}
+
+/* ---------- 4. waffle and vinyl ---------- */
+.vin{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));background:#d9edec;align-items:end}
+.vin .v{grid-column:1/9;grid-row:1;width:100%;height:min(58vw,940px);object-fit:cover;object-position:40% 60%}
+.vin .w{grid-column:9/13;grid-row:1;align-self:start;width:100%;height:min(31vw,500px);object-fit:cover;object-position:50% 36%}
+.vin div{grid-column:9/13;grid-row:1;padding:0 var(--pad) clamp(30px,3vw,56px) clamp(22px,2.400vw,44px)}
+.vin h2{font-size:clamp(40px,4vw,72px)}.vin p{font-size:20px;margin-top:16px}
+
+/* ---------- 5. a week of pints ---------- */
+.visit{padding:clamp(60px,6.500vw,110px) var(--pad) 0;background:linear-gradient(var(--wall) 0 calc(100% - 74px),#b98544 calc(100% - 74px),#e0b373 calc(100% - 70px),#c48f4c)}
+.visit .h{display:grid;grid-template-columns:minmax(0,1.250fr) minmax(0,1fr);gap:24px clamp(30px,5vw,90px);align-items:end}
+.visit .now{text-wrap:balance;font:400 clamp(24px,2vw,34px)/1.200 var(--head);color:var(--awning);margin-bottom:8px}
+.visit .h a{font-weight:700;margin-right:20px;white-space:nowrap}
+.pints{list-style:none;padding:0 0 26px;margin:clamp(44px,5vw,84px) 0 0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:clamp(8px,1.100vw,20px)}
+.pints li{position:relative;aspect-ratio:.8;padding-top:22%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;isolation:isolate;filter:drop-shadow(0 12px 8px rgba(80,50,10,.4))}
+.pints li::before{content:"";position:absolute;z-index:-1;inset:12% 2% 0;clip-path:polygon(0 0,100% 0,90% 97%,86% 100%,14% 100%,10% 97%);background:linear-gradient(90deg,rgba(0,0,0,.2),transparent 18%,rgba(255,255,255,.35) 34%,transparent 52%,rgba(0,0,0,.24)),linear-gradient(#fffdf4 0 26%,var(--f) 26% 100%)}
+.pints li::after{content:"";position:absolute;z-index:-1;left:-1%;right:-1%;top:5%;height:12%;border-radius:7px;background:linear-gradient(90deg,rgba(0,0,0,.24),transparent 18%,rgba(255,255,255,.6) 34%,transparent 52%,rgba(0,0,0,.24)),#f3ede0;box-shadow:inset 0 -3px 0 rgba(0,0,0,.14)}
+.pints li:nth-child(1){--f:#c9c6bd}.pints li:nth-child(2){--f:#a8dcb6}.pints li:nth-child(3){--f:#f3a4b6}.pints li:nth-child(4){--f:#f2d56f}.pints li:nth-child(5){--f:#8fc9ee}.pints li:nth-child(6){--f:#c6afe2}.pints li:nth-child(7){--f:#f5ab62}
+.pints b{font:400 clamp(16px,1.500vw,26px)/1 var(--head)}
+.pints span{font-weight:700;font-size:clamp(16px,1.200vw,20px);line-height:1.200;margin-top:10px;text-wrap:balance;max-width:80%}
+.pints li.off{color:#6a675e}.pints li.today::after{background-color:var(--awning)}
+footer{background:var(--chalk);color:#d8d2c4;padding:26px var(--pad);font-size:16px}
+
+@media (max-width:860px){
+  body{font-size:19px}
+  .top{left:20px;right:20px;top:14px}.top [data-now]{display:none}.top nav{width:100%;justify-content:space-between}
+  .hero{height:max(700px,min(100svh,900px))}
+  .hero h1{font-size:20vw;top:58px;left:18px}.hero h1 small{font-size:.2em;margin:.5em 0 0 .3em}
+  .freezer{width:100%;top:auto;height:70%;background:linear-gradient(#8b9698,#dfe6e7 2%,#fff 4%,#dbe7e9)}
+  #cv{width:100%;left:0;height:100%}
+  .rack{left:0;right:0;width:auto;bottom:14px;display:flex;overflow-x:auto;gap:10px;padding:14px 16px 12px;scrollbar-width:none;background:linear-gradient(transparent,#f3e4bb 30%)}.rack::-webkit-scrollbar{display:none}
+  .rack li{flex:0 0 132px}.tile{height:62px;font-size:21px}
+  .say{left:20px;right:20px;bottom:118px;justify-content:space-between}.say p{text-align:left;font-size:24px}.btn{font-size:17px;padding:15px 18px}
+  .kyle img{grid-column:1/13;grid-row:1;height:112vw}.kyle div{grid-column:1/13;grid-row:2;padding:40px 20px 50px}.kyle p,.vin p{font-size:20px}
+  .more{padding:40px 12px 44px}.board{grid-template-columns:minmax(0,1fr);border-width:10px;padding:28px 20px 32px;gap:30px}.board h2{font-size:15.500vw}.more .fine{padding:0 8px}
+  .vin{grid-template-columns:minmax(0,1fr)}.vin .v,.vin .w,.vin div{grid-column:1;grid-row:auto}.vin .v{height:88vw}.vin .w{height:90vw;order:3}.vin div{padding:38px 20px 42px;order:2}.vin h2{font-size:44px}
+  .visit .h{grid-template-columns:minmax(0,1fr)}.pints{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 10px}.pints li:last-child{grid-column:2}.pints span{margin-top:7px}
+}
+@media (min-width:861px){.hero{height:max(600px,min(100svh,1060px))}}
+@media (min-width:861px) and (max-height:720px){.rack{row-gap:15px}.tile{height:46px;font-size:18px}}
+@media (min-width:861px) and (max-width:1150px){.say{width:38%;flex-direction:column;align-items:flex-end;gap:10px;bottom:16px}.tile{font-size:17px;padding:2px 3px 0}}
+@media (min-width:480px) and (max-width:860px){.hero h1{font-size:min(20vw,13vh,130px)}.hero h1 small{font-size:20px}}
+@media (max-width:860px) and (max-height:500px){.hero{height:560px}.hero h1{font-size:76px;top:52px}.hero h1 small{font-size:15px;width:min-content;border-radius:14px;line-height:1.25}.freezer{height:100%;width:62%;right:0}#cv{width:62%;left:auto}}
+@media (max-width:350px){.say p{font-size:20px}.top{font-size:15px;gap:10px}.top nav{gap:10px}.top a{white-space:nowrap}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero" id="hero">
+  <div class="freezer"></div>
+  <canvas id="cv" aria-hidden="true"></canvas>
+  <div class="top"><span data-now></span><nav aria-label="Contact"><a href="#visit">Hours and address</a><a href="tel:+14844454476">(484) 445-4476</a></nav></div>
+  <h1>Scooped<small>Homemade ice cream, Media</small></h1>
+  <ul class="rack" id="rack" aria-label="Flavors on the board"></ul>
+  <div class="say"><p id="say" aria-live="polite">Drag the scoop across</p><button class="btn" id="go" type="button">Scoop it for me</button></div>
+</section>
+
+<section class="kyle">
+  <div><h2>Kyle makes it himself</h2><p>He owns the shop and makes the ice cream. Reviewers say he remembers people, and once made up a flavor so a couple could find out if they were having a boy or a girl.</p><p>Lavender has its own following. There are vegan flavors and gluten free cones, too.</p></div>
+  <img src="img/cone.jpg" width="1200" height="1600" alt="A hand holding a waffle cone with a big blue scoop on top of a vanilla one" loading="lazy">
+</section>
+
+<section class="more">
+  <div class="board"><h2>Then what goes on it</h2>
+    <div class="a"><h3>Cones</h3><ul><li>Sugar</li><li>Cake</li><li>Waffle</li><li>Gluten free</li></ul></div>
+    <div class="b"><h3>Toppings and nuts</h3><ul><li>Crushed peanuts</li><li>Wet walnuts</li><li>Gummy bears</li><li>Chocolate caramel sea salt truffles</li><li>M&amp;Ms</li><li>Whipped cream</li><li>Rainbow or chocolate sprinkles</li></ul></div>
+    <div class="c"><h3>Fudges and sauces</h3><ul><li>Hot fudge</li><li>Chocolate</li><li>Caramel</li><li>Reese's peanut butter</li><li>Butterscotch</li><li>Marshmallow</li><li>Strawberry</li><li>Nutella</li></ul></div>
+  </div>
+  <p class="fine">We read the flavors and toppings from a photo of the shop's board. They change, so call <a href="tel:+14844454476">(484) 445-4476</a> if you're coming for one in particular.</p>
+</section>
+
+<section class="vin">
+  <img class="v" src="img/vinyl.jpg" width="1600" height="1200" alt="Wooden crates of records in front of the ice cream counter, under the Scooped sign" loading="lazy">
+  <img class="w" src="img/waffle.jpg" width="750" height="1334" alt="Chocolate ice cream melting into a sugar-dusted waffle" loading="lazy">
+  <div><h2>Dig while you eat</h2><p>A record shop trades vinyl in the same room, so there are crates to flip through. Scooped has 4.7 out of 5 from 326 Google reviews.</p></div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="h"><h2>On the trolley street</h2><div><p class="now" data-now></p><p>25 W State St, Media, PA 19063<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Scooped+Ice+Cream+25+W+State+St+Media+PA">Get directions</a><a href="tel:+14844454476">(484) 445-4476</a></p></div></div>
+  <ul class="pints" data-hours></ul>
+</section>
+</main>
+<footer>
+<p>Preview concept by Clearpath Web Design. Not the official Scooped Ice Cream site yet. Photos were posted on Google Maps. The tub at the top is a drawing.</p>
+</footer>
+<script>window.HOURS=[[[12,21]],null,[[12,21]],[[12,21]],'Call for hours','Call for hours',[[12,21.5]]] /* Sunday first */</script>
+<script src="hours.js"></script>
+<script>
+/* A tub of ice cream you can scoop. The surface is a height map that is lit again wherever the scoop has been. */
+(() => {
+const $ = id => document.getElementById(id), cv = $('cv'), g = cv.getContext('2d'), calm = matchMedia('(prefers-reduced-motion:reduce)').matches, TAU = Math.PI * 2;
+const SPRINKLES = ['#e8344a', '#2f9be0', '#f6c62e', '#38b36a', '#f07fc0'];
+// name, chalk colour, ice cream colour, swirl colour, bits, how many bits
+const F = [['Vanilla', '#fff', '#f8e9bf'], ['Mint chip', '#b8ecc0', '#bde8c9', 0, ['#3b2216'], 90], ['Chocolate', '#f39aa8', '#6d4029'], ['Cookie monster', '#8ec9f5', '#3a9bdb', 0, ['#4f301d', '#d0a468'], 80], ['Birthday cake', '#f5a3c0', '#f8e6dc', 0, SPRINKLES, 150], ['Black raspberry chip', '#d9b8f0', '#a96ba2', 0, ['#331c18'], 90], ['Vanilla caramel sea salt', '#fff', '#f7e6bd', '#b96f22'], ['Strawberry', '#f7cf7c', '#f4aab1', 0, ['#cb3c4e', '#e0636f'], 70], ['Banana', '#d8ea7c', '#f4de94'], ['Cotton candy', '#f7a9cd', '#f5b5d3', '#93d2ef'], ['Lavender', '#cdb4f2', '#c6b4e0'], ['Twix', '#ef8f8a', '#dfb277', '#8b4a21', ['#5c331b', '#e0b872'], 60], ['Blueberry pie', '#8fc0f7', '#a9a7d8', '#4a3b90', ['#cfa468'], 60], ['Orange creamsicle', '#f8b565', '#f7ab60', '#fdf0d8'], ['Cherry vanilla', '#f58a90', '#f9ead6', 0, ['#a81732', '#8b1028'], 48], ['Chocolate pecan', '#cfa6e8', '#70422b', 0, ['#bd7f45', '#96582a'], 70]];
+const N = 360, h = new Float32Array(N * N), base = new Float32Array(N * N), col = new Uint8ClampedArray(N * N * 3), tub = document.createElement('canvas'); tub.width = tub.height = N; const tx = tub.getContext('2d', {willReadFrequently: true}), pix = tx.createImageData(N, N);
+let W, H, D, phone, cx, cy, R, cup, cur = 10, seed = 7, fill = 0, scoops = [], raf = 0, fly = null, hand = {x: 0, y: 0, a: -.4, on: false}, last = null, auto = null, shown = 0;
+const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647, clamp = (v, a, b) => v < a ? a : v > b ? b : v, hex = c => c.length === 4 ? [...c.slice(1)].map(q => parseInt(q + q, 16)) : [1, 3, 5].map(i => parseInt(c.substr(i, 2), 16));
+// smooth noise, sampled from a small random grid
+const grid = Float32Array.from({length: 4096}, () => rnd()); const nz = (x, y) => { const X = Math.floor(x), Y = Math.floor(y), a = x - X, b = y - Y, u = a * a * (3 - 2 * a), v = b * b * (3 - 2 * b), q = (i, j) => grid[((i & 63) + (j & 63) * 64)]; return (q(X, Y) * (1 - u) + q(X + 1, Y) * u) * (1 - v) + (q(X, Y + 1) * (1 - u) + q(X + 1, Y + 1) * u) * v; };
+
+function paint(k, out, n, ball) { // colour of the ice cream before light
+  const f = F[k], a = hex(f[2]), b = f[3] ? hex(f[3]) : null;
+  for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) { const i = (y * n + x) * 3; let t = 0; const u = x / n * (ball ? 5 : 11), v = y / n * (ball ? 5 : 11); if (b) { const w = Math.abs(Math.sin(u * .9 + nz(u * .8, v * .8) * 5 + v * .35)); t = clamp((w - .74) * 5, 0, 1); } const m = (nz(u * 7, v * 7) - .5) * 9; for (let c = 0; c < 3; c++) out[i + c] = a[c] * (1 - t) + (b ? b[c] * t : 0) + m; }
+  if (f[4]) for (let q = 0, m = ball ? f[5] * .32 : f[5]; q < m; q++) { const c = hex(f[4][rnd() * f[4].length | 0]), px = rnd() * n, py = rnd() * n, r = (f[4] === SPRINKLES ? 1.5 : 2 + rnd() * 3) * (ball ? n / 170 : 1), an = rnd() * 3.1, len = f[4] === SPRINKLES ? 4.5 : 1.2 + rnd() * .9; for (let yy = -r * 5 | 0; yy <= r * 5; yy++) for (let xx = -r * 5 | 0; xx <= r * 5; xx++) { const e = (xx * Math.cos(an) + yy * Math.sin(an)) / len, o = -xx * Math.sin(an) + yy * Math.cos(an), X = px + xx | 0, Y = py + yy | 0; if (e * e + o * o < r * r && X >= 0 && Y >= 0 && X < n && Y < n) { const i = (Y * n + X) * 3; out[i] = c[0]; out[i + 1] = c[1]; out[i + 2] = c[2]; } } }
+}
+function light(x0, y0, x1, y1) { // relight one patch of the tub
+  x0 = clamp(x0 | 0, 1, N - 2); y0 = clamp(y0 | 0, 1, N - 2); x1 = clamp(x1 | 0, 1, N - 2); y1 = clamp(y1 | 0, 1, N - 2); const d = pix.data;
+  for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) { const i = y * N + x, dx = h[i - 1] - h[i + 1], dy = h[i - N] - h[i + N], k = 1 / Math.sqrt(dx * dx + dy * dy + 1.2), l = (-dx * .5 - dy * .62 + .74) * k, occ = clamp(1 + (h[i] - base[i]) * .022, .68, 1.05), s = Math.pow(clamp((-dx * .36 - dy * .46 + 1) * k * .92, 0, 1), 26) * 34, b0 = (.42 + clamp(l, 0, 1.3) * .74) * occ, b = Math.max(.6, b0), j = i * 4, c = i * 3; d[j] = col[c] * b + s; d[j + 1] = col[c + 1] * (b * .985) + s; d[j + 2] = col[c + 2] * (b * .97 + .03) + s; d[j + 3] = 255; }
+  tx.putImageData(pix, 0, 0, x0, y0, x1 - x0 + 1, y1 - y0 + 1);
+}
+function smooth() { for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) { const u = x / N, v = y / N; h[y * N + x] = base[y * N + x] = nz(u * 5, v * 5) * 9 + nz(u * 17, v * 23) * 3.2 + nz(u * 60, v * 60) * 1.5 + nz(u * 140, v * 140) * .8 + Math.sin(v * 34 + nz(u * 3, v * 3) * 9) * 1.1; } }
+function balls(k) { // the round scoop, lit the same way
+  const n = 190, c = document.createElement('canvas'); c.width = c.height = n; const x = c.getContext('2d'), im = x.createImageData(n, n), out = new Uint8ClampedArray(n * n * 3); paint(k, out, n, true); const hh = new Float32Array(n * n), r0 = n * .43;
+  for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) { const dx = i - n / 2, dy = j - n * .47, a = Math.atan2(dy, dx), low = clamp(dy / r0, 0, 1), rr = r0 * (1 + (nz(a * 5 + 20, 3) - .5) * .09 + low * low * nz(a * 9 + 40, 8) * .16), d = Math.hypot(dx, dy) / rr; hh[j * n + i] = d < 1 ? Math.sqrt(1 - d * d) * r0 * .9 + nz(i * .16, j * .1) * 5 + nz(i * .5, j * .5) * 2.4 + Math.sin(j * .3 + nz(i * .04, j * .04) * 8) * 1.3 : -1; }
+  for (let j = 1; j < n - 1; j++) for (let i = 1; i < n - 1; i++) { const q = j * n + i; if (hh[q] < 0) continue; const L = hh[q - 1] < 0 ? hh[q] - 3 : hh[q - 1], Rr = hh[q + 1] < 0 ? hh[q] - 3 : hh[q + 1], U = hh[q - n] < 0 ? hh[q] - 3 : hh[q - n], B = hh[q + n] < 0 ? hh[q] - 3 : hh[q + n], dx = L - Rr, dy = U - B, k2 = 1 / Math.sqrt(dx * dx + dy * dy + 2), l = clamp((-dx * .5 - dy * .7 + 1) * k2, 0, 1.2), s = Math.pow(clamp((-dx * .4 - dy * .6 + 1.2) * k2 * .9, 0, 1), 20) * 30, b = .44 + l * .66, p = q * 4; im.data[p] = out[q * 3] * b + s; im.data[p + 1] = out[q * 3 + 1] * b * .985 + s; im.data[p + 2] = out[q * 3 + 2] * b * .97 + s; im.data[p + 3] = Math.min(255, hh[q] * 28); }
+  x.putImageData(im, 0, 0); return c;
+}
+const ballOf = {}; const ball = k => ballOf[k] || (ballOf[k] = balls(k));
+
+function layout() {
+  const r = cv.getBoundingClientRect(); W = r.width; H = r.height; D = Math.min(2, devicePixelRatio || 1); cv.width = W * D; cv.height = H * D; phone = innerWidth < 861;
+  if (phone) { R = Math.min(W * .435, H * .25); cx = W * .47; cy = H * .475; cup = {x: W * .845, y: H * .69, s: W * .23}; } else { R = Math.min(W * .37, H * .385, (H - 150) / 2.23); cx = W * .555; cy = H * .5 - 16; cup = {x: W - Math.max(70, W * .13), y: H * (innerWidth < 1151 ? .7 : .785), s: Math.min(W * .19, H * .165, 150)}; }
+  if (!hand.on) { hand.x = cx - R * .55; hand.y = cy - R * .28; }
+}
+/* carve along the path; what comes off piles up in the scoop */
+function carve(ax, ay, bx, by) {
+  const m = N / (R * 2), q = R * .245 * m, X0 = (ax - cx + R) * m, Y0 = (ay - cy + R) * m, X1 = (bx - cx + R) * m, Y1 = (by - cy + R) * m, L = Math.hypot(X1 - X0, Y1 - Y0); if (L < .5) return; const steps = Math.ceil(L / 3), ux = (X1 - X0) / L, uy = (Y1 - Y0) / L;
+  for (let s = 1; s <= steps; s++) { const px = X0 + (X1 - X0) * s / steps, py = Y0 + (Y1 - Y0) * s / steps, dr = Math.hypot(px - N / 2, py - N / 2); if (dr > N / 2 - q * .7) continue;
+    for (let y = Math.max(1, py - q * 1.4 | 0); y < Math.min(N - 1, py + q * 1.4); y++) for (let x = Math.max(1, px - q * 1.4 | 0); x < Math.min(N - 1, px + q * 1.4); x++) { const dx = x - px, dy = y - py, d = Math.hypot(dx, dy) / q, i = y * N + x; if (d < 1) { const side = -dx * uy + dy * ux, t = base[i] - (1 - d * d) * 19 + (nz(side * .22, 4) - .5) * 5 + (nz((x * ux + y * uy) * .12, side * .3) - .5) * 5; if (t < h[i]) h[i] = Math.max(t, base[i] - 28); } else if (d < 1.34) { const t = base[i] + Math.sin((d - 1) / .34 * Math.PI) * 7 * (.45 + nz(x * .14, y * .14)); if (h[i] >= base[i] - 2 && t > h[i]) h[i] += (t - h[i]) * .3; } }
+    fill = Math.min(1, fill + L / steps / (N * .8)); }
+  light(Math.min(X0, X1) - q * 1.5, Math.min(Y0, Y1) - q * 1.5, Math.max(X0, X1) + q * 1.5, Math.max(Y0, Y1) + q * 1.5);
+}
+function spoon(x, y, a, k) { // the scoop itself, seen from above
+  const r = R * .245; g.save(); g.translate(x, y); g.rotate(a); g.shadowColor = 'rgba(20,40,50,.45)'; g.shadowBlur = 18 * D; g.shadowOffsetX = 10 * D; g.shadowOffsetY = 16 * D;
+  let l = g.createLinearGradient(0, -r * .22, 0, r * .22); l.addColorStop(0, '#7b878b'); l.addColorStop(.3, '#fbfdfd'); l.addColorStop(.55, '#9caab0'); l.addColorStop(1, '#4f5a5f'); g.fillStyle = l; g.beginPath(); g.roundRect(r * .8, -r * .15, r * 1.5, r * .3, r * .1); g.fill();
+  l = g.createLinearGradient(0, -r * .32, 0, r * .32); l.addColorStop(0, '#0d9aa2'); l.addColorStop(.35, '#4fd0d5'); l.addColorStop(1, '#06545a'); g.fillStyle = l; g.beginPath(); g.roundRect(r * 2.1, -r * .3, r * 2.5, r * .6, r * .28); g.fill(); g.shadowColor = 'transparent';
+  l = g.createLinearGradient(-r, -r, r, r); l.addColorStop(0, '#fff'); l.addColorStop(.35, '#a9b6ba'); l.addColorStop(.6, '#f4f8f8'); l.addColorStop(1, '#5e6a6e'); g.fillStyle = l; g.beginPath(); g.arc(0, 0, r * 1.08, 0, 7); g.fill(); l = g.createRadialGradient(r * .25, r * .3, r * .1, 0, 0, r); l.addColorStop(0, '#dfe7e9'); l.addColorStop(.7, '#8b979b'); l.addColorStop(1, '#596468'); g.fillStyle = l; g.beginPath(); g.arc(0, 0, r * .95, 0, 7); g.fill();
+  if (k > .04) { const s = r * (.7 + k * 1.5); g.rotate(-a); g.shadowColor = 'rgba(30,20,10,.4)'; g.shadowBlur = 8 * D; g.shadowOffsetX = 2 * D; g.shadowOffsetY = 4 * D; g.drawImage(ball(cur), -s / 2 * 1.05, -s / 2 * 1.05, s * 1.05, s * 1.05); } g.restore();
+}
+function dish() { const {x, y, s} = cup, b = s * .8; g.save(); g.shadowColor = 'rgba(20,40,50,.4)'; g.shadowBlur = 16 * D; g.shadowOffsetY = 9 * D; g.fillStyle = '#e9e2d0'; g.beginPath(); g.ellipse(x, y + s * .5, s * .36, s * .1, 0, 0, 7); g.fill(); g.shadowColor = 'transparent'; g.fillStyle = '#c9bfa6'; g.beginPath(); g.ellipse(x, y, s * .56, s * .16, 0, 0, 7); g.fill();
+  const at = [[-.21, -.14], [.21, -.16], [0, -.5]]; scoops.forEach((k, i) => { const [dx, dy] = at[i]; g.shadowColor = 'rgba(30,20,10,.35)'; g.shadowBlur = 7 * D; g.shadowOffsetY = 3 * D; g.drawImage(ball(k), x + dx * s - b * .37, y + dy * s - b * .4, b * .74, b * .74); }); g.shadowColor = 'transparent';
+  const l = g.createLinearGradient(x - s * .56, 0, x + s * .56, 0); l.addColorStop(0, '#0a6a70'); l.addColorStop(.3, '#23aab0'); l.addColorStop(1, '#075157'); g.fillStyle = l; g.beginPath(); g.moveTo(x - s * .56, y); g.quadraticCurveTo(x, y + s * .3, x + s * .56, y); g.lineTo(x + s * .37, y + s * .48); g.quadraticCurveTo(x, y + s * .62, x - s * .37, y + s * .48); g.closePath(); g.fill(); g.strokeStyle = '#fffaf0'; g.lineWidth = s * .035; g.beginPath(); g.moveTo(x - s * .56, y); g.quadraticCurveTo(x, y + s * .3, x + s * .56, y); g.stroke(); g.restore(); }
+function draw(now) {
+  raf = 0; let busy = false; g.setTransform(D, 0, 0, D, 0, 0); g.clearRect(0, 0, W, H);
+  if (auto) { busy = true; const t = clamp((now - auto.t) / 900, 0, 1), e = t * t * (3 - 2 * t), x = cx - R * .62 + e * R * 1.2, y = cy + auto.y * R + Math.sin(e * 3) * R * .1; carve(hand.x, hand.y, x, y); hand.x = x; hand.y = y; if (t >= 1) { fill = 1; auto = null; full(); } }
+  // cardboard tub
+  g.save(); g.shadowColor = 'rgba(20,50,60,.5)'; g.shadowBlur = 40 * D; g.shadowOffsetY = 26 * D; g.fillStyle = '#d9c7a0'; g.beginPath(); g.arc(cx, cy, R * 1.115, 0, 7); g.fill(); g.restore(); let l = g.createLinearGradient(cx - R, cy - R, cx + R, cy + R); l.addColorStop(0, '#fffaf0'); l.addColorStop(.5, '#e4d5b2'); l.addColorStop(1, '#b59c6d'); g.fillStyle = l; g.beginPath(); g.arc(cx, cy, R * 1.115, 0, 7); g.fill(); g.fillStyle = '#8d7a55'; g.beginPath(); g.arc(cx, cy, R * 1.045, 0, 7); g.fill();
+  g.save(); g.beginPath(); g.arc(cx, cy, R * 1.02, 0, 7); g.clip(); g.imageSmoothingQuality = 'high'; g.drawImage(tub, cx - R * 1.03, cy - R * 1.03, R * 2.06, R * 2.06); l = g.createRadialGradient(cx + R * .06, cy + R * .08, R * .82, cx, cy, R * 1.03); l.addColorStop(0, 'rgba(50,30,10,0)'); l.addColorStop(1, 'rgba(50,30,10,.42)'); g.fillStyle = l; g.fillRect(cx - R * 1.1, cy - R * 1.1, R * 2.2, R * 2.2); g.restore();
+  dish();
+  if (fly) { const t = clamp((now - fly.t) / 460, 0, 1), e = 1 - Math.pow(1 - t, 2), x = fly.x + (cup.x - fly.x) * e, y = fly.y + (cup.y - cup.s * .35 - fly.y) * e - Math.sin(t * Math.PI) * R * .5, s = R * .54 + (cup.s * .6 - R * .54) * e; g.save(); g.shadowColor = 'rgba(30,20,10,.35)'; g.shadowBlur = 14 * D; g.shadowOffsetY = 12 * D; g.drawImage(ball(fly.k), x - s / 2, y - s / 2, s, s); g.restore(); if (t >= 1) { scoops.push(fly.k); fly = null; tell(); } busy = true; }
+  shown += (fill - shown) * .4; if (Math.abs(fill - shown) > .01) busy = true; spoon(hand.x, hand.y, hand.a, shown); if (busy) wake();
+}
+const wake = () => { if (!raf) raf = requestAnimationFrame(draw); };
+const say = t => $('say').textContent = t;
+function tell() { const n = scoops.length; say(n === 3 ? 'That dish is full' : n + (n > 1 ? ' scoops' : ' scoop') + ', pick another'); $('go').textContent = n === 3 ? 'New dish' : 'Scoop it for me'; }
+function full() { if (scoops.length >= 3 || fly) return; if (calm) { scoops.push(cur); tell(); } else fly = {t: performance.now(), x: hand.x, y: hand.y, k: cur}; fill = shown = 0; last = null; wake(); }
+function flavor(k) { cur = k; seed = 100 + k; fill = shown = 0; smooth(); paint(k, col, N, false); light(1, 1, N, N); bs.forEach((b, i) => b.setAttribute('aria-pressed', i === k)); wake(); }
+const bs = F.map(([n, c], k) => { const li = document.createElement('li'), b = document.createElement('button'); b.type = 'button'; b.className = 'tile'; b.textContent = n; b.style.setProperty('--c', c); b.onclick = () => { if (auto) return; flavor(k); say(n); }; li.append(b); $('rack').append(li); return b; });
+$('go').onclick = () => { if (auto || fly) return; if (scoops.length >= 3) { scoops = []; flavor(cur); say('Drag the scoop across'); $('go').textContent = 'Scoop it for me'; return; } const y = [-.3, .28, 0][scoops.length]; hand.x = cx - R * .62; hand.y = cy + y * R; if (calm) { carve(hand.x, hand.y, cx + R * .58, hand.y); hand.x = cx + R * .58; full(); } else auto = {t: performance.now(), y}; wake(); };
+const at = e => { const r = cv.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; }, inside = (x, y) => Math.hypot(x - cx, y - cy) < R * 1.1;
+cv.addEventListener('pointerdown', e => { const [x, y] = at(e); if (auto || !inside(x, y)) return; if (scoops.length >= 3) return say('Start a new dish'); hand.on = true; hand.x = x; hand.y = y; last = [x, y]; wake(); });
+addEventListener('pointermove', e => { const [x, y] = at(e); if (e.pointerType === 'mouse') cv.style.cursor = inside(x, y) ? 'none' : 'default'; if (auto) return; if (!last) { if (e.pointerType === 'mouse' && inside(x, y)) { hand.x = x; hand.y = y; wake(); } return; } const d = Math.hypot(x - cx, y - cy), lim = R * .8, px = d > lim ? cx + (x - cx) / d * lim : x, py = d > lim ? cy + (y - cy) / d * lim : y; const want = clamp((px - hand.x) * -.012, -.35, .35) - .4; hand.a += (want - hand.a) * .2; carve(hand.x, hand.y, px, py); hand.x = px; hand.y = py; if (fill >= 1) full(); wake(); });
+const up = () => { last = null; hand.on = false; }; addEventListener('pointerup', up); addEventListener('pointercancel', up);
+layout(); flavor(10); const mm = R; carve(cx - mm * .55, cy - mm * .28, cx + mm * .1, cy - mm * .36); hand.x = cx + mm * .1; hand.y = cy - mm * .36; fill = shown = .55; draw(performance.now()); let w0 = W, h0 = H;
+new ResizeObserver(() => { const r = cv.getBoundingClientRect(); if (Math.abs(r.width - w0) > 1 || Math.abs(r.height - h0) > 90) { layout(); w0 = W; h0 = H; hand.x = cx; hand.y = cy; wake(); } }).observe(cv);
+})();
+</script>
+</body>
+</html>
