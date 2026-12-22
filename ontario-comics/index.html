@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ontario Street Comics, Philadelphia: back issues, graphic novels, figures and cards</title>
+<meta name="description" content="Comic shop at 2235 E Ontario St, Philadelphia, since 1989. Many thousands of back issues, graphic novels, action figures, statues, gaming and trading cards. Open seven days. (215) 288-7338.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+:root{--card:#B98A56;--white:#ECEBE6;--blue:#1F4F96;--red:#D3222A;--conc:#55585A;--ink:#16181B;--out:cubic-bezier(.23,1,.32,1);--pad:clamp(20px,3.4vw,56px);
+--disp:"Big Shoulders Display",Impact,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{font:400 18px/1.55 "Libre Franklin",Arial,sans-serif;color:var(--ink);background:var(--white);overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:2px}
+h1,h2,h3{font-family:var(--disp);font-weight:900;text-transform:uppercase;line-height:.92;letter-spacing:-.005em;text-wrap:balance}
+h2{font-size:clamp(3rem,6.4vw,6.2rem)}
+p{max-width:58ch;text-wrap:pretty}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 22px;border:0;border-radius:4px;font:700 17px/1.2 "Libre Franklin",Arial,sans-serif;text-decoration:none;cursor:pointer;background:var(--red);color:#fff;transition:transform .16s var(--out),background-color .16s;touch-action:manipulation}
+.btn:active{transform:scale(.97)}
+.btn.inky{background:var(--ink)}
+.btn.line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+@media(hover:hover) and (pointer:fine){.btn:hover{background:#b0161d}.btn.inky:hover{background:#30343a}.btn.line:hover{background:var(--ink);color:#fff}}
+.skip{position:absolute;left:-999px;top:8px;z-index:60;background:#fff;padding:10px 16px}.skip:focus{left:8px}
+.m-progress{background:var(--red)}
+.board{background-color:var(--card);background-image:var(--kraft)}
+
+/* ---------- the counter ---------- */
+.counter{position:relative;height:100svh;min-height:680px;max-height:1180px;overflow:hidden;background-color:#bd8f5b;color:var(--ink);user-select:none;-webkit-user-select:none}
+.counter>canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.topline{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:16px var(--pad) 0}
+.topline p{font-weight:700;font-size:clamp(17px,1.45vw,21px);line-height:1.3}
+.name{position:relative;z-index:2;padding:0 var(--pad);font-size:10.3vw;line-height:.84;letter-spacing:-.004em;margin-top:.06em;white-space:nowrap;color:#1b1511}
+.bench{position:absolute;inset:0;z-index:3;pointer-events:none}
+#boxF{position:absolute;inset:0;width:100%;height:100%}
+#pack,.pc{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
+#pack{z-index:5}
+.lay{position:absolute;inset:0;border-radius:3px}
+.lay canvas,.pc canvas{position:absolute;inset:0;width:100%;height:100%;border-radius:2px}
+.sh{position:absolute;inset:3px;border-radius:3px;background:rgba(30,17,6,.5);box-shadow:0 0 18px 6px rgba(30,17,6,.5);opacity:.6}
+#sBack{z-index:1;background:rgba(255,255,255,.17);box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
+#board{z-index:3}#comic{z-index:4}
+.pc.over{z-index:8!important}
+#sFront{z-index:5;overflow:hidden}
+#sRear{z-index:5;overflow:hidden;display:none}
+.rear #sRear{display:block}.rear #board,.rear #comic,.rear #sFront{visibility:hidden}
+.gl{position:absolute;top:-20%;height:140%;left:-100%;width:300%;pointer-events:none;background:linear-gradient(107deg,transparent 40%,rgba(255,255,255,.05) 41%,rgba(255,255,255,.46) 43%,rgba(255,255,255,.4) 46%,rgba(255,255,255,.04) 47.5%,rgba(255,255,255,.04) 48.5%,rgba(255,255,255,.3) 50%,rgba(255,255,255,.24) 51.6%,transparent 53%)}
+#flap{position:absolute;left:0;right:0;z-index:6;transform-origin:50% 100%}
+#flap canvas{position:absolute;inset:0;width:100%;height:100%}
+#tape{position:absolute;left:17%;right:17%;background:rgba(240,214,138,.72);box-shadow:0 0 0 1px rgba(120,84,20,.25);overflow:hidden}
+#tape::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.25) 0 2px,transparent 2px 7px)}
+#wet{position:absolute;inset:0;transform-origin:0 0;transform:scaleX(0);background:linear-gradient(#e2b95a,#c9983a 55%,#dfb863)}
+#fsh{position:absolute;left:1%;right:1%;top:0;z-index:5;background:linear-gradient(rgba(20,20,30,.42),transparent);opacity:0}
+#done{position:absolute;left:0;top:0;padding:.06em .22em .1em;border:.07em solid;color:#8f1b22;font:900 80px/.95 var(--disp);text-transform:uppercase;text-align:center;white-space:nowrap;opacity:0;transition:opacity .12s,scale .22s var(--out);scale:1.5;rotate:-5deg}
+#done.on{opacity:.86;scale:1}
+.fly .bench{z-index:5}
+@media(prefers-reduced-motion:reduce){#done{transition:none}}
+#grab{position:absolute;left:0;top:0;pointer-events:auto;touch-action:none;cursor:grab;z-index:12;border-radius:8px}
+#grab.held{cursor:grabbing}
+#grab[hidden]{display:none}
+.slip{position:absolute;z-index:4;left:var(--pad);bottom:22px;width:min(66vw,960px);display:flex;align-items:center;gap:22px;background:#f7f6f1;padding:12px 14px 12px 22px;box-shadow:0 1px 0 rgba(255,255,255,.8) inset,0 2px 3px rgba(50,28,8,.4),0 8px 18px rgba(50,28,8,.25);border-radius:3px}
+.slip p{flex:1;font:700 clamp(21px,1.9vw,28px)/1.1 var(--disp);letter-spacing:.005em}
+.ticks{display:flex;gap:6px;list-style:none;padding:0}
+.ticks li{width:20px;height:20px;border:2px solid var(--ink);border-radius:2px;position:relative}
+.ticks li.on::after{content:"";position:absolute;left:4px;top:-4px;width:7px;height:14px;border:solid var(--red);border-width:0 4px 4px 0;transform:rotate(40deg)}
+.slip .btn{min-width:196px;flex:none}
+.btn[aria-disabled=true]{opacity:.62}
+
+/* ---------- aisle ---------- */
+.aisle{background:var(--ink);color:var(--white);display:grid;grid-template-columns:minmax(0,58fr) minmax(0,42fr);align-items:end}
+.aisle figure{grid-row:1}.aisle img{width:100%;height:min(88vh,820px);object-fit:cover}
+.aisle div{padding:clamp(48px,7vw,110px) var(--pad)}
+.aisle p{margin-top:24px;font-size:20px}
+.aisle .since{font:900 clamp(7rem,17vw,16.5rem)/.8 var(--disp);letter-spacing:-.02em;margin:0 0 26px -0.03em;color:var(--card)}
+
+/* ---------- stack ---------- */
+.stack{background:#c9c8c2;padding:clamp(64px,8vw,120px) var(--pad) 0;position:relative;overflow:hidden}
+.stack::after{content:"";position:absolute;left:0;right:0;bottom:0;height:92px;background:linear-gradient(#6a6d6f,#4a4d4f)}
+.pile{position:relative;z-index:1;list-style:none;padding:0 0 34px;display:grid;grid-template-columns:repeat(24,minmax(0,1fr));column-gap:4px;row-gap:0;align-items:end}
+.stack h2{grid-column:1/11;grid-row:1;align-self:start;padding-bottom:30px}
+.bx{position:relative;color:#1b1511;display:flex;flex-direction:column;justify-content:flex-end;padding:22px 26px 20px;border-radius:2px;box-shadow:inset 0 14px 0 -11px rgba(255,255,255,.3),inset 0 -26px 30px -18px rgba(50,26,4,.45),inset -20px 0 30px -20px rgba(50,26,4,.4),0 5px 0 -2px rgba(20,14,8,.55)}
+.bx b{font:900 var(--fs)/.86 var(--disp);text-transform:uppercase;letter-spacing:-.005em;display:block}
+.bx b,.bx>span:not(.frag){position:relative;z-index:1}.b4 b{white-space:nowrap}.bx>span:not(.frag){margin-top:12px;font-weight:700;font-size:18px;max-width:none}
+.bx.wht{background-color:#e9e8e2;background-image:none;box-shadow:inset 0 46px 0 #f6f5f1,inset 0 48px 0 rgba(0,0,0,.16),inset 0 60px 14px -10px rgba(0,0,0,.14),inset -24px 0 30px -20px rgba(40,40,40,.3),0 5px 0 -2px rgba(20,14,8,.5)}
+.bx.wht::before{content:"";position:absolute;left:50%;top:74px;width:84px;height:24px;margin-left:-42px;border-radius:12px;background:#23211f;box-shadow:inset 0 5px 5px #000,0 1px 0 #fff}
+.bx .tp{position:absolute;top:0;bottom:0;width:58px;background:linear-gradient(90deg,rgba(226,196,140,.5),rgba(247,226,184,.62) 30%,rgba(214,180,120,.5));box-shadow:0 0 1px rgba(70,40,8,.6)}
+.frag{position:absolute;border:4px solid currentColor;padding:4px 10px 3px;font:900 28px/1 var(--disp);letter-spacing:.05em;color:#3b2615;opacity:.82}
+.b1{grid-column:12/19;grid-row:1;min-height:230px;--fs:5.2vw;transform:rotate(-1deg);transform-origin:0 100%}
+.b2{grid-column:1/13;grid-row:2;min-height:220px;--fs:6.6vw;white-space:nowrap}
+.b3{grid-column:13/25;grid-row:2;min-height:250px;--fs:6.2vw;white-space:nowrap}
+.b4{grid-column:1/17;grid-row:3;min-height:min(28vw,480px);--fs:12vw}
+.b5{grid-column:17/25;grid-row:3;min-height:min(28vw,480px);--fs:5.7vw;align-self:stretch}
+
+/* ---------- tabs and want list ---------- */
+.tabs{position:relative;background:var(--white);padding-bottom:clamp(70px,9vw,130px)}
+.tabs .pic{margin-left:auto;width:min(100%,1290px);overflow:hidden}
+.tabs .pic img{width:100%;height:auto;aspect-ratio:1204/550;object-fit:cover}
+.divd{position:relative;z-index:2;width:min(1120px,calc(100% - 2*var(--pad)));margin:-150px 0 0 var(--pad);filter:drop-shadow(0 -2px 5px rgba(20,20,20,.28)) drop-shadow(0 10px 14px rgba(20,20,20,.16))}
+.divd h2{background:#fbfaf6;width:fit-content;padding:26px 74px 0 44px;clip-path:polygon(0 100%,18px 10px,28px 0,calc(100% - 46px) 0,calc(100% - 34px) 10px,100% 100%);font-size:clamp(3rem,6vw,5.6rem)}
+.divd .in{background:#fbfaf6;padding:28px 44px 44px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:30px 60px}
+.divd p+p{margin-top:16px}
+label{font-weight:700;display:block;margin-bottom:8px}
+textarea{width:100%;min-height:148px;resize:vertical;border:2px solid var(--ink);border-radius:3px;padding:8px 14px;font:400 18px/36px "Libre Franklin",Arial,sans-serif;color:var(--ink);background:repeating-linear-gradient(#fff 0 35px,#b9c8de 35px 36px) 0 8px local}
+textarea::placeholder{color:#5e6266}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px;align-items:center}
+.msg{font-weight:700;margin-top:10px;min-height:1.5em}
+
+/* ---------- figures ---------- */
+.figs{position:relative;background:var(--ink)}
+.figs .big{overflow:hidden;height:min(96vh,940px)}
+.figs .big img{width:100%;height:100%;object-fit:cover}
+.figs .sm{position:absolute;right:var(--pad);bottom:-90px;width:min(29vw,400px);border:12px solid #fff;box-shadow:0 14px 34px rgba(0,0,0,.4);transform:rotate(1.6deg)}
+.figs .sm img{width:100%;height:auto}
+.figs .tag{position:absolute;left:var(--pad);bottom:-60px;background:var(--red);color:#fff;padding:26px 34px 30px;width:min(56vw,680px)}
+.figs .tag p{margin-top:14px}
+
+/* ---------- films ---------- */
+.film{background:#101214;color:var(--white);padding:clamp(210px,20vw,290px) 0 0;overflow:hidden}
+.lamp{display:block;width:min(980px,86vw);margin:0 auto}
+.film .say{font:900 clamp(2.9rem,7.5vw,7.4rem)/.95 var(--disp);text-transform:uppercase;max-width:15.5ch;margin:clamp(36px,5vw,70px) auto 0;text-align:center;padding:0 20px;text-wrap:balance}
+.film .aft{margin:30px auto 0;text-align:center;padding:0 24px;font-size:20px}
+.film .room{margin-top:clamp(56px,7vw,100px);overflow:hidden;height:clamp(300px,48vw,740px)}
+.film .room img{width:100%;height:100%;object-fit:cover}
+
+/* ---------- corner + visit ---------- */
+.corner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);background:var(--white);align-items:stretch}
+.corner>div{padding:clamp(56px,6vw,96px) 32px clamp(40px,5vw,72px) var(--pad);display:flex;flex-direction:column;justify-content:space-between;gap:44px}
+.corner h2{font-size:clamp(3rem,5vw,4.9rem)}
+.corner img{width:100%;height:100%;object-fit:cover;min-height:420px}
+.rate b{display:block;font:900 clamp(6rem,11vw,10.5rem)/.8 var(--disp);color:var(--blue);letter-spacing:-.02em}
+.rate span{display:block;margin-top:14px;font-weight:700}
+.visit{position:relative;background:repeating-linear-gradient(transparent 0 25px,rgba(6,20,50,.2) 25px 27px),linear-gradient(100deg,rgba(255,255,255,.07),transparent 40%,rgba(4,14,40,.26)),var(--blue);padding:0 var(--pad);overflow:hidden}
+.wallw{position:relative;margin:0 calc(-1*var(--pad));padding:clamp(56px,6vw,90px) var(--pad) clamp(40px,4vw,64px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px 40px;border-top:18px solid #8f1b22;background:#f7f5ee}
+.wallw svg{position:absolute;left:0;top:calc(100% - 1px);width:100%;height:26px}
+.now{font-weight:700;font-size:clamp(21px,2vw,28px);line-height:1.2}
+.long{position:relative;width:min(1080px,100%);margin:76px auto 0}
+.long ul{list-style:none;padding:0 3.2%;position:relative;background:linear-gradient(90deg,#d6d5cf,#f4f3ee 2%,#8d8c87 3.2%,#3a3b3c 3.4%,#3a3b3c 96.6%,#8d8c87 96.8%,#f4f3ee 98%,#c4c3bd);padding-top:34px;border-radius:3px 3px 0 0}
+.long li{position:relative;height:74px;background:repeating-linear-gradient(#fdfcf8 0 2px,#cbc9c1 2px 4px,#f0eee6 4px 7px,#8f9298 7px 8px)}
+.long li::before{content:"";position:absolute;left:0;right:0;top:36px;height:9px;background:#fbfaf5;box-shadow:0 -1px 2px rgba(0,0,0,.4)}
+.long li b,.long li span{position:absolute;top:0;height:44px;line-height:46px;background:#fbfaf5;white-space:nowrap}
+.long li b{left:var(--l);width:152px;padding-left:20px;border-radius:9px 0 0 0;font:700 27px/47px var(--disp);box-shadow:-2px -1px 2px rgba(0,0,0,.28)}
+.long li span{left:calc(var(--l) + 152px);width:196px;border-radius:0 9px 0 0;box-shadow:2px -1px 2px rgba(0,0,0,.28);font-weight:700}
+.long li:nth-child(3n+1){--l:4%}.long li:nth-child(3n+2){--l:34%}.long li:nth-child(3n){--l:63%}
+.long li.today b,.long li.today span{top:-13px;height:58px;background:#ffd23e}
+.long li.today::before{background:#ffd23e}
+.lid{position:relative;background:linear-gradient(#fbfaf6,#e6e5de 14%,#dddcd5);padding:96px clamp(24px,5vw,64px) 54px;box-shadow:0 -3px 0 #fff,0 -8px 14px rgba(0,0,0,.35);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:30px 50px;align-items:end}
+.lid::before{content:"";position:absolute;left:50%;top:30px;width:150px;height:40px;margin-left:-75px;border-radius:20px;background:#211f1d;box-shadow:inset 0 9px 8px #000,0 2px 0 #fff}
+.lid address{white-space:nowrap;font:900 clamp(2.5rem,4.9vw,4.5rem)/.9 var(--disp);text-transform:uppercase}
+.lid .go{display:flex;flex-direction:column;gap:12px}
+.lid .go a:last-child{text-align:center;font-weight:700;padding:10px 0;overflow-wrap:anywhere}
+.floor{height:44px;background:linear-gradient(#63676a,#4d5052);margin:0 calc(-1*var(--pad))}
+footer{background:var(--ink);color:#d7d6d1;padding:30px var(--pad) 40px;font-size:17px}
+footer p{max-width:none}
+
+@media(max-width:1180px){.frag{display:none}}
+@media(max-width:1000px){.counter{max-height:800px}.corner{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}.long li:nth-child(3n+2){--l:22%}.long li:nth-child(3n){--l:41%}.slip{gap:14px}.slip .btn{min-width:170px}}
+@media(max-width:700px){
+ .counter{min-height:760px;max-height:920px}
+ .topline{padding:12px 18px 0;gap:14px}.topline p{font-size:17px;line-height:1.22;max-width:21ch}
+ .topline .btn{min-height:46px;padding:8px 14px;font-size:16px;white-space:nowrap}
+ .name{padding:0 18px;margin-top:10px}
+ .name span{display:block;line-height:.86}.name span:first-child{font-size:15vw}.name span:last-child{font-size:32vw;line-height:.8;margin-top:.045em}
+ .dk{display:none}
+ .slip{left:14px;right:14px;width:auto;bottom:142px;padding:9px 10px 9px 14px;gap:4px 12px;display:grid;grid-template-columns:1fr 146px;align-items:center}
+ .slip p{font-size:20px;line-height:1.08;min-height:43px}
+ .slip .btn{min-width:0;width:146px;padding:8px 10px;font-size:16px;line-height:1.15;text-wrap:balance;grid-column:2;grid-row:1/3}
+ .ticks{gap:4px}.ticks li{width:16px;height:16px;border-width:2px;background:#f7f6f1}.ticks li.on::after{left:3px;top:-4px;width:6px;height:12px}
+ .aisle{grid-template-columns:1fr}.aisle figure{grid-row:auto}.aisle img{height:auto}.aisle div{padding:44px 20px 64px}
+ .stack h2{grid-column:1/-1;grid-row:auto}
+ .pile{row-gap:0}.bx{padding:18px 18px 16px}
+ .b1{grid-column:3/18;grid-row:auto;min-height:178px;--fs:3.9rem}.b2{grid-column:1/22;grid-row:auto;min-height:170px;--fs:3.5rem}.bx{white-space:normal}.b4 b{white-space:normal}.frag{display:none}.b4 .tp{display:none}.b3{grid-column:3/25;grid-row:auto;min-height:226px;--fs:3.6rem}.b5{grid-column:2/21;grid-row:auto;min-height:170px;--fs:3.7rem}.b4{grid-column:1/25;grid-row:auto;min-height:290px;--fs:clamp(6rem,31vw,9rem)}
+ .tabs .pic img{aspect-ratio:1.25}
+ .divd{margin:-70px 14px 0;width:auto}.divd h2{padding:20px 50px 0 22px;font-size:3rem}.divd .in{grid-template-columns:1fr;padding:20px 22px 30px}
+ .figs .big{height:auto}.figs .big img{height:112vw}
+ .figs .tag{position:relative;left:0;bottom:0;width:calc(100% - 40px);margin-top:-46px;padding:22px 20px 26px}
+ .figs .sm{position:relative;right:0;bottom:0;width:70%;margin:26px 20px 0 auto}
+ .film{padding-top:90px}
+ .corner{grid-template-columns:1fr}.corner>div{padding:60px 20px 40px;gap:34px}
+ .corner img{min-height:0;height:auto}
+ .visit{padding-left:0;padding-right:0}.wallw{margin:0;padding-left:20px;padding-right:20px}.long{margin-top:52px}.wallw svg{height:13px}
+ .floor{margin:0}
+ .long li{height:66px}
+ .long li b{width:112px;padding-left:14px;font-size:23px}.long li span{left:calc(var(--l) + 112px);width:164px;font-size:17px}
+ .long li:nth-child(3n+1){--l:2%}.long li:nth-child(3n+2){--l:11%}.long li:nth-child(3n){--l:20%}
+ .lid{grid-template-columns:1fr;padding:92px 22px 40px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#inside">Skip the counter</a>
+<div class="m-progress" aria-hidden="true"></div>
+<main>
+<section class="counter" id="counter" aria-label="Bag and board a comic">
+ <canvas id="bg" aria-hidden="true"></canvas>
+ <canvas id="boxB" aria-hidden="true"></canvas>
+ <div class="topline"><p>Comic shop at 2235 E Ontario St, Philadelphia<span class="dk">, since 1989</span></p><a class="btn" href="tel:+12152887338">Call (215) 288-7338</a></div>
+ <h1 class="name" data-stencil><span>Ontario Street</span> <span>Comics</span></h1>
+ <div class="slip"><p id="say" aria-live="polite">Drag the white board into the clear sleeve.</p>
+  <ul class="ticks" id="ticks" aria-hidden="true"><li></li><li></li><li></li><li></li><li></li></ul>
+  <button class="btn inky" id="next" type="button">Slide the board in</button></div>
+ <div class="bench" id="bench" aria-hidden="true">
+  <div id="done">All five<br>filed</div>
+  <div id="pack">
+   <div class="sh" id="pSh"></div>
+   <div class="lay" id="sBack"></div>
+   <div class="pc" id="board"><div class="sh"></div><canvas></canvas></div>
+   <div class="pc" id="comic"><div class="sh"></div><canvas></canvas></div>
+   <div class="lay" id="sFront"><canvas></canvas><div class="gl"></div></div>
+   <div class="lay" id="sRear"><canvas></canvas><div class="gl"></div></div>
+   <div id="fsh"></div>
+   <div id="flap"><canvas></canvas><div id="tape"><div id="wet"></div></div></div>
+  </div>
+  <canvas id="boxF"></canvas>
+  <div id="grab"></div>
+ </div>
+</section>
+
+<section class="aisle" id="inside">
+ <figure data-m="reveal"><img src="img/aisle.jpg" width="900" height="800" loading="lazy" alt="Long aisle inside the shop, with cardboard boxes of bagged comics along a white counter on the right and shelves of books on the left"></figure>
+ <div><p class="since">1989</p><h2>The aisle keeps going</h2><p>The shop has been at this address since 1989. There are bagged comics in boxes down one side, books on shelves down the other, and more in the back. The owners call it &ldquo;our wacky store.&rdquo;</p></div>
+</section>
+
+<section class="stack">
+ <div class="pile">
+  <h2>What&rsquo;s in the boxes</h2>
+  <div class="bx wht b1"><b>Statues</b></div>
+  <div class="bx board b2"><i class="tp" style="right:16%"></i><b data-stencil>Graphic novels</b></div>
+  <div class="bx wht b3"><b>Action figures</b></div>
+  <div class="bx board b4"><i class="tp" style="right:9%"></i><span class="frag" style="left:26px;top:30px" aria-hidden="true">FRAGILE</span><b data-stencil>Back issues</b><span>Many thousands of them. Start here if you are filling gaps in a run.</span></div>
+  <div class="bx board b5"><span class="frag" style="right:22px;top:26px" aria-hidden="true">THIS END UP</span><b data-stencil>Gaming and trading cards</b></div>
+ </div>
+</section>
+
+<section class="tabs">
+ <div class="pic" data-m="reveal"><img src="img/tabs.jpg" width="1204" height="550" loading="lazy" alt="Longboxes seen from above, packed with bagged comics behind white dividers with titles written on the tabs by hand"></div>
+ <div class="divd"><h2>Need one issue?</h2>
+  <div class="in"><div><p>Titles sit behind hand-written tabs, so you can flip straight to yours.</p><p>With this many boxes, it helps to ask first. Send the titles and issue numbers you want, or read them out over the phone.</p></div>
+  <form id="want" novalidate><label for="list">Your want list</label><textarea id="list" placeholder="Title, issue number"></textarea>
+  <div class="acts"><button class="btn" type="submit">Email my list</button><a class="btn line" href="tel:+12152887338">Call (215) 288-7338</a></div><p class="msg" id="msg" role="status"></p></form></div></div>
+</section>
+
+<section class="figs">
+ <div class="big"><img data-m="parallax" src="img/figures.jpg" width="1600" height="1080" loading="lazy" alt="Pegboard wall hung with carded action figures, above boxes of bagged comics"></div>
+ <div class="tag"><h2>A whole wall of figures</h2><p>Carded action figures on the pegboard and vinyl figures stacked by the box. Look up, look down, look behind things.</p></div>
+ <div class="sm"><img src="img/shelf.jpg" width="1200" height="1250" loading="lazy" alt="Boxed vinyl figures stacked in rows on a counter"></div>
+</section>
+
+<section class="film">
+ <svg class="lamp" viewBox="0 0 980 120" aria-hidden="true"><defs><linearGradient id="t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe0dc"/><stop offset=".35" stop-color="#fff"/><stop offset="1" stop-color="#d9e8e2"/></linearGradient><linearGradient id="h" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8d9294"/><stop offset="1" stop-color="#e9ecea"/></linearGradient></defs>
+ <path d="M150 0V44M830 0V44" stroke="#5b6063" stroke-width="3"/><path d="M34 44H946L966 74H14Z" fill="url(#h)"/><path d="M14 74H966V80H14Z" fill="#50565a"/><rect x="26" y="80" width="20" height="30" fill="#c8cccb"/><rect x="934" y="80" width="20" height="30" fill="#c8cccb"/><rect x="46" y="82" width="888" height="11" rx="5" fill="url(#t)"/><rect x="46" y="97" width="888" height="12" rx="6" fill="url(#t)"/><path d="M46 82h16v11H46zM918 82h16v11h-16zM46 97h16v12H46zM918 97h16v12h-16z" fill="#7d8587" opacity=".75"/></svg>
+ <h2 class="say" data-m="words">Scenes from the movies Unbreakable and Glass were filmed in this store</h2>
+ <p class="aft">The store is open seven days a week. Come and look around.</p>
+ <div class="room"><img data-m="parallax" src="img/backroom.jpg" width="1600" height="725" loading="lazy" alt="Wood-panelled room with a rack of new comics, stacks of white longboxes and brown boxes full of bagged back issues"></div>
+</section>
+
+<section class="corner">
+ <div><h2>Look for the red and white sign</h2><p class="rate"><b>4.8</b><span>out of 5 on Google, from 508 reviews</span></p></div>
+ <figure data-m="reveal"><img src="img/corner.jpg" width="1055" height="748" loading="lazy" alt="The shop on its corner: blue and white painted brick, a red and white Comic Books sign, yellow posts by the door and an Open flag"></figure>
+</section>
+
+<section class="visit" id="visit">
+ <div class="wallw"><h2>Flip to today</h2><p class="now" data-now></p><svg viewBox="0 0 1440 26" preserveAspectRatio="none" aria-hidden="true"><path fill="#f7f5ee" d="M0 0H1440V9L1392 12 1377 5 1340 8 1312 21 1290 9 1204 11 1180 5 1121 8 1102 17 1066 8 970 10 951 23 922 20 908 8 830 6 790 13 772 7 690 9 664 5 640 16 611 9 520 11 498 6 431 8 410 22 386 24 368 9 280 7 251 12 236 6 160 9 141 18 119 8 52 10 30 5 0 8Z"/></svg></div>
+ <div class="long"><ul data-hours aria-label="Opening hours"></ul>
+  <div class="lid"><address data-stencil>2235 E Ontario St<br>Philadelphia<br>PA 19134</address>
+  <div class="go"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Ontario+Street+Comics+2235+E+Ontario+St+Philadelphia+PA+19134">Get directions</a><a class="btn inky" href="tel:+12152887338">Call (215) 288-7338</a><a href="mailto:wfink27240@aol.com">wfink27240@aol.com</a></div></div></div>
+ <div class="floor" aria-hidden="true"></div>
+</section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Ontario Street Comics site yet. Photos were posted on Google Maps. The five covers on the counter are made up for this page.</p></footer>
+<script>window.HOURS=[[[10,17]],[[10,20]],[[10,20]],[[10,20]],[[10,20]],[[10,20]],[[10,19]]]</script>
+<script src="hours.js"></script>
+<script src="motion.js"></script>
+<script src="covers.js"></script>
+<script src="counter.js"></script>
+<script>
+document.getElementById('want').addEventListener('submit',function(e){e.preventDefault();
+ var t=document.getElementById('list'),m=document.getElementById('msg');
+ if(!t.value.trim()){m.textContent='Write at least one title first.';t.focus();return}
+ m.textContent='Opening your email app. If nothing opens, write to wfink27240@aol.com.';
+ location.href='mailto:wfink27240@aol.com?subject='+encodeURIComponent('Comics I am looking for')+'&body='+encodeURIComponent(t.value.trim());
+});
+</script>
+</body>
+</html>
