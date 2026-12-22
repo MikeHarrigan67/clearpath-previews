@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Hidden Treasures Antique Mall, Gradyville</title>
+<meta name="description" content="Room after room of antiques, vintage glass, toy cars, records, candles and gifts at 1176 N Middletown Rd, Gradyville.">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{
+  --sign:#17352b;     /* the painted sign over the door */
+  --gilt:#ecd68f;
+  --barn:#8a2528;     /* the red boards behind the daisy */
+  --mint:#6cae88;     /* the shutter leaning by the door */
+  --daisy:#f4dc62;
+  --paper:#f3ead6;
+  --dark:#211a16;
+  --serif:"Goudy Bookletter 1911","Goudy Old Style",Georgia,serif;
+  --pad:clamp(20px,4.400vw,84px);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--dark);color:var(--dark);font:400 21px/1.500 "Alegreya Sans",system-ui,sans-serif}
+main{overflow-x:clip}
+h1,h2,p,ul{margin:0}
+h1,h2{font-family:var(--serif);font-weight:400;line-height:.98;text-wrap:balance}
+h2{font-size:clamp(48px,6.600vw,120px);letter-spacing:-.01em}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration-thickness:1.500px;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:4px}
+button{font:inherit;color:inherit}
+:focus-visible{outline:4px solid var(--daisy);outline-offset:3px;border-radius:3px}
+
+/* ---------- 1. the shelf ---------- */
+.hero{position:relative;height:max(640px,min(100svh,1040px));background:#2a221d;color:var(--gilt);overflow:hidden;display:flex;flex-direction:column}
+.sign{position:relative;z-index:3;flex:none;background:linear-gradient(rgba(255,255,255,.08),transparent 30%,rgba(0,0,0,.25)),var(--sign);box-shadow:inset 0 0 0 7px var(--sign),inset 0 0 0 10px var(--gilt),0 16px 22px rgba(0,0,0,.6);padding:clamp(18px,2.400vw,34px) clamp(20px,3vw,48px) clamp(14px,1.800vw,28px);display:flex;align-items:baseline;justify-content:space-between;gap:10px 40px}
+.sign h1{font-size:min(9.400vw,17.500vh,158px);white-space:nowrap;letter-spacing:-.015em;line-height:.9}
+.sign h1 small{display:block;font:700 clamp(20px,.17em,28px)/1.200 "Alegreya Sans",sans-serif;letter-spacing:0;color:var(--paper);margin-top:.35em}
+.sign h1::first-letter{font-size:1.12em}
+.sign div{font-size:19px;line-height:1.350;text-align:right;font-weight:700}
+.sign a{white-space:nowrap;display:inline-block;padding:3px 0}
+.stage{position:relative;flex:1;min-height:0}
+.stage canvas{position:absolute;left:0;top:0;width:100%;height:100%}
+#gl{z-index:2;touch-action:pan-y;cursor:grab}#gl.is-held{cursor:grabbing}
+.desk{position:relative;z-index:3;flex:none;background:linear-gradient(#5b4433,#3d2c20 12%,#33251b);box-shadow:0 -2px 0 #8a6a50;padding:16px var(--pad) 20px;display:flex;align-items:center;gap:14px 18px;flex-wrap:wrap;color:var(--paper)}
+.desk p{flex:1 1 380px;font:400 clamp(25px,2.200vw,38px)/1.120 var(--serif);min-height:1.120em}
+.btn{border:0;background:var(--daisy);color:var(--dark);font-weight:700;font-size:20px;line-height:1;padding:16px 22px 17px;border-radius:3px;cursor:pointer;text-decoration:none;white-space:nowrap;box-shadow:0 4px 0 #a88f28;transition:translate .12s,box-shadow .12s}
+.btn:hover{translate:0 2px;box-shadow:0 2px 0 #a88f28}.btn[hidden]{display:none}
+.plain{background:none;border:0;font-weight:700;font-size:18px;text-decoration:underline;text-underline-offset:.2em;cursor:pointer;padding:14px 4px}
+
+/* ---------- 2. rooms ---------- */
+.rooms{background:var(--paper);padding:clamp(60px,7vw,130px) 0 0}
+.rooms .lead{font:400 clamp(35px,5.100vw,92px)/1.060 var(--serif);padding:0 var(--pad);max-width:19.500em;text-wrap:pretty;letter-spacing:-.01em}
+.wall{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(12px,1.400vw,26px);align-items:end;margin-top:clamp(40px,5vw,90px)}
+.wall .a{grid-column:1/9;width:100%;height:min(37vw,660px);object-fit:cover}
+.wall .b{grid-column:9/13;padding:0 var(--pad) 0 10px;align-self:center}
+.wall .c{grid-column:1/6;width:100%;height:min(44vw,760px);object-fit:cover;object-position:62% 50%}
+.wall .d{grid-column:6/13;width:100%;height:min(44vw,760px);object-fit:cover}
+.wall p{max-width:22em}
+
+/* ---------- 3. the garden ---------- */
+.garden{background:var(--sign);color:var(--paper);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));position:relative;align-items:center}
+.garden img{grid-column:7/13;grid-row:1;width:100%;height:min(74vw,1160px);object-fit:cover}
+.garden div{grid-column:1/7;grid-row:1;padding:120px clamp(24px,5vw,90px) 80px var(--pad)}
+.garden p{margin-top:24px;max-width:25em}
+.flags{position:absolute;left:0;right:0;top:-6px;height:92px;z-index:2;pointer-events:none;width:100%}
+
+/* ---------- 4. visit ---------- */
+.visit{background:linear-gradient(90deg,rgba(0,0,0,.2) 0 2px,transparent 2px) 0 0/clamp(110px,10vw,180px),var(--barn);color:var(--paper);display:grid;grid-template-columns:repeat(12,minmax(0,1fr))}
+.visit>img{grid-column:1/6;width:100%;height:100%;min-height:min(66vw,1040px);object-fit:cover;object-position:70% 40%}
+.info{grid-column:6/13;padding:clamp(50px,6vw,110px) var(--pad) clamp(46px,5vw,90px) clamp(26px,5vw,90px);align-self:center}
+.now{font:400 clamp(26px,2.300vw,40px)/1.150 var(--serif);color:var(--daisy);margin:22px 0 12px}
+.info a{font-weight:700;margin-right:22px;white-space:nowrap}
+.tags{list-style:none;padding:0;margin:clamp(40px,4vw,70px) 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(26px,2.600vw,44px) clamp(10px,1.200vw,20px)}
+.tags li{position:relative;background:var(--paper);color:var(--dark);clip-path:polygon(24% 0,76% 0,100% 19%,100% 100%,0 100%,0 19%);padding:46px 8px 18px;text-align:center;rotate:-2deg;transform-origin:50% 0;transition:rotate .5s cubic-bezier(.3,2.600,.4,1)}
+.tags li:nth-child(even){rotate:1.800deg}.tags li:hover{rotate:6deg}
+.tags li::before{content:"";position:absolute;left:50%;top:13px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--barn);box-shadow:0 0 0 4px #c99a4a}
+.tags b{display:block;font:400 clamp(20px,1.700vw,29px)/1.100 var(--serif)}
+.tags span{font-weight:700;font-size:clamp(17px,1.200vw,20px);line-height:1.200;display:block;margin-top:6px;text-wrap:balance}
+.tags li.off{background:#cdbfae}.tags li.today{background:var(--daisy)}
+.info .fine{margin-top:26px;font-size:19px}
+.porch{position:relative;background:var(--dark)}
+.porch img{width:100%;height:min(47vw,860px);object-fit:cover}
+.porch p{position:absolute;left:var(--pad);bottom:clamp(20px,3vw,50px);font:400 clamp(30px,3.600vw,66px)/1 var(--serif);color:#fff;background:var(--sign);padding:.35em .6em .4em;max-width:calc(100% - var(--pad)*2)}
+footer{background:var(--dark);color:#cbbfae;padding:26px var(--pad);font-size:17px}
+
+@media (min-width:861px) and (max-width:1100px){.sign{padding-left:26px;padding-right:26px}.sign div{font-size:17px}.sign h1{font-size:8.600vw}}
+@media (max-width:860px){
+  body{font-size:20px}
+  .hero{height:auto}
+  .sign{margin:0;display:block;padding:20px 22px 18px}.sign h1{white-space:normal;font-size:min(19.500vw,150px);line-height:.82}.sign div{display:flex;justify-content:space-between;text-align:left;margin-top:12px;font-size:18px}.sign [data-now],.sign br{display:none}
+  .stage{flex:none;height:clamp(380px,100svh - 396px,640px)}
+  .desk{padding:14px 20px 18px;gap:10px 14px}.desk p{flex:1 1 100%;min-height:2.240em}.btn{font-size:18px;padding:15px 14px 16px}.plain{font-size:17px;padding:14px 0}.desk{gap:10px 16px}
+  .wall .a,.wall .c,.wall .d{grid-column:1/13;height:66vw}.wall .b{grid-column:1/13;padding:14px 20px 26px}.wall .c{height:86vw}
+  .garden img{grid-column:1/13;grid-row:2;height:116vw}.garden div{grid-column:1/13;padding:110px 20px 44px}.flags{height:70px}
+  .visit>img{grid-column:1/13;min-height:0;height:104vw}.info{grid-column:1/13;padding:46px 20px 50px}.tags{grid-template-columns:repeat(3,minmax(0,1fr))}.tags li:last-child{grid-column:2}
+  .porch img{height:74vw}.porch p{position:static;max-width:none;padding:18px 20px 22px}
+}
+@media (min-width:480px) and (max-width:860px){.sign h1{white-space:nowrap;font-size:11.800vw}.stage{height:min(60vw,470px)}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero" id="hero">
+  <div class="sign"><h1>Hidden Treasures<small>Antique mall in Gradyville</small></h1><div><span data-now></span><br><a href="tel:+16106590067">(610) 659-0067</a><br><a href="#visit">Hours and directions</a></div></div>
+  <div class="stage"><canvas id="bg" aria-hidden="true"></canvas><canvas id="gl" data-game tabindex="0" role="img" aria-label="Four things under dust sheets. Press space to pull a sheet off."></canvas></div>
+  <div class="desk"><p id="say" aria-live="polite">Drag a sheet sideways to see what's under it</p><button class="btn" id="help" type="button">Pull one for me</button><a class="btn" id="go" href="#visit" hidden>Plan a visit</a><button class="plain" id="again" type="button" hidden>Cover them up again</button><button class="plain" id="mute" type="button"></button></div>
+</section>
+
+<section class="rooms">
+  <p class="lead">An old roadside building full of small rooms. Vintage glass, patches, toy cars, record albums, candles, country decor and gifts, each room set up like somebody lives there.</p>
+  <div class="wall">
+    <img class="a" src="img/p5.jpg" width="1178" height="540" alt="A wall of toy cars, some loose in a cubby shelf and some still in their packages" loading="lazy">
+    <div class="b"><h2>Leave yourself an hour</h2><p style="margin-top:20px">Reviewers say they lose one or two in here. 4.5 out of 5 from 85 Google reviews.</p></div>
+    <img class="c" src="img/p4.jpg" width="1600" height="900" alt="A shelf of painted candles with a glowing candle lantern in the middle" loading="lazy">
+    <img class="d" src="img/p6.jpg" width="1600" height="900" alt="A blue farm table laid with a woven cloth, in a room with a stove and braided rug" loading="lazy">
+  </div>
+</section>
+
+<section class="garden">
+  <svg class="flags" viewBox="0 0 1440 92" preserveAspectRatio="none" aria-hidden="true"><path d="M0 8Q360 64 720 22T1440 10" fill="none" stroke="#f3ead6" stroke-width="2.500"/><g id="flags"></g></svg>
+  <div><h2>It carries on outside</h2><p>A boardwalk runs through the garden, past iron tables, statues and stone planters, with bunting strung overhead.</p></div>
+  <img src="img/p2.jpg" width="1200" height="1600" alt="A wooden boardwalk through a garden of iron chairs and statues, bunting overhead" loading="lazy">
+</section>
+
+<section class="visit" id="visit">
+  <img src="img/p3.jpg" width="1200" height="1600" alt="The shop door under its green Hidden Treasures sign, beside a big painted wooden daisy" loading="lazy">
+  <div class="info"><h2>Look for the big yellow daisy</h2><p class="now" data-now></p><p>1176 N Middletown Rd, Gradyville, PA 19039<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Hidden+Treasures+Antique+Mall+1176+N+Middletown+Rd+Gradyville+PA">Get directions</a><a href="tel:+16106590067">(610) 659-0067</a></p>
+    <ul class="tags" data-hours></ul>
+    <p class="fine">Things come and go. If you saw something here and want it, call and ask if it's still on the shelf.</p></div>
+</section>
+<section class="porch"><img src="img/p1.jpg" width="1600" height="748" alt="The porch dressed for Christmas, with wagon wheels, a school bus sign and berry branches with lights" loading="lazy"><p>They decorate for Christmas</p></section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Hidden Treasures site yet. Photos were posted on Google Maps, and the four things under the sheets are cut from them.</p></footer>
+<script>window.HOURS=[[[9,16]],null,[[10,15]],[[10,17.5]],'Call for hours','Call for hours',[[9,16]]] /* Sunday first */</script>
+<script src="hours.js"></script>
+<script src="play.js"></script>
+<script>
+/* bunting along the garden */
+(() => { const c = ['#f4dc62', '#e8804f', '#d85b7a', '#6cae88', '#8f86c9']; let s = ''; for (let i = 0; i < 17; i++) { const x = 40 + i * 85, t = x / 1440, y = t < .5 ? (1 - 2 * t) ** 2 * 8 + 2 * (1 - 2 * t) * 2 * t * 64 + (2 * t) ** 2 * 22 : (2 - 2 * t) ** 2 * 22 + 2 * (2 - 2 * t) * (2 * t - 1) * -20 + (2 * t - 1) ** 2 * 10; s += `<path d="M${x - 19} ${y}h38l-19 42z" fill="${c[i % 5]}"/>`; } document.getElementById('flags').innerHTML = s; })();
+
+/* Dust sheets. Each one is a real little cloth: a net of points that hangs over the thing below, lit in WebGL. */
+(() => {
+const {spring, loop, drag, sound, bits, calm, clamp, buzz} = Play, $ = id => document.getElementById(id), bg = $('bg'), cv = $('gl'), g = bg.getContext('2d'), gl = cv.getContext('webgl', {alpha: true, premultipliedAlpha: true, antialias: true});
+const say = t => $('say').textContent = t, N = 27, M = N * N, TILT = .17, STEPS = 4;
+// name, height and width in slot units, sheet size, what to say, how much it glows
+const THINGS = [
+  {img: 'lamp', h: .72, w: .81, l: 2.05, glow: 1, say: 'A glowing shade with painted flowers'},
+  {img: 'owl', h: 1.42, w: .473, l: 2.95, glow: 0, say: 'An owl on a pedestal, keeping an eye on things'},
+  {img: 'lantern', h: 1, w: .925, l: 2.5, glow: 1, say: 'A lantern with the candle already lit'},
+  {img: 'squirrel', h: .84, w: .523, l: 2.1, glow: 0, say: 'A stone squirrel, guarding something'}];
+THINGS.forEach(t => { t.pic = new Image(); t.pic.src = `img/${t.img}.webp`; t.pic.onload = () => world && world.wake(); });
+let W = 0, H = 0, D = 1, U = 200, wall = null, sheets = [], held = null, auto = null, left = 4, world, ready = false, order = [0, 1, 2, 3], lit = spring({stiff: 26, damp: 11}), touched = false;
+const rub = sound.rub(1500, .5), dust = bits(70);
+
+/* ---- cloth ---- */
+const LINKS = []; // a, b, rest in cells, stiffness
+{ const at = (i, j) => i + j * N, add = (i, j, k, l, s) => k >= 0 && k < N && l < N && LINKS.push([at(i, j), at(k, l), Math.hypot(k - i, l - j), s]); for (let j = 0; j < N; j++) for (let i = 0; i < N; i++) { add(i, j, i + 1, j, 1); add(i, j, i, j + 1, 1); add(i, j, i + 1, j + 1, .5); add(i, j, i - 1, j + 1, .5); add(i, j, i + 2, j, .16); add(i, j, i, j + 2, .16); } }
+const LA = Int16Array.from(LINKS, l => l[0]), LB = Int16Array.from(LINKS, l => l[1]), LR = Float32Array.from(LINKS, l => l[2]), LS = Float32Array.from(LINKS, l => l[3]);
+class Sheet {
+  constructor(slot, thing) {
+    this.slot = slot; this.t = thing; this.p = new Float32Array(M * 3); this.q = new Float32Array(M * 3); this.v = new Float32Array(M * 8); this.grab = -1; this.to = [0, 0, 0]; this.gone = false; this.dead = false; this.calm = 0; this.glow = spring({stiff: 40, damp: 9}); this.hop = spring({stiff: 240, damp: 9}); this.style = slot;
+    const s = thing.l, a = [.5, .3, .72, .42][slot], c = Math.cos(a), d = Math.sin(a), y = thing.h + .08; this.cell = s / (N - 1);
+    for (let j = 0; j < N; j++) for (let i = 0; i < N; i++) { const k = (i + j * N) * 3, x = (i / (N - 1) - .5) * s, z = (j / (N - 1) - .5) * s; this.p[k] = x * c - z * d; this.p[k + 1] = y + Math.sin(i * 1.3 + slot) * .012 + Math.cos(j * 1.7) * .012; this.p[k + 2] = x * d + z * c; }
+    this.q.set(this.p); this.pins = []; for (let j = -3; j < 4; j++) for (let i = -3; i < 4; i++) { const n = (N >> 1) + i + ((N >> 1) + j) * N; if (Math.hypot(this.p[n * 3] / Math.max(.6, thing.w), this.p[n * 3 + 2] / .6) < .42) this.pins.push([n, this.p[n * 3], this.p[n * 3 + 2]]); } this.hold = true;
+  }
+  step(dt) {
+    const p = this.p, q = this.q, G = -17 * dt * dt, t = this.t, hx = Math.max(.27, t.w / 2 - .035), hy = t.h / 2 - .02, hz = Math.max(.24, Math.min(.3, t.w / 2) - .03), r = .055, keep = .9935; let fast = 0;
+    for (let i = 0; i < M; i++) { const k = i * 3; if (i === this.grab) { for (let c = 0; c < 3; c++) { q[k + c] = p[k + c]; p[k + c] += clamp((this.to[c] - p[k + c]) * .28, -.075, .075); } continue; } for (let c = 0; c < 3; c++) { let v = clamp((p[k + c] - q[k + c]) * keep, -.09, .09); q[k + c] = p[k + c]; p[k + c] += v + (c === 1 ? G : 0); } }
+    const cell = this.cell; for (let n = 0; n < STEPS; n++) for (let l = 0; l < LA.length; l++) { const a = LA[l] * 3, b = LB[l] * 3, dx = p[b] - p[a], dy = p[b + 1] - p[a + 1], dz = p[b + 2] - p[a + 2], d = Math.sqrt(dx * dx + dy * dy + dz * dz) || 1e-6, f = (d - LR[l] * cell) / d * LS[l] * .5; if (LS[l] < .2 && f > 0) continue; const wa = LA[l] === this.grab ? 0 : LB[l] === this.grab ? 2 : 1, wb = 2 - wa; p[a] += dx * f * wa; p[a + 1] += dy * f * wa; p[a + 2] += dz * f * wa; p[b] -= dx * f * wb; p[b + 1] -= dy * f * wb; p[b + 2] -= dz * f * wb; }
+    if (this.hold) for (const [n, x, z] of this.pins) { p[n * 3] = q[n * 3] = x; p[n * 3 + 2] = q[n * 3 + 2] = z; if (p[n * 3 + 1] < t.h + .05) p[n * 3 + 1] = q[n * 3 + 1] = t.h + .05; }
+    if (!this.gone) for (let i = 0; i < M; i++) { const k = i * 3; if (i === this.grab) continue;
+      let x = p[k], y = p[k + 1] - t.h / 2, z = p[k + 2]; const ax = Math.abs(x) - hx, ay = Math.abs(y) - hy, az = Math.abs(z) - hz; let hit = false;
+      if (ax < r && ay < r && az < r) { if (ax > 0 || ay > 0 || az > 0) { const ux = Math.max(ax, 0), uy = Math.max(ay, 0), uz = Math.max(az, 0), d = Math.hypot(ux, uy, uz); if (d < r) { const m = (r - d) / (d || 1); x += Math.sign(x) * ux * m; y += Math.sign(y) * uy * m; z += Math.sign(z) * uz * m; hit = true; } } else { hit = true; if (ay > ax && ay > az) y = Math.sign(y) * (hy + r); else if (ax > az) x = Math.sign(x) * (hx + r); else z = Math.sign(z) * (hz + r); } }
+      if (hit) { p[k] = x; p[k + 1] = y + t.h / 2; p[k + 2] = z; const m = this.grab >= 0 || this.slip ? .05 : .32; for (let c = 0; c < 3; c++) q[k + c] += (p[k + c] - q[k + c]) * m; }
+      if (p[k + 1] < .01 && p[k + 1] > -.25 && p[k + 2] < .62) { p[k + 1] = .01; q[k] += (p[k] - q[k]) * .3; q[k + 2] += (p[k + 2] - q[k + 2]) * .3; q[k + 1] = .01; } }
+    for (let i = 0; i < M * 3; i += 9) fast = Math.max(fast, Math.abs(p[i] - q[i]), Math.abs(p[i + 1] - q[i + 1])); this.calm = fast < .0011 ? this.calm + 1 : 0; this.speed = fast;
+  }
+  covering() { let n = 0; const p = this.p, t = this.t; for (let k = 0; k < M * 3; k += 3) if (Math.abs(p[k]) < t.w / 2 && p[k + 1] > t.h * .08 && p[k + 1] < t.h + .12 && p[k + 2] > -.3) n++; return n / M; }
+  mesh() { // screen position, normal and place on the cloth for every point
+    const p = this.p, v = this.v, [ox, oy] = slotAt(this.slot); let low = -1e9, high = 1e9; for (let j = 0; j < N; j++) for (let i = 0; i < N; i++) { const n = i + j * N, k = n * 3, a = (i ? n - 1 : n) * 3, b = (i < N - 1 ? n + 1 : n) * 3, c = (j ? n - N : n) * 3, d = (j < N - 1 ? n + N : n) * 3, ux = p[b] - p[a], uy = p[b + 1] - p[a + 1], uz = p[b + 2] - p[a + 2], wx = p[d] - p[c], wy = p[d + 1] - p[c + 1], wz = p[d + 2] - p[c + 2]; let nx = uy * wz - uz * wy, ny = uz * wx - ux * wz, nz = ux * wy - uy * wx; const m = Math.hypot(nx, ny, nz) || 1, o = n * 8; v[o] = ox + p[k] * U; v[o + 1] = oy - (p[k + 1] * .985 - p[k + 2] * TILT) * U; v[o + 2] = p[k + 2]; v[o + 3] = nx / m; v[o + 4] = ny / m; v[o + 5] = nz / m; v[o + 6] = i / (N - 1); v[o + 7] = j / (N - 1); high = Math.min(high, v[o + 1]); low = Math.max(low, v[o + 1]); } this.high = high; return v; }
+}
+const slotAt = s => W < 700 ? [W * (s % 2 ? .74 : .27), s < 2 ? H * .475 : H * .955] : [W * (.5 + (s - 1.5) * .222), H * .93];
+
+/* ---- drawing ---- */
+let prog, loc = {}, vb, ib, count; if (gl) {
+  const sh = (t, s) => { const o = gl.createShader(t); gl.shaderSource(o, s); gl.compileShader(o); if (!gl.getShaderParameter(o, gl.COMPILE_STATUS)) console.error(gl.getShaderInfoLog(o)); return o; };
+  prog = gl.createProgram(); gl.attachShader(prog, sh(gl.VERTEX_SHADER, 'attribute vec3 p;attribute vec3 n;attribute vec2 u;uniform vec2 s;varying vec3 vn;varying vec2 vu;varying float vz;void main(){vn=n;vu=u;vz=p.z;gl_Position=vec4(p.x/s.x*2.-1.,1.-p.y/s.y*2.,-p.z*.2,1.);}'));
+  gl.attachShader(prog, sh(gl.FRAGMENT_SHADER, `precision mediump float;varying vec3 vn;varying vec2 vu;varying float vz;uniform float k,lit,cells;
+  float line(float x,float c,float w){return smoothstep(w,w*.6,abs(x-c));}
+  void main(){vec3 n=normalize(vn);if(n.z+n.y*.42<0.)n=-n;vec3 L=normalize(vec3(-.5,.62,.62));float d=max(0.,dot(n,L)),w=.5+.5*dot(n,L);
+  vec2 q=vu*cells;float weave=.965+.035*sin(q.x*150.)*sin(q.y*150.);
+  vec3 c=vec3(.93,.885,.79);
+  if(k<.5){float s=line(fract(q.x*.5),.5,.035)+line(fract(q.x*.5),.4,.012)+line(fract(q.x*.5),.6,.012);c=mix(c,vec3(.25,.36,.5),clamp(s,0.,1.)*.8);}
+  else if(k<1.5){c=vec3(.9,.865,.8);float e=min(min(vu.x,1.-vu.x),min(vu.y,1.-vu.y));c=mix(c,vec3(.6,.2,.19),(line(e,.045,.012)+line(e,.075,.005))*.85);}
+  else if(k<2.5){float a=step(.5,fract(q.x*1.5)),b=step(.5,fract(q.y*1.5));c=mix(vec3(.93,.9,.82),vec3(.42,.6,.52),(a+b)*.36);}
+  else{float s=step(.72,fract(q.y*2.4));c=mix(vec3(.92,.87,.75),vec3(.72,.55,.36),s*.75);}
+  float e=min(min(vu.x,1.-vu.x),min(vu.y,1.-vu.y));c*=1.-.22*smoothstep(.014,.008,abs(e-.018));
+  float sh=.2+.5*w*w+.5*d,f=.55+.45*smoothstep(-.1,.7,n.z+n.y*.5);vec3 warm=mix(vec3(.78,.74,.76),vec3(1.06,.97,.82),lit);
+  c*=sh*f*weave*warm*(1.12+.1*lit)*(.86+.22*clamp(vz+.2,0.,1.));gl_FragColor=vec4(c,1.);}`));
+  gl.linkProgram(prog); gl.useProgram(prog); for (const u of ['s', 'k', 'lit', 'cells']) loc[u] = gl.getUniformLocation(prog, u);
+  vb = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, vb); gl.bufferData(gl.ARRAY_BUFFER, M * 32, gl.DYNAMIC_DRAW); [['p', 3, 0], ['n', 3, 12], ['u', 2, 24]].forEach(([a, n, o]) => { const l = gl.getAttribLocation(prog, a); gl.enableVertexAttribArray(l); gl.vertexAttribPointer(l, n, gl.FLOAT, false, 32, o); });
+  const ix = []; for (let j = 0; j < N - 1; j++) for (let i = 0; i < N - 1; i++) { const a = i + j * N; ix.push(a, a + 1, a + N, a + 1, a + N + 1, a + N); } count = ix.length; ib = gl.createBuffer(); gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, ib); gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, new Uint16Array(ix), gl.STATIC_DRAW); gl.enable(gl.DEPTH_TEST);
+}
+function boards() { // the old barn wall and its shelves, drawn once
+  wall = document.createElement('canvas'); wall.width = W * D; wall.height = H * D; const c = wall.getContext('2d'); c.scale(D, D); let s = 7; const r = () => (s = s * 16807 % 2147483647) / 2147483647;
+  for (let x = 0; x < W;) { const w = 62 + r() * 46, t = 96 + r() * 28; c.fillStyle = `rgb(${t + 14},${t + 2},${t - 8})`; c.fillRect(x, 0, w, H); for (let q = 0; q < 46; q++) { const gx = x + r() * w, a = r(); c.strokeStyle = a > .5 ? `rgba(24,16,10,${.05 + r() * .2})` : `rgba(210,190,165,${.03 + r() * .09})`; c.lineWidth = .5 + r() * 1.8; c.beginPath(); const y0 = r() * H - H * .3; c.moveTo(gx, y0); c.bezierCurveTo(gx + r() * 5 - 2, y0 + H * .3, gx + r() * 7 - 3, y0 + H * .6, gx + r() * 5 - 2, y0 + H * (.4 + r())); c.stroke(); } if (r() > .45) { const ky = r() * H, kx = x + w * (.3 + r() * .4); for (let q = 5; q; q--) { c.strokeStyle = 'rgba(28,17,10,.5)'; c.lineWidth = 1.3; c.beginPath(); c.ellipse(kx, ky, q * 1.9, q * 3.4, 0, 0, 7); c.stroke(); } } c.fillStyle = 'rgba(12,8,5,.75)'; c.fillRect(x + w - 2.500, 0, 2.500, H); c.fillStyle = 'rgba(255,235,210,.12)'; c.fillRect(x, 0, 1.500, H); x += w; }
+  const v = c.createRadialGradient(W * .5, H * .4, H * .2, W * .5, H * .5, W * .72); v.addColorStop(0, 'rgba(20,12,8,.18)'); v.addColorStop(1, 'rgba(14,8,6,.55)'); c.fillStyle = v; c.fillRect(0, 0, W, H);
+  for (const y of new Set([0, 1, 2, 3].map(q => slotAt(q)[1]))) { const t = Math.max(12, H * .026), l = c.createLinearGradient(0, y - t * 1.4, 0, y + t * 1.6); l.addColorStop(0, '#5d4431'); l.addColorStop(.46, '#a47c57'); l.addColorStop(.5, '#6d4f38'); l.addColorStop(1, '#3a281c'); c.fillStyle = 'rgba(0,0,0,.4)'; c.fillRect(0, y - t * 1.4 - 5, W, 6); c.fillStyle = l; c.fillRect(0, y - t * 1.4, W, t * 3); for (let q = 0; q < 60; q++) { c.strokeStyle = `rgba(30,18,10,${.08 + r() * .16})`; const gx = r() * W, gy = y - t * 1.3 + r() * t * 2.7; c.beginPath(); c.moveTo(gx, gy); c.lineTo(gx + 40 + r() * 220, gy + r() * 2 - 1); c.stroke(); } const e = c.createLinearGradient(0, y + t * 1.6, 0, y + t * 1.6 + 26); e.addColorStop(0, 'rgba(0,0,0,.6)'); e.addColorStop(1, 'transparent'); c.fillStyle = e; c.fillRect(0, y + t * 1.6, W, 26); }
+}
+function draw() {
+  if (!W) return; g.setTransform(1, 0, 0, 1, 0, 0); g.drawImage(wall, 0, 0); g.setTransform(D, 0, 0, D, 0, 0);
+  g.globalCompositeOperation = 'lighter'; for (const s of sheets) if (s.glow.x > .01) { const [x, y] = slotAt(s.slot), k = s.glow.x * (s.t.glow ? .62 : .26), cy = y - s.t.h * U * .5, r = U * (s.t.glow ? 1.75 : 1.15), l = g.createRadialGradient(x, cy, 0, x, cy, r); l.addColorStop(0, `rgba(255,190,100,${k})`); l.addColorStop(.5, `rgba(220,130,60,${k * .4})`); l.addColorStop(1, 'rgba(200,100,40,0)'); g.fillStyle = l; g.fillRect(x - r, cy - r, r * 2, r * 2); } g.globalCompositeOperation = 'source-over';
+  if (lit.x > .01) lights(lit.x);
+  for (const s of sheets) { const [x, y] = slotAt(s.slot), t = s.t, w = t.w * U, h = t.h * U, k = s.glow.x; g.save(); g.translate(x, y); g.fillStyle = 'rgba(10,5,2,.5)'; g.beginPath(); g.ellipse(U * .05, 0, w * .62, U * .055, 0, 0, 7); g.fill(); if (t.pic.complete && t.pic.naturalWidth) { g.scale(1 + s.hop.x * .05, 1 - s.hop.x * .06); g.drawImage(t.pic, -w / 2, -h + 3, w, h); if (k < .98) { g.globalAlpha = clamp((1 - k) * .55, 0, 1); g.filter = 'brightness(0)'; g.drawImage(t.pic, -w / 2, -h + 3, w, h); g.filter = 'none'; } } g.restore(); }
+  dust.draw(g, (c, b) => { c.fillStyle = 'rgba(255,238,205,.7)'; c.beginPath(); c.arc(0, 0, b.size, 0, 7); c.fill(); });
+  if (!gl) return; gl.viewport(0, 0, cv.width, cv.height); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT); gl.uniform2f(loc.s, W, H); gl.uniform1f(loc.lit, clamp((4 - left) / 4 * .7 + lit.x * .3, 0, 1));
+  if (ready) for (const s of sheets) if (!s.dead) { gl.bufferSubData(gl.ARRAY_BUFFER, 0, s.mesh()); gl.uniform1f(loc.k, s.style); gl.uniform1f(loc.cells, s.t.l * 3); gl.drawElements(gl.TRIANGLES, count, gl.UNSIGNED_SHORT, 0); }
+}
+function lights(k) { const n = Math.round(W / 62), dip = 30; g.strokeStyle = 'rgba(30,40,20,.9)'; g.lineWidth = 2; const yy = t => 12 + Math.abs(Math.sin(t * Math.PI * (W < 700 ? 2 : 4))) * dip; g.beginPath(); for (let i = 0; i <= 90; i++) g.lineTo(W * i / 90, yy(i / 90)); g.stroke(); for (let i = 0; i < n; i++) { const on = clamp(k * n * 1.2 - i, 0, 1); if (!on) continue; const t = (i + .5) / n, x = t * W, y = yy(t) + 8, l = g.createRadialGradient(x, y, 0, x, y, 34); l.addColorStop(0, `rgba(255,220,130,${.85 * on})`); l.addColorStop(.14, `rgba(255,190,80,${.6 * on})`); l.addColorStop(1, 'rgba(255,160,50,0)'); g.fillStyle = l; g.fillRect(x - 34, y - 34, 68, 68); g.fillStyle = `rgba(255,248,220,${on})`; g.beginPath(); g.ellipse(x, y, 3.4, 5.4, 0, 0, 7); g.fill(); } }
+
+/* ---- playing ---- */
+function step(dt) {
+  if (!ready) return false; let live = lit.step(dt); live = dust.step(dt) || live; let noise = 0;
+  if (auto) { auto.t += dt; const s = auto.s, e = clamp(auto.t / .85, 0, 1); s.to = [auto.x + auto.dir * (e * 1.35 + Math.max(0, e - .5) * .9), auto.y + Math.sin(e * 2.2) * 1.35, .75]; live = true; if (auto.t > 1.5) { s.grab = -1; s.slip = true; auto = null; if (!s.gone) reveal(s); } }
+  for (const s of sheets) { live = s.glow.step(dt) || live; live = s.hop.step(dt) || live; if (s.dead) continue; s.awake = s.grab < 0 && !s.gone ? (s.awake || 0) + dt : 0; if (s.grab < 0 && !s.gone && (s.calm > 50 || s.awake > 5)) continue; live = true; s.step(dt); if (s.grab >= 0) { noise = Math.max(noise, s.speed * 22); if (!s.gone && s.covering() < .035) reveal(s); } else if (!s.gone && s.slip && s.covering() < .06) reveal(s); if (s.gone && (s.age += dt) > .4) { let top = -9; for (let k = 1; k < M * 3; k += 12) top = Math.max(top, s.p[k]); if (top * U < -U * .6 - (H - slotAt(s.slot)[1])) s.dead = true; } }
+  rub.set(held || auto ? clamp(noise, 0, .8) : 0, .8 + noise * .5); return live;
+}
+function reveal(s) {
+  s.gone = true; s.age = 0; left--; s.glow.to = 1; s.hop.kick(9); held = null; s.grab = -1; if (s.t.glow) sound.ring(.7); else sound.thud(1.2, .6); buzz(12); const [x, y] = slotAt(s.slot); dust.burst(22, () => ({x: x + (Math.random() - .5) * U, y: y - Math.random() * s.t.h * U, vx: (Math.random() - .5) * 130, vy: -20 - Math.random() * 60, gravity: 26, drag: 1.8, fade: .45, size: .7 + Math.random() * 1.7}));
+  if (left) say(s.t.say); else { lit.to = 1; setTimeout(() => { sound.win(); say('That\'s all four. The rooms go on a lot longer than this shelf'); $('go').hidden = $('again').hidden = false; const had = document.activeElement === $('help'); $('help').hidden = true; if (had) $('go').focus({preventScroll: true}); }, calm ? 100 : 1100); }
+}
+function pull() { if (held || auto || !ready) return; const s = sheets.find(q => !q.gone); if (!s) return; sound.unlock(); const box = cv.getBoundingClientRect(); if (box.top < -20) cv.scrollIntoView({behavior: calm ? 'instant' : 'smooth', block: 'center'}); touched = true; let best = 0, top = -9; for (let i = 0; i < M; i++) { const k = i * 3, v = s.p[k + 2] - s.p[k + 1] * .4; if (v > top) { top = v; best = i; } } s.grab = best; s.hold = false; s.slip = true; s.calm = 0; auto = {s, t: 0, x: s.p[best * 3], y: s.p[best * 3 + 1], dir: s.slot % 2 ? 1 : -1}; sound.slice(.6); world.wake(); }
+drag(cv, {
+  start(p) { if (!ready || auto) return false; let best = null, near = 34 * 34; for (const s of sheets) { if (s.gone) continue; let z = -9; for (let i = 0; i < M; i++) { const o = i * 8, d = (s.v[o] - p.x) ** 2 + (s.v[o + 1] - p.y) ** 2; if (d < near && s.v[o + 2] > z) { z = s.v[o + 2]; best = {s, i}; } } if (best) break; } if (!best) return false; held = best; best.s.grab = best.i; best.s.hold = false; best.s.calm = 0; best.s.to = [...best.s.p.subarray(best.i * 3, best.i * 3 + 3)]; best.off = [...best.s.to]; touched = true; sound.slice(.55); world.wake(); },
+  move(p) { if (!held) return; const s = held.s, far = Math.hypot(p.dx, p.dy) / U, gain = 1 + clamp(far - .15, 0, 1.2) * (W < 700 ? 1.5 : .4); if (far * gain > 1.7 && !s.gone) { s.slip = true; s.p[s.grab * 3 + 1] += .001; if (s.covering() < .2) return reveal(s); } s.to = [held.off[0] + p.dx / U * gain, held.off[1] - p.dy / U * gain, held.off[2] + clamp(Math.hypot(p.dx, p.dy) / U * .5, 0, .4)]; world.wake(); },
+  end(p) { if (!held) return; const s = held.s; s.grab = -1; s.slip = Math.hypot(p.dx, p.dy) > U * .5; s.calm = 0; held = null; world.wake(); }});
+cv.addEventListener('keydown', e => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); left ? pull() : $('again').click(); } });
+$('help').onclick = pull; sound.muteButton($('mute'));
+$('again').onclick = () => { order.sort(() => Math.random() - .5); sheets = order.map((t, i) => new Sheet(i, THINGS[t])); if (calm) settle(sheets, 260); left = 4; lit.to = 0; $('go').hidden = $('again').hidden = true; $('help').hidden = false; say('Somebody moved things around. Go again'); sound.slice(.5); world.wake(); };
+const settle = (list, n) => list.forEach(s => { for (let i = 0; i < n; i++) s.step(1 / 120); });
+function size() { const r = bg.getBoundingClientRect(); if (!r.width || (Math.abs(r.width - W) < 1 && Math.abs(r.height - H) < 2)) return; W = r.width; H = r.height; D = Math.min(2, devicePixelRatio || 1); for (const c of [bg, cv]) { c.width = W * D; c.height = H * D; } U = W < 700 ? Math.min(W / 2.35, H / 3.15) : Math.min(W / 5.4, H / 1.78); boards(); if (world) { draw(); world.wake(); } }
+world = loop(cv, step, draw); size(); new ResizeObserver(size).observe(bg);
+if (!gl) { sheets = order.map((t, i) => { const s = new Sheet(i, THINGS[t]); s.dead = s.gone = true; s.glow.snap(1); return s; }); $('help').hidden = true; say('A few things from the shelves'); draw(); return; }
+sheets = order.map((t, i) => new Sheet(i, THINGS[t])); let n = 0; (function next() { settle([sheets[n]], 330); if (++n < 4) setTimeout(next); else { ready = true; settle([], 0); world.wake(); } })();
+})();
+</script>
+</body>
+</html>
