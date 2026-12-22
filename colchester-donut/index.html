@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Colchester Donut and Cafe, Colchester, CT</title>
+<meta name="description" content="Donuts made fresh every day, breakfast, grinders, and hummus, falafel and gyros on Lebanon Avenue in Colchester. Open from 6 AM.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+/* They're open 6 to 6, which is exactly once around the clock. So the plate is the clock: donut at 6 AM, hummus by 6 PM. */
+:root{--bg:#f7b4cb;--choc:#3b1b14;--pink:#f7b4cb;--yolk:#ffc83d;--olive:#93a93b;--sumac:#b4321f;--white:#fff;--h:Modak,sans-serif;--pad:clamp(18px,4.8vw,84px)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font:500 18px/1.55 Karla,sans-serif;color:var(--choc);background:var(--white);overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}a{color:inherit;text-underline-offset:.22em}
+h1,h2{font:400 1em/.8 var(--h);letter-spacing:-.01em}:focus-visible{outline:4px solid var(--choc);outline-offset:4px}
+.day{position:relative;height:100svh;min-height:680px;max-height:1040px;overflow:hidden;background:var(--bg);display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr)}
+.l{padding:clamp(26px,6vh,66px) 0 26px var(--pad);display:flex;flex-direction:column;position:relative;z-index:2}
+h1{font-size:clamp(66px,min(8vw,16svh),156px)}h1 span{display:block}h1 small{font-size:.46em}
+.now{margin-top:auto}.now time{display:block;font:400 clamp(54px,min(6vw,11svh),108px)/.95 var(--h);font-variant-numeric:tabular-nums}.now h2{font:800 25px/1.2 Karla;margin-top:2px}.now ul{list-style:none;padding:0;margin-top:9px;max-width:410px;min-height:112px}.now li{display:flex;justify-content:space-between;gap:16px;border-bottom:2px solid #3b1b1430;padding:4px 0}.now li b{font-weight:800}.now p{margin-top:12px}.now p a{font-weight:800;margin-right:18px}
+#pl{position:relative;align-self:center;justify-self:center;width:min(53vw,90svh);aspect-ratio:1;border-radius:50%;touch-action:none;cursor:grab;user-select:none}#pl:active{cursor:grabbing}
+.rim,.fd{position:absolute;border-radius:50%}.rim{inset:0;background:radial-gradient(circle at 34% 28%,#fff 0 55%,#eee7e2 78%,#d5cac4);box-shadow:0 34px 60px #3b1b1440,0 6px 0 #cfc3bd,inset 0 0 0 2px #fff,inset 0 0 0 14px #fff8,inset 0 0 0 16px #3b1b1414}
+.fd{inset:15%;overflow:hidden;box-shadow:inset 0 0 0 3px #0001,0 3px 14px #3b1b1433}.fd+.fd{-webkit-mask:conic-gradient(from 180deg,#000 var(--a),#0000 0);mask:conic-gradient(from 180deg,#000 var(--a),#0000 0)}
+.num{position:absolute;inset:0;font:400 clamp(20px,2.6vw,40px)/1 var(--h);pointer-events:none}.num b{position:absolute;left:50%;top:50%;font-weight:400;transform:translate(-50%,-50%) rotate(calc(var(--i)*30deg)) translateY(calc(var(--s)*-.425)) rotate(calc(var(--i)*-30deg))}
+.hand{position:absolute;left:50%;top:50%;width:0;height:44%;transform-origin:0 0;transform:rotate(var(--a))}.hand:before{content:"";position:absolute;left:-3px;top:0;width:6px;height:78%;background:#fff;box-shadow:0 0 0 2px var(--choc);border-radius:3px}.knob{position:absolute;left:-31px;bottom:-16px;width:62px;height:62px;border-radius:50%;border:0;background:radial-gradient(circle,var(--bg) 0 24%,#5b2a1d 26%,#7d3f2b 60%,#4a2015 100%);box-shadow:0 7px 14px #3b1b1466,inset 0 4px 6px #fff4;cursor:grab;transition:scale .15s}.knob:before{content:"";position:absolute;inset:0;border-radius:50%;background:linear-gradient(#ff5f8f,#ff5f8f) 16px 9px/9px 4px,linear-gradient(#ffd94f,#ffd94f) 42px 14px/4px 9px,linear-gradient(#fff,#fff) 10px 32px/4px 9px,linear-gradient(#63c9e8,#63c9e8) 44px 40px/9px 4px,linear-gradient(#fff,#fff) 22px 49px/9px 4px,linear-gradient(#9bd84f,#9bd84f) 32px 7px/9px 4px;background-repeat:no-repeat}#pl:active .knob{scale:1.12}
+
+.tr{height:min(54vw,92vh)}.tr img{object-position:50% 58%}
+.menu{background:var(--choc);color:#fff3ea;padding:clamp(50px,6vw,110px) var(--pad)}h2.b{font-size:clamp(54px,8vw,150px)}.menu>p{max-width:34em;margin-top:16px;font-size:20px}.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px clamp(28px,4.500vw,80px);margin-top:44px}.cols h3{font:400 42px/.9 var(--h);margin:0 0 10px}.cols div:nth-child(1) h3{color:var(--pink)}.cols div:nth-child(2) h3{color:#c5d767}.cols div:nth-child(3) h3{color:var(--yolk)}.cols ul{list-style:none;padding:0}.cols ul+h3{margin-top:34px}.cols li{display:flex;justify-content:space-between;gap:14px;padding:5px 0;border-bottom:1px solid #fff3ea2e}.cols b{font-weight:800}.menu>small{display:block;margin-top:34px;font-size:15px;color:#d8bfb5}
+.go{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);background:var(--yolk)}.go>div{padding:clamp(46px,6vw,104px) var(--pad)}.go img{height:100%;min-height:620px;object-position:50% 20%}.go address{font-style:normal;font-size:21px;line-height:1.75;margin:24px 0}.go .o{font-weight:800;font-size:22px;margin-top:20px}
+.hrs{list-style:none;padding:0;max-width:520px}.hrs li{display:flex;justify-content:space-between;gap:14px;padding:7px 0;border-bottom:2px solid #3b1b1433}.hrs .today{font-weight:800}
+footer{background:var(--choc);color:#e6d0c7;padding:20px var(--pad);font-size:15px}
+@media(max-width:840px){
+  .day{height:auto;min-height:0;max-height:none;display:flex;flex-direction:column;padding:20px 16px 22px}.l{display:contents}h1{font-size:18.500vw;order:0}#pl{order:1;width:94vw;margin:16px 0 6px}.now{order:2;width:100%;margin:0}.now time{font-size:15vw}.now ul{max-width:none}.now p a{display:inline-block;margin-right:22px}.num{font-size:6vw}
+  .tr{height:74vw}h2.b{font-size:18vw}.cols,.go{grid-template-columns:minmax(0,1fr)}.go img{height:110vw;min-height:0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="day" id="day">
+  <div class="l"><h1><span>Colchester</span><span style="white-space:nowrap">Donut <small>and Cafe</small></span></h1>
+  <div class="now"><time id="tm">6:00 AM</time><h2 id="wh" aria-live="polite"></h2><ul id="it"></ul><p><a href="tel:+18605374848">(860) 537-4848</a><a href="#go">Hours and address</a></p></div></div>
+  <div id="pl"><div class="rim"></div><div class="fd"><img src="img/donut.jpg" width="1000" height="1000" alt="A powdered donut"></div><div class="fd"><img src="img/hummus.jpg" width="1100" height="1100" alt="A swirl of hummus with chickpeas, peppers and warm pita"></div><div class="num" aria-hidden="true"></div><div class="hand"><button type="button" class="knob" id="kn" role="slider" aria-label="Time of day" aria-valuemin="6" aria-valuemax="18" aria-valuenow="6"></button></div></div>
+</section>
+<section class="tr" data-m="reveal"><img src="img/trays.jpg" width="1600" height="1200" alt="Three trays of donuts: glazed, sprinkled and chocolate frosted"></section>
+<section class="menu"><h2 class="b">All day, more or less</h2><p>The donuts are made fresh here every day. So are the omelettes, the grinders, and the Middle Eastern plates people don't expect to find in a donut shop.</p>
+<div class="cols"><div><h3>Donuts</h3><ul><li>One<b>1.25</b></li><li>Half dozen<b>6.99</b></li><li>Dozen<b>11.99</b></li><li>Dozen donut holes<b>4.49</b></li><li>Muffin<b>1.89</b></li><li>Bagel with cream cheese<b>2.99</b></li><li>Coffee or tea<b>1.89 to 2.49</b></li></ul><h3>Breakfast</h3><ul><li>Egg and cheese<b>3.75</b></li><li>Bacon or sausage, egg, cheese<b>4.50</b></li><li>Western<b>8.75</b></li><li>Omelettes<b>7.25 to 10.50</b></li><li>Colchester Cafe scrambler<b>9.50</b></li><li>Pancakes<b>3 to 4</b></li></ul></div>
+<div><h3>The specialty menu</h3><ul><li>Hummus<b>8.95</b></li><li>Baba ghanouj<b>8.95</b></li><li>Grape leaves<b>8.95</b></li><li>Chickpea salad<b>8.95</b></li><li>Butter bean salad<b>8.95</b></li><li>Falafel sandwich<b>9.95</b></li><li>Beef gyro<b>9.95</b></li><li>Chicken gyro<b>9.95</b></li><li>Beef and chicken gyro<b>9.95</b></li><li>Chicken gyro salad<b>9.95</b></li></ul></div>
+<div><h3>Lunch</h3><ul><li>Grinder, 10 inch<b>8.49</b></li><li>Grinder, 20 inch<b>14.99</b></li><li>Cheeseburger<b>7.99</b></li><li>Bacon burger<b>8.99</b></li><li>The Mega Burger<b>9.99</b></li><li>Chicken wings, 6 or 12<b>10.49 / 15.49</b></li><li>Garden or Greek salad<b>6.50</b></li><li>Chicken Caesar<b>9.95</b></li><li>Onion rings<b>5.95</b></li><li>French fries<b>4.49</b></li></ul></div></div><small>From the menus posted on Google Maps. Prices can change, so check when you order.</small></section>
+<section class="go" id="go"><div><h2 class="b">First ones up</h2><p class="o" data-now></p><address>216 Lebanon Ave, Colchester, CT 06415<br><a href="https://www.google.com/maps/search/?api=1&query=Colchester+Donut+and+Cafe+216+Lebanon+Ave+Colchester+CT">Get directions</a><br><a href="tel:+18605374848">(860) 537-4848</a><br><a href="mailto:abomuath1983@gmail.com">abomuath1983@gmail.com</a><br>4.9 stars from 241 Google reviews</address><ul class="hrs" data-hours></ul><p style="margin-top:18px">The Air Line Trail runs close by, if you'd like to earn it.</p></div><img src="img/case.jpg" width="1200" height="1600" alt="The donut case, stacked four trays high" loading="lazy"></section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Colchester Donut and Cafe site yet. Photos were posted on Google Maps.</p></footer>
+<script>window.HOURS=[[[6,14]],[[6,18]],[[6,18]],[[6,18]],'Call for hours','Call for hours',[[6,18]]] /* Sunday first; Dec 24 and 25 unconfirmed */</script>
+<script src="hours.js"></script><script src="motion.js"></script>
+<script>
+const $ = i => document.getElementById(i), pl = $('pl'), root = document.documentElement, still = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const DAY = [[6, 'Still warm.', [['One donut', '1.25'], ['Half dozen', '6.99'], ['Coffee, small', '1.89']]], [8.5, 'Eggs, then.', [['Bacon, egg and cheese', '4.50'], ['Three cheese omelette', '7.25'], ['Blueberry pancakes', '4.00']]], [11, 'Early lunch.', [['Falafel sandwich', '9.95'], ['Beef and chicken gyro', '9.95'], ['Grinder, 10 inch', '8.49']]], [14, 'Late lunch. No judgment.', [['The Mega Burger', '9.99'], ['Greek salad', '6.50'], ['Onion rings', '5.95']]], [16, 'Something to share.', [['Hummus', '8.95'], ['Baba ghanouj', '8.95'], ['Grape leaves', '8.95']]]];
+const C = [[247, 180, 203], [255, 200, 61], [168, 190, 78]]; let h = 6, cur = -1, off = 0;
+pl.querySelector('.num').innerHTML = Array.from({length: 12}, (_, i) => `<b style="--i:${i || 12}">${i || 12}</b>`).join('');
+function set(v) { h = Math.max(6, Math.min(18, v)); const t = (h - 6) / 12, k = t * 2, a = C[Math.min(1, k | 0)], b = C[Math.min(2, (k | 0) + 1)], f = k - Math.min(1, k | 0); pl.style.setProperty('--a', t * 360 + 'deg'); $('day').style.setProperty('--bg', `rgb(${a.map((x, i) => Math.round(x + (b[i] - x) * Math.min(1, f)))})`);
+  const m = Math.round(h * 12) * 5, H = m / 60 | 0, s = `${(H + 11) % 12 + 1}:${String(m % 60).padStart(2, '0')} ${H < 12 ? 'AM' : 'PM'}`; $('tm').textContent = s; $('kn').setAttribute('aria-valuenow', h.toFixed(1)); $('kn').setAttribute('aria-valuetext', s); let i = DAY.length - 1; while (h < DAY[i][0]) i--; if (i !== cur) { cur = i; $('wh').textContent = DAY[i][1]; $('it').innerHTML = DAY[i][2].map(x => `<li>${x[0]}<b>${x[1]}</b></li>`).join(''); } }
+const ang = e => { const r = pl.getBoundingClientRect(); return (Math.atan2(e.clientY - r.top - r.height / 2, e.clientX - r.left - r.width / 2) * 180 / Math.PI + 270) % 360 / 30; };
+let on = false, tour = 0; const mv = e => { let v = 6 + ang(e); if (v - h > 6) v -= 12; if (v - h < -6) v += 12; set(v); };
+pl.addEventListener('pointerdown', e => { on = true; cancelAnimationFrame(tour); pl.setPointerCapture(e.pointerId); const v = 6 + ang(e); if (Math.abs(v - h) < 10 || h > 6.1 && h < 17.9) set(v); }); pl.addEventListener('pointermove', e => on && mv(e)); const up = () => on = false; pl.addEventListener('pointerup', up); pl.addEventListener('pointercancel', up);
+$('kn').addEventListener('keydown', e => { const d = {ArrowRight: .25, ArrowUp: .25, ArrowLeft: -.25, ArrowDown: -.25, PageUp: 1, PageDown: -1}[e.key]; if (d) { e.preventDefault(); cancelAnimationFrame(tour); set(h + d); } if (e.key === 'Home') set(6); if (e.key === 'End') set(18); });
+new ResizeObserver(() => pl.style.setProperty('--s', pl.clientWidth + 'px')).observe(pl);
+set(still ? 9.200 : 6); if (!still) { const t0 = performance.now() + 500; const go = t => { const q = Math.max(0, Math.min(1, (t - t0) / 1500)); set(6 + 4.200 * (1 - Math.pow(1 - q, 3))); if (q < 1) tour = requestAnimationFrame(go); }; tour = requestAnimationFrame(go); }
+</script>
+</body>
+</html>
