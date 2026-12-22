@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Broadway Games and More | Cards, RPGs and board games in Bangor, PA</title>
+<meta name="description" content="Broadway Games and More at 11 S Main St, Bangor, PA. Magic and Pokemon cards, single cards, tabletop RPGs, board games, dice and space to play. Call (610) 452-9040.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="motion.css">
+<style>
+:root{--felt:#0d4a4f;--night:#101820;--ember:#ff7a2f;--blue:#4aa8ff;--bone:#f1ead8;--red:#d6334c;--moss:#6ea05a;--chalk:#e6f3f1;--ease:cubic-bezier(.23,1,.32,1);--pad:clamp(18px,4.6vw,72px);
+--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='160' viewBox='0 0 900 160' preserveAspectRatio='none'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.0045 .1625' numOctaves='4' seed='8' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .16 0 0 0 0 .08 0 0 0 0 .02 0 0 0 1.05 -.4'/%3E%3C/filter%3E%3Crect width='900' height='160' filter='url(%23w)'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 18px/1.55 'Schibsted Grotesk',sans-serif;color:var(--chalk);background:var(--night);overflow-x:clip}
+h1,h2,h3{font-family:Jaro,sans-serif;font-weight:400;line-height:.92;letter-spacing:-.005em;text-wrap:balance}
+p{max-width:62ch;text-wrap:pretty}img{display:block;max-width:100%}a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:2px}
+[hidden]{display:none!important}:focus-visible{outline:4px solid var(--ember);outline-offset:3px}
+.btn{font:600 18px/1.15 'Schibsted Grotesk',sans-serif;color:var(--chalk);background:#0a1219;border:0;border-radius:7px;min-height:52px;padding:14px 22px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;text-align:center;cursor:pointer;box-shadow:0 3px 0 #0006;transition:transform .16s var(--ease),background-color .16s}
+.btn:active{transform:translateY(2px) scale(.97)}.btn.hot{background:var(--ember);color:var(--night)}
+@media(hover:hover) and (pointer:fine){.btn:hover{background:#22303b}.btn.hot:hover{background:#ff9455}}
+
+/* the table */
+.table{position:relative;height:100svh;min-height:690px;max-height:1100px;display:grid;grid-template-rows:minmax(0,1fr) auto;overflow:hidden;isolation:isolate}
+.felt{position:relative;min-height:0}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;outline-offset:-8px}
+#hit{position:absolute;touch-action:none;cursor:grab;-webkit-user-select:none;user-select:none}#hit.is-held{cursor:grabbing}
+.sign{position:absolute;inset:0 0 auto;padding:clamp(14px,2.2vh,26px) var(--pad) 0;pointer-events:none}.sign a{pointer-events:auto}
+.top{display:flex;justify-content:space-between;font-weight:600;font-size:17px}.top a{min-height:44px;display:inline-flex;align-items:center;margin-top:-9px}
+h1{display:flex;align-items:flex-end;font-size:clamp(76px,9.9vw,min(21vh,184px));line-height:.8;margin-top:clamp(10px,2.6vh,30px);white-space:nowrap}
+#lampgap{flex:1 1 0;min-width:0;max-width:1.9em;height:1em}
+h1 span{flex:none}h1 .more{font-size:.27em;line-height:.9;margin:0 0 .12em .4em;white-space:normal;width:2.2em}
+#intro{font-size:clamp(18px,1.5vw,22px);line-height:1.35;margin-top:clamp(14px,2.4vh,24px);max-width:27em}
+.rail{position:relative;z-index:1;background:var(--grain) 0 0/max(100%,900px) 100% no-repeat,linear-gradient(#e0b073,#b97f45 12%,#a56c36 86%,#6d431d);color:var(--night);padding:16px var(--pad) 18px;display:grid;grid-template-columns:minmax(0,1fr) clamp(170px,17vw,260px) auto;gap:6px clamp(20px,2.6vw,40px);align-items:center;box-shadow:0 -10px 24px #03101470;min-height:146px}
+#log{display:block;width:100%;height:92px}
+#say{font-weight:700;font-size:clamp(20px,1.75vw,25px);line-height:1.22;max-width:34em}
+#off{font-size:17px;line-height:1.35;max-width:52em;margin-top:5px;font-weight:500}#off a{font-weight:700;white-space:nowrap}
+.ctl{display:flex;gap:10px;align-items:center}#mute{background:none;box-shadow:none;color:var(--night);padding:14px 6px;text-decoration:underline;text-underline-offset:4px;min-width:96px}
+
+/* the wall */
+.wall{padding-top:clamp(72px,9vw,140px)}
+.wall header{padding:0 var(--pad);display:grid;grid-template-columns:7fr 4fr;gap:28px 6vw;align-items:end;margin-bottom:clamp(30px,4vw,56px)}
+.wall h2{font-size:clamp(54px,8.6vw,150px);grid-column:1/-1}.wall header p{grid-column:2}
+.strip{overflow-x:auto;scrollbar-width:none}.strip::-webkit-scrollbar{display:none}
+.shelf{position:relative;aspect-ratio:1600/740;overflow:hidden}.shelf img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.tag{position:absolute;font:600 clamp(16px,1.25vw,19px)/1.2 'Schibsted Grotesk',sans-serif;padding:10px 14px;border-radius:5px;color:var(--night);box-shadow:0 8px 18px #0009;max-width:none}
+.tag::before{content:"";position:absolute;left:18px;bottom:100%;width:3px;height:26px;background:inherit}
+
+/* rpgs */
+.rpg{padding:clamp(80px,10vw,160px) 0 0;position:relative}
+.rpg .say{padding:0 var(--pad);display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px 6vw}
+.rpg h2{font-size:clamp(84px,12.2vw,210px);line-height:.86}.rpg .say p{flex:1 1 17em;max-width:21em;padding-bottom:.4em;font-size:clamp(18px,1.5vw,21px)}
+#four{display:block;width:100%;height:clamp(260px,25vw,400px);cursor:pointer;margin-top:clamp(24px,3.4vw,52px);border:solid #a5703a;border-width:16px 0;border-image:linear-gradient(#d9a566,#9c6832 5%,#5d3a18 6%,#0000 6% 94%,#d9a566 94%,#8d5c2b) 16;background:radial-gradient(70% 120% at 45% 30%,#17737c,#0d4a4f 60%,#08343a);box-shadow:inset 0 22px 26px -10px #021317b0}
+.throw{padding:22px var(--pad) clamp(40px,5vw,72px);display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center}#sum{font-weight:600;font-size:20px}
+.case{margin-left:clamp(18px,16vw,260px)}.case img{width:100%;height:auto;aspect-ratio:1600/700;object-fit:cover}
+figcaption{padding:14px 18px 0 0;font-size:17px;color:#bfd3d2}
+
+/* reviews */
+.word{background:var(--ember);color:var(--night);padding:clamp(64px,8vw,130px) var(--pad) clamp(72px,9vw,140px)}
+.edge{margin-top:clamp(64px,6vw,96px)}#band{display:block;width:100%;height:clamp(92px,11vw,170px)}.edge p{padding:0 var(--pad) 16px;font-weight:600;max-width:none}
+.word h2{font-size:clamp(64px,10.2vw,176px);line-height:.9;text-wrap:wrap}.word h2>span{display:block}.word h2>span:last-child{text-align:right}
+.word div{display:grid;grid-template-columns:auto 1fr 1fr;gap:24px 5vw;margin-top:clamp(36px,5vw,72px);align-items:start;font-size:clamp(18px,1.5vw,21px);font-weight:500}.word div p:first-child{font-weight:700}
+
+/* play */
+.play{display:grid;grid-template-columns:repeat(12,1fr);background:#d8b283;color:var(--night);align-items:end}
+.play figure{grid-column:4/-1;grid-row:1}.play figure img{width:100%;height:auto;aspect-ratio:1600/860;object-fit:cover;object-position:60% 50%}
+.play .txt{grid-column:1/8;grid-row:2;padding:clamp(28px,3.4vw,52px) 0 clamp(64px,7vw,110px) var(--pad)}
+.play h2{font-size:clamp(56px,8vw,128px)}.play .more{grid-column:8/-1;grid-row:2;align-self:start;padding:clamp(32px,3.8vw,60px) var(--pad) clamp(64px,7vw,110px) 3vw}.play .more p+p{margin-top:16px}
+
+/* the board */
+.board{position:relative;background:var(--felt);padding:clamp(72px,8vw,130px) var(--pad) clamp(56px,6vw,96px);overflow:hidden}
+.board::before{content:"";position:absolute;inset:0;opacity:.17;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='168' height='97'%3E%3Cpath d='M0 48.5h28L56 0h56l28 48.5L112 97H56L28 48.5M140 48.5h28' fill='none' stroke='%23b2e8e2' stroke-width='2'/%3E%3C/svg%3E")}
+.board>*{position:relative}
+.park{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 5vw;align-items:end}
+.board h2{font-size:clamp(62px,10.4vw,168px)}.board h2 small{display:block;font-size:.42em;line-height:1;margin-top:.24em}
+.zip{font:700 .82em/1 'Schibsted Grotesk',sans-serif}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.mail{margin-top:18px;font-weight:600;overflow-wrap:anywhere}.mail a{display:inline-block;padding:9px 0}
+.meter{display:flex;align-items:flex-end;gap:18px}.meter p{max-width:11.5em;font-weight:600;font-size:19px;line-height:1.35;padding-bottom:8px}.meter svg{width:clamp(110px,11vw,160px);height:auto;flex:none}
+[data-now]{font:400 clamp(30px,3.4vw,52px)/1 Jaro,sans-serif;margin-top:clamp(48px,5.5vw,84px);max-width:none}
+[data-hours]{--w:min(calc((100vw - 2*var(--pad))/5.5),250px);--h:calc(var(--w)*.866);list-style:none;padding:0 0 calc(var(--h)/2);margin:clamp(20px,2.4vw,34px) 0 0;display:flex}
+[data-hours] li{width:var(--w);height:var(--h);flex:none;margin-right:calc(var(--w)*-.25);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%);position:relative;background:#a8dcd6;isolation:isolate}
+[data-hours] li:nth-child(even){transform:translateY(50%)}
+[data-hours] li::before{content:"";position:absolute;inset:3px;background:#0a3a3f;clip-path:inherit;z-index:-1}
+[data-hours] b{font:400 clamp(23px,2.2vw,32px)/1 Jaro,sans-serif}[data-hours] span{font-size:17px;line-height:1.25;margin-top:6px;max-width:7.2em}
+[data-hours] li.today::before{background:var(--ember)}[data-hours] li.today{color:var(--night);font-weight:600}[data-hours] li.today svg{width:26%;margin:-8% 0 5px;filter:drop-shadow(3px 3px 0 #0004)}
+footer{padding:34px var(--pad) 44px;font-size:16px;color:#bfd3d2}
+
+@media(max-width:1180px){.rail{grid-template-columns:minmax(0,1fr) 180px}.rail .ctl{grid-column:1/-1}}
+@media(max-width:759px){
+ .table{height:100svh;min-height:760px;max-height:900px}
+ .sign{padding:0 18px}.top{position:absolute;left:18px;right:18px;top:14px;font-size:16px;line-height:1.25}.top a{margin-top:-11px}
+ h1{flex-wrap:wrap;margin:0;font-size:min(20.8vw,120px);line-height:.82;align-items:flex-end}#lampgap{order:-1;flex:0 0 100%;max-width:none;height:98px}h1 .g{margin-top:.02em}h1 .b{flex:0 0 100%}h1 .more{font-size:.36em;width:auto;margin:0 0 .1em .4em;line-height:.88}
+ #intro{margin-top:12px;font-size:17px}
+ .rail{padding:12px 18px 14px;grid-template-columns:1fr;min-height:206px;gap:8px;align-content:space-between}.rail #log{height:62px}.rail:has(#off:not([hidden])) #log{display:none}#say{font-size:19px;min-height:2.44em}.wide{display:none}#off{font-size:16px}.ctl{flex-wrap:nowrap;gap:8px}.ctl .btn{padding:12px 13px;font-size:17px;min-height:50px}#go{flex:1}#mute{min-width:84px;padding:12px 2px;font-size:16px}
+ .wall header{grid-template-columns:1fr}.wall header p{grid-column:1}.shelf{height:430px;aspect-ratio:auto;width:940px}.tag{font-size:16px}
+ .rpg h2{font-size:27vw}#four{height:400px}.case{margin-left:0}.case img{aspect-ratio:4/3.1;object-position:30% 50%}figcaption{padding-left:18px}
+ .word h2{font-size:21.5vw}.word h2>span:last-child{text-align:left;margin-top:.22em}.word div{grid-template-columns:1fr;gap:16px}
+ .play figure{grid-column:1/-1}.play figure img{aspect-ratio:4/3.3;object-position:64% 50%}.play .txt,.play .more{grid-column:1/-1;grid-row:auto;padding:28px 18px 0}.play .more{padding:18px 18px 64px}
+ .park{grid-template-columns:1fr}.board h2{font-size:19vw}.acts .btn{flex:1 1 100%}
+ [data-hours]{--w:calc((100vw - 36px)/1.75);display:grid;grid-template-columns:calc(var(--w)*.75) var(--w);grid-auto-rows:var(--h)}[data-hours] li{margin:0}
+ [data-hours] b{font-size:28px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<div class="m-progress" aria-hidden="true"></div>
+<main>
+<section class="table" aria-label="Broadway Games and More, and a deck to shuffle">
+ <div class="felt">
+  <canvas id="cv" data-game tabindex="0" role="img" aria-label="A lamp over a game table with a deck of 52 cards in perfect order. Press space to riffle the deck, Enter to deal five."></canvas>
+  <div id="hit" aria-hidden="true"></div>
+  <div class="sign">
+   <div class="top"><span>11 S Main St, Bangor<span class="wide">, PA</span></span><a href="tel:+16104529040" aria-label="Call (610) 452-9040"><span class="wide">Call&nbsp;</span>(610) 452-9040</a></div>
+   <h1><span class="b">Broadway</span><i id="lampgap" aria-hidden="true"></i> <span class="g">Games</span> <span class="more">and More</span></h1>
+   <p id="intro">Magic, Pokemon, tabletop RPGs, board games, and space to sit down and play them.</p>
+  </div>
+ </div>
+ <div class="rail">
+  <div><p id="say" aria-live="polite">Pull the deck apart and let go. Is it mixed yet?</p>
+  <p id="off" hidden><span id="offt"></span> <a href="#visit">Plan a visit</a></p></div>
+  <canvas id="log" role="img" aria-label="A stripe of the deck edge for every riffle, showing the four colors mixing"></canvas>
+  <div class="ctl"><button class="btn hot" id="go">Riffle the deck</button><button class="btn" id="deal">Deal five</button><button class="btn" id="mute">Sound on</button></div>
+ </div>
+</section>
+
+<section class="wall">
+ <header><h2>Magic and Pokemon, by the pack or by the card</h2><p>Sealed packs and boxes line the wall. If you only need one card to finish a deck, ask about singles. Reviewers call the card prices fair.</p></header>
+ <div class="strip" data-bleed tabindex="0" role="region" aria-label="Photo of the card wall, scrolls sideways on small screens"><div class="shelf"><img src="img/p3.jpg" width="1600" height="778" loading="lazy" alt="Pokemon boxes and booster packs on white shelves, with rows of card sleeves in many colors at the right">
+  <p class="tag" style="left:8%;top:59%;background:#ff7a2f">Booster packs</p><p class="tag" style="left:44%;top:43%;background:#4aa8ff">Collection boxes</p><p class="tag" style="left:78%;top:73%;background:#8fc47a">Sleeves and deck boxes</p></div></div>
+</section>
+
+<section class="rpg">
+ <div class="say"><h2>RPGs, plural</h2><p>The shop carries a wide choice of tabletop role-playing systems, so your next campaign doesn't have to be the same as your last one. Dice fill the glass case below.</p></div>
+ <canvas id="four" role="img" aria-label="Four dice: six, eight, twelve and twenty sided"></canvas>
+ <div class="throw"><button class="btn hot" id="roll">Roll all four</button><p id="sum" aria-live="polite">Go on, you can't walk past dice.</p></div>
+ <figure class="case"><img src="img/p1.jpg" width="1600" height="778" loading="lazy" alt="Glass counter full of dice sets in tins, tubes and wooden racks"><figcaption>The dice case, by the tin, the tube and the rack.</figcaption></figure>
+</section>
+
+<div class="edge"><p id="bandt" aria-live="off">This is the edge of your deck, still in perfect order.</p><canvas id="band" aria-hidden="true"></canvas></div>
+
+<section class="word">
+ <h2 data-m="words"><span>Big city selection.</span><span>Small town warmth.</span></h2>
+ <div><p>4.7 from 48 reviews<br>Google reviews, paraphrased</p><p>Reviewers point out how many RPG systems there are to choose from.</p><p>They say single cards are priced fairly, and that they feel welcome walking in.</p></div>
+</section>
+
+<section class="play">
+ <figure data-m="reveal"><img src="img/p2.jpg" width="1600" height="778" alt="Inside the shop: long glass counters, a full wall of cards and sleeves, and an open floor by a sunny window"></figure>
+ <div class="txt"><h2>Buy the game, then play it here</h2></div>
+ <div class="more"><p>There are board games to take home and space in the shop to play.</p><p>Coming with a group? <a href="tel:+16104529040">Call (610) 452-9040</a> and ask about room first.</p></div>
+</section>
+
+<section class="board" id="visit">
+ <div class="park">
+  <div><h2>11 S Main St <small>Floor 1, Bangor, PA <span class="zip">18013</span></small></h2>
+   <div class="acts"><a class="btn hot" href="https://www.google.com/maps/dir/?api=1&amp;destination=Broadway+Games+and+More+11+S+Main+St+Bangor+PA+18013">Get directions</a><a class="btn" href="tel:+16104529040">Call (610) 452-9040</a></div>
+   <p class="mail"><a href="mailto:thatgamestoreonbroadway@gmail.com">thatgamestoreonbroadway@gmail.com</a></p></div>
+  <div class="meter"><svg viewBox="0 0 160 250" aria-hidden="true"><defs><linearGradient id="m" x1="0" x2="1"><stop stop-color="#53626d"/><stop offset=".3" stop-color="#c9d5db"/><stop offset=".5" stop-color="#8799a4"/><stop offset="1" stop-color="#2a363f"/></linearGradient><linearGradient id="q" x1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#b9c4ca"/><stop offset="1" stop-color="#75848d"/></linearGradient></defs>
+   <ellipse cx="68" cy="240" rx="52" ry="8" fill="#04181b" opacity=".5"/><path d="M57 150h18v88H57z" fill="url(#m)"/><path d="M22 72C22 32 40 10 66 10s44 22 44 62v66c0 12-8 20-20 20H42c-12 0-20-8-20-20z" fill="url(#m)"/><path d="M34 70c0-28 12-46 32-46s32 18 32 46z" fill="#0b1a20"/><path d="M40 64c2-22 11-33 24-34-9 7-14 18-15 34z" fill="#fff" opacity=".22"/><path d="M66 66L82 40" stroke="#ff7a2f" stroke-width="5" stroke-linecap="round"/><rect x="42" y="84" width="48" height="26" rx="4" fill="#1b2830"/><rect x="63" y="88" width="6" height="18" rx="2" fill="#000"/><circle cx="66" cy="132" r="11" fill="#1b2830"/><path d="M58 132h16" stroke="#c9d5db" stroke-width="5" stroke-linecap="round"/>
+   <g fill="url(#q)" stroke="#4c5a63" stroke-width="2"><ellipse cx="126" cy="234" rx="24" ry="9"/><ellipse cx="124" cy="227" rx="24" ry="9"/><ellipse cx="128" cy="220" rx="24" ry="9"/></g><g transform="rotate(14 126 98)"><circle cx="130" cy="97" r="17" fill="url(#q)" stroke="#4c5a63" stroke-width="2"/><circle cx="130" cy="97" r="12" fill="none" stroke="#5e6d76" stroke-width="1.6"/></g></svg>
+   <p>Street parking is metered, and the meters take coins.</p></div>
+ </div>
+ <p data-now></p>
+ <ul data-hours aria-label="Hours this week"></ul>
+</section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Broadway Games and More site yet. Photos were posted on Google Maps.</p></footer>
+<script>window.HOURS=[[[12,20]],[[12,20]],[[12,20]],[[12,20]],[[12,20]],'Call for hours',[[12,20]]]</script>
+<script src="hours.js"></script>
+<script>{const t=document.querySelector('[data-hours] .today');if(t)t.insertAdjacentHTML('afterbegin','<svg viewBox="0 0 100 104" aria-hidden="true"><path fill="#d6334c" stroke="#7a1526" stroke-width="3" d="M50 3C62 3 69 12 67 24C66 30 64 33 63 36C76 41 97 48 98 58C98 66 88 67 76 65C77 74 88 88 90 97C91 101 88 102 84 102H61C58 102 57 100 56 97L50 82L44 97C43 100 42 102 39 102H16C12 102 9 101 10 97C12 88 23 74 24 65C12 67 2 66 2 58C3 48 24 41 37 36C36 33 34 30 33 24C31 12 38 3 50 3Z"/></svg>')}</script>
+<script src="motion.js"></script>
+<script src="play.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
