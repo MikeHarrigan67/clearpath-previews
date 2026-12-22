@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Raub's Florist and Greenhouses, Easton</title>
+<meta name="description" content="Poinsettias, wreaths, spring pots, peaches, tomatoes and pumpkins from the greenhouses at 105 Industrial Drive North, Easton. Open daily, cash only.">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{
+  --board:#6b7f32;    /* the green of the road sign */
+  --pine:#12472c;
+  --blue:#3f78bd;
+  --red:#c9212b;
+  --teal:#149aa3;
+  --white:#fffdf4;
+  --soil:#2b1d14;
+  --head:"Lilita One",Impact,sans-serif;
+  --pad:clamp(20px,4.400vw,84px);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--white);color:var(--soil);font:400 21px/1.500 "Figtree",system-ui,sans-serif}
+main{overflow-x:clip}
+h1,h2,p,ul{margin:0}
+h1,h2{font-family:var(--head);font-weight:400;line-height:.94;letter-spacing:.015em;text-wrap:balance}
+h2{font-size:clamp(52px,7vw,126px);text-transform:uppercase}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration-thickness:2px;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:4px}
+button{font:inherit;color:inherit}
+:focus-visible{outline:4px solid #ffd84a;outline-offset:4px}
+
+/* ---------- 1. the road sign ---------- */
+.hero{position:relative;height:100vh;height:100svh;min-height:660px;max-height:1080px;overflow:hidden;background:#1d2a18;color:#fff}
+.bg{position:absolute;inset:0;z-index:0;isolation:isolate}
+.bg>*{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 62%;clip-path:inset(0 0 0 100%);transition:clip-path 0s 1s}
+.bg>*.on{z-index:2;clip-path:inset(0);transition:clip-path .9s cubic-bezier(.7,0,.2,1)}
+.hero::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(rgba(10,18,8,.7),transparent 16%),linear-gradient(0deg,rgba(10,18,8,.82),transparent 34%)}
+.top{position:absolute;z-index:5;left:var(--pad);right:var(--pad);top:22px;display:flex;justify-content:space-between;gap:20px;font-weight:700;font-size:19px;text-shadow:0 1px 6px #000}
+.top nav{display:flex;gap:28px}.top a{padding:7px 0;margin:-7px 0}
+
+.sign{--w:min(47vw,84vh,780px);position:absolute;z-index:3;left:max(var(--pad),5vw);top:clamp(72px,11vh,118px);bottom:-20px;width:var(--w);font-family:var(--head);filter:drop-shadow(22px 20px 16px rgba(0,0,0,.5))}
+.post{position:absolute;z-index:3;top:0;bottom:0;width:8.500%;background:url(img/wood.jpg) center/360px 1200px;background-size:1100px 300px;box-shadow:inset 5px 0 5px -2px rgba(255,220,180,.35),inset -8px 0 8px -3px rgba(0,0,0,.65)}
+.post.l{left:0}.post.r{right:0}
+.rail{position:absolute;z-index:4;left:-1.500%;right:-1.500%;height:calc(var(--w)*.062);background:url(img/wood.jpg) 30% 40%/900px 260px;box-shadow:inset 0 4px 4px -1px rgba(255,220,180,.4),inset 0 -7px 7px -2px rgba(0,0,0,.6),0 5px 7px rgba(0,0,0,.35)}
+.name{position:absolute;z-index:1;left:8%;right:8%;top:calc(var(--w)*.05);height:calc(var(--w)*.4);background:linear-gradient(160deg,rgba(255,255,255,.16),transparent 40%,rgba(0,0,0,.2)),var(--board);color:var(--white);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:calc(var(--w)*.026);padding:0 4%;overflow:hidden}
+.name::after,.plank::after{content:"";position:absolute;inset:0;background:url(img/wood.jpg) 20% 30%/1000px 300px;mix-blend-mode:soft-light;opacity:.7;pointer-events:none}
+.name span{display:flex;justify-content:space-between;line-height:.8;text-transform:uppercase}
+.name .a{font-size:calc(var(--w)*.25)}.name .b{font-size:calc(var(--w)*.108)}
+.rail.t{top:0}.rail.m{top:calc(var(--w)*.435)}
+.slots{position:absolute;z-index:2;left:5%;right:5%;top:calc(var(--w)*.515);display:grid;gap:calc(var(--w)*.012)}
+.plank{position:relative;height:calc(var(--w)*.108);padding:.02em 9% 0;display:flex;justify-content:space-between;align-items:center;color:var(--white);font-size:calc(var(--w)*.093);line-height:1;letter-spacing:0;text-transform:uppercase;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;box-shadow:inset 0 3px 2px -1px rgba(255,255,255,.4),inset 0 -5px 4px -2px rgba(0,0,0,.4),0 4px 5px rgba(0,0,0,.4);will-change:transform}
+.plank:active{cursor:grabbing}
+.plank:nth-child(1){background:var(--pine)}.plank:nth-child(2){background:var(--blue)}.plank:nth-child(3){background:var(--red)}
+.plank:nth-child(4){background:var(--teal);height:calc(var(--w)*.136);font-size:calc(var(--w)*.122)}
+.plank i{font-style:normal;width:.28em}
+
+.say{position:absolute;z-index:4;right:var(--pad);bottom:clamp(26px,5vh,56px);width:min(39vw,600px);text-shadow:0 1px 8px rgba(0,0,0,.8)}
+.say p{font-size:clamp(23px,1.800vw,30px);line-height:1.320;font-weight:700}
+.say .pull{font:400 23px/1 var(--head);letter-spacing:.02em;color:#ffd84a;margin-bottom:14px}
+.seasons{display:flex;margin-top:22px;gap:6px;border:0;padding:0}
+.seasons button{flex:1;border:0;background:rgba(18,30,14,.72);color:#fff;font-family:var(--head);font-size:clamp(18px,1.500vw,24px);letter-spacing:.02em;line-height:1;padding:18px 6px 16px;cursor:pointer;transition:background .15s,color .15s,translate .15s}
+.seasons button:hover{background:var(--pine);translate:0 -2px}.seasons button[aria-pressed=true]{background:#ffd84a;color:var(--soil)}
+
+/* two seasons only have small photos, so they hang as prints on the barn wall */
+.print{background:url(img/wood.jpg) center/1300px 390px}
+.print::before{content:"";position:absolute;inset:0;background:rgba(43,24,12,.5)}
+.print img{position:absolute;right:var(--pad);top:clamp(82px,12vh,128px);width:min(41vw,640px);height:min(48vh,480px);object-fit:cover;border:12px solid var(--white);rotate:1.500deg;box-shadow:0 18px 26px -6px rgba(0,0,0,.7)}
+
+/* ---------- 2. cash ---------- */
+.cash{background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:30px 60px;padding:clamp(30px,3.400vw,60px) var(--pad);position:relative}
+.cash::after{content:"";position:absolute;inset:0;background:url(img/wood.jpg) center/1500px 420px;mix-blend-mode:soft-light;opacity:.65;pointer-events:none}
+.cash h2{font-size:clamp(70px,13vw,240px);white-space:nowrap}
+.cash p{font-size:clamp(22px,1.900vw,31px);line-height:1.350;max-width:17em;font-weight:700;position:relative;z-index:1}
+
+/* ---------- 3. wreaths, bulbs, and the shelf ---------- */
+.wr{position:relative}
+.wr>img{width:100%;height:min(64vw,1100px);object-fit:cover;object-position:50% 40%}
+.wr div{position:absolute;right:0;bottom:0;background:var(--red);color:#fff;padding:clamp(26px,3vw,52px) var(--pad) clamp(28px,3vw,54px) clamp(24px,3vw,52px);max-width:min(52vw,820px)}
+.fam{overflow:hidden}
+.wr p,.hy p,.fam p{font-size:23px;margin-top:18px;max-width:25em}
+.hy{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);background:#ead7ee;align-items:end}
+.hy img{width:100%;height:min(58vw,960px);object-fit:cover;object-position:60% 40%}
+.hy div{align-self:center;padding:clamp(56px,6vw,104px) clamp(24px,3vw,50px) clamp(56px,6vw,104px) var(--pad)}
+.hy h2{color:#5a2a86}
+.fam{background:url(img/wood.jpg) center/1400px 420px;color:#fff;padding:clamp(64px,7vw,120px) var(--pad);position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,90px);align-items:center}
+.fam::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(43,24,12,.74)}
+.fam h2{font-size:clamp(46px,5.200vw,92px)}
+.pix{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+.pix img{grid-row:1;height:auto;align-self:start;border:10px solid var(--white);box-shadow:0 14px 22px -6px rgba(0,0,0,.7)}
+.pix img:first-child{grid-column:1/6;rotate:-2deg}.pix img:last-child{grid-column:3/7;margin-top:62%;rotate:2.500deg}
+
+/* ---------- 4. the week on plant tags ---------- */
+.visit{background:#dbe7c4;padding:clamp(60px,6.500vw,112px) 0 0}
+.visit .h{padding:0 var(--pad);display:grid;grid-template-columns:minmax(0,1.300fr) minmax(0,1fr);gap:24px clamp(30px,5vw,90px);align-items:end}
+.visit h2{color:var(--pine)}
+.visit .now{font:400 clamp(26px,2.200vw,37px)/1.150 var(--head);color:var(--red)}
+.visit .h a{font-weight:700;margin-right:22px;white-space:nowrap}
+.visit .reg{margin-top:8px}
+.tags{list-style:none;padding:0 var(--pad);margin:clamp(44px,5vw,80px) 0 0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:clamp(8px,1.200vw,20px);position:relative;height:clamp(250px,21vw,350px)}
+.tags li{background:linear-gradient(90deg,rgba(0,0,0,.09),transparent 14% 84%,rgba(0,0,0,.12)),#fffef8;border-radius:12px 12px 0 0;padding:20px 8px;text-align:center;box-shadow:0 5px 12px rgba(30,50,10,.3);transform-origin:50% 100%;height:118%}
+.tags li:nth-child(odd){rotate:-1.600deg;margin-top:10px}.tags li:nth-child(3n){rotate:1.800deg;margin-top:-8px}
+.tags li::before{content:"";display:block;width:16px;height:16px;border-radius:50%;margin:0 auto 14px;background:#dbe7c4;box-shadow:inset 0 2px 3px rgba(0,0,0,.4)}
+.tags b{display:block;font:400 clamp(17px,1.620vw,28px)/1 var(--head);color:var(--pine)}
+.tags span{display:block;font-weight:700;font-size:clamp(17px,1.350vw,23px);line-height:1.200;margin-top:10px;text-wrap:balance}
+.tags li.today{background-color:#ffd84a}
+.soil{position:relative;z-index:1;height:110px;background:#2b1d14}
+.soil svg{position:absolute;left:0;bottom:100%;width:100%;height:46px;display:block;margin-bottom:-1px}
+footer{background:#2b1d14;color:#e5d8c6;padding:0 var(--pad) 28px;font-size:16px}
+
+@media (max-width:860px){
+  body{font-size:20px}
+  .top{left:20px;right:20px;top:14px;font-size:18px}.top [data-now]{display:none}.top nav{width:100%;justify-content:space-between}
+  .sign{--w:min(88vw,56vh);left:50%;translate:-50% 0;top:66px}
+  .hero::after{background:linear-gradient(rgba(10,18,8,.7),transparent 14%),linear-gradient(0deg,rgba(10,18,8,.94) 24%,transparent 52%)}
+  .say{left:20px;right:20px;width:auto;bottom:20px}.say p{font-size:20px;text-wrap:balance}.say .pull{font-size:21px;margin-bottom:8px}.seasons{margin-top:14px}.seasons button{font-size:18px;padding:16px 2px 14px}
+  .bg>*{object-position:76% 60%}.print img{right:0;top:0;width:100%;height:100%;border:0;rotate:none;box-shadow:none}
+  .say::before{content:"";position:absolute;inset:-70px -20px -20px;z-index:-1;background:linear-gradient(transparent,#0c1509 64px)}
+  .cash{flex-direction:column;align-items:flex-start;padding:34px 20px 38px}.cash h2{font-size:18.500vw}
+  .wr>img{height:96vw;object-position:86% 40%}.wr div{position:static;max-width:none;padding:34px 20px 40px}
+  .hy{grid-template-columns:minmax(0,1fr)}.hy img{height:100vw;order:-1}.hy div{padding:38px 20px 46px}
+  .fam{grid-template-columns:minmax(0,1fr);padding:52px 20px 60px}.pix img{border-width:7px}
+  .visit .h{grid-template-columns:minmax(0,1fr)}
+  .tags{grid-template-columns:repeat(4,minmax(0,1fr));height:auto;gap:12px 9px;padding-bottom:0}.tags li{height:150px;padding:14px 4px}.tags li::before{margin-bottom:9px;width:13px;height:13px}
+  .tags li:nth-child(n+5){height:190px;margin-bottom:-26px}.tags b{font-size:14.500px}.tags span{font-size:16.500px;margin-top:6px}.soil{height:80px}
+}
+@media (prefers-reduced-motion:reduce){.bg>*,.bg>*.on{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero" id="hero">
+  <div class="bg">
+    <img data-s="0" class="on" src="img/poinsettias.jpg" width="1600" height="1200" alt="Two long benches of red and cream poinsettias running down the greenhouse">
+    <img data-s="1" src="img/hyacinths.jpg" width="1600" height="1600" alt="Potted hyacinths in white, pink, peach and purple with daffodils behind">
+    <div data-s="2" class="print"><img src="img/jars.jpg" width="640" height="480" alt="Wooden shelves of jarred goods and honey"></div>
+    <div data-s="3" class="print"><img src="img/pumpkins.jpg" width="640" height="480" alt="A heap of orange pumpkins against a barn wall"></div>
+  </div>
+  <div class="top"><span data-now></span><nav aria-label="Contact"><a href="#visit">Hours and address</a><a href="tel:+16102508795">(610) 250-8795</a></nav></div>
+  <div class="sign">
+    <span class="post l"></span><span class="post r"></span><span class="rail t"></span><span class="rail m"></span>
+    <h1 class="name" aria-label="Raubs Greenhouses"><span class="a" aria-hidden="true">RAUBS</span><span class="b" aria-hidden="true">GREENHOUSES</span></h1>
+    <div class="slots" id="slots" role="img" aria-live="polite"></div>
+  </div>
+  <div class="say"><p class="pull">Pull a board off the sign</p><p>Florist, greenhouses and farm stand in Easton. Open daily, 10 to 5, cash only.</p>
+  <div class="seasons" role="group" aria-label="Season"><button type="button">Winter</button><button type="button">Spring</button><button type="button">Summer</button><button type="button">Fall</button></div></div>
+</section>
+
+<section class="cash"><h2>Cash only</h2><p>Stop at the bank on the way. They don't take cards.</p></section>
+
+<section class="wr">
+  <img src="img/wreaths.jpg" width="1600" height="1200" alt="Wooden racks of evergreen wreaths with red bows and pine cones, out in the winter sun" loading="lazy">
+  <div><h2>Pick your bow</h2><p>In December the wreaths and evergreen arrangements stand outside, and the poinsettias fill the greenhouse. Call to check what's left before Christmas.</p></div>
+</section>
+<section class="hy">
+  <div><h2>Then the bulbs</h2><p>Hyacinths and spring pots come first, then hanging baskets. Summer brings peaches and tomatoes, and fall is for mums, squash and pumpkins.</p></div>
+  <img src="img/hyacinths.jpg" width="1600" height="1600" alt="A long table of potted hyacinths in the barn" loading="lazy">
+</section>
+<section class="fam">
+  <div class="pix"><img src="img/jars.jpg" width="640" height="480" alt="Five shelves of jars and honey" loading="lazy"><img src="img/road.jpg" width="640" height="480" alt="The farm stand and its painted road sign under a blue sky" loading="lazy"></div>
+  <div><h2>Still a family stand</h2><p>A reviewer says one family has run Raub's for decades. There's a wall of jars and honey at the stand. It has 4.1 out of 5 from 21 Google reviews.</p></div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="h"><h2>Turn in at the green sign</h2><div><p class="now" data-now></p><p>105 Industrial Dr N, Easton, PA 18042<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Raub%27s+Florist+Greenhouses+105+Industrial+Dr+N+Easton+PA">Get directions</a><a href="tel:+16102508795">(610) 250-8795</a></p><p class="reg">Most weeks it's 10 AM to 5 PM every day.</p></div></div>
+  <ul class="tags" data-hours></ul>
+  <div class="soil"><svg viewBox="0 0 1440 46" preserveAspectRatio="none" aria-hidden="true"><path fill="#2b1d14" d="M0 46V22c60-14 110-14 180-4s120 10 190-2 130-10 200 2 120 14 200 0 130-12 200 2 130 10 200-2 110-12 170-4 70 8 100 8v24z"/></svg></div>
+</section>
+</main>
+<footer>
+<p>Preview concept by Clearpath Web Design. Not the official Raub's Florist &amp; Greenhouses site yet. Photos were posted on Google Maps. The big sign at the top is a drawing of theirs.</p>
+</footer>
+<script>window.HOURS=[[[10,17]],[[10,17]],[[10,17]],[[10,17]],'Call for hours','Call for hours',[[10,17]]] /* Sunday first */</script>
+<script src="hours.js"></script>
+<script>
+/* The boards on the road sign. Pull one out sideways and the next season's boards go in. */
+(() => {
+const $ = s => document.querySelector(s), slots = $('#slots'), calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const SEASONS = [['Christmas', 'Evergreens', 'Poinsettias', 'Wreaths'], ['Spring pots', 'Daffodils', 'Hyacinths', 'Baskets'], ['Farm fresh', 'Vegetables', 'Tomatoes', 'Peaches'], ['Farm fresh', 'Fall mums', 'Squash', 'Pumpkins']];
+const letters = t => [...t].map(c => c === ' ' ? '<i></i>' : `<span>${c}</span>`).join('');
+const buttons = [...document.querySelectorAll('.seasons button')], photos = [...document.querySelectorAll('.bg>*')];
+let now = 0, busy = false, grab = null;
+SEASONS[0].forEach(() => { const p = document.createElement('div'); p.className = 'plank'; p.setAttribute('aria-hidden', 'true'); slots.append(p); });
+const planks = [...slots.children];
+function show(n) { now = n; planks.forEach((p, i) => p.innerHTML = letters(SEASONS[n][i])); slots.setAttribute('aria-label', 'On the sign: ' + SEASONS[n].join(', ')); buttons.forEach((b, i) => b.setAttribute('aria-pressed', i === n)); }
+async function change(n, first = 0, dir = 1, from = 0) {
+  if (busy || n === now) return; busy = true; photos.forEach((p, i) => p.classList.toggle('on', i === n));
+  if (calm) { planks.forEach(p => p.style.transform = ''); show(n); busy = false; return; }
+  const w = slots.offsetWidth, order = i => Math.abs(i - first) * 70;
+  // out along the groove, then it tips and drops
+  await Promise.all(planks.map((p, i) => { const d = i === first ? dir : i % 2 ? -dir : dir, x0 = i === first ? from : 0; return p.animate([{transform: `translateX(${x0}px)`}, {transform: `translateX(${d * w * .62}px)`, offset: .45, easing: 'cubic-bezier(.4,0,1,.7)'}, {transform: `translate(${d * w * .95}px,${innerHeight}px) rotate(${d * 38}deg)`}], {duration: 620, delay: order(i), fill: 'both', easing: 'cubic-bezier(.3,0,.6,1)'}).finished; }));
+  show(n);
+  await Promise.all(planks.map((p, i) => { p.getAnimations().forEach(a => a.cancel()); p.style.transform = ''; const d = i % 2 ? 1 : -1; return p.animate([{transform: `translateX(${d * innerWidth}px)`}, {transform: `translateX(${-d * 7}px)`, offset: .8}, {transform: 'none'}], {duration: 520, delay: i * 80, fill: 'both', easing: 'cubic-bezier(.2,.7,.3,1)'}).finished; }));
+  planks.forEach(p => p.getAnimations().forEach(a => a.cancel())); busy = false;
+}
+buttons.forEach((b, i) => b.onclick = () => change(i));
+planks.forEach((p, i) => {
+  p.addEventListener('pointerdown', e => { if (busy) return; grab = {x: e.clientX, d: 0}; p.setPointerCapture(e.pointerId); });
+  p.addEventListener('pointermove', e => { if (!grab) return; grab.d = e.clientX - grab.x; p.style.transform = `translateX(${grab.d}px)`; });
+  const drop = e => { if (!grab) return; const d = grab.d; grab = null; if (e.type === 'pointerup' && (Math.abs(d) > slots.offsetWidth * .16 || Math.abs(d) < 5)) return change((now + 1) % 4, i, d < 0 ? -1 : 1, d); p.style.transform = ''; if (!calm) p.animate([{transform: `translateX(${d}px)`}, {transform: 'none'}], {duration: 260, easing: 'cubic-bezier(.2,1.500,.4,1)'}); };
+  p.addEventListener('pointerup', drop); p.addEventListener('pointercancel', drop);
+});
+const m = new Date().getMonth(); show(0); if (m > 1 && m < 11) { const n = m < 5 ? 1 : m < 8 ? 2 : 3; photos.forEach((p, i) => p.classList.toggle('on', i === n)); show(n); }
+if (!calm) setTimeout(() => { if (!busy && !grab) planks[3].animate([{transform: 'none'}, {transform: 'translateX(34px)', offset: .4}, {transform: 'translateX(28px)', offset: .6}, {transform: 'none'}], {duration: 1100, easing: 'ease-in-out'}); }, 1100);
+})();
+</script>
+</body>
+</html>
