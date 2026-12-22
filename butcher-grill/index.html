@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>The Butcher &amp; Grill, Delran NJ</title>
+<meta name="description" content="Halal Turkish butcher counter and grill on Route 130 in Delran, NJ. Lamb, beef and chicken by the pound, kabobs over the grill. Open daily 9 to 9.">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="motion.css">
+<style>
+*{box-sizing:border-box;margin:0}
+img{display:block;max-width:100%}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3{text-wrap:balance;font-weight:400}
+:root{--red:#c1121f;--dk:#141414;--steel:#c9ced1;--paper:#ecdcc2;--w:#f6f6f3}
+body{font:400 18px/1.5 Barlow,sans-serif;background:var(--steel);color:var(--dk)}
+h1,h2,h3,.big{font-family:'Big Shoulders Display',sans-serif;font-weight:900;text-transform:uppercase;line-height:.86}
+:focus-visible{outline:4px solid #ffcf33;outline-offset:2px}
+.shop{position:relative;min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr) min(47vw,700px);grid-template-rows:auto 1fr;column-gap:3vw;padding:22px 4vw 34px;background:linear-gradient(100deg,#fff0 20%,#ffffff80 34%,#fff0 48%),repeating-linear-gradient(0deg,#0000 0 2px,#00000009 2px 3px),linear-gradient(#d9dddf,#aeb5b9)}
+h1{font-size:clamp(66px,10.4vw,178px);color:var(--red);grid-column:1;letter-spacing:-.005em}
+h1 span{display:block}h1 small{font-size:.42em;color:var(--dk);vertical-align:.62em;margin-right:.12em}
+.cuts{grid-column:1;margin-top:20px;display:flex;flex-direction:column;min-height:0}
+.tabs{display:flex;gap:4px}.tabs button{flex:1;min-height:48px;border:0;background:#8f979c;font:900 27px 'Big Shoulders Display';text-transform:uppercase;letter-spacing:.02em;color:#101010}
+.tabs button[aria-selected=true]{background:var(--dk);color:#fff}
+.case{flex:1 1 0;min-height:0;background:url(img/p2.jpg) 50% 70%/cover}
+.board{background:var(--dk);color:#fff;display:grid;grid-template-columns:1fr 1fr;align-content:start;padding:12px;gap:0 14px}
+.board button{display:flex;justify-content:space-between;gap:8px;align-items:center;min-height:36px;background:none;border:0;border-bottom:1px solid #444;color:#fff;text-align:left;padding:2px 8px;font-size:17px}
+.board button b{font-weight:600;color:#ffd9d4}
+.board button:hover{background:#2d2d2d}.board button.on{background:var(--red)}.board button.on b{color:#fff}
+.scale{grid-column:2;grid-row:1/3;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;position:relative}
+.scale svg{width:100%;max-height:74svh;overflow:visible}
+#dial{cursor:grab;touch-action:none}.mini{display:none}#dial:active{cursor:grabbing}
+#pan{transition:transform .5s cubic-bezier(.3,2.2,.5,1)}
+.tot{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:10px}
+.tot button{width:56px;height:56px;border:0;background:var(--dk);color:#fff;font:900 34px/1 'Big Shoulders Display'}.tot button:hover{background:var(--red)}
+.tot output{font:900 58px/1 'Big Shoulders Display';min-width:3.2em;text-align:center}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;background:var(--red);color:#fff;font-weight:600;text-decoration:none}.btn:hover{background:var(--dk)}
+.btn.k{background:var(--dk)}.btn.k:hover{background:#000}
+.note{font-size:16px;margin-top:10px;text-align:center;max-width:36em}
+.fire{display:grid;grid-template-columns:7fr 5fr;background:var(--dk);color:#fff}
+.fire>img{width:100%;height:100%;object-fit:cover;max-height:900px}
+.fire div{padding:9vw 4vw 5vw;display:flex;flex-direction:column;justify-content:space-between;gap:50px}
+h2{font-size:clamp(60px,9vw,150px)}
+.fire p{font-size:22px;max-width:24em;margin-top:26px}
+.gy{background:var(--red);padding:22px 26px;font:900 clamp(34px,4vw,60px)/.95 'Big Shoulders Display';text-transform:uppercase}
+.trays{display:grid;grid-template-columns:4fr 6fr 4fr;gap:0;background:var(--dk)}
+.trays figure{margin:0;position:relative;overflow:hidden}.trays img{width:100%;height:min(48vw,680px);object-fit:cover;transition:scale .8s cubic-bezier(.2,.7,.2,1)}.trays figure:hover img{scale:1.05}
+.trays figcaption{position:absolute;left:0;bottom:0;background:#fff;color:#000;padding:10px 16px 8px;font:900 28px/1 'Big Shoulders Display';text-transform:uppercase}
+.go{display:grid;grid-template-columns:1fr 1fr;background:var(--w)}
+.go>img{width:100%;height:100%;max-height:900px;object-fit:cover;object-position:50% 40%}
+.go>div{padding:110px 5vw 90px}
+.go h2{color:var(--red);font-size:clamp(56px,7vw,116px)}
+.lab{background:#fff;border:2px solid #111;margin:34px 0;max-width:480px}
+.lab .hd{display:flex;justify-content:space-between;border-bottom:2px solid #111;padding:12px 16px;font-weight:600}
+.lab ul{list-style:none;padding:8px 16px}.lab li{display:flex;justify-content:space-between;padding:3px 0}.lab li.today{font-weight:600;color:var(--red)}
+.bar{height:64px;margin:4px 16px 16px;background:repeating-linear-gradient(90deg,#111 0 3px,#fff 3px 5px,#111 5px 6px,#fff 6px 11px,#111 11px 15px,#fff 15px 17px)}
+.go .btn{margin:0 10px 10px 0}
+footer{background:var(--dk);color:#ccc;padding:26px 4vw;font-size:16px}
+@media(max-width:820px){.shop{grid-template-columns:minmax(0,1fr);padding:16px 16px 40px}h1{font-size:19.5vw}.scale{grid-column:1;grid-row:auto;margin-top:6px}.scale svg{max-height:47svh}.cuts{order:3;margin-top:26px}.tot output{font-size:48px}#dial{touch-action:pan-y}#cutn{display:none}.mini{display:flex;position:sticky;bottom:0;z-index:4;background:#fff;color:#141414;border:3px solid #141414;padding:8px 10px;gap:8px;align-items:center;justify-content:space-between;font-weight:600;line-height:1.2}.mini button{width:46px;height:46px;flex:none;border:0;background:var(--dk);color:#fff;font-size:26px}.mini span{flex:1}.case{flex:none;height:46vw}.board{padding:8px}.board button{font-size:16px;min-height:44px;line-height:1.15}
+.fire,.go{grid-template-columns:minmax(0,1fr)}.fire>img{max-height:110vw}.fire div,.go>div{padding:60px 18px}.trays{grid-template-columns:1fr 1fr}.trays figure:nth-child(2){grid-column:1/3;grid-row:1}.trays img{height:62vw}.trays figcaption{font-size:22px}.go>img{max-height:100vw}}
+</style>
+</head>
+<body>
+<main>
+<section class="shop">
+<h1><span><small>The</small>Butcher</span><span><small>&amp;</small>Grill</span></h1>
+<div class="scale">
+<svg viewBox="0 0 700 690" role="img" aria-label="Butcher's scale">
+<defs><linearGradient id="st" x1="0" x2="1"><stop stop-color="#80888d"/><stop offset=".3" stop-color="#f3f5f6"/><stop offset=".62" stop-color="#a9b1b6"/><stop offset="1" stop-color="#697177"/></linearGradient><linearGradient id="pp" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f7ead3"/><stop offset="1" stop-color="#d3bb94"/></linearGradient><radialGradient id="fc"><stop offset=".7" stop-color="#fffef9"/><stop offset="1" stop-color="#e4e2d9"/></radialGradient></defs>
+<g id="pan"><g id="parcel"></g><path d="M70 172H630C612 206 560 214 520 214H180C140 214 88 206 70 172Z" fill="url(#st)" stroke="#555d62" stroke-width="2"/><path d="M70 172H630" stroke="#fff" stroke-width="4"/><rect x="322" y="212" width="56" height="70" fill="url(#st)"/></g>
+<path d="M205 690 236 610H464L495 690Z" fill="#8d0c16"/><path d="M190 690H510" stroke="#111" stroke-width="10"/>
+<circle cx="350" cy="452" r="222" fill="#8d0c16"/><circle cx="350" cy="446" r="222" fill="#c1121f"/><circle cx="350" cy="446" r="198" fill="url(#st)"/>
+<g id="dial"><circle cx="350" cy="446" r="186" fill="url(#fc)"/><g id="ticks"></g>
+<text id="cutn" x="350" y="388" text-anchor="middle" font-family="Barlow" font-weight="600" font-size="20"></text>
+<text id="price" x="350" y="522" text-anchor="middle" font-family="Big Shoulders Display" font-weight="900" font-size="48"></text>
+<g id="needle"><path d="M344 490 347 288 350 276 353 288 356 490Z" fill="#c1121f"/><circle cx="350" cy="446" r="17" fill="#141414"/><circle cx="350" cy="446" r="6" fill="#c9ced1"/></g></g>
+<path d="M210 330Q270 268 350 264" stroke="#fff" stroke-width="16" stroke-linecap="round" fill="none" opacity=".5" pointer-events="none"/>
+</svg>
+<div class="tot"><button aria-label="Quarter pound less" id="dn">&minus;</button><output id="lb"></output><button aria-label="Quarter pound more" id="up">+</button><a class="btn" href="tel:+18562555257">Call (856) 255-5257</a></div>
+<p class="note">Turn the needle or tap plus. Prices are from photos of the shop's board and may have changed, so call to confirm.</p>
+</div>
+<div class="cuts"><div class="tabs" role="tablist"></div><div class="board"></div><div class="mini"><span id="mt"></span><button aria-label="Quarter pound less" onclick="document.querySelector('#dn').click()">&minus;</button><button aria-label="Quarter pound more" onclick="document.querySelector('#up').click()">+</button></div><div class="case" role="img" aria-label="The butcher case, packed with trays of kabobs and cut meat"></div></div>
+</section>
+<section class="fire"><img data-m="reveal" src="img/p5.jpg" alt="Kabobs and chopped meat cooking on the flat steel grill"><div><section><h2>Or have it grilled</h2><p>Halal Turkish butcher in front, grill behind. Take it home raw, or let them put it over the heat.</p></section><p class="gy">Gyro on Friday and Saturday</p></div></section>
+<section class="trays"><figure><img src="img/p4.jpg" alt="Lamb skewers with rosemary on a dark board"><figcaption>Lamb</figcaption></figure><figure><img src="img/p3.jpg" alt="Trays of raw adana kabobs on wooden skewers"><figcaption>Adana kabob</figcaption></figure><figure><img src="img/p6.jpg" alt="Cubed beef skewers with rosemary in a steel tray"><figcaption>Beef shish</figcaption></figure></section>
+<section class="go"><img src="img/p1.jpg" alt="Storefront with a bull's head and red Butcher and Grill letters"><div><h2>Open 9 to 9, every day</h2><div class="lab"><p class="hd"><span data-now></span></p><ul data-hours></ul><div class="bar" aria-hidden="true"></div></div><p style="margin-bottom:22px;font-size:20px">4004 Route 130 North, Unit 4<br>Delran, NJ 08075</p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=The+Butcher+and+Grill+4004+US-130+Delran+NJ">Get directions</a><a class="btn k" href="tel:+18562555257">Call the counter</a></div></section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official The Butcher &amp; Grill site yet. Photos were posted on Google Maps.</p></footer>
+<script>window.HOURS=[[[9,21]],[[9,21]],[[9,21]],[[9,21]],[[9,21]],[[9,21]],[[9,21]]] /* Sunday first */</script>
+<script src="hours.js"></script><script src="motion.js"></script>
+<script>
+(()=>{const D={Lamb:'Chops 18.99,Loin 16.99,Tenderloin 19.99,Leg 9.99,Shoulder 9.99,Neck 8.99,Ribs 8.99,Shish kebob 15.99,Ground 15.99,Cubes 15.99,Liver 6.99',Beef:'Ribeye 17.99,New York strip 16.99,Bone-in NY 13.99,T-bone 14.99,Tomahawk 16.99,Filet mignon 22.99,Picanha 12.99,Skirt 17.99,Flank 12.99,Tri tip 12.99,Brisket 6.99,Short ribs 8.99,Shank 5.99,Chuck roll 8.99,Shish 17.99,Adana kabob 9.99,Cevapi 9.99,Meatball 7.99,Mince, no fat 7.99,Mince, medium fat 6.99',Chicken:'Whole 3.99,Breast 4.99,Tenders 4.99,Cutlets 4.99,Thighs 4.99,Chops 2.99,Drumsticks 1.99,Wings 4.99,Marinated 4.99,Meatball 5.99,Adana 5.99'};
+const parse=s=>[...s.matchAll(/([A-Z][^\d]*?) (\d+\.\d\d)/g)].map(m=>[m[1],+m[2]]);
+const $=q=>document.querySelector(q),tabs=$('.tabs'),board=$('.board');let kind='Lamb',cut=['Chops',18.99],w=2,shown=0,raf,MAX=10;
+let t='';for(let i=0;i<40;i++){const a=i*9*Math.PI/180,m=i%4==0,x=Math.sin(a),y=-Math.cos(a),r=m?156:168;t+=`<line x1="${350+x*r}" y1="${446+y*r}" x2="${350+x*180}" y2="${446+y*180}" stroke="#141414" stroke-width="${m?5:2}"/>`;if(m)t+=`<text x="${350+x*134}" y="${446+y*134+10}" text-anchor="middle" font-family="Big Shoulders Display" font-weight="900" font-size="30">${i/4}</text>`}$('#ticks').innerHTML=t;
+function parcel(){const s=.5+Math.min(w,10)*.05,W=330*s*1.15,H=150*s,x=350-W/2,y=173-H,n=kind+' '+cut[0].toLowerCase();
+$('#parcel').innerHTML=w<=0?'':`<path d="M${x} ${y+H}Q${x-12} ${y+H*.4} ${x+22} ${y+8}Q350 ${y-14} ${x+W-22} ${y+8}Q${x+W+12} ${y+H*.4} ${x+W} ${y+H}Z" fill="url(#pp)" stroke="#a98d62"/><path d="M${x+22} ${y+8}L${x+W*.4} ${y+H*.42}L${x+W-22} ${y+8}M${x+W*.4} ${y+H*.42}L${x+W*.34} ${y+H}" stroke="#b89d72" stroke-width="2" fill="none"/><path d="M${x+W*.16} ${y+4}V${y+H}M${x-4} ${y+H*.72}H${x+W+4}" stroke="#c1121f" stroke-width="4"/><g transform="rotate(-4 ${350+W*.12} ${y+H*.5})"><rect x="${350-W*.19}" y="${y+H*.3}" width="${W*.6}" height="${H*.42}" fill="#fff" stroke="#c1121f" stroke-width="2"/><text x="${350+W*.11}" y="${y+H*.51+W*.018}" dominant-baseline="middle" text-anchor="middle" font-family="Big Shoulders Display" font-weight="900" font-size="${Math.min(W*.09,W*1.15/n.length)}" fill="#141414">${n.toUpperCase()}</text></g>`}
+function set(v,quick){w=Math.max(0,Math.min(9.75,Math.round(v*4)/4));$('#lb').textContent=w.toFixed(2)+' lb';$('#cutn').textContent=kind+' '+cut[0].toLowerCase()+', '+cut[1].toFixed(2)+' a pound';$('#mt').innerHTML=`${kind} ${cut[0].toLowerCase()}, ${cut[1].toFixed(2)} a pound<br>${w.toFixed(2)} lb is $${(w*cut[1]).toFixed(2)}`;$('#price').textContent='$'+(w*cut[1]).toFixed(2);parcel();$('#pan').style.transform=`translateY(${w*1.6}px)`;
+ cancelAnimationFrame(raf);let vel=0;const calm=quick||matchMedia('(prefers-reduced-motion:reduce)').matches;const go=()=>{vel=(vel+(w-shown)*.09)*.8;shown+=vel;if(calm||Math.abs(w-shown)+Math.abs(vel)<.003)shown=w;$('#needle').setAttribute('transform',`rotate(${shown*36} 350 446)`);if(shown!=w)raf=requestAnimationFrame(go)};go()}
+function show(){tabs.innerHTML='';for(const k in D){const b=document.createElement('button');b.textContent=k;b.role='tab';b.ariaSelected=k==kind;b.setAttribute('aria-selected',k==kind);b.onclick=()=>{kind=k;cut=parse(D[k])[0];show();set(w||2)};tabs.append(b)}
+ board.innerHTML='';for(const c of parse(D[kind])){const b=document.createElement('button');b.innerHTML=`<span>${c[0]}</span><b>${c[1].toFixed(2)}</b>`;b.className=c[0]==cut[0]?'on':'';b.setAttribute('aria-pressed',c[0]==cut[0]);b.onclick=()=>{cut=c;[...board.children].forEach(x=>{x.className=x==b?'on':'';x.setAttribute('aria-pressed',x==b)});shown=Math.max(0,shown-1);set(w||2)};board.append(b)}}
+$('#up').onclick=()=>set(w+.25);$('#dn').onclick=()=>set(w-.25);
+const dial=$('#dial');let on=0;const at=e=>{const r=dial.querySelector('circle').getBoundingClientRect();let a=Math.atan2(e.clientX-r.left-r.width/2,-(e.clientY-r.top-r.height/2))*18/Math.PI/3.6*2;if(a<0)a+=10;if(Math.abs(a-w)>6)a=w>5?9.75:0;set(a,1)};
+dial.onpointerdown=e=>{on=1;dial.setPointerCapture(e.pointerId);const r=dial.querySelector('circle').getBoundingClientRect();let a=Math.atan2(e.clientX-r.left-r.width/2,-(e.clientY-r.top-r.height/2))/Math.PI*5;if(a<0)a+=10;w=a;set(a,1)};dial.onpointermove=e=>on&&at(e);dial.onpointerup=dial.onpointercancel=()=>on=0;
+show();set(2)})();
+</script>
+</body>
+</html>
