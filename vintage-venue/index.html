@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Vintage Venue NJ, Mt Holly</title>
+<meta name="description" content="A vintage co-op on Monmouth Road near Mt Holly, NJ: glassware, jewelry, clothing, furniture and odd finds. Open Wednesday to Sunday, 11 to 4.">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="motion.css">
+<style>
+:root{--wall:#b7d1e4;--red:#a91523;--yel:#f1e52b;--teal:#0b5563;--ink:#1c1a20}
+*{box-sizing:border-box;margin:0}
+h2{text-wrap:balance}body{font:400 18px/1.55 Karla,sans-serif;color:var(--ink);background:var(--wall)}
+img{display:block;max-width:100%}a{color:inherit}
+:focus-visible{outline:3px solid var(--yel);outline-offset:3px;box-shadow:0 0 0 6px var(--ink)}
+h1,h2{font-family:'Oleo Script Swash Caps',cursive;font-weight:700;color:var(--red);line-height:1}
+.wall{display:flex;align-items:center;justify-content:space-between;gap:4vw;padding:22px 4vw 30px;position:relative}
+h1{font-size:clamp(58px,11.6vw,190px);letter-spacing:-.01em;text-shadow:0 .012em 0 #e24b56,.02em .045em .03em #35506580;white-space:nowrap}
+.wall p{flex:1 0 220px;max-width:16em;font-weight:700}
+.wall p a{display:inline-block;margin-top:6px}
+.shelf{position:relative;background:#111;border-top:14px solid #5b3a22;border-bottom:14px solid #5b3a22;box-shadow:inset 0 0 0 2px #0006}
+.pan{overflow-x:auto;position:relative}
+.pic{position:relative;width:100%}
+.pic>img{width:100%}
+.pic button{position:absolute;translate:-50% -50%;aspect-ratio:1;border:0;border-radius:50%;background:none;cursor:zoom-in;padding:0}
+.pic button.got{cursor:default;box-shadow:0 0 0 5px var(--yel),0 0 0 2000px transparent;background:none}
+.pic .lb{position:absolute;z-index:4;pointer-events:none;white-space:nowrap;background:#fdfaf2;color:var(--ink);font:700 16px Karla;padding:9px 14px 9px 30px;border-radius:3px;clip-path:polygon(14px 0,100% 0,100% 100%,14px 100%,0 50%);transform-origin:0 0;opacity:0;transform:rotate(-50deg) scale(.6)}
+.pic .lb::before{content:"";position:absolute;left:14px;top:calc(50% - 4px);width:8px;height:8px;border-radius:50%;background:#5b3a22}
+.pic .lb.l{translate:-100% 0}.pic .lb.on{opacity:1;transform:rotate(-4deg);transition:transform .7s cubic-bezier(.3,2,.4,1),opacity .15s}
+.pic button.got{z-index:3}.pic button.hint{animation:hint 1s 3}@keyframes hint{50%{box-shadow:0 0 0 6px #fff}}
+.list{position:sticky;bottom:0;z-index:5;background:var(--yel);display:flex;gap:10px 26px;align-items:center;padding:13px 4vw;flex-wrap:wrap}
+.list b{font-size:19px}
+.list ul{list-style:none;padding:0;display:flex;gap:6px 22px;flex-wrap:wrap;flex:1}
+.list li{position:relative}
+.list li.got{font-weight:700}.list li.got::after{content:"";position:absolute;left:-3px;right:-3px;top:52%;height:2px;background:var(--red);rotate:-2deg}
+.list button{font:700 16px Karla;border:2px solid var(--ink);background:none;border-radius:3px;padding:9px 14px;cursor:pointer}
+.list button:hover{background:var(--ink);color:#fff}
+.iris{display:grid;grid-template-columns:repeat(12,1fr);padding:110px 4vw 90px;row-gap:0}
+.iris figure:nth-of-type(1){grid-column:1/6;grid-row:1/3}
+.iris figure:nth-of-type(2){grid-column:9/13;grid-row:2/4;margin-top:70px}
+.iris div{grid-column:6/13;grid-row:1;padding-left:4vw}
+h2{font-size:clamp(46px,6.4vw,96px);margin-bottom:.3em}
+.iris p{font-size:21px;max-width:30em}
+.iris figure img{width:100%;border:12px solid #fff;box-shadow:0 14px 30px #35506566}
+figcaption{padding-top:10px;font-weight:700}
+.room{background:var(--teal);color:#fff;display:grid;grid-template-columns:1fr 1fr;align-items:center}
+.room img{width:100%;height:min(105vh,940px);object-fit:cover}
+.room div{padding:6vw 5vw}.room h2{color:var(--yel)}.room p{font-size:21px;max-width:28em}
+.porch{position:relative;padding:0}
+.porch>img{width:100%;height:min(120vh,1050px);object-fit:cover;object-position:50% 62%}
+.tag{position:absolute;right:5vw;top:9vh;width:min(420px,88vw);background:#fdfaf2;padding:64px 34px 32px;clip-path:polygon(22% 0,78% 0,100% 15%,100% 100%,0 100%,0 15%)}
+.tag::before{content:"";position:absolute;left:50%;top:22px;width:24px;height:24px;margin-left:-12px;border-radius:50%;background:#7b5a3c;box-shadow:inset 0 0 0 6px var(--red)}
+.tag h2{font-size:52px}.tag ul{list-style:none;padding:0;margin:14px 0 18px}.tag li{display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid #cbbfa9}
+.tag .today{font-weight:700;color:var(--red)}
+.btn{display:block;text-align:center;font-weight:700;text-decoration:none;background:var(--red);color:#fff;border-radius:3px;padding:14px;margin-top:10px;transition:background .2s}.btn:hover{background:#7d0d19}
+.btn.o{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.btn.o:hover{background:#0001}
+footer{background:var(--ink);color:#d9d6dd;padding:26px 4vw;font-size:15px}
+@media(max-width:760px){
+.wall{display:block;padding:18px 5vw 22px}h1{font-size:14.2vw}.wall p{max-width:none;margin-top:12px}
+.pan{overscroll-behavior-x:contain}.pic{width:170vw}.pic .lb{font-size:14px}
+.list{padding:10px 5vw;gap:6px 14px}.list b{flex:1;font-size:17px}.list ul{order:3;flex:1 0 100%;gap:2px 14px;font-size:16px}
+.iris{display:block;padding:70px 5vw}.iris div{padding:0;margin:0 0 36px}.iris figure+figure{margin:30px 0 0 22vw!important}
+.room{grid-template-columns:1fr}.room img{height:110vw}
+.porch>img{height:125vw;object-position:50% 40%}.tag{position:relative;right:auto;top:auto;margin:-60px auto 50px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<header class="wall"><h1>Vintage Venue</h1><p>A co-op of vintage sellers near Mt Holly, NJ. Open Wednesday to Sunday.<br><a href="tel:+14802288554">(480) 228-8554</a></p></header>
+<section class="shelf" aria-label="Spot things on a real shelf in the shop">
+<div class="pan" id="pan"><div class="pic" id="pic"><img src="img/p3.jpg" alt="A packed booth at Vintage Venue: an oval mirror, a mantel clock, china, beads and yellow pottery on iron shelves"></div></div>
+<div class="list"><b id="say" aria-live="polite">This is a real shelf in the shop. Can you find:</b><ul id="ul"></ul><button id="help">Give me a hint</button></div>
+</section>
+<section class="iris">
+<figure><img src="img/p5.jpg" alt="Two dressed mannequins: a mint knit dress with beads, and a magenta blouse with a white sun hat" loading="lazy"><figcaption>Clothes hang among the china</figcaption></figure>
+<div><h2>Iris runs the place. Everyone fills it.</h2><p>Several sellers share the shop, so one booth is all glassware and the next is hats, brooches or hand-painted plates. Stock changes, so look twice.</p></div>
+<figure><img src="img/p6.jpg" alt="A lady head vase in a striped hat between a yellow mug and a ceramic old-time car" loading="lazy"><figcaption>A lady head vase, waiting</figcaption></figure>
+</section>
+<section class="room"><img src="img/p2.jpg" alt="Shop floor with a carved wood hutch, baskets, framed prints and a patterned rug" loading="lazy"><div><h2>Bring a friend with patience</h2><p>Reviewers describe a tidy, friendly shop that takes longer than you planned. Look up, too: the walls are as full as the shelves.</p></div></section>
+<section class="porch"><img src="img/p1.jpg" alt="Brick storefront with the Vintage Venue sign and two bright yellow metal chairs" loading="lazy">
+<div class="tag"><h2>Pull up a chair</h2><p data-now></p><ul data-hours></ul><p>1302 Monmouth Rd, Mt Holly, NJ 08060</p><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=Vintage+Venue+NJ+1302+Monmouth+Rd+Mt+Holly+NJ+08060">Get directions</a><a class="btn o" href="tel:+14802288554">Call (480) 228-8554</a></div></section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Vintage Venue site yet. Photos were posted on Google Maps.</p></footer>
+<script>window.HOURS=[[[11,16]],null,null,[[11,16]],[[11,16]],[[11,16]],[[11,16]]]</script>
+<script src="hours.js"></script><script src="motion.js"></script>
+<script>
+(()=>{const T=[['a brown rabbit',612,455,130,'l'],['a mantel clock',752,452,150],['a blue rooster',368,365,170,'l'],['pink cut glass',378,1074,120],['a hummingbird',585,1185,170],['a playing card',512,1425,120],['an orange bow',215,1065,150,'b']],pic=document.getElementById('pic'),ul=document.getElementById('ul'),say=document.getElementById('say'),pan=document.getElementById('pan'),help=document.getElementById('help');let n=0;
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+T.forEach((t,i)=>{const b=document.createElement('button'),l=document.createElement('li');b.setAttribute('aria-label','A spot on the shelf, number '+(i+1));b.style.cssText=`left:${t[1]/12}%;top:${(t[2]-265)/13.35}%;width:${t[3]/12}%`;const s=document.createElement('span'),r=t[3]/2;s.className='lb'+(t[4]=='l'?' l':'');s.textContent=t[0].replace(/^an? /,'').replace(/^./,c=>c.toUpperCase());s.style.cssText=`left:${(t[1]+(t[4]=='b'?-r:t[4]=='l'?-r*.4:r*.4))/12}%;top:${(t[2]-265+r*(t[4]=='b'?1.08:.72))/13.35}%`;t.s=s;l.textContent=t[0];pic.append(b,s);ul.append(l);t.b=b;t.l=l;
+b.onclick=()=>{if(b.classList.contains('got'))return;b.classList.add('got');t.s.classList.add('on');b.setAttribute('aria-label','Found '+t[0]);l.classList.add('got');n++;say.textContent=n==T.length?'All seven. You have the eye for this.':`Found ${n} of ${T.length}:`;if(n==T.length)help.textContent='Hide them again'}});
+help.onclick=()=>{if(n==T.length){n=0;T.forEach((t,i)=>{t.b.classList.remove('got');t.s.classList.remove('on');t.l.classList.remove('got');t.b.setAttribute('aria-label','A spot on the shelf, number '+(i+1))});say.textContent='One more round. Can you find:';help.textContent='Give me a hint';return}
+const t=T.find(t=>!t.b.classList.contains('got'));t.b.classList.remove('hint');t.b.offsetWidth;t.b.classList.add('hint');const r=t.b.getBoundingClientRect();scrollTo({top:scrollY+r.top-innerHeight*.4,behavior:rm?'auto':'smooth'});pan.scrollTo({left:t.b.offsetLeft-innerWidth/2,behavior:rm?'auto':'smooth'});if(rm)t.b.style.outline='4px solid #f1e52b'};
+})();
+</script>
+</body></html>
