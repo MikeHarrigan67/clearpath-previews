@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Sound Storm Records, Berlin, Maryland</title>
+<meta name="description" content="New and used vinyl at 2 Stevenson Lane in Berlin, Maryland. Spin the record storm ashore, then see the hours.">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{--sea:#b4c6bf;--deep:#9db3ab;--land:#f1ebdc;--ink:#15181a;--red:#cf2529;--door:#0d5640;--chalk:#faf6ea;--wild:"Protest Revolution",Impact,sans-serif;--text:"Libre Caslon Text",Georgia,serif;--pad:clamp(18px,4.4vw,76px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--land);color:var(--ink);font:400 18px/1.6 var(--text);-webkit-font-smoothing:antialiased}
+main{overflow-x:clip}img{display:block;max-width:100%}a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1.5px}
+h1,h2,h3{font-family:var(--wild);font-weight:400;line-height:.86;margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+:focus-visible{outline:3px solid var(--red);outline-offset:4px}
+
+/* the chart */
+.hero{position:relative;height:100svh;min-height:560px;max-height:1100px;display:flex;flex-direction:column;background:var(--sea);overflow:hidden}
+.field{position:relative;flex:1;min-height:0}
+#sea{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab;outline:none}
+#sea.is-held{cursor:grabbing}.field:has(#sea:focus-visible)::after{content:"";position:absolute;inset:8px;border:3px solid var(--red);pointer-events:none}
+#sea.hand:focus-visible{outline:none}.field:has(#sea.hand)::after{display:none!important}
+.title{position:absolute;z-index:2;left:var(--pad);top:clamp(58px,10vh,120px);pointer-events:none}
+.title h1{font-size:min(12.4vw,24vh,210px);letter-spacing:-.005em}
+.title h1 span{display:block}.title h1 span+span{margin-left:.35em}.title h1 .r{color:var(--red);font-size:.56em;margin:.12em 0 0 .1em}
+.title p{font-style:italic;font-size:clamp(16px,1.5vw,22px);margin:.9em 0 0 .3em;transition:opacity .4s}
+.top{position:absolute;z-index:3;left:var(--pad);right:var(--pad);top:clamp(14px,2.6vh,26px);display:flex;justify-content:space-between;gap:20px;font-size:16px}
+.top a{padding:6px 0;white-space:nowrap}
+.desk{position:relative;z-index:3;background:var(--ink);color:var(--chalk);padding:16px var(--pad);display:grid;grid-template-columns:auto auto 1fr auto;align-items:center;gap:8px clamp(18px,3vw,48px);min-height:92px}
+.read{font-family:var(--wild);font-size:clamp(34px,3.6vw,56px);line-height:1;white-space:nowrap;display:flex;align-items:baseline;gap:.2em;font-variant-numeric:tabular-nums}
+.read b{font-weight:400;min-width:1.35em;text-align:right}.read small{font:italic 400 16px/1 var(--text)}
+#say{font-size:clamp(16px,1.35vw,20px);line-height:1.35}
+.acts{display:flex;align-items:center;gap:10px 18px;flex-wrap:wrap}
+.btn{font:400 25px/1 var(--wild);padding:13px 20px 11px;border:0;border-radius:0;background:var(--red);color:#fff;text-decoration:none;cursor:pointer;display:inline-block;transition:translate .16s,background .16s;clip-path:polygon(0 7%,100% 0,99% 94%,1.5% 100%)}
+.btn:hover{translate:0 -2px;background:#e03337}.btn:active{translate:0 2px}
+.plain{font:400 16px/1.2 var(--text);background:none;border:0;padding:9px 0;color:inherit;text-decoration:underline;text-underline-offset:.25em;cursor:pointer}
+[hidden]{display:none!important}
+
+/* inside */
+.inside{padding:clamp(56px,8vw,130px) var(--pad) 0;background:var(--land)}
+.inside h2{font-size:clamp(50px,9vw,150px);max-width:9em}
+.shop{margin:clamp(24px,3vw,48px) calc(var(--pad)*-1) 0;position:relative}
+.shop img{width:100%;height:clamp(300px,56vw,860px);object-fit:cover;object-position:50% 60%}
+.ways{display:grid;grid-template-columns:1fr 1.15fr 1fr;background:var(--ink);color:var(--chalk);margin:0 calc(var(--pad)*-1);padding:clamp(24px,3vw,44px) var(--pad);gap:clamp(20px,3vw,50px)}
+.ways h3{font-size:clamp(34px,3.6vw,58px);margin-bottom:.22em}.ways p{max-width:24em}
+.note{font-style:italic;font-size:16px}
+.shop .note{position:absolute;right:var(--pad);top:0;background:var(--land);padding:8px 14px}
+
+/* outlook */
+.outlook{padding:clamp(64px,9vw,150px) var(--pad);background:var(--sea);display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(28px,5vw,90px);align-items:end;position:relative;overflow:hidden}
+.outlook .w{font:400 clamp(76px,15.5vw,270px)/.78 var(--wild);margin:0}
+.outlook .w span{display:block}.outlook .w span:nth-child(2){margin-left:.5em;color:var(--red);font-size:.72em;line-height:.95}.outlook .w span:nth-child(3){margin-left:.12em}
+.outlook div p{font-size:clamp(19px,1.7vw,25px);line-height:1.5;max-width:24em}.outlook div p+p{margin-top:1em}
+
+/* selling */
+.sell{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);background:var(--door);color:var(--chalk)}
+.sell img{width:100%;height:100%;max-height:900px;object-fit:cover;object-position:50% 40%}
+.sell div{padding:clamp(44px,7vw,120px) var(--pad);align-self:center}
+.sell h2{font-size:clamp(50px,7.2vw,122px);margin-bottom:.35em}.sell p{max-width:29em;margin-bottom:1.1em;font-size:clamp(18px,1.45vw,21px)}
+
+/* door */
+.door{padding:clamp(60px,8vw,130px) var(--pad);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.82fr);gap:clamp(28px,6vw,110px);align-items:center}
+.door h2{font-size:clamp(46px,6vw,100px);margin-bottom:.4em}.door p{max-width:28em;font-size:clamp(18px,1.45vw,21px)}.door p+p{margin-top:1em}
+.door figure{margin:0}.door img{width:100%;height:auto;aspect-ratio:1/1.14;object-fit:cover;object-position:0 100%}.door figcaption{margin-top:10px;font-style:italic;font-size:16px}
+
+/* hours: the back of the sleeve */
+.back{background:var(--ink);color:var(--chalk);padding:clamp(56px,8vw,120px) var(--pad);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);gap:clamp(30px,6vw,110px);align-items:center}
+.back img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:62% 60%}
+.back figure{margin:0}.back figcaption{margin-top:10px;font-style:italic;font-size:16px}
+.back h2{font-size:clamp(46px,5.6vw,94px);margin-bottom:.25em}
+.now{color:#ffb9a6;font-style:italic;font-size:20px}
+.week{list-style:none;margin:22px 0 28px;padding:0}
+.week li{display:grid;grid-template-columns:2.6em 1fr auto;align-items:baseline;padding:9px 0;border-bottom:1px solid #ffffff38;font-size:19px}
+.week li::before{font:400 26px/1 var(--wild);color:#ff6a62}
+.week li:nth-child(1)::before{content:"A1"}.week li:nth-child(2)::before{content:"A2"}.week li:nth-child(3)::before{content:"A3"}.week li:nth-child(4)::before{content:"A4"}.week li:nth-child(5)::before{content:"B1"}.week li:nth-child(6)::before{content:"B2"}.week li:nth-child(7)::before{content:"B3"}
+.week b{font-weight:400}.week .today{background:var(--chalk);color:var(--ink);margin:0 -14px;padding:9px 14px}.week .today::before{color:var(--red)}.week .today b{font-weight:700}
+.where{display:flex;flex-wrap:wrap;gap:16px 26px;align-items:center}.where p{width:100%}
+footer{padding:26px var(--pad);font-size:16px;font-style:italic}
+
+@media (max-width:860px){
+  body{font-size:17px}
+  .hero{height:auto;max-height:none;min-height:0}.field{flex:none;height:clamp(400px,68svh,640px)}
+  .title{top:52px}.title h1{font-size:min(21vw,112px)}.title p{display:none}
+  .desk{grid-template-columns:auto auto 1fr;padding:12px var(--pad) 18px;min-height:0;gap:10px 22px}#say{grid-column:1/-1;min-height:2.7em}.acts{grid-column:1/-1}.read{font-size:36px}#mute{position:absolute;right:var(--pad);top:14px}
+  .ways{grid-template-columns:1fr;gap:24px}.shop img{height:78vw;object-position:46% 50%}.shop .note{position:static;margin:0;padding:10px var(--pad)}
+  .outlook,.sell,.door,.back{grid-template-columns:1fr}.outlook .w{font-size:25vw}.sell img{height:96vw;object-position:50% 34%}
+  .back img{aspect-ratio:1.25}
+}
+@media (max-width:350px){.title h1{font-size:18vw}#mute{position:static}.btn{font-size:22px;padding:12px 14px 10px}.acts{gap:8px 14px}.top{font-size:16px;gap:10px}}
+@media (min-width:861px) and (max-width:1150px){.desk{grid-template-columns:auto auto 1fr}.acts{grid-column:1/-1}.title h1{font-size:min(13vw,22vh)}}
+@media (min-width:861px) and (max-height:700px){.desk{padding-block:10px;min-height:76px}.title{top:50px}}
+@media (max-width:920px) and (max-height:480px){.field{height:330px}.title h1{font-size:64px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero" id="hero">
+  <nav class="top" aria-label="Quick links"><a href="#visit">Hours and address</a><a href="tel:+14433591105">(443) 359-1105</a></nav>
+  <div class="title"><h1><span>Sound</span><span>Storm</span><span class="r">Records</span></h1><p>New and used vinyl in Berlin, Maryland</p></div>
+  <div class="field"><canvas id="sea" data-game tabindex="0" role="application" aria-label="A record spinning over the ocean like a hurricane, off the Maryland coast. Press the right arrow or Enter to spin it faster and bring it ashore."></canvas></div>
+  <div class="desk">
+    <p class="read"><b id="rpm">0</b><small>RPM</small></p><p class="read"><b id="far">120</b><small>miles out</small></p>
+    <p id="say" aria-live="polite">There's a record off the coast. Spin it hard enough to bring it ashore</p>
+    <div class="acts"><button class="btn" id="spin" type="button">Give it a spin</button><a class="btn" id="go" href="#visit" hidden>See the hours</a><button class="plain" id="help" type="button">Bring it in for me</button><button class="plain" id="again" type="button" hidden>Back out to sea</button><button class="plain" id="mute" type="button"></button></div>
+  </div>
+</section>
+
+<section class="inside">
+  <h2>Start in the middle</h2>
+  <div class="shop"><img src="img/inside.jpg" width="1575" height="941" alt="Inside the shop: black wooden bins full of records on a wood floor, a brick wall of new albums on the left" loading="lazy"><p class="note">Taken at their first shop on Broad Street, 2023</p></div>
+  <div class="ways">
+    <div><h3>New to the left</h3><p>Fresh pressings, from chart pop to bands you thought nobody else on the Shore had heard of.</p></div>
+    <div><h3>Just In, dead center</h3><p>The owner's advice for a first visit: run to this section and see what came through the door.</p></div>
+    <div><h3>Used to the right</h3><p>Local collections, so the bins keep changing. See the collectors wall before you go.</p></div>
+  </div>
+</section>
+
+<section class="outlook">
+  <p class="w"><span>Jazz</span><span>Hardcore</span><span>Folk</span></p>
+  <div><p>This close to the beach you'd expect reggae and skate punk. Berlin surprised even the owner, Brandon: the regulars here are devoted to jazz, hardcore and folk.</p><p>His view is that everyone has a band they won't admit to, and a record store needs an ear for all of them.</p></div>
+</section>
+
+<section class="sell">
+  <img src="img/bins.jpg" width="770" height="1300" alt="A hand lifting an album out of a packed bin with letter dividers" loading="lazy">
+  <div><h2>The used bins start at your house</h2><p>Every used record comes from someone local selling a collection, and trades are welcome too.</p><p>Email photos first. It saves you hauling the crates in to find out.</p><a class="btn" href="mailto:soundstormberlin@gmail.com?subject=Records%20to%20sell">Email your photos</a></div>
+</section>
+
+<section class="door">
+  <div><h2>Easy to dig, easy to talk to</h2><p>Reviewers say the bins are organized, the finds are rare and the staff will look up anything you ask about. One got help choosing speakers. Another had an order shipped home to Colorado.</p><p>The shop holds 4.8 on Google from 48 reviews.</p></div>
+  <figure><img src="img/door.jpg" width="1062" height="1300" alt="A green door propped open beside a chalkboard that reads Sound Storm Records, LPs, 45s, vinyl bowls, turntables" loading="lazy"><figcaption>The sidewalk board, summer 2024: LPs, 45s, turntables and bowls made of vinyl</figcaption></figure>
+</section>
+
+<section class="back" id="visit">
+  <figure><img src="img/sign.jpg" width="1269" height="972" alt="The hanging Sound Storm Records sign, a record drawn as a hurricane" loading="lazy"><figcaption>The sign at their first shop. They're on Stevenson Lane now</figcaption></figure>
+  <div><h2>Seven tracks a week</h2><p class="now" data-now></p><ul class="week" data-hours></ul>
+  <div class="where"><p>2 Stevenson Lane, #1A, Berlin, MD 21811</p><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Sound+Storm+Records+2+Stevenson+Ln+Berlin+MD">Get directions</a><a href="tel:+14433591105">(443) 359-1105</a></div></div>
+</section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Sound Storm Records site yet. Photos were posted on Google Maps by visitors, and some show the shop's first location. Coastline from US Census maps.</p></footer>
+<script>window.HOURS=[[[10,15]],[[10,15]],[[10,15]],[[10,17]],'Call for hours','Call for hours',[[10,17]]] /* Sunday first */</script>
+<script src="hours.js"></script>
+<script src="play.js"></script>
+<script src="coast.js"></script>
+<script src="storm.js"></script>
+</body>
+</html>
