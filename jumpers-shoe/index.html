@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Jumper's Shoe Service, Mechanicsburg PA</title>
+<meta name="description" content="Shoe and boot repair on East Main Street in Mechanicsburg, PA: soles, heels, stitching and polish.">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="motion.css">
+<style>
+*{box-sizing:border-box;margin:0}
+img{display:block;max-width:100%}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3{text-wrap:balance;font-weight:400}
+:root{--ox:#6e1f22;--pine:#b9713a;--brick:#8f3f2c;--cream:#f5e8cf;--ink:#24140e;--grn:#28483c}
+body{font:400 20px/1.5 "Zilla Slab",serif;color:var(--ink);background:var(--cream);overflow-x:hidden}
+h1,h2{font-family:"Alfa Slab One",serif;font-weight:400;line-height:1}
+.bench{position:relative;height:100svh;min-height:600px;background:repeating-linear-gradient(90deg,#0000 0 118px,#5a2c1240 119px 123px),linear-gradient(#c5803f,#a65f2a 66%);overflow:hidden;display:flex;flex-direction:column}
+.bench:after{content:"";position:absolute;left:0;right:0;bottom:0;height:23%;background:linear-gradient(#e9e2d8,#bfb4a6 12%,#a99c8d);z-index:0}
+.bench header{position:relative;z-index:2;padding:clamp(16px,3vw,36px) clamp(16px,4vw,60px) 0;display:flex;gap:20px 50px;flex-wrap:wrap;align-items:end;justify-content:space-between}
+.bench h1{font-size:clamp(2.7rem,7.2vw,7rem);color:var(--cream);text-shadow:0 4px 0 #5a2c12}
+.bench header p{max-width:21em;color:#fff6e4;font-weight:700}
+#shoe{position:relative;z-index:1;flex:1 1 0;height:0;width:100%;min-height:0;touch-action:pan-y;cursor:none;display:block}
+#br{position:absolute;z-index:3;width:150px;left:62%;top:46%;pointer-events:none;transform:translate(-50%,-70%) rotate(-12deg);filter:drop-shadow(0 12px 8px #0006)}
+.tins{position:relative;z-index:3;display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:0 clamp(16px,4vw,60px) 20px}
+.tins button{width:74px;height:74px;border-radius:50%;border:5px solid #d9d2c3;background:var(--c);color:#fff;font-weight:700;font-size:.92rem;line-height:1;box-shadow:0 6px 0 #6d6457,inset 0 0 0 3px #0003;padding:0}
+.tins button[aria-pressed=true]{transform:translateY(-8px);box-shadow:0 14px 0 #6d645788,inset 0 0 0 4px #fff}
+.tins p{font-weight:700;flex:1 1 200px;min-height:3em;display:grid;align-items:center}
+a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 7px var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr}.two img{width:100%;height:min(86vh,60vw);object-fit:cover}
+.say{padding:clamp(40px,6vw,90px) clamp(16px,6vw,100px);background:var(--ox);color:#fff}
+.say h2{font-size:clamp(2.2rem,6vw,5.4rem);max-width:12em}.say{display:grid;grid-template-columns:1fr 1fr;gap:0 6vw;align-items:start;grid-template-rows:auto 1fr}.say h2{grid-row:1/3}.say p{max-width:32em;font-size:1.35rem}
+.tick{background:var(--grn);color:#fff;padding:clamp(46px,7vw,110px) clamp(16px,4vw,60px);display:grid;grid-template-columns:1fr minmax(300px,460px);gap:clamp(28px,6vw,100px);align-items:start}
+.tick h2{font-size:clamp(2.2rem,5vw,4.4rem)}.tick>div>p{margin:14px 0 22px;font-size:1.2rem;max-width:26em}
+.probs{display:grid;gap:0;border-top:2px solid #ffffff55}
+.probs button{background:none;border:0;border-bottom:2px solid #ffffff55;color:#fff;text-align:left;padding:14px 0 14px 46px;font-size:1.35rem;position:relative}
+.probs button:before{content:"";position:absolute;left:4px;top:50%;width:24px;height:24px;margin-top:-14px;border:3px solid #fff}
+.probs button[aria-pressed=true]:after{content:"";position:absolute;left:10px;top:50%;width:18px;height:9px;border:solid #ffcf6b;border-width:0 0 6px 6px;transform:translateY(-12px) rotate(-48deg)}
+.tag{background:#f0c987;color:var(--ink);padding:70px 26px 0;position:relative;clip-path:polygon(16% 0,84% 0,100% 46px,100% 100%,0 100%,0 46px)}
+.tag:before{content:"";position:absolute;top:18px;left:50%;width:28px;height:28px;margin-left:-14px;border-radius:50%;background:var(--grn);box-shadow:0 0 0 8px #a8342b}
+.tag b.n{font:400 3.4rem "Alfa Slab One",serif;color:#a8342b;line-height:1;display:block}
+.tag ul{padding-left:1.1em;min-height:8.2em;margin:12px 0}.tag .stub{border-top:4px dashed #24140e88;margin:0 -26px;padding:16px 26px 24px}.tag a{color:var(--ink);font-weight:700}
+.tag .tel{font:400 2rem "Alfa Slab One",serif;text-decoration:none;white-space:nowrap}
+.door{display:grid;grid-template-columns:minmax(240px,420px) 1fr;gap:clamp(26px,6vw,100px);padding:clamp(46px,7vw,110px) clamp(16px,6vw,100px);align-items:center}
+.door img{width:100%;border:12px solid #fff;box-shadow:0 14px 30px #5a2c1255;transform:rotate(-2deg)}
+.door h2{font-size:clamp(2.2rem,5vw,4.2rem);color:var(--ox)}.door ul{list-style:none;padding:0;max-width:440px;margin:20px 0}.door li{display:flex;justify-content:space-between;border-bottom:2px dashed #b9713a;padding:6px 0}.door li.today{color:var(--ox);font-weight:700}.door a{color:var(--ox);font-weight:700}
+footer{padding:20px 16px 34px;text-align:center;background:var(--ink);color:#ecd9b8;font-size:.92rem}
+@media(max-width:760px){.bench{height:74svh;min-height:520px}.bench h1{font-size:3rem}.bench header p{font-size:1.02rem}#br{width:104px}.tins{gap:9px;padding-bottom:16px}.tins button{width:62px;height:62px;font-size:.82rem}.tins p{order:-1;flex-basis:100%;min-height:2.9em;color:var(--ink)}.bench:after{height:35%}.two img{height:120vw}.two img+img{display:none}.two,.say{grid-template-columns:1fr}.say h2{grid-row:auto}.tick,.door{grid-template-columns:1fr}.door img{max-width:260px;margin:auto}}
+</style>
+</head>
+<body>
+<main>
+<section class="bench"><header><h1>Jumper's<br>Shoe Service</h1><p>Shoes and boots fixed on East Main Street in Mechanicsburg. This one could use some elbow grease.</p></header>
+<canvas id="shoe" role="img" aria-label="A dull leather shoe. Rub it to bring up a shine"></canvas>
+<svg id="br" viewBox="0 0 160 90"><path d="M8 34Q8 8 40 8H120Q152 8 152 34V44H8Z" fill="#7a4420"/><path d="M14 32Q16 14 42 14H112" stroke="#b87a45" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M10 44H150L156 84Q80 74 4 84Z" fill="#2a1c15"/><path d="M22 46L18 80M40 46L37 78M58 46L56 76M76 46V76M94 46L96 76M112 46L116 78M130 46L136 80" stroke="#5a4334" stroke-width="3"/></svg>
+<div class="tins" id="tins"><p id="say" aria-live="polite">Rub the shoe. Go back and forth over the same spot.</p></div></section>
+<section class="two"><img src="img/p2.jpg" alt="Brown stitched cowboy boots with pale leather wing tips on a cowhide"><img src="img/p3.jpg" alt="The same boots turned to show freshly finished soles and stacked heels"></section>
+<section class="say"><h2>Stitched soles, new heels, same boots.</h2><p>Soles, heels and stitching come up again and again in the shop's Google reviews. So do broken wedges put back together and tight shoes stretched a size.</p><p>Every year they do Santa's boots, too.</p></section>
+<section class="tick"><div><h2>What's wrong with them?</h2><p>Check what you see. The tag gives you something to say when you call.</p><div class="probs" id="probs"></div></div>
+<div class="tag"><b class="n" id="num">No. 106</b><p>One pair, please look at:</p><ul id="list"></ul><div class="stub"><p id="tip"></p><p style="margin-top:8px"><a class="tel" href="tel:+17177663422">717-766-3422</a></p></div></div></section>
+<section class="door"><img src="img/p1.jpg" alt="The pine counter with rows of polish and brushes behind it, belts on the wall and old photographs above"><div><h2>Polish, laces and an old pine counter</h2><ul data-hours></ul><p data-now style="font-weight:700"></p><p style="margin-top:14px">106 E Main St<br>Mechanicsburg, PA 17055<br><a href="https://www.google.com/maps/search/?api=1&query=Jumpers+Shoe+Service+106+E+Main+St+Mechanicsburg+PA">Get directions</a></p><p style="margin-top:14px">4.7 out of 5 from 114 Google reviews. One of them mentions the dog that says hello.</p></div></section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Jumper's Shoe Service site yet. Photos were posted on Google Maps.</p></footer>
+<script>window.HOURS=[null,[[8,16]],[[8,16]],[[8,16]],[[8,16]],[[8,16]],[[9,12]]] /* Sunday first */</script>
+<script src="hours.js"></script><script src="motion.js"></script>
+<script>
+(function(){
+var c=document.getElementById('shoe'),x=c.getContext('2d'),br=document.getElementById('br'),say=document.getElementById('say'),W,H,D,S,ox,oy,mask=document.createElement('canvas'),m=mask.getContext('2d'),shin=document.createElement('canvas'),z=shin.getContext('2d'),grid={},hits=0,total=0;
+var C={Brown:['#7b5638','#6a3213','#c87b3d'],Black:['#4b4848','#121116','#6f7a92'],Oxblood:['#7d4a48','#5a0f18','#c04a4e'],Tan:['#b39169','#b06a26','#f0b468']},k='Brown';
+var up=new Path2D('M78 292C70 240 74 160 92 96C96 78 112 70 134 76C172 88 214 88 250 74C268 68 280 76 288 92C322 150 380 190 466 206C560 222 632 236 662 272C672 286 672 298 666 306H80Z'),toe=new Path2D('M520 217C508 244 506 276 512 306H666C674 298 672 286 662 272C638 242 590 228 520 217Z'),sole=new Path2D('M66 306H676Q690 308 686 326Q682 334 664 334H286Q262 334 250 324V372H76Q64 340 66 306Z');
+function size(){D=Math.min(2,devicePixelRatio||1);W=c.clientWidth;H=c.clientHeight;[c,mask,shin].forEach(function(q){q.width=W*D;q.height=H*D});S=Math.min(W*.94/760,H*.94/380,1.5);ox=(W-760*S)/2;oy=H-378*S-(H*.02);grid={};hits=0;total=0;full=0;x.setTransform(1,0,0,1,0,0);for(var i=0;i<38;i++)for(var j=0;j<20;j++)if(x.isPointInPath(up,i*20+10,j*20+10)){grid[i+','+j]=0;total++}lay();draw()}
+function T(q){q.setTransform(D*S,0,0,D*S,D*ox,D*oy)}
+function det(q,l,hi){q.lineWidth=2.4;q.strokeStyle=l;q.setLineDash([7,4]);[['M520 217C508 244 506 276 512 306'],['M530 220C518 246 516 276 522 306'],['M288 92C286 150 306 206 372 228L512 246'],['M92 200C140 214 176 240 188 306'],['M102 196C152 210 188 238 200 306']].forEach(function(p){q.stroke(new Path2D(p[0]))});q.setLineDash([]);
+q.lineWidth=9;q.lineCap='round';[[300,116,262,132],[326,144,286,162],[356,168,314,188],[390,186,348,208]].forEach(function(p){q.strokeStyle='#0007';q.beginPath();q.moveTo(p[0],p[1]+4);q.lineTo(p[2],p[3]+4);q.stroke();q.strokeStyle=hi;q.beginPath();q.moveTo(p[0],p[1]);q.lineTo(p[2],p[3]);q.stroke()})}
+function lay(){T(z);z.save();z.setTransform(1,0,0,1,0,0);z.clearRect(0,0,shin.width,shin.height);z.restore();var g=z.createLinearGradient(0,70,0,310);g.addColorStop(0,C[k][2]);g.addColorStop(.35,C[k][1]);g.addColorStop(1,'#0b0504');z.fillStyle=g;z.fill(up);z.save();z.clip(up);z.fillStyle='#0003';z.fill(toe);
+z.filter='blur('+4*S*D+'px)';z.strokeStyle='#ffffffc8';z.lineCap='round';z.lineWidth=15;z.beginPath();z.moveTo(560,240);z.quadraticCurveTo(622,250,646,276);z.stroke();z.lineWidth=11;z.beginPath();z.moveTo(330,196);z.quadraticCurveTo(400,226,486,226);z.stroke();z.lineWidth=16;z.beginPath();z.moveTo(108,112);z.quadraticCurveTo(94,180,98,250);z.stroke();z.strokeStyle='#ffffff55';z.lineWidth=30;z.beginPath();z.moveTo(170,120);z.quadraticCurveTo(200,180,250,220);z.stroke();z.filter='none';
+z.fillStyle='#ffffffd8';z.beginPath();z.moveTo(566,236);z.lineTo(590,242);z.lineTo(586,254);z.lineTo(562,247);z.fill();z.beginPath();z.moveTo(596,244);z.lineTo(618,251);z.lineTo(613,263);z.lineTo(592,256);z.fill();z.restore();det(z,C[k][2],'#1b100b')}
+function draw(){x.setTransform(1,0,0,1,0,0);x.clearRect(0,0,c.width,c.height);T(x);x.fillStyle='#0004';x.beginPath();x.ellipse(376,372,340,14,0,0,7);x.fill();
+x.fillStyle='#c9a779';x.beginPath();x.ellipse(192,82,84,15,-.02,0,7);x.fill();
+x.fillStyle=C[k][0];x.fill(up);x.save();x.clip(up);var g=x.createLinearGradient(0,70,0,310);g.addColorStop(0,'#fff2');g.addColorStop(1,'#0005');x.fillStyle=g;x.fillRect(0,0,760,380);x.strokeStyle='#e8dcc877';x.lineWidth=2;for(var i=0;i<34;i++){var a=80+i*137%580,b=130+i*71%170;x.beginPath();x.moveTo(a,b);x.lineTo(a+12+i%5*5,b+(i%7-3)*3);x.stroke()}x.fillStyle='#d9ccb644';[[590,262,46,14],[140,270,40,18],[420,250,60,12]].forEach(function(e){x.beginPath();x.ellipse(e[0],e[1],e[2],e[3],.2,0,7);x.fill()});x.restore();det(x,'#e6d5b688','#3a2b22');
+var t=document.createElement('canvas');t.width=c.width;t.height=c.height;var q=t.getContext('2d');q.drawImage(shin,0,0);q.globalCompositeOperation='destination-in';q.drawImage(mask,0,0);x.setTransform(1,0,0,1,0,0);x.drawImage(t,0,0);T(x);
+x.fillStyle='#2a1a12';x.fill(sole);x.strokeStyle='#d8b98a';x.lineWidth=2.5;x.setLineDash([8,5]);x.beginPath();x.moveTo(74,313);x.lineTo(674,313);x.stroke();x.setLineDash([]);x.fillStyle='#0004';for(i=0;i<3;i++)x.fillRect(74,336+i*12,176,2)}
+var lx,ly,on=0,q0=0,full=0;
+function rub(e){var r=c.getBoundingClientRect(),X=e.clientX-r.left,Y=e.clientY-r.top,b=c.parentNode.getBoundingClientRect();br.style.left=(e.clientX-b.left)+'px';br.style.top=(e.clientY-b.top)+'px';if(!on&&e.pointerType!='mouse')return;if(lx!=null){var d=Math.hypot(X-lx,Y-ly);if(d>3){var R=50*S+14;m.setTransform(D,0,0,D,0,0);var n=Math.max(1,d/14|0);for(var i=1;i<=n;i++){var u=lx+(X-lx)*i/n,v=ly+(Y-ly)*i/n,g=m.createRadialGradient(u,v,0,u,v,R);g.addColorStop(0,'rgba(0,0,0,.2)');g.addColorStop(1,'rgba(0,0,0,0)');m.fillStyle=g;m.fillRect(u-R,v-R,R*2,R*2);var gx=(u-ox)/S/20,gy=(v-oy)/S/20,rr=R/S/20*.8;for(var a=Math.floor(gx-rr);a<=gx+rr;a++)for(var w=Math.floor(gy-rr);w<=gy+rr;w++){var K=a+','+w;if(K in grid&&grid[K]<3){grid[K]+=1;if(grid[K]==3)hits++}}}lx=X;ly=Y;if(!q0){q0=1;requestAnimationFrame(function(){q0=0;draw();msg()})}}}else{lx=X;ly=Y}}
+function msg(){var p=hits/total,s=p<.04?'Rub the shoe. Go back and forth over the same spot.':p<.35?'There it is. Keep the brush moving.':p<.7?'Coming up nicely. Don\'t forget the toe and the heel.':p<.93?'Nearly there. You can see the window in it.':'That\'s a shine. For the soles, see the people below.';if(p>=.82&&!full){full=1;m.setTransform(1,0,0,1,0,0);m.fillStyle='#000';m.fillRect(0,0,mask.width,mask.height);draw()}if(full){s='That\'s a shine. For the soles, see the people below.'}if(say.textContent!=s)say.textContent=s}
+function rest(){if(full){br.style.left='';br.style.top=''}}
+c.addEventListener('pointerdown',function(e){on=1;lx=null;if(e.pointerType=='mouse')c.setPointerCapture(e.pointerId);rub(e)});c.addEventListener('pointermove',rub);['pointerup','pointercancel','pointerleave'].forEach(function(t){c.addEventListener(t,function(){on=0;lx=null;rest()})});
+var sy=0,sx=0,ax=0;c.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;sy=e.touches[0].clientY;ax=0},{passive:true});c.addEventListener('touchmove',function(e){var t=e.touches[0];if(!ax)ax=Math.abs(t.clientX-sx)>=Math.abs(t.clientY-sy)?1:2;if(ax==1&&e.cancelable)e.preventDefault()},{passive:false});
+Object.keys(C).forEach(function(n){var b=document.createElement('button');b.textContent=n;b.style.setProperty('--c',C[n][1]);b.setAttribute('aria-pressed',n==k);b.onclick=function(){k=n;[].forEach.call(document.querySelectorAll('.tins button'),function(q){q.setAttribute('aria-pressed',q==b)});lay();draw()};document.getElementById('tins').insertBefore(b,say)});
+size();var ow=innerWidth;m.setTransform(D*S,0,0,D*S,D*ox,D*oy);var g=m.createRadialGradient(606,258,10,606,258,96);g.addColorStop(0,'#000');g.addColorStop(1,'#0000');m.fillStyle=g;m.fillRect(480,140,240,240);draw();
+addEventListener('resize',function(){if(innerWidth!=ow){ow=innerWidth;size()}});
+var P=[['Soles worn thin','Resoling comes up again and again in their reviews.'],['Heels ground down','New heels are one of the jobs customers mention most.'],['Stitching coming loose','They\'ve restitched boot soles that came back looking right.'],['A broken wedge or strap','One customer\'s snapped wedges came back fixed for a fair price.'],['Half a size too tight','They\'ve stretched a pair about a full European size.'],['Tired and dull','They sell polish and laces at the counter too.']],pick=[0,1];
+P.forEach(function(p,i){var b=document.createElement('button');b.textContent=p[0];b.onclick=function(){var j=pick.indexOf(i);j<0?pick.push(i):pick.splice(j,1);tag()};document.getElementById('probs').appendChild(b)});
+function tag(){[].forEach.call(document.getElementById('probs').children,function(b,i){b.setAttribute('aria-pressed',pick.indexOf(i)>=0)});document.getElementById('list').innerHTML=pick.length?pick.map(function(i){return '<li>'+P[i][0]+'</li>'}).join(''):'<li>Nothing checked yet</li>';document.getElementById('tip').textContent=pick.length?P[pick[pick.length-1]][1]:'Not sure? Take them in and ask.'}tag();
+})();
+</script>
+</body>
+</html>
