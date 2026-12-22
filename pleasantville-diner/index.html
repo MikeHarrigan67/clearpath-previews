@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Pleasantville Diner, Oley</title>
+<meta name="description" content="Breakfast and lunch at a long counter with cow-print stools. 2644 W Philadelphia Ave, Oley. Cash only.">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{
+  --milk:#fbf6ea;
+  --cow:#17130f;
+  --stool:#cf3524;    /* the red vinyl down the counter */
+  --log:#c17a36;      /* the log walls */
+  --mat:#c8402f;      /* print on the paper placemats */
+  --yolk:#f6bf3a;
+  --poster:"Ranchers","Arial Black",sans-serif;
+  --pad:clamp(20px,4.400vw,84px);
+  --hide:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='700' fill='%2317130f'%3E%3Cdefs%3E%3Cg id='c'%3E%3Cpath d='M-40 90C40 20 120 60 170 30S330-30 340 60 250 190 180 180 100 270 20 250-80 160-40 90Z'/%3E%3Cpath d='M480 130C540 60 640 110 700 70S880 60 860 170 760 250 720 330 560 350 540 280 420 210 480 130Z'/%3E%3Cpath d='M120 420C180 340 290 380 330 430S440 470 420 560 290 600 230 640 70 640 60 560 70 480 120 420Z'/%3E%3Cpath d='M620 520C680 450 760 500 800 470S960 480 940 580 840 700 760 690 640 660 610 620 580 570 620 520Z'/%3E%3Cpath d='M390 300C420 270 470 300 460 340S400 380 380 350 370 320 390 300ZM470 640C500 600 540 640 530 680S460 700 455 675 455 660 470 640Z'/%3E%3C/g%3E%3C/defs%3E%3Cuse href='%23c' x='-900' y='-700'/%3E%3Cuse href='%23c' x='-900' y='0'/%3E%3Cuse href='%23c' x='-900' y='700'/%3E%3Cuse href='%23c' x='0' y='-700'/%3E%3Cuse href='%23c' x='0' y='0'/%3E%3Cuse href='%23c' x='0' y='700'/%3E%3Cuse href='%23c' x='900' y='-700'/%3E%3Cuse href='%23c' x='900' y='0'/%3E%3Cuse href='%23c' x='900' y='700'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cow);color:var(--cow);font:400 20px/1.550 "Cabin",system-ui,sans-serif}
+main{overflow-x:clip}
+h1,h2,p,ul{margin:0}
+h1,h2{font-family:var(--poster);font-weight:400;line-height:.88;text-wrap:balance}
+h2{font-size:clamp(56px,7.800vw,140px)}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration-thickness:2px;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:4px}
+button{font:inherit;color:inherit}
+#cv:focus-visible{outline-offset:-8px}
+:focus-visible{outline:4px solid var(--yolk);outline-offset:3px;border-radius:4px}
+
+/* ---------- 1. the counter ---------- */
+.hero{position:relative;height:max(640px,min(100svh,1040px));background:#8a5222;overflow:hidden;display:flex;flex-direction:column}
+.room{position:relative;flex:1;min-height:0}
+#cv{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}#cv.is-held{cursor:grabbing}
+.top{position:absolute;z-index:4;right:var(--pad);top:20px;display:flex;gap:22px;font-weight:700;font-size:18px;color:#fff;background:var(--cow);padding:9px 16px;border-radius:6px}
+.top a{padding:4px 0;margin:-4px 0;white-space:nowrap}
+.hero h1{position:absolute;z-index:2;left:var(--pad);top:clamp(20px,4vh,44px);font-size:min(10.800vw,19.500vh,200px);color:var(--milk);pointer-events:none;text-shadow:0 .012em 0 #d9cfba,0 .024em 0 #d9cfba,0 .036em 0 #b9ad95,.02em .075em .05em rgba(50,20,0,.7);will-change:transform}
+.hero h1 span{display:block}
+.hero h1 small{display:block;font:700 clamp(19px,1.500vw,26px)/1.200 "Cabin",sans-serif;text-shadow:0 2px 3px rgba(50,20,0,.8);margin-top:.7em}
+.desk{position:relative;z-index:3;flex:none;background:var(--cow);color:var(--milk);padding:16px var(--pad) 18px;display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap}
+.desk p{flex:1 1 320px;font:400 clamp(27px,2.400vw,42px)/1 var(--poster);letter-spacing:.01em;text-wrap:balance}
+.map{list-style:none;padding:0;margin:0;display:flex;gap:7px;align-items:center}
+.map li{width:27px;height:27px;border-radius:50%;background:var(--milk);color:var(--cow);font-weight:700;font-size:16px;line-height:27px;text-align:center;transition:background .2s,scale .3s cubic-bezier(.3,2.200,.4,1)}
+.map li.at{box-shadow:0 0 0 3px var(--cow),0 0 0 6px var(--milk)}.map li.want{background:var(--yolk);scale:1.300;margin:0 4px}.map li.got{background:var(--stool);color:#fff}
+.btn{border:0;background:var(--stool);color:#fff;font-weight:700;font-size:19px;line-height:1;padding:17px 22px;border-radius:99px;cursor:pointer;text-decoration:none;white-space:nowrap;transition:background .15s,translate .15s}
+.btn:hover{background:#ab2415;translate:0 -2px}.btn[hidden]{display:none}
+.plain{background:none;border:0;font-weight:700;font-size:18px;text-decoration:underline;text-underline-offset:.2em;cursor:pointer;padding:12px 2px}.plain[hidden]{display:none}
+
+/* ---------- 2. the plate ---------- */
+.mess{background:var(--hide) 30% 20%/clamp(620px,72vw,1300px),var(--milk);padding:clamp(60px,8vw,150px) var(--pad);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:center}
+.mess .t{grid-column:1/8;grid-row:1;z-index:1;background:var(--stool);color:#fff;padding:clamp(30px,4vw,76px) clamp(24px,4vw,76px) clamp(30px,4vw,70px);border-radius:14px;align-self:center}
+.mess img{grid-column:7/13;grid-row:1;width:100%;height:min(66vw,1040px);object-fit:cover;border-radius:14px}
+.mess ul{list-style:none;padding:0;font:400 clamp(33px,3.700vw,68px)/1.050 var(--poster);color:#ffe3a0;margin-top:.45em}
+.mess p{margin-top:24px;max-width:24em}
+
+/* ---------- 3. the rest of the morning ---------- */
+.more{background:var(--yolk);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:stretch}
+.more img{grid-column:1/6;width:100%;height:100%;min-height:min(56vw,900px);object-fit:cover}
+.more div{grid-column:6/13;padding:clamp(50px,6vw,110px) var(--pad) clamp(50px,6vw,110px) clamp(26px,5vw,96px);align-self:center}
+.more ul{list-style:none;padding:0;margin-top:clamp(20px,2vw,36px);font-weight:700;font-size:clamp(25px,2.400vw,42px);line-height:1.300;columns:2;column-gap:1.500em}
+.more li{break-inside:avoid;padding-bottom:.25em}
+.more p{margin-top:24px;max-width:26em}
+
+/* ---------- 4. cow print ---------- */
+.cow{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));background:var(--cow);color:var(--milk);align-items:end}
+.cow .a{grid-column:1/8;width:100%;height:min(76vw,1180px);object-fit:cover;object-position:50% 70%}
+.cow .b{grid-column:8/13;width:100%;height:min(38vw,600px);object-fit:cover;align-self:start;grid-row:1}
+.cow div{grid-column:8/13;grid-row:1;padding:0 var(--pad) clamp(30px,4vw,70px) clamp(24px,3.400vw,60px)}
+.cow h2{font-size:clamp(50px,5.800vw,104px)}.cow p{margin-top:18px}
+
+/* ---------- 5. the placemat ---------- */
+.visit{background:repeating-linear-gradient(0deg,#d8a05a 0 118px,#b9813f 118px 122px);padding:clamp(40px,5.500vw,100px) var(--pad);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(20px,3vw,54px);align-items:center}
+.visit>img{grid-column:1/5;width:100%;height:min(58vw,900px);object-fit:cover;border-radius:10px;box-shadow:0 14px 22px -6px rgba(70,36,4,.6)}
+.mat{grid-column:5/13;background:var(--milk);color:var(--mat);padding:clamp(24px,2.600vw,48px);box-shadow:0 12px 20px -6px rgba(70,36,4,.55);position:relative;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+.mat>div{border:3px solid var(--mat);outline:1.500px solid var(--mat);outline-offset:5px;padding:clamp(22px,2.800vw,54px)}
+.mat h2{font-size:clamp(50px,6vw,108px)}
+.now{font:400 clamp(26px,2.200vw,38px)/1 var(--poster);color:var(--cow);margin:18px 0 10px;text-wrap:balance}
+.mat a{font-weight:700;margin-right:20px;white-space:nowrap}
+.week{list-style:none;padding:0;margin:24px 0 0;border-top:3px solid var(--mat);display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(20px,3vw,50px)}
+.week li{display:flex;justify-content:space-between;gap:12px;border-bottom:1.500px dashed var(--mat);padding:8px 0;font-size:clamp(17px,1.300vw,21px);white-space:nowrap}
+.week li.today{color:var(--cow)}.week li.today b::after{content:", today"}
+.mat .fine{margin-top:22px;font-weight:700}
+footer{background:var(--cow);color:#cfc6b4;padding:26px var(--pad);font-size:16px}
+
+@media (min-width:861px) and (max-width:1180px){.hero h1{font-size:min(9.400vw,16vh)}.top{font-size:16px;gap:14px}.map{order:5;width:100%}.desk{padding-top:12px;padding-bottom:12px}}
+@media (min-width:861px) and (max-height:720px){.hero{height:max(560px,100svh)}}
+@media (max-width:860px){
+  body{font-size:19px}
+  .hero{height:max(620px,min(100svh,860px))}
+  .top{left:0;right:0;top:0;border-radius:0;justify-content:space-between;padding:12px 20px}
+  .hero h1{top:66px;left:18px;font-size:min(18.400vw,130px)}.hero h1 small{margin-top:.5em}
+  .desk{padding:14px 18px 16px;gap:12px 14px}.desk p{flex:1 1 100%;font-size:28px;min-height:2em}.map{width:100%;justify-content:space-between}.btn{font-size:18px;padding:15px 18px}
+  .mess{padding:44px 14px}.mess img{grid-column:1/13;height:104vw}.mess .t{grid-column:1/13;grid-row:2;margin:-60px 10px 0;padding:28px 24px 32px}
+  .more img{grid-column:1/13;min-height:0;height:96vw}.more div{grid-column:1/13;padding:44px 20px 48px}.more ul{font-size:24px;column-gap:1em}
+  .cow .a{grid-column:1/13;height:118vw}.cow .b{grid-column:1/13;grid-row:3;height:74vw}.cow div{grid-column:1/13;grid-row:2;padding:44px 20px 40px}
+  .visit{padding:28px 12px 34px}.visit>img{grid-column:1/13;height:104vw}.mat{grid-column:1/13;padding:16px}.mat>div{padding:26px 18px}.week{grid-template-columns:minmax(0,1fr)}.week li{font-size:18px}
+}
+@media (min-width:861px) and (max-height:740px){.hero h1{font-size:min(9.400vw,16.500vh)}.hero h1 small{margin-top:.4em}}
+@media (min-width:480px) and (max-width:860px){.hero h1{font-size:min(12.500vw,100px)}.hero h1 span{display:inline}.hero h1 small{margin-top:.3em}}
+@media (max-width:860px) and (max-height:500px){.hero{height:560px}.hero h1{font-size:70px}}
+@media (max-width:350px){.map li{width:22px;height:22px;line-height:22px;font-size:14px}.top{font-size:16px;padding:12px 14px}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero" id="hero">
+  <div class="room"><canvas id="cv" data-game tabindex="0" role="img" aria-label="A mug of coffee on a long diner counter. Press space to slide it."></canvas><h1 id="name"><span>Pleasantville</span> <span>Diner</span><small>Breakfast and lunch in Oley</small></h1></div>
+  <div class="top"><a href="#visit">Hours and address</a><a href="tel:+16106894300">(610) 689-4300</a></div>
+  <div class="desk"><p id="say" aria-live="polite">Give the mug a push</p><ol class="map" id="map" aria-hidden="true"></ol><button class="btn" id="help" type="button">Slide it for me</button><a class="btn" id="go" href="#visit" hidden>See the hours</a><button class="plain" id="again" type="button" hidden>Another round</button><button class="plain" id="mute" type="button"></button></div>
+</section>
+
+<section class="mess">
+  <img src="img/p6.jpg" width="1200" height="1600" alt="Scrambled eggs piled on a tortilla with sausage, tomato, avocado, salsa and sour cream" loading="lazy">
+  <div class="t"><h2>Michelle's Mess</h2><ul><li>Hash browns</li><li>Sausage gravy</li><li>Eggs</li><li>A biscuit</li></ul><p>That's all one plate. The photo is a different one of theirs, eggs with peppers and avocado, and it isn't small either.</p></div>
+</section>
+
+<section class="more">
+  <img src="img/p3.jpg" width="1200" height="1600" alt="Eggs Benedict under hollandaise with two browned potato cakes on a leaf-rimmed diner plate" loading="lazy">
+  <div><h2>Come hungry before one</h2><ul><li>Eggs Benedict</li><li>Potato cakes</li><li>Omelets</li><li>Scrambles</li><li>Creamed chipped beef</li><li>Loaded hash browns</li></ul><p>It's breakfast and lunch only, and the grill is done early. 4.4 out of 5 from 402 Google reviews.</p></div>
+</section>
+
+<section class="cow">
+  <img class="a" src="img/p5.jpg" width="1200" height="1600" alt="Cow-print stools at the counter with a black and white hide and long horns on the log wall" loading="lazy">
+  <img class="b" src="img/p4.jpg" width="1600" height="1200" alt="The dining room, with booths, a stained glass lamp and a stone fireplace" loading="lazy">
+  <div><h2>If it holds still, it gets cow print</h2><p>Stools, tablecloths, a hide on the log wall. There's a dining room with booths and a stone fireplace, too.</p></div>
+</section>
+
+<section class="visit" id="visit">
+  <img src="img/p2.jpg" width="1200" height="1600" alt="A life-size black and white cow statue beside the diner entrance" loading="lazy">
+  <div class="mat"><div><h2>Turn in at the cow</h2><p class="now" data-now></p><p>2644 W Philadelphia Ave, Oley, PA 19547<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Pleasantville+Diner+2644+W+Philadelphia+Ave+Oley+PA">Get directions</a><a href="tel:+16106894300">(610) 689-4300</a></p><ul class="week" data-hours></ul><p class="fine">Bring cash. Reviewers say it's cash only, with an ATM on site. The road out front is busy, so use the extra parking in back.</p></div></div>
+</section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Pleasantville Diner site yet. Photos were posted on Google Maps. The hide and the plates on the counter are cut from them.</p></footer>
+<script>window.HOURS=[[[6,13]],[[6,13]],[[6,13]],[[6,13]],'Call for hours','Call for hours',[[6,13]]] /* Sunday first */</script>
+<script src="hours.js"></script>
+<script src="play.js"></script>
+<script>
+/* A mug, a long counter and the right stool. One unit is the space between two stools. */
+(() => {
+const {spring, loop, drag, sound, bits, calm, clamp, lerp, rand, buzz} = Play, $ = id => document.getElementById(id), cv = $('cv'), name = $('name');
+const SEATS = 9, END = SEATS + .9, START = .1, FRICTION = 2.3; let g, W, H, S, Y, small, wall, front, print, held = false, grabbed = 0, auto = 0;
+const say = t => $('say').textContent = t, load = n => { const i = new Image(); i.src = `img/${n}.webp`; i.onload = () => world && world.wake(); return i; }, HIDE = load('hide'), FOOD = [load('ben'), load('egg')];
+const cam = spring({stiff: 60, damp: 15}), slosh = spring({stiff: 170, damp: 5}), tip = spring({stiff: 260, damp: 13}), drops = bits(80), slide = sound.rub(420, .9);
+const spins = Array.from({length: SEATS + 1}, () => ({a: 0, v: 0})), plates = [null, null, {k: 0}, null, null, {k: 1}, null, null, {k: 0}, null].map(p => p && {...p, y: spring({stiff: 300, damp: 13})});
+let mug = {x: START, v: 0, y: 0, vy: 0, spin: 0, state: 'ready'}, parked = [], order = [], turn = 0, hits = 0, spills = [], wait = 0, sweep = 0, peek = 0, clock = 0, steam = 0;
+const deal = first => { const a = first ? (innerWidth < 600 ? 2 : 3) : 2 + (Math.random() * 3 | 0), b = clamp(a + 2 + (Math.random() * 2 | 0), 4, 7), c = clamp(b + 1 + (Math.random() * 2 | 0), 6, 9); return [a, b === a ? b + 1 : b, c === b ? c + 1 : c]; };
+const dots = Array.from({length: SEATS}, (_, i) => { const li = document.createElement('li'); li.textContent = i + 1; $('map').append(li); return li; });
+const mark = () => dots.forEach((d, i) => { d.classList.remove('at'); d.classList.toggle('want', turn < 3 && order[turn] === i + 1); d.classList.toggle('got', parked.some(p => p.ok && p.seat === i + 1)); });
+
+/* scenery that never changes, drawn once */
+let seed = 3; const r = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+const sheet = (w, h, f) => { const c = document.createElement('canvas'), d = Math.min(2, devicePixelRatio || 1); c.width = Math.round(w * d); c.height = Math.round(h * d); const x = c.getContext('2d'); x.scale(d, d); f(x, w, h); c.w = w; c.h = h; return c; };
+function blob(c, x, y, rx, ry) { const n = 7, pts = Array.from({length: n}, (_, i) => { const a = i / n * 6.283, k = .68 + r() * .55; return [x + Math.cos(a) * rx * k, y + Math.sin(a) * ry * k]; }); c.beginPath(); for (let i = 0; i <= n; i++) { const p = pts[i % n], q = pts[(i + 1) % n], m = [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2]; i ? c.quadraticCurveTo(p[0], p[1], m[0], m[1]) : c.moveTo(m[0], m[1]); } c.fill(); }
+function scenery() {
+  seed = 11; const top = Y.top;
+  wall = sheet(1500, top + 4, (c, w, h) => { const n = Math.max(3, Math.round(h / 128)), lh = h / n; for (let i = 0; i < n; i++) { const y = i * lh, k = r() * 14, l = c.createLinearGradient(0, y, 0, y + lh); l.addColorStop(0, '#6d3a10'); l.addColorStop(.1, `rgb(${176 + k},${104 + k},${42})`); l.addColorStop(.34, `rgb(${222 + k},${150 + k},${78})`); l.addColorStop(.66, `rgb(${188 + k},${112 + k},${46})`); l.addColorStop(.88, '#8a4d1a'); l.addColorStop(1, '#4d2608'); c.fillStyle = l; c.fillRect(0, y, w, lh); for (let q = 0; q < 26; q++) { const gy = y + lh * (.12 + r() * .74), gx = r() * w; c.strokeStyle = `rgba(110,52,10,${.08 + r() * .2})`; c.lineWidth = .8 + r() * 1.6; c.beginPath(); c.moveTo(gx - 260, gy); c.bezierCurveTo(gx - 90, gy + r() * 9 - 4, gx + 90, gy + r() * 9 - 4, gx + 280, gy + r() * 4 - 2); c.stroke(); } for (let q = 0; q < 3; q++) { const kx = 60 + r() * (w - 120), ky = y + lh * (.3 + r() * .4), kr = 7 + r() * 9; c.fillStyle = 'rgba(92,40,8,.75)'; c.beginPath(); c.ellipse(kx, ky, kr * 1.3, kr * .8, 0, 0, 7); c.fill(); c.strokeStyle = 'rgba(92,40,8,.35)'; c.lineWidth = 1.500; for (let e = 1; e < 4; e++) { c.beginPath(); c.ellipse(kx, ky, kr * (1.3 + e * .5), kr * (.8 + e * .28), 0, 0, 7); c.stroke(); } } c.fillStyle = '#efe4cf'; c.fillRect(0, y + lh - 10, w, 11); c.fillStyle = 'rgba(80,40,10,.35)'; c.fillRect(0, y + lh - 10, w, 3); } });
+  front = sheet(S * 3, H - Y.edge, (c, w, h) => { const n = 12, pw = w / n; for (let i = 0; i < n; i++) { const k = r() * 34 - 14, l = c.createLinearGradient(i * pw, 0, (i + 1) * pw, 0); l.addColorStop(0, '#3a1d08'); l.addColorStop(.06, `rgb(${150 + k},${86 + k * .8},${36})`); l.addColorStop(.6, `rgb(${168 + k},${98 + k * .8},${44})`); l.addColorStop(1, `rgb(${120 + k},${64 + k * .7},${24})`); c.fillStyle = l; c.fillRect(i * pw, 0, pw, h); for (let q = 0; q < 9; q++) { const x = i * pw + r() * pw; c.strokeStyle = `rgba(60,26,6,${.1 + r() * .25})`; c.lineWidth = .7 + r() * 1.500; c.beginPath(); c.moveTo(x, 0); c.bezierCurveTo(x + r() * 8 - 4, h * .3, x + r() * 8 - 4, h * .6, x + r() * 6 - 3, h); c.stroke(); } if (r() > .5) { c.fillStyle = 'rgba(70,30,6,.7)'; c.beginPath(); c.ellipse(i * pw + pw * .5, r() * h, 5, 9, 0, 0, 7); c.fill(); } } const l = c.createLinearGradient(0, 0, 0, h); l.addColorStop(0, 'rgba(25,10,2,.72)'); l.addColorStop(.3, 'rgba(25,10,2,.12)'); l.addColorStop(1, 'rgba(25,10,2,.62)'); c.fillStyle = l; c.fillRect(0, 0, w, h); });
+  print = sheet(S * 1.2, S * .34, (c, w, h) => { c.fillStyle = '#fbf6ea'; c.fillRect(0, 0, w, h); c.fillStyle = '#17130f'; for (const [x, y, a, b] of [[.08, .3, .09, .3], [.27, .7, .1, .34], [.46, .25, .1, .3], [.63, .72, .08, .3], [.82, .34, .11, .36], [.96, .8, .07, .26], [.18, 1, .05, .16], [.55, .98, .05, .14]]) for (const o of [-1, 0, 1]) { const keep = seed; blob(c, (x + o) * w, y * h, a * w, b * h); if (o < 1) seed = keep; } });
+}
+/* ---- drawing ---- */
+const px = x => (x - cam.x) * S + S * .55;
+function stool(i) {
+  const x = px(i), y = Y.seat, w = S * .62; if (x < -S || x > W + S) return; const e = w * .15, t = S * .13;
+  let l = g.createLinearGradient(x - 13, 0, x + 13, 0); l.addColorStop(0, '#4d5458'); l.addColorStop(.3, '#fafcfc'); l.addColorStop(.55, '#98a3a8'); l.addColorStop(1, '#3f464a'); g.fillStyle = l; g.fillRect(x - S * .045, y + t, S * .09, H - y); g.save(); g.shadowColor = 'rgba(20,8,0,.5)'; g.shadowBlur = 16; g.shadowOffsetY = 10; g.fillStyle = '#8d979c'; g.beginPath(); g.ellipse(x, y + t * .95, w * .48, e * .9, 0, 0, 7); g.fill(); g.restore();
+  for (let q = 0; q < 3; q++) { l = g.createLinearGradient(x - w / 2, 0, x + w / 2, 0); ['#5b6367', '#f7fafa', '#a7b1b5', '#eef2f3', '#535b60'].forEach((c, j) => l.addColorStop(j / 4, c)); g.fillStyle = l; g.beginPath(); g.ellipse(x, y + t * (.92 - q * .24), w * .495, e, 0, 0, 7); g.fill(); g.strokeStyle = 'rgba(30,36,40,.55)'; g.lineWidth = 1.500; g.stroke(); }
+  g.save(); g.beginPath(); g.ellipse(x, y, w * .5, e * 1.25, 0, 0, 7); g.clip(); const o = ((spins[i].a + i * .37) % 1 + 1) % 1 * print.w; g.drawImage(print, x - w / 2 - o, y - print.h * .62); g.drawImage(print, x - w / 2 - o + print.w - 1, y - print.h * .62); l = g.createRadialGradient(x - w * .16, y - e * .7, 2, x, y, w * .52); l.addColorStop(0, 'rgba(255,255,255,.75)'); l.addColorStop(.35, 'rgba(255,255,255,0)'); l.addColorStop(.75, 'rgba(40,24,10,.12)'); l.addColorStop(1, 'rgba(30,16,4,.62)'); g.fillStyle = l; g.fillRect(x - w, y - w, w * 2, w * 2); g.restore();
+}
+function mat(i) { // paper placemat, with the stool's number on it
+  const x = px(i), y = Y.mat, w = S * .74, h = Y.edge - Y.top; if (x < -S || x > W + S) return; const want = turn < 3 && order[turn] === i; g.save(); g.transform(1, 0, -.12, 1, x, y); g.fillStyle = 'rgba(40,20,10,.25)'; g.fillRect(-w / 2 + 2, -h * .39 + 3, w, h * .8); g.fillStyle = want ? '#ffd76b' : '#fbf6ea'; g.fillRect(-w / 2, -h * .39, w, h * .8); g.strokeStyle = want ? '#17130f' : '#c8402f'; g.lineWidth = 1.500; g.strokeRect(-w / 2 + 6, -h * .39 + 4, w - 12, h * .8 - 8); g.restore();
+  // number plate on the counter front
+  const ny = Y.edge + S * .15, k = want ? 1 + Math.sin(clock * 5) * .04 * (calm ? 0 : 1) : 1; g.save(); g.translate(x, ny); g.scale(k, k); g.fillStyle = 'rgba(20,8,0,.45)'; g.beginPath(); g.arc(0, 4, S * .098, 0, 7); g.fill(); g.fillStyle = want ? '#f6bf3a' : '#fbf6ea'; g.beginPath(); g.arc(0, 0, S * .098, 0, 7); g.fill(); g.strokeStyle = '#17130f'; g.lineWidth = 2; g.stroke(); g.fillStyle = '#17130f'; g.font = `${S * .135}px Ranchers`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(i, 0, S * .008); g.restore();
+}
+function plate(p, i) { const up = Math.abs(p.y.x), x = px(i) - S * .02, y = Y.mat + (Y.edge - Y.top) * .1 - up * S, w = S * .54; if (x < -S || x > W + S) return; const f = FOOD[p.k]; g.save(); g.translate(x, y); g.fillStyle = `rgba(30,14,4,${.4 / (1 + up * 4)})`; g.beginPath(); g.ellipse(4, 5 + up * S, w * .5, w * .16, 0, 0, 7); g.fill(); g.scale(1, .34); g.fillStyle = '#b9b2a4'; g.beginPath(); g.arc(0, 11, w * .5, 0, 7); g.fill(); let l = g.createLinearGradient(-w / 2, -w / 2, w / 2, w / 2); l.addColorStop(0, '#fff'); l.addColorStop(1, '#ddd5c5'); g.fillStyle = l; g.beginPath(); g.arc(0, 0, w * .5, 0, 7); g.fill(); g.strokeStyle = '#b4652c'; g.lineWidth = w * .035; g.setLineDash([w * .05, w * .022]); g.beginPath(); g.arc(0, 0, w * .455, 0, 7); g.stroke(); g.setLineDash([]); if (f.complete && f.naturalWidth) g.drawImage(f, -w * .43, -w * .47, w * .86, w * .86); g.restore(); }
+function cup(m, live) {
+  const x = px(m.x), y = Y.lane + (m.y || 0) * S, w = S * .27, h = S * .27, a = live ? tip.x : 0, sl = live ? slosh.x : 0; if (x < -S || x > W + S) return; const e = w * .2;
+  g.save(); g.translate(x, y); if (!m.y) { g.fillStyle = 'rgba(30,12,2,.42)'; g.beginPath(); g.ellipse(w * .1, 2, w * .62, e * .8, 0, 0, 7); g.fill(); } g.rotate(a + (m.spin || 0));
+  g.lineWidth = w * .13; g.strokeStyle = '#cfc7b6'; g.beginPath(); g.ellipse(-w * .5, -h * .5, w * .24, h * .26, 0, 1.2, 5.1); g.stroke(); g.lineWidth = w * .08; g.strokeStyle = '#fffdf6'; g.stroke();
+  let l = g.createLinearGradient(-w / 2, 0, w / 2, 0); l.addColorStop(0, '#d8d0bf'); l.addColorStop(.22, '#fffefa'); l.addColorStop(.62, '#f3ecdd'); l.addColorStop(1, '#a89f8c'); g.fillStyle = l; g.beginPath(); g.moveTo(-w * .5, -h); g.bezierCurveTo(-w * .5, -h * .3, -w * .44, 0, -w * .34, 0); g.quadraticCurveTo(0, e * .7, w * .34, 0); g.bezierCurveTo(w * .44, 0, w * .5, -h * .3, w * .5, -h); g.closePath(); g.fill(); g.save(); g.clip(); g.fillStyle = '#17130f'; for (const [bx, by, br] of [[-.28, -.62, .13], [.06, -.3, .16], [.36, -.66, .15], [-.1, -.86, .08], [-.38, -.18, .09], [.3, -.12, .07]]) { g.beginPath(); g.ellipse(bx * w, by * h, br * w * 1.15, br * h, bx * 3, 0, 7); g.fill(); g.beginPath(); g.ellipse(bx * w + br * w * .7, by * h + br * h * .5, br * w * .7, br * h * .6, by, 0, 7); g.fill(); } l = g.createLinearGradient(-w / 2, 0, w / 2, 0); l.addColorStop(0, 'rgba(60,40,20,.35)'); l.addColorStop(.2, 'rgba(255,255,255,.4)'); l.addColorStop(.34, 'rgba(255,255,255,0)'); l.addColorStop(1, 'rgba(40,24,10,.45)'); g.fillStyle = l; g.fillRect(-w, -h, w * 2, h * 1.3); g.restore();
+  g.fillStyle = '#fffdf6'; g.beginPath(); g.ellipse(0, -h, w * .5, e, 0, 0, 7); g.fill(); g.strokeStyle = 'rgba(120,108,88,.6)'; g.lineWidth = 1; g.stroke(); g.save(); g.beginPath(); g.ellipse(0, -h, w * .43, e * .8, 0, 0, 7); g.clip(); g.fillStyle = '#cdc4b2'; g.fillRect(-w, -h * 1.5, w * 2, h); g.translate(0, -h + e * .22); g.rotate(clamp(sl, -.34, .34)); l = g.createLinearGradient(-w * .4, 0, w * .4, 0); l.addColorStop(0, '#2b1206'); l.addColorStop(.4, '#6b3513'); l.addColorStop(1, '#2b1206'); g.fillStyle = l; g.beginPath(); g.ellipse(0, 0, w * .46, e * .78, 0, 0, 7); g.fill(); g.fillStyle = 'rgba(255,220,170,.4)'; g.beginPath(); g.ellipse(-w * .14, -e * .2, w * .1, e * .13, 0, 0, 7); g.fill(); g.restore(); g.restore();
+}
+function draw() {
+  if (!g || !front) return; const off = ((cam.x * S * .55) % 1500 + 1500) % 1500; for (let x = -off; x < W; x += 1500) g.drawImage(wall, x, 0, 1500, wall.h);
+  if (HIDE.complete && HIDE.naturalWidth) { const w = S * (small ? 1.45 : 1.75), h = w * HIDE.naturalHeight / HIDE.naturalWidth; for (const at of small ? [1.02, 4.5] : [(W * .97 - w) / S, (W * .97 - w) / S + 5]) { const x = at * S - cam.x * S * .55, y = small ? Math.max(Y.top * .56, 196) : Y.top * (W < 861 ? .42 : .2); if (x > W || x < -w) continue; g.save(); g.shadowColor = 'rgba(40,16,0,.6)'; g.shadowBlur = 22; g.shadowOffsetX = 8; g.shadowOffsetY = 14; g.drawImage(HIDE, x, y, w, h); g.restore(); } }
+  let l = g.createLinearGradient(0, 0, 0, Y.top); l.addColorStop(0, 'rgba(50,20,0,.42)'); l.addColorStop(.5, 'rgba(50,20,0,0)'); l.addColorStop(1, 'rgba(50,20,0,.35)'); g.fillStyle = l; g.fillRect(0, 0, W, Y.top);
+  const stop = px(END); // the counter
+  g.fillStyle = '#2b1407'; g.fillRect(0, Y.top, W, H); const fo = ((cam.x * S) % front.w + front.w) % front.w; g.save(); g.beginPath(); g.rect(0, 0, stop, H); g.clip(); for (let x = -fo; x < W; x += front.w) g.drawImage(front, x, Y.edge, front.w, front.h);
+  l = g.createLinearGradient(0, Y.top, 0, Y.edge); l.addColorStop(0, '#8d6a5b'); l.addColorStop(.12, '#bb9280'); l.addColorStop(.6, '#d1aa96'); l.addColorStop(1, '#c09684'); g.fillStyle = l; g.fillRect(0, Y.top, W, Y.edge - Y.top); l = g.createLinearGradient(0, Y.top, W, Y.edge); l.addColorStop(.2, 'rgba(255,255,255,0)'); l.addColorStop(.42, 'rgba(255,250,240,.32)'); l.addColorStop(.55, 'rgba(255,255,255,0)'); l.addColorStop(.8, 'rgba(255,250,240,.2)'); l.addColorStop(.95, 'rgba(255,255,255,0)'); g.fillStyle = l; g.fillRect(0, Y.top, W, Y.edge - Y.top);
+  l = g.createLinearGradient(0, Y.edge, 0, Y.edge + S * .055); ['#fdfefe', '#9aa4a8', '#eef2f2', '#6d777b', '#3a4145'].forEach((c, i) => l.addColorStop(i / 4, c)); g.fillStyle = l; g.fillRect(0, Y.edge, W, S * .055); g.restore();
+  for (let i = 1; i <= SEATS; i++) mat(i);
+  for (const s of spills) { const x = px(s.x); g.fillStyle = 'rgba(84,40,12,.62)'; g.beginPath(); g.ellipse(x, Y.lane + s.o, s.r, s.r * .34, 0, 0, 7); g.fill(); g.fillStyle = 'rgba(255,240,220,.35)'; g.beginPath(); g.ellipse(x - s.r * .3, Y.lane + s.o - s.r * .1, s.r * .25, s.r * .07, 0, 0, 7); g.fill(); }
+  parked.forEach(p => cup(p)); if (mug.state !== 'gone') cup(mug, true); drops.draw(g, (c, b) => { c.fillStyle = b.c; c.beginPath(); c.arc(0, 0, b.size, 0, 7); c.fill(); });
+  plates.forEach((p, i) => p && plate(p, i)); for (let i = 1; i <= SEATS; i++) stool(i);
+  if (mug.state === 'ready' && !held) { const x = px(mug.x), y = Y.lane - S * .13, k = calm ? .5 : (clock * .9) % 1; if (steam < 9) for (let i = 0; i < 3; i++) { g.strokeStyle = `rgba(255,255,255,${.95 - Math.abs(k * 3 - i - .5) * .3})`; g.lineWidth = Math.max(5, S * .026); g.lineCap = g.lineJoin = 'round'; const q = x + S * (.28 + i * .11), z = S * .045; g.beginPath(); g.moveTo(q - z * .6, y - z); g.lineTo(q + z * .4, y); g.lineTo(q - z * .6, y + z); g.save(); g.shadowColor = 'rgba(40,16,0,.7)'; g.shadowBlur = 6; g.stroke(); g.restore(); } }
+  name.style.transform = `translateX(${-cam.x * S * .3}px)`; name.style.opacity = clamp(1.15 - cam.x * 1.6, 0, 1);
+}
+/* ---- playing ---- */
+const look = () => { if (calm || !W || order[turn] < view() + .1) return aim(0); aim(order[turn]); peek = 1.25; }; // show the stool that ordered, then come back to the mug
+const view = () => (W / S - .55), aim = x => { if (!W) return; cam.to = clamp(x - view() * .36, 0, Math.max(0, END + .35 - view())); };
+function step(dt) {
+  clock += dt; let live = cam.step(dt); live = slosh.step(dt) || live; live = tip.step(dt) || live; live = drops.step(dt) || live; plates.forEach(p => { if (p) live = p.y.step(dt) || live; }); spins.forEach(s => { if (Math.abs(s.v) > .04) { s.a += s.v * dt; s.v *= Math.exp(-1.1 * dt); live = true; } });
+  if (mug.state === 'slide') { live = true; const v0 = mug.v; mug.x += mug.v * dt; mug.v = Math.max(0, mug.v - (FRICTION + mug.v * .12) * dt); slosh.v -= (v0 - mug.v) * 2.2; slide.set(clamp(mug.v / 7, 0, .8), .6 + mug.v * .09); aim(mug.x); const near = Math.round(mug.x); if (near !== mug.last && near > 0 && near <= SEATS) { dots.forEach((d, i) => d.classList.toggle('at', i + 1 === near)); mug.last = near; spins[near].v += mug.v * .16; if (mug.v > 1.2) sound.tick(.6 + mug.v * .06); }
+    if (mug.x > END) { mug.state = 'fall'; mug.vy = 0; slide.set(0); sound.slice(.7); } else if (mug.v < .02) { mug.v = 0; slide.set(0); mug.state = 'rest'; wait = .55; tip.kick(1.1); sound.tap(.7); } }
+  else if (mug.state === 'fall') { live = true; mug.x += mug.v * dt * .8; mug.vy += 9 * dt; mug.y += mug.vy * dt; mug.spin += 5 * dt; if (mug.y * S > H - Y.lane + S * .4) { mug.state = 'gone'; sound.ring(1.7); sound.thud(1.4); wait = .9; done(null); } }
+  else if (mug.state === 'rest') { live = true; if ((wait -= dt) <= 0) done(mug.x); }
+  else if (mug.state === 'gone') { if (wait > 0) { live = true; if ((wait -= dt) <= 0) next(); } }
+  else if (mug.state === 'ready' && steam < 9 && !held) { steam += dt; live = live || !calm; }
+  if (peek > 0) { live = true; if ((peek -= dt) <= 0 && mug.state === 'ready') aim(0); }
+  if (auto > 0) { live = true; auto -= dt; tip.to = -.06; if (auto <= 0) { tip.to = 0; const d = order[turn] - mug.x + rand(-.2, .2); push(speedFor(d)); } }
+  if (sweep) { live = true; sweep += dt; const n = Math.floor((sweep - .5) / .3); if (n >= 0 && n !== sweep.n) { const i = SEATS - n; if (i !== mug.swept && i > 0) { mug.swept = i; spins[i].v += 2.6; if (!plates[i]) { plates[i] = {k: i % 2, y: spring({stiff: 300, damp: 13})}; plates[i].y.x = .9; } sound.tap(.8 + i * .05); } } aim(Math.max(0, SEATS * (1 - sweep / 3))); if (sweep > 3.4) { sweep = 0; moo(); verdict(); } }
+  return live;
+}
+const speedFor = d => { let v = 0, x = 0; const dt = 1 / 240; while (x < d) { v += (FRICTION + v * .12) * dt; x += v * dt; } return v; }; // run the slide backwards
+function push(v) { mug.v = clamp(v, .4, 10.5); mug.state = 'slide'; mug.last = 0; peek = 0; tip.kick(-mug.v * .5); slosh.kick(-mug.v * .9); sound.thud(1.6, .5); if (mug.v > 7.4) { const n = 14; for (let i = 0; i < 9; i++) spills.push({x: mug.x + i * .13 + rand(0, .1), o: rand(-3, 5), r: rand(2, 7)}); drops.burst(n, () => ({x: px(mug.x), y: Y.lane - S * .27, vx: rand(-60, 220), vy: rand(-260, -90), size: rand(1.5, 3.500), c: '#5b2a0d', fade: 1.6})); } world.wake(); }
+function done(x) {
+  const want = order[turn], off = x === null ? 99 : x - want, a = Math.abs(off); const m = {x, seat: Math.round(x), ok: a < .5}; if (x !== null) parked.push(m); if (m.ok) hits++;
+  if (x === null) say(['That one\'s on the floor. Less arm', 'Over the end. Mind the mop'][turn % 2]); else if (a < .16) { say(`Right in front of stool ${want}. Didn't spill a drop`); spins[want].v += 3.2; sound.win(); buzz(15); } else if (m.ok) { say(off > 0 ? `Stool ${want} can reach it` : `Close. Stool ${want} leans over for it`); sound.pop(); } else say(off < 0 ? `Short. Stool ${Math.max(1, m.seat)} says thanks for the coffee` : m.seat > SEATS ? 'Teetering on the end. Nobody sits there' : `Too far. Free coffee for stool ${m.seat}`);
+  if (x !== null) { mug = {...mug, state: 'gone'}; wait = 1.5; } mark();
+}
+function next() { turn++; if (turn >= 3) { mark(); sweep = .001; mug.swept = 0; say('That\'s three. Breakfast is up'); return; } mug = {x: START, v: 0, y: 0, vy: 0, spin: 0, state: 'ready'}; steam = 0; look(); say(`Next one's for stool ${order[turn]}`); mark(); }
+function verdict() { say(['Nobody got their coffee, but the grill\'s hot from six', 'One out of three. The people behind the counter make it look easy', 'Two out of three. That\'s a steadier arm than most', 'Three for three. The counter opens at six, see you there'][hits]); const had = document.activeElement === $('help'); $('help').hidden = true; $('go').hidden = $('again').hidden = false; if (had) $('go').focus({preventScroll: true}); }
+function moo() { const ac = !sound.muted && sound.unlock(); if (!ac) return; const t = ac.currentTime, o = ac.createOscillator(), f = ac.createBiquadFilter(), v = ac.createGain(), w = ac.createOscillator(), wg = ac.createGain(); o.type = 'sawtooth'; o.frequency.setValueAtTime(118, t); o.frequency.linearRampToValueAtTime(152, t + .35); o.frequency.linearRampToValueAtTime(138, t + 1); o.frequency.linearRampToValueAtTime(92, t + 1.5); w.frequency.value = 5.5; wg.gain.value = 3; w.connect(wg); wg.connect(o.frequency); f.type = 'lowpass'; f.Q.value = 6; f.frequency.setValueAtTime(260, t); f.frequency.linearRampToValueAtTime(720, t + .5); f.frequency.linearRampToValueAtTime(300, t + 1.5); v.gain.setValueAtTime(.0001, t); v.gain.linearRampToValueAtTime(.13, t + .15); v.gain.setValueAtTime(.13, t + 1); v.gain.linearRampToValueAtTime(.0001, t + 1.55); o.connect(f); f.connect(v); v.connect(ac.destination); o.start(t); w.start(t); o.stop(t + 1.6); w.stop(t + 1.6); }
+const world = loop(cv, step, draw);
+drag(cv, {
+  start(p) { if (mug.state !== 'ready' || auto > 0) return false; const x = px(mug.x), y = Y.lane - S * .14; if (Math.abs(p.x - x) > Math.max(44, S * .3) || Math.abs(p.y - y) > Math.max(48, S * .3)) return false; held = true; peek = 0; aim(0); grabbed = mug.x; sound.tap(1.1); world.wake(); },
+  move(p) { if (!held) return; const to = clamp(grabbed + p.dx / S, -.25, 1.9), d = to - mug.x; mug.x = to; slosh.v -= d * 26; tip.to = clamp(p.vx / S * .012, -.1, .1); world.wake(); },
+  end(p) { if (!held) return; held = false; tip.to = 0; const v = p.vx / S; if (p.cancelled || v < .7) { slosh.kick(.6); sound.tap(.8); say('Let go while it\'s moving'); } else push(v * 1.15); world.wake(); }});
+const help = () => { if (mug.state !== 'ready' || auto > 0 || held) return; sound.unlock(); const b = cv.getBoundingClientRect(); if (b.top < -40) cv.scrollIntoView({behavior: calm ? 'instant' : 'smooth', block: 'start'}); auto = .35; world.wake(); };
+cv.addEventListener('keydown', e => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); $('again').hidden ? help() : $('again').click(); } });
+$('help').onclick = help; sound.muteButton($('mute'));
+function round(first) { order = deal(first); turn = hits = 0; parked = []; spills = []; plates.forEach((p, i) => { if (p && ![2, 5, 8].includes(i)) plates[i] = null; }); mug = {x: START, v: 0, y: 0, vy: 0, spin: 0, state: 'ready'}; steam = 0; mark(); if (first) { aim(0); say(`Coffee for stool ${order[0]}. Give the mug a push`); } else { look(); $('go').hidden = $('again').hidden = true; $('help').hidden = false; say(`Coffee for stool ${order[0]}`); } world.wake(); }
+$('again').onclick = () => { round(false); $('help').focus({preventScroll: true}); };
+round(true); Play.canvas(cv, (c, w, h) => { g = c; W = w; H = h; small = w < 600; S = small ? clamp(w * .43, 130, 210) : clamp(Math.min(w * .192, h * .42), 130, 340); const top = small ? h * .6 : h * .585; Y = {top, edge: top + S * .33}; Y.lane = Y.top + (Y.edge - Y.top) * .36; Y.mat = Y.top + (Y.edge - Y.top) * .6; Y.seat = Math.max(Y.edge + S * .36, Math.min(h - S * .3, Y.edge + S * .5)); scenery(); draw(); }); document.fonts.load('30px Ranchers').then(() => world.wake());
+})();
+</script>
+</body>
+</html>
