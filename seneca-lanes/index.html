@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Seneca Lanes, Seneca PA</title>
+<meta name="description" content="Twenty-four lanes of league and open bowling on Route 257 in Seneca, PA.">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="motion.css">
+<style>
+*{box-sizing:border-box;margin:0}
+img{display:block;max-width:100%}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3{text-wrap:balance;font-weight:400}
+:root{--night:#120a3a;--blue:#2b3cff;--pink:#ff2f7d;--green:#36f0a0;--ice:#d9f4ff}
+body{font:400 18px/1.55 Outfit,sans-serif;color:var(--ice);background:var(--night);overflow-x:hidden}
+h1,h2{font-family:Shrikhand,serif;line-height:1}
+.alley{position:relative;height:100svh;min-height:640px;max-height:1000px;overflow:hidden;background:#0a0524}
+#lane{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:crosshair}
+.alley header{position:absolute;left:clamp(16px,4vw,56px);top:clamp(16px,3vw,34px);z-index:2;pointer-events:none;max-width:calc(92vw - min(330px,36vw) - 24px)}
+.alley h1{font-size:clamp(3rem,6.2vw,6.6rem);color:#fff;text-shadow:0 0 1px #fff,0 0 26px var(--pink),6px 7px 0 #5414a8}
+.alley header p{font-size:1.15rem;max-width:40em;margin-top:.6em;text-shadow:0 1px 6px #000}
+.mon{position:absolute;z-index:2;right:clamp(16px,4vw,56px);top:clamp(16px,3vw,34px);background:#0c1c8f;border:12px solid #17171c;border-radius:10px;box-shadow:0 0 50px #3548ff88;padding:12px 14px;width:min(330px,36vw);font-weight:700}
+.mon div{display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin:8px 0}
+.mon span{background:#fff;color:#0c1c8f;text-align:center;min-height:52px;display:grid;line-height:1.15;align-content:center;font-size:1.1rem}
+.mon span.on{background:#ffe14a}.mon span small{font-size:.9rem;min-height:1.1em}
+.mon p{font-weight:400;min-height:3em;line-height:1.35}
+.roll{position:absolute;z-index:3;left:50%;bottom:22px;transform:translateX(-50%);background:#d3105b;color:#fff;border:0;border-radius:4px;padding:12px 24px;font-weight:700;box-shadow:0 0 26px #ff2f7d99}
+a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid #ffe14a;outline-offset:-3px}
+.pano{overflow:hidden;background:#000}.pano img{width:max(100%,1100px);max-width:none;margin-left:50%;transform:translateX(-50%)}
+.deal{background:var(--blue) ;color:#fff;padding:clamp(50px,7vw,110px) clamp(16px,6vw,100px);position:relative;overflow:hidden;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' fill='none' stroke-width='5' stroke-linecap='round'%3E%3Cpath d='M20 40q15-20 30 0t30 0' stroke='%23ff2f7d'/%3E%3Cpath d='M150 30l22 14' stroke='%2336f0a0'/%3E%3Cpath d='M120 120q20-14 26 8t26 6' stroke='%23ffe14a'/%3E%3Cpath d='M40 150l14 24' stroke='%23ffe14a'/%3E%3Ccircle cx='190' cy='90' r='6' stroke='%23ff2f7d'/%3E%3Cpath d='M90 200q14-20 28-4' stroke='%2336f0a0'/%3E%3C/svg%3E")}
+.deal>div{background:var(--night);max-width:900px;margin:auto;padding:clamp(26px,5vw,64px);transform:rotate(-1deg)}
+.deal h2{font-size:clamp(2.5rem,7vw,6rem);color:#ffe14a}.deal p{font-size:1.2rem;margin-top:.8em;max-width:32em}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch}
+.two img{width:100%;height:100%;max-height:820px;object-fit:cover}
+.two div{padding:clamp(36px,6vw,96px) clamp(16px,5vw,80px);align-self:center}
+.two h2{font-size:clamp(2.3rem,5vw,4.4rem);color:#fff;margin-bottom:.5em}.two p+p{margin-top:1em}
+.card{background:#fdfdf6;color:#1a1446;padding:clamp(40px,6vw,90px) clamp(16px,5vw,80px)}
+.card h2{font-size:clamp(2.4rem,6vw,5rem);color:var(--pink)}
+.frames{list-style:none;padding:0;display:grid;grid-template-columns:repeat(7,1fr);border:3px solid #1a1446;margin:26px 0}
+.frames li{border-right:3px solid #1a1446;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;padding:10px;gap:10px}
+.frames li:last-child{border:0}.frames li span{font-weight:700;font-size:1.25rem;line-height:1.15}.frames li.off{background:#e8e7dc;color:#5f5b78}.frames li.off span{font-weight:400}.frames li.today{background:#ffe14a}
+.card a{color:#1a1446;font-weight:700}.card .tel{font:400 clamp(2.2rem,6vw,4.6rem)/1.1 Shrikhand,serif;text-decoration:none;color:#5414a8;white-space:nowrap}
+footer{padding:20px 16px 34px;text-align:center;font-size:.9rem}
+@media(min-width:761px) and (max-width:1100px){.mon{width:270px;border-width:8px}.mon span{min-height:42px;font-size:1rem}}@media(max-width:760px){.alley header{max-width:none}.alley header p{display:none}.alley h1{font-size:2.9rem;text-shadow:0 0 20px var(--pink),3px 4px 0 #5414a8}.mon{left:16px;right:16px;top:88px;width:auto;border-width:7px;padding:8px 10px}.mon div{margin:4px 0}.mon span{min-height:44px;font-size:1rem}.mon p{min-height:2.7em;font-size:.98rem}.two{grid-template-columns:1fr}.two img{height:100vw}.frames{grid-template-columns:1fr}.frames li{border-right:0;border-bottom:3px solid #1a1446;min-height:0;flex-direction:row;align-items:center}.deal>div{transform:none}}
+</style>
+</head>
+<body>
+<main>
+<section class="alley"><canvas id="lane" tabindex="0" role="img" aria-label="A bowling lane. Drag back from the ball and let go to roll, or press Enter"></canvas>
+<header><h1>Seneca Lanes</h1><p>Twenty-four lanes in Seneca, Pennsylvania. League nights and open bowling.</p></header>
+<div class="mon"><span style="all:unset">Lane 1</span><div id="fr"></div><p id="say" aria-live="polite">Swipe the ball at the pins, or tap Roll it.</p></div>
+<button class="roll" id="go">Roll it</button></section>
+<section class="deal"><div><h2>Two hours, shoes in, eight bucks.</h2><p>That's the Afternoon Delight. Come Tuesday or Wednesday between 1 and 4 PM and it's $8 a person for two hours of bowling with your rental shoes included.</p></div></section>
+<section class="pano"><img src="img/p4.jpg" alt="All the lanes at Seneca Lanes in a wide view, blue and purple light with red spots across the floor"></section>
+<section class="two"><img src="img/p3.jpg" alt="Bowling balls lined up in the return under the scoring screens, lights off and lasers on"><div><h2>Pick a ball that fits your thumb.</h2><p>Bringing your own? Regulars say the owner takes the time to get a new ball set up right.</p><p>They also say you should order a hot dog.</p><p>Leagues and parties can fill the lanes, so call before you load up the car.</p></div></section>
+<section class="card"><h2>Open lanes this week</h2><ul class="frames" data-hours></ul><p data-now style="font-weight:700;font-size:1.2rem;margin-bottom:26px"></p><a class="tel" href="tel:+18146764618">814-676-4618</a><p>2771 State Route 257, Seneca, PA 16346.<br><a href="https://www.google.com/maps/search/?api=1&query=Seneca+Lanes+2771+PA-257+Seneca+PA">Get directions</a></p></section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Seneca Lanes site yet. Photos were posted on Google Maps.</p></footer>
+<script>window.HOURS=[null,null,[[13,16]],[[13,20]],null,null,[[13,23]]] /* Sunday first */</script>
+<script src="hours.js"></script><script src="motion.js"></script>
+<script>
+(function(){
+var c=document.getElementById('lane'),x=c.getContext('2d'),W,H,D,say=document.getElementById('say'),fr=document.getElementById('fr'),run=0;
+// lane space: X -20..20 inches, Y 0 (foul line) .. 60 (head pin at 46)
+var pins,ball,aim=0,drag=null,sp=[],F=[],ballNo=0,busy=0,first=0,back=0;
+function rack(){pins=[];for(var r=0;r<4;r++)for(var i=0;i<=r;i++)pins.push({x:(i-r/2)*9,y:46+r*3.6,vx:0,vy:0,d:0,a:0,s:Math.random()<.5?-1:1})}
+function P(X,Y){var mob=W<760,top=H*(mob?.42:.34),bot=H*.87,t=1-1/(1+Y*.062),k=1/(1+Y*.062),T=1-1/(1+60*.062);return{x:W/2+X*k*(mob?W/54:Math.min(W/70,H/42)),y:bot-(bot-top)*t/T,k:k*(mob?W/54:Math.min(W/70,H/42))}}
+function size(){D=Math.min(2,devicePixelRatio||1);W=c.clientWidth;H=c.clientHeight;c.width=W*D;c.height=H*D;draw()}
+function quad(a,b,p,q,col){var A=P(a,p),B=P(b,p),C=P(b,q),E=P(a,q);x.fillStyle=col;x.beginPath();x.moveTo(A.x,A.y);x.lineTo(B.x,B.y);x.lineTo(C.x,C.y);x.lineTo(E.x,E.y);x.fill()}
+function draw(){x.setTransform(D,0,0,D,0,0);var hz=P(0,60).y,g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#0a0524');g.addColorStop(hz/H*.98,'#2a1190');g.addColorStop(hz/H,'#1a0b55');g.addColorStop(1,'#3a0f6b');x.fillStyle=g;x.fillRect(0,0,W,H);
+var pt=P(0,60),mh=pt.k*20;x.fillStyle='#0b0b14';x.fillRect(0,pt.y-mh*1.55,W,mh*.5);x.fillStyle='#ffb13b';x.font='400 '+mh*.32+'px Shrikhand';x.textAlign='center';
+for(var L=-4;L<=4;L++){var o=L*58;if(L){quad(o-20.5,o+20.5,0,60,L%2?'#5a1f9a':'#4a1a90')}else{g=x.createLinearGradient(0,H,0,hz);g.addColorStop(0,'#a03bb4');g.addColorStop(1,'#5b46ff');quad(-20.5,20.5,-3,60,g)}
+quad(o-25.5,o-20.5,-3,60,'#160838');quad(o+20.5,o+25.5,-3,60,'#160838');quad(o+25.5,o+32.5,-3,60,'#2f45ff');
+if(L){for(var r=3;r>=0;r--)for(var i=0;i<=r;i++)pin(o+(i-r/2)*9,46+r*3.6,0,1,.75)}}
+sp.forEach(function(s){var p=P(s.x,s.y);x.globalAlpha=.34;x.fillStyle=s.c;x.beginPath();x.ellipse(p.x,p.y,p.k*s.r,p.k*s.r*.28,0,0,7);x.fill()});x.globalAlpha=1;
+for(i=-3;i<=3;i++){var q=P(i*5,17+(3-Math.abs(i))*1.6);x.fillStyle='#fff9';x.beginPath();x.moveTo(q.x,q.y-q.k*1.6);x.lineTo(q.x+q.k,q.y+q.k*1.2);x.lineTo(q.x-q.k,q.y+q.k*1.2);x.fill()}
+if(!busy){for(var y=3;y<44;y+=2.6){q=P(ball.x+aim*y,y);x.fillStyle='rgba(255,225,74,'+(1-y/52)+')';x.beginPath();x.arc(q.x,q.y,Math.max(1.6,q.k*.8),0,7);x.fill()}}
+pins.concat([ball]).sort(function(a,b){return b.y-a.y}).forEach(function(o){if(o===ball){if(o.y<61){q=P(o.x,o.y);var R=q.k*4.6;x.fillStyle='#0006';x.beginPath();x.ellipse(q.x,q.y,R*1.1,R*.35,0,0,7);x.fill();g=x.createRadialGradient(q.x-R*.35,q.y-R*1.35,R*.1,q.x,q.y-R*.9,R);g.addColorStop(0,'#bfffe2');g.addColorStop(.3,'#36f0a0');g.addColorStop(1,'#064f58');x.fillStyle=g;x.beginPath();x.arc(q.x,q.y-R*.9,R,0,7);x.fill();x.fillStyle='#04252e';[[-.2,-.5],[.15,-.55],[0,-.15]].forEach(function(h){x.beginPath();x.arc(q.x+(h[0]*Math.cos(o.y*.6)-h[1]*.5*Math.sin(o.y*.6))*R,q.y-R*.9+h[1]*Math.cos(o.y*.6)*R,R*.1,0,7);x.fill()})}}else if(o.a<1.9)pin(o.x,o.y,o.a*o.s,1-Math.max(0,o.a-1.5)*2.4,1)})}
+function pin(X,Y,a,al,dim){var p=P(X,Y),h=p.k*15,w=p.k*2.4;x.save();x.globalAlpha=Math.max(0,al)*dim;x.translate(p.x,p.y);x.rotate(a);var g=x.createLinearGradient(-w,0,w,0);g.addColorStop(0,'#9fe9ff');g.addColorStop(.4,'#fff');g.addColorStop(1,'#7aa4ff');x.fillStyle=g;x.beginPath();x.moveTo(-w*.5,0);x.bezierCurveTo(-w*1.5,-h*.3,-w*.9,-h*.5,-w*.42,-h*.66);x.bezierCurveTo(-w*.95,-h*.98,w*.95,-h*.98,w*.42,-h*.66);x.bezierCurveTo(w*.9,-h*.5,w*1.5,-h*.3,w*.5,0);x.fill();x.fillStyle='#ff2f7d';x.fillRect(-w*.45,-h*.7,w*.9,h*.035);x.fillRect(-w*.5,-h*.63,w,h*.035);x.restore()}
+function board(){var h='',s=Math.max(0,F.length-(ballNo?5:4));if(F.length-s>4&&!ballNo)s=F.length-4;var L=F.slice(s);for(var i=0;i<5;i++){var f=L[i],n=s+i+1;h+='<span class="'+(f&&!f.done||!f&&i==L.length&&!(L[i-1]&&!L[i-1].done)?'on':'')+'">'+n+'<small>'+(f?(f.a==10?'X':(f.a||'-')+' '+(f.b==null?'':f.a+f.b==10?'/':f.b||'-')):'')+'</small></span>'}fr.innerHTML=h}
+function reset(all){if(all)rack();else pins=pins.filter(function(p){return!p.d}).map(function(p){p.a=p.vx=p.vy=0;return p});ball={x:0,y:0,vx:0,vy:0};aim=0;busy=0;draw();board()}
+function roll(){if(busy)return;busy=1;var pw=1.02+Math.random()*.12;ball.vy=pw;ball.vx=aim*pw+(Math.random()-.5)*.13;first=pins.length;tk=0;if(!run){run=1;requestAnimationFrame(step)}}
+var tk=0;
+function step(){tk++;for(var k=0;k<2;k++){ball.x+=ball.vx/2;ball.y+=ball.vy/2;if(Math.abs(ball.x)>20.5&&ball.y<60){ball.x=Math.sign(ball.x)*23;ball.vx=0;ball.g=1}
+pins.forEach(function(p){if(!ball.g&&ball.y<62)hit(ball,p,6.2,3.4);pins.forEach(function(q){if(p!==q&&(p.d||q.d)&&p.a<1.4&&q.a<1.4)hit(p,q,5.2,1)});if(p.d){p.x+=p.vx/2;p.y+=p.vy/2;p.vx*=.972;p.vy*=.972;p.a+=.045}})}
+draw();if(tk<112||ball.y<60){if(tk<260){requestAnimationFrame(step);return}}run=0;score()}
+function hit(a,b,r,m){var dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1;if(d>=r)return;dx/=d;dy/=d;var v=(a.vx-b.vx)*dx+(a.vy-b.vy)*dy;if(v<=.02)return;var j=1.75*v/(1/m+1);a.vx-=j/m*dx;a.vy-=j/m*dy;b.vx+=j*dx;b.vy+=j*dy;b.d=1;if(a!==ball)a.d=1}
+function score(){var n=pins.filter(function(p){return p.d}).length,left=pins.length-n;if(!ballNo){F.push({a:n,b:null,done:n==10});if(n==10){say.textContent='Strike. All ten.';back++;setTimeout(function(){reset(1)},900)}else{ballNo=1;say.textContent=n?n+' down, '+left+' to go. Pick up the spare.':'Gutter. It happens. One more ball.';setTimeout(function(){reset(0)},600)}}else{var f=F[F.length-1];f.b=n;f.done=1;ballNo=0;say.textContent=left?(f.a+n)+' for the frame. Next one\'s yours.':'Spare. Nice pickup.';setTimeout(function(){reset(1)},900)}board()}
+function A(e){var r=c.getBoundingClientRect(),b=P(0,0),mx=e.clientX-r.left-b.x,t=P(0,46);var my=b.y-(e.clientY-r.top);aim=Math.max(-.6,Math.min(.6,(mx/t.k)/46*(e.pointerType=='mouse'?1:.8)))}
+c.addEventListener('touchstart',function(e){var r=c.getBoundingClientRect(),b=P(0,0),t=e.touches[0];if(!busy&&Math.abs(t.clientX-r.left-b.x)<80&&Math.abs(t.clientY-r.top-b.y+20)<75)e.preventDefault()},{passive:false});
+c.addEventListener('pointerdown',function(e){if(busy)return;drag=1;A(e);draw()});
+c.addEventListener('pointermove',function(e){if(busy||(!drag&&e.pointerType!='mouse'))return;A(e);draw()});
+c.addEventListener('pointerup',function(){if(drag){drag=null;roll()}});c.addEventListener('pointercancel',function(){drag=null});
+c.addEventListener('keydown',function(e){if(e.key=='ArrowLeft')aim-=.02;else if(e.key=='ArrowRight')aim+=.02;else if(e.key=='Enter'||e.key==' '){e.preventDefault();roll()}else return;draw()});
+document.getElementById('go').onclick=function(){roll()};
+var Q=['#ff2f7d','#ff4a4a','#36f0a0','#ff2fd0'];for(var i=0;i<46;i++)sp.push({x:Math.random()*150-75,y:Math.random()*42-2,r:1+Math.random()*2.6,c:Q[i%4]});
+rack();ball={x:0,y:0,vx:0,vy:0};size();board();addEventListener('resize',size);
+})();
+</script>
+</body>
+</html>
