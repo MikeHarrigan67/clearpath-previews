@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Milltown Ice Cream Depot, 32 S Main St, Milltown, NJ</title>
+<meta name="description" content="Old-time walk-up window in Milltown with very big portions. Pull the lever and see how tall a large gets. Cash only.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+/* The banner: fat red letters on white cloth, tied to the posts. Under it green benches and red gingham. */
+:root{--red:#c8202b;--deep:#8c0f1a;--cloth:#fbfaf4;--green:#1f7a63;--night:#123f36;--ink:#2a1513;--fat:"Lilita One",Impact,sans-serif;--pad:clamp(18px,4.4vw,76px);--ging:repeating-linear-gradient(0deg,#c8202b66 0 24px,#0000 24px 48px),repeating-linear-gradient(90deg,#c8202b66 0 24px,#0000 24px 48px)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;background:var(--night)}
+body{font:400 19px/1.55 Hind,sans-serif;color:var(--ink);background:var(--cloth);overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}a{color:inherit;text-underline-offset:.2em}
+h1,h2{font:400 1em/.95 var(--fat);text-wrap:balance}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.hero{position:relative;height:100svh;min-height:640px;overflow:hidden;background:linear-gradient(#a8ded0,#dff3ea 62%,var(--cloth))}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:15%;background:var(--ging),var(--cloth);border-top:5px solid var(--deep)}
+.top{position:absolute;z-index:4;right:var(--pad);top:16px;display:flex;gap:26px;font-weight:600}
+.banner{position:absolute;z-index:3;left:var(--pad);top:clamp(20px,5vh,56px);width:min(43vw,720px);padding:.9vw 1.6vw 1.2vw;background:linear-gradient(97deg,#e9e8df,#fff 12%,#f3f2ea 34%,#fff 55%,#eceadf 78%,#fff);transform:rotate(-1.6deg);box-shadow:0 16px 26px -8px #123f3666}
+.banner:before,.banner:after{content:"";position:absolute;top:10px;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle,#6d8a80 0 3px,#c9a24a 3px)}.banner:before{left:10px}.banner:after{right:10px}
+h1{color:var(--red);font-size:clamp(40px,min(6.7vw,13svh),118px);letter-spacing:.012em;line-height:.93}
+.go{position:absolute;z-index:3;left:var(--pad);bottom:19%;width:min(31vw,430px)}
+.go{pointer-events:none}.go button{pointer-events:auto}.lever{z-index:4!important}
+.go p{font-size:21px;line-height:1.4;min-height:2.9em;font-weight:600}.picks{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
+.picks button{min-height:46px;padding:6px 16px 4px;border:3px solid var(--red);background:var(--cloth);border-radius:8px;font-weight:600;transition:background .15s,color .15s,transform .12s}.picks button:active{transform:translateY(2px)}
+.picks [aria-pressed=true]{background:var(--red);color:#fff}.picks .no{border-color:var(--ink)}
+#cv{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+.lever{position:absolute;z-index:3;right:calc(var(--pad) + 1vw);bottom:24%;width:clamp(150px,14vw,210px);aspect-ratio:1;border-radius:50%;border:0;background:radial-gradient(circle at 36% 30%,#f2555c,var(--red) 45%,var(--deep));color:#fff;font:400 clamp(25px,2.2vw,34px)/1 var(--fat);box-shadow:0 14px 0 #650912,0 26px 26px #123f3655;touch-action:none;user-select:none;-webkit-user-select:none;transition:transform .1s,box-shadow .1s}
+.lever.on{transform:translateY(11px);box-shadow:0 3px 0 #650912,0 8px 12px #123f3655}
+.sum{position:absolute;z-index:3;right:var(--pad);top:clamp(70px,14vh,130px);text-align:right;width:20vw}.sum b{display:block;font:400 clamp(38px,4.4vw,78px)/.95 var(--fat);color:var(--deep)}.sum span{font-size:20px;font-weight:600}
+
+.big{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);background:var(--red);color:#fff}
+.big img{height:min(76vw,112vh);object-position:50% 40%}.big .t{align-self:center;padding:50px var(--pad)}.big h2{font-size:clamp(50px,7.6vw,140px)}.big p{max-width:28em;margin-top:1.1em;font-size:21px}
+.fl{padding:clamp(48px,6vw,104px) var(--pad);background:var(--cloth)}.fl h2{font-size:clamp(40px,5.4vw,98px);color:var(--red)}
+.fl .bar{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin:20px 0 26px;font-size:20px}.fl .bar button{min-height:50px;padding:8px 22px 5px;border:0;border-radius:8px;background:var(--green);color:#fff;font-weight:600;box-shadow:0 4px 0 var(--night);transition:transform .12s,box-shadow .12s}.fl .bar button:active{transform:translateY(4px);box-shadow:none}.fl .bar strong{color:var(--deep)}
+.fl ul{list-style:none;padding:0;font:400 clamp(24px,2.7vw,48px)/1.18 var(--fat);display:flex;flex-wrap:wrap;gap:.12em .62em}.fl li{color:var(--ink);transition:color .12s}.fl li:nth-child(3n+1){color:var(--green)}.fl li.hit{color:#fff;background:var(--red);box-shadow:0 0 0 .14em var(--red);border-radius:.1em}
+.pair{display:grid;grid-template-columns:1fr 1fr}.pair img{height:min(62vw,96vh)}
+.menu{background:var(--green);color:#fff;padding:clamp(46px,6vw,100px) var(--pad)}.menu h2{font-size:clamp(40px,5.4vw,98px)}
+.menu table{width:100%;border-collapse:collapse;margin-top:28px;font-size:clamp(18px,1.55vw,25px)}.menu th,.menu td{padding:11px 8px 8px;border-bottom:2px dotted #ffffff66;text-align:right;font-variant-numeric:tabular-nums}.menu tr>:first-child{text-align:left;padding-left:0;font-weight:600}.menu thead th{font:400 1.05em var(--fat);border-bottom:4px solid #fff}.menu p{margin-top:20px;max-width:46em}
+.visit{position:relative;background:var(--ging),var(--cloth);padding:clamp(46px,6vw,100px) var(--pad);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(26px,4vw,70px);align-items:center}
+.visit>img{aspect-ratio:1.05;height:auto;border:12px solid #fff;box-shadow:0 20px 30px #2a151340}.card{background:var(--cloth);padding:clamp(24px,3.4vw,58px);border-top:14px solid var(--red)}.card h2{font-size:clamp(40px,4.7vw,86px);color:var(--red)}.card p,.card ul{margin-top:16px}.card ul{list-style:none;padding:0;font-weight:600;font-size:21px}.card li{display:flex;justify-content:space-between;border-bottom:2px dotted #2a151355;padding:6px 0 3px}
+footer{background:var(--night);color:#cfe6de;padding:20px var(--pad);font-size:16px}
+@media(max-width:800px){
+  .top{left:16px;right:16px;top:10px;justify-content:space-between;font-size:16px}.banner{left:14px;right:14px;top:44px;width:auto;padding:10px 20px 10px}h1{font-size:12.4vw}
+  .hero{min-height:760px;height:max(100svh,760px)}.hero:after{height:216px}.sum{top:auto;bottom:292px;right:16px;width:31vw}.sum b{font-size:9vw}.sum span{font-size:17px;display:block;line-height:1.25;margin-top:4px}
+  .go{left:14px;right:14px;bottom:12px;width:auto}.go p{background:var(--cloth);border-radius:8px;padding:8px 12px 5px;font-size:17px;min-height:0;width:calc(100% - 128px);min-height:74px}.picks{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.picks button{padding:4px 4px 2px;font-size:17px}
+  .lever{width:112px;right:14px;bottom:134px;font-size:22px;box-shadow:0 9px 0 #650912}
+  .big,.pair,.visit{grid-template-columns:minmax(0,1fr)}.big img{height:112vw}.big h2{font-size:15vw}.pair img{height:98vw}.fl h2,.menu h2,.card h2{font-size:11.5vw}.fl ul{font-size:6.6vw}
+  .menu table{font-size:16px}.menu th,.menu td{padding:9px 3px 6px}.visit{padding:30px 16px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero">
+  <nav class="top" aria-label="Contact"><a href="#visit">Hours and address</a><a href="tel:+17323171118">(732) 317-1118</a></nav>
+  <div class="banner"><h1>MILLTOWN ICE CREAM DEPOT</h1></div>
+  <canvas id="cv" role="img" aria-label="A soft serve machine filling a cone"></canvas>
+  <div class="sum" aria-live="polite"><b id="size">Empty</b><span id="cost">cone's ready</span></div>
+  <button type="button" class="lever" id="lever">Hold to pour</button>
+  <div class="go"><p id="tip">Hold the red knob down and see how big you want it.</p><div class="picks" role="group" aria-label="Flavor and extras"><button type="button" data-f="0" aria-pressed="true">Vanilla</button><button type="button" data-f="1" aria-pressed="false">Chocolate</button><button type="button" data-f="2" aria-pressed="false">Twist</button><button type="button" id="spr" aria-pressed="false">Sprinkles</button><button type="button" class="no" id="again">Start over</button></div></div>
+</section>
+
+<section class="big"><img src="img/p2.jpg" width="1200" height="1600" alt="A waffle cone with two enormous scoops, held up against a dark fence"><div class="t"><h2>That's one cone</h2><p>Portions here are very big. It's an old-time walk-up window: get in line, order, find a green bench.</p><p>807 Google reviews average 4.6 out of 5.</p></div></section>
+
+<section class="fl"><h2>Can't pick?</h2><div class="bar"><button type="button" id="pick">Pick one for me</button><span id="said" aria-live="polite">Hard ice cream, from the board. Flavors come and go.</span></div><ul id="list"></ul></section>
+
+<section class="pair"><img src="img/p6.jpg" width="1080" height="1440" alt="Five ice creams held together, seen from above" loading="lazy"><img src="img/p8.jpg" width="1200" height="1600" alt="A cup of soft serve completely covered in rainbow sprinkles" loading="lazy"></section>
+
+<section class="menu"><h2>On the board</h2><table><thead><tr><td></td><th scope="col">Baby</th><th scope="col">Small</th><th scope="col">Med.</th><th scope="col">Large</th></tr></thead><tbody>
+<tr><th scope="row">Soft ice cream</th><td>3.80</td><td>4.90</td><td>5.85</td><td>6.70</td></tr><tr><th scope="row">Hard ice cream, yogurt</th><td>4.10</td><td>5.20</td><td>6.15</td><td>7.00</td></tr><tr><th scope="row">Specialty flavors</th><td>4.90</td><td>5.85</td><td>6.85</td><td>7.80</td></tr><tr><th scope="row">Italian ice</th><td>3.50</td><td>4.00</td><td>5.00</td><td>6.00</td></tr><tr><th scope="row">Dole Whip</th><td>5.00</td><td>6.00</td><td>7.00</td><td>8.00</td></tr><tr><th scope="row">Gelati</th><td>4.15</td><td>5.25</td><td>6.20</td><td>6.90</td></tr></tbody></table>
+<p>Banana split, 7.85 with two scoops or 8.75 with three. Ice cream sandwiches, 2.50 each or six for 14.00. Waffle cone, 1.50 more. These come from a photo of the menu board, so treat them as a guide.</p></section>
+
+<section class="visit" id="visit"><img src="img/p7.jpg" width="1080" height="1080" alt="The Milltown Ice Cream Depot banner and a flag over green benches and picnic tables" loading="lazy"><div class="card"><h2>Bring cash</h2><p>It's cash only at the window. Hours change with the season, so call before you drive over.</p><ul><li><span>Friday</span><span>4 to 10 PM</span></li><li><span>Saturday</span><span>Noon to 10 PM</span></li><li><span>Sunday</span><span>Noon to 9 PM</span></li></ul><p>Those are the winter hours on Google.</p><p>32 S Main St, Milltown, NJ 08850<br><a href="https://www.google.com/maps/search/?api=1&query=Milltown+Ice+Cream+Depot+32+S+Main+St+Milltown+NJ+08850">Get directions</a><br><a href="tel:+17323171118">(732) 317-1118</a><br><a href="mailto:milltownicecreamdepot@gmail.com">milltownicecreamdepot@gmail.com</a></p></div></section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Milltown Ice Cream Depot site yet. Photos were posted on Google Maps. The cone you pour is a drawing, and real sizes may differ.</p></footer>
+<script src="motion.js"></script>
+<script>
+const F = 'Banana,Bing cherry,Birthday cake,Black raspberry,Blueberry cheesecake,Bourbon on the rocks,Butter pecan,Caramel cold brew latte,Chocolate,Chocolate chip cookie dough,Choco taco,Cinnamon churro,Coconut,Coffee,Cookies and cream,Cookie monster,Cotton candy,Creamsicle,Dark chocolate raspberry truffle,Double fudge brownie,Espresso chip,Green tea,Guava,Key lime pie,Mango,Mint chocolate chip,Moose tracks,Peanut butter ripple,Peach,Pistachio almond,Red velvet,Rocky road,Rum raisin,Salty caramel pretzel,Strawberry cheesecake'.split(','), $ = i => document.getElementById(i), still = matchMedia('(prefers-reduced-motion:reduce)').matches;
+$('list').innerHTML = F.map(f => `<li>${f}</li>`).join('');
+let was = -1; $('pick').onclick = () => { const L = [...$('list').children], end = (was + 1 + Math.floor(Math.random() * (F.length - 1))) % F.length; let n = still ? 0 : 11; const go = () => { L.forEach(l => l.classList.remove('hit')); const i = n ? Math.floor(Math.random() * F.length) : end; L[i].classList.add('hit'); if (n--) setTimeout(go, 60 + (11 - n) * 11); else { was = end; $('said').innerHTML = `<strong>${F[end]}.</strong> Say it like you meant it.`; } }; go(); };
+// Soft serve: the coil is a list of beads along a helix. Pouring adds beads; the spout stays put and the cone sinks as the swirl grows.
+const cv = $('cv'), g = cv.getContext('2d'), C = [['#fffaec', '#f8ebca', '#dcc491'], ['#8a5331', '#6a3a20', '#432011']], SIZE = [[.9, 'A taste', 0], [2.3, 'Baby', 3.8], [3.5, 'Small', 4.9], [4.7, 'Medium', 5.85], [6.1, 'Large', 6.7]], MAX = 6.7;
+let W, H, D, u, cx, floor, amt = 0, fl = 0, on = false, raf = 0, last = 0, beads = [], spr = false, sink = 0, lean = 0, tail = 0;
+const R = t => { const full = Math.max(amt, 1.2); return 1.02 * Math.pow(Math.max(0, 1 - t / (full + .55)), .62) * Math.min(1.25, .82 + full * .07); };
+function machine() { // steel head with a star nozzle
+  const y = spout(), w = u * 2.1; let G = g.createLinearGradient(cx - w, 0, cx + w, 0); G.addColorStop(0, '#7d8b8b'); G.addColorStop(.18, '#eef4f2'); G.addColorStop(.42, '#aebcba'); G.addColorStop(.7, '#f7fbfa'); G.addColorStop(1, '#71807f'); g.fillStyle = G; g.beginPath(); g.roundRect(cx - w, -30, w * 2, y - u * 1.02 + 30, u * .22); g.fill(); g.fillStyle = '#c8202b'; g.fillRect(cx - w, y - u * 1.75, w * 2, u * .2);
+  g.fillStyle = G; g.beginPath(); g.moveTo(cx - u * .8, y - u * 1.04); g.lineTo(cx + u * .8, y - u * 1.04); g.lineTo(cx + u * .42, y - u * .2); g.lineTo(cx - u * .42, y - u * .2); g.closePath(); g.fill(); g.fillStyle = '#4c5a59'; g.beginPath(); g.moveTo(cx - u * .36, y - u * .2); for (let i = 0; i <= 8; i++) g.lineTo(cx - u * .36 + i * u * .09, y - (i % 2 ? .02 : .13) * u); g.lineTo(cx + u * .36, y - u * .2); g.fill(); }
+const spout = () => W < 800 ? 262 : H * .27, rim = () => { const want = spout() + u * (.5 + amt * .54); return Math.max(spout() + u * 1.7, want); };
+function cone(y) { const w = u * 1.02, h = u * 2.75; g.save(); g.beginPath(); g.moveTo(cx - w, y); g.lineTo(cx + w, y); g.lineTo(cx + u * .1, y + h); g.quadraticCurveTo(cx, y + h + u * .1, cx - u * .1, y + h); g.closePath(); let G = g.createLinearGradient(cx - w, 0, cx + w, 0); G.addColorStop(0, '#a9682a'); G.addColorStop(.35, '#eab869'); G.addColorStop(.62, '#dca050'); G.addColorStop(1, '#8c501b'); g.fillStyle = G; g.fill(); g.clip(); for (const [o, c, lw] of [[0, '#8a4f1caa', .07], [.05, '#ffe2a077', .035]]) { g.strokeStyle = c; g.lineWidth = u * lw; for (let i = -9; i < 10; i++) for (const s of [-1, 1]) { g.beginPath(); g.moveTo(cx + (i * .37 + o) * u, y); g.lineTo(cx + (i * .37 + o + s * 1.5) * u, y + h); g.stroke(); } } G = g.createLinearGradient(0, y, 0, y + u * .55); G.addColorStop(0, '#5a2f0d99'); G.addColorStop(1, '#5a2f0d00'); g.fillStyle = G; g.fillRect(cx - w, y, w * 2, u * .6); g.restore();
+  // paper sleeve and the stand it sits in
+  const a = .43, b = .8, X = t => u * (1.02 - .92 * t); g.beginPath(); g.moveTo(cx - X(a) - 2, y + h * a); g.quadraticCurveTo(cx, y + h * a + u * .16, cx + X(a) + 2, y + h * a); g.lineTo(cx + X(b) + 3, y + h * b); g.quadraticCurveTo(cx, y + h * b + u * .1, cx - X(b) - 3, y + h * b); g.closePath(); g.save(); g.fillStyle = '#fff'; g.fill(); g.clip(); g.fillStyle = '#c8202b'; for (let i = -3; i <= 3; i++) { const k = i * .3; g.beginPath(); g.moveTo(cx + (k - .07) * u * 1.3, y + h * a - 9); g.lineTo(cx + (k + .07) * u * 1.3, y + h * a - 9); g.lineTo(cx + (k + .05) * u * .6, y + h * b + 9); g.lineTo(cx + (k - .05) * u * .6, y + h * b + 9); g.fill(); } g.restore(); }
+function draw() { g.setTransform(D, 0, 0, D, 0, 0); g.clearRect(0, 0, W, H); const y = rim(), T = Math.PI * 2; g.fillStyle = '#123f3626'; g.beginPath(); g.ellipse(cx, y + u * 2.9, u * 1.2, u * .16, 0, 0, 7); g.fill();
+  g.save(); cone(y); g.restore();
+  // coil, back to front, bottom to top
+  const pt = b => { const a = b.t * T * .92, r = R(b.t) * u, ly = b.t * .5; return [cx + Math.cos(a) * r * .62 + Math.sin(lean) * b.t * b.t * u * .1, y - u * .02 - ly * u + Math.sin(a) * r * .17 , r]; };
+  for (const b of beads) { const [x, yy, r] = pt(b), a = b.t * T * .92, tw = b.f === 2, c = tw ? C[Math.sin(a * 1 + b.t * 9) > 0 ? 0 : 1] : C[b.f], w = Math.max(u * .09, r * .56), h = Math.max(u * .08, u * .33 * Math.min(1, r / u + .25)); g.fillStyle = c[2]; g.beginPath(); g.ellipse(x, yy + h * .16, w, h, 0, 0, 7); g.fill(); g.fillStyle = c[1]; g.beginPath(); g.ellipse(x, yy, w * .985, h * .93, 0, 0, 7); g.fill(); g.fillStyle = c[0]; g.beginPath(); g.ellipse(x - w * .18, yy - h * .24, w * .68, h * .5, -.12, 0, 7); g.fill(); }
+  if (spr) for (const b of beads) if (b.s) { const [x, yy, r] = pt(b); for (const s of b.s) { g.save(); g.translate(x + s.x * Math.max(r, u * .16) * .5, yy + s.y * u * .24); g.rotate(s.a); g.fillStyle = '#0003'; g.fillRect(-u * .065, -u * .005, u * .13, u * .045); g.fillStyle = s.c; g.beginPath(); g.roundRect(-u * .065, -u * .025, u * .13, u * .05, u * .025); g.fill(); g.restore(); } }
+  // ribbon coming down
+  if (tail > .02) { const top = beads.length ? pt(beads.at(-1)) : [cx, y + u * .1], c = fl === 2 ? null : C[fl], sy = spout() - u * .08, ey = Math.max(sy + 4, sy + (top[1] - sy) * tail); for (const s of [-1, 1]) { const k = c || C[s < 0 ? 0 : 1]; g.strokeStyle = k[1]; g.lineWidth = u * .21; g.lineCap = 'round'; g.beginPath(); g.moveTo(cx + s * u * .1, sy); g.quadraticCurveTo(cx + s * u * .1, (sy + ey) / 2, top[0] * tail + cx * (1 - tail) + s * u * .07, ey); g.stroke(); g.strokeStyle = k[0]; g.lineWidth = u * .07; g.beginPath(); g.moveTo(cx + s * u * .1 - u * .03, sy); g.lineTo(cx + s * u * .08, ey); g.stroke(); } }
+  machine(); }
+const COL = ['#e6323a', '#ffd02e', '#2b7fd4', '#36a852', '#f2589b', '#ff8a24', '#fff'];
+function say() { const s = SIZE.filter(x => amt >= x[0] - .02).at(-1), [ , n, p] = s || [0, 'Empty', 0]; if ($('size').textContent !== n) $('size').textContent = n; const c = p ? '$' + (p + (spr ? 1 : 0)).toFixed(2) + (spr ? ' with sprinkles' : ' in cash') : amt ? 'keep going' : "cone's ready"; if ($('cost').textContent !== c) $('cost').textContent = c; }
+function step(t) { const dt = Math.min(.04, (t - last) / 1000 || .016); last = t; tail += ((on && amt < MAX ? 1 : 0) - tail) * Math.min(1, dt * 14);
+  if (on && amt < MAX && tail > .6) { const to = Math.min(MAX, amt + dt * 1.15); for (let q = beads.length ? beads.at(-1).t + .02 : 0; q <= to; q += .02) beads.push({t: q, f: fl, s: Math.random() < .62 ? [0, 1].map(() => ({x: Math.random() * 1.9 - .95, y: Math.random() * 1.3 - .75, a: Math.random() * 3.1, c: COL[Math.random() * 7 | 0]})) : null}); amt = to; if (amt >= MAX) { $('tip').textContent = 'That is as high as we dare stack it. Eat fast.'; on = false; $('lever').classList.remove('on'); } }
+  lean = still ? 0 : Math.sin(t / 420) * Math.max(0, amt - 4.6) * .16; say(); draw(); raf = on || tail > .02 || (amt > 4.8 && !still && seen) ? requestAnimationFrame(step) : 0; }
+let seen = true; const wake = () => { if (!raf) { last = performance.now(); raf = requestAnimationFrame(step); } }; new IntersectionObserver(e => { seen = e[0].isIntersecting; seen && wake(); }).observe(cv);
+const L = $('lever'), go = () => { if (amt >= MAX) { $('tip').textContent = 'No room left. Start over for another.'; return; } on = true; L.classList.add('on'); wake(); }, stop = () => { if (!on) return; on = false; L.classList.remove('on'); $('tip').textContent = amt < .9 ? 'Keep holding. Nobody stops there.' : amt < 6 ? 'Stop there, or hold for the next size up.' : 'Now that is a large.'; };
+L.addEventListener('pointerdown', e => { L.setPointerCapture(e.pointerId); go(); }); L.addEventListener('pointerup', stop); L.addEventListener('pointercancel', stop); L.addEventListener('contextmenu', e => e.preventDefault()); L.addEventListener('keydown', e => { if ((e.key === ' ' || e.key === 'Enter') && !e.repeat) { e.preventDefault(); go(); } }); L.addEventListener('keyup', stop); L.addEventListener('blur', stop);
+document.querySelectorAll('[data-f]').forEach(b => b.onclick = () => { fl = +b.dataset.f; document.querySelectorAll('[data-f]').forEach(x => x.setAttribute('aria-pressed', x === b)); $('tip').textContent = amt ? 'Switched. The next pour goes on top.' : 'Hold the red knob down and see how big you want it.'; });
+$('spr').onclick = () => { spr = !spr; $('spr').setAttribute('aria-pressed', spr); wake(); }; $('again').onclick = () => { beads = []; amt = 0; $('tip').textContent = 'Fresh cone. Hold the red knob down.'; wake(); };
+function size() { W = cv.clientWidth; H = cv.clientHeight; D = Math.min(2, devicePixelRatio || 1); cv.width = W * D; cv.height = H * D; const m = W < 800; cx = m ? W * .39 : W * .555; u = m ? Math.min(W * .152, (H - 470) / 5.6) : Math.min((H * .66) / 6.7, W * .075); draw(); }
+new ResizeObserver(size).observe(cv);
+</script>
+</body>
+</html>
