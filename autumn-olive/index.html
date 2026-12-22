@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>The Autumn Olive, a barn in Barto</title>
+<meta name="description" content="Dried flowers, wreaths, vintage decor and refinished furniture in a barn at 494 Gehman Road, Barto. Open Saturday and Sunday.">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{
+  --bark:#1f1712;     /* dark of the barn */
+  --burlap:#d9c4a0;
+  --cream:#f7efdf;
+  --celosia:#7d1226;
+  --yarrow:#e3a72b;
+  --sage:#aab79c;
+  --head:"Rosarivo",Georgia,serif;
+  --pad:clamp(20px,4.400vw,84px);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bark);color:var(--cream);font:400 21px/1.520 "Cabin",system-ui,sans-serif}
+main{overflow-x:clip}
+h1,h2,p,ul{margin:0}
+h1,h2{font-family:var(--head);font-weight:400;line-height:.96;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(50px,6.800vw,122px)}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration-thickness:2px;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:4px}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--yarrow);outline-offset:4px;border-radius:3px}
+
+/* ---------- 1. the wreath on the barn wall ---------- */
+.hero{position:relative;height:100vh;height:100svh;min-height:660px;max-height:1080px;overflow:hidden;background:#3a2f28 url(img/barn.jpg) 50% 0/cover}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(90% 110% at 72% 40%,rgba(255,196,120,.16),transparent 50%),linear-gradient(90deg,rgba(18,12,8,.76),rgba(18,12,8,.18) 52%,rgba(18,12,8,.34)),linear-gradient(0deg,rgba(18,12,8,.72),transparent 36%)}
+#cv{position:absolute;inset:0;width:100%;height:100%;cursor:copy;touch-action:pan-y}
+.top{position:absolute;z-index:3;left:var(--pad);right:var(--pad);top:22px;display:flex;justify-content:space-between;gap:20px;font-weight:700;font-size:19px;text-shadow:0 1px 5px #000}
+.top nav{display:flex;gap:28px}.top a{padding:7px 0;margin:-7px 0}
+.hero h1{position:absolute;left:var(--pad);top:clamp(88px,15vh,170px);font-size:min(8.900vw,19.500vh,172px);line-height:.86;pointer-events:none;text-shadow:0 4px 18px rgba(0,0,0,.6)}
+.hero h1 span{display:block}.hero h1 .o{padding-left:.5em}
+.hero .sub{position:absolute;left:var(--pad);top:calc(clamp(88px,15vh,170px) + min(25.500vw,56vh,494px));font-size:clamp(22px,1.700vw,28px);line-height:1.350;max-width:17em;pointer-events:none;text-shadow:0 1px 6px #000}
+.tray{position:absolute;z-index:2;left:var(--pad);bottom:clamp(18px,4vh,44px);display:flex;align-items:flex-end;gap:4px}
+.tray button{position:relative;border:0;background:none;width:84px;height:84px;padding:0;cursor:pointer;border-radius:50%}
+.tray canvas{width:84px;height:84px;display:block;filter:drop-shadow(0 7px 6px rgba(0,0,0,.6));transition:translate .2s cubic-bezier(.2,1.500,.4,1),scale .2s}
+.tray button:hover canvas{translate:0 -6px}.tray button:active canvas{scale:.92}
+.tray button[aria-pressed=true]::after{content:"";position:absolute;left:24%;right:24%;bottom:-7px;height:5px;border-radius:3px;background:var(--yarrow)}
+.hint{position:absolute;z-index:2;left:var(--pad);bottom:calc(clamp(18px,4vh,44px) + 104px);font-weight:700;font-size:21px;text-shadow:0 1px 5px #000}
+#off{position:absolute;z-index:2;right:var(--pad);bottom:clamp(18px,4vh,44px);border:0;background:rgba(24,16,11,.76);padding:14px 18px;font-weight:700;font-size:18px;line-height:1;cursor:pointer;border-radius:3px;transition:background .15s}
+#off:hover{background:var(--celosia)}
+
+/* ---------- 2. the barn ---------- */
+.barn{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));background:var(--bark)}
+.barn .a{grid-column:1/7;grid-row:1;width:100%;height:min(80vw,1300px);object-fit:cover}
+.barn .t{grid-column:7/13;grid-row:1;align-self:start;padding:clamp(60px,8vw,140px) var(--pad) 0 clamp(28px,4.500vw,84px)}
+.barn .t h2{margin-left:-1.700em;position:relative;text-shadow:0 3px 22px #000}
+.barn p,.grow p,.wed p{font-size:23px;margin-top:30px;max-width:23em}
+.barn .b{grid-column:8/13;grid-row:1;align-self:end;width:100%;height:min(37vw,600px);object-fit:cover;object-position:50% 66%}
+
+/* ---------- 3. grown here ---------- */
+.grow{background:var(--burlap);color:var(--bark);display:grid;grid-template-columns:minmax(0,1.150fr) minmax(0,.85fr) minmax(0,.85fr);align-items:end}
+.grow .t{padding:clamp(60px,7vw,120px) clamp(26px,4vw,70px) clamp(60px,7vw,120px) var(--pad)}
+.grow h2{color:var(--celosia)}
+.grow img{width:100%;height:min(58vw,960px);object-fit:cover;object-position:50% 20%}.grow img:last-child{object-position:0 0}
+
+/* ---------- 4. weddings ---------- */
+.wed{background:var(--celosia);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.150fr);gap:clamp(30px,6vw,110px);padding:clamp(64px,7.500vw,130px) var(--pad);align-items:start}
+.wed form{display:grid;gap:30px}
+.wed fieldset{border:0;margin:0;padding:0}
+.wed legend,.wed label.d{font:400 30px/1.150 var(--head);padding:0;margin-bottom:12px;display:block}
+.sw{display:flex;flex-wrap:wrap;gap:6px 4px}
+.sw label{position:relative;cursor:pointer;text-align:center;font-size:18px;width:98px}
+.sw input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}
+.sw canvas{width:92px;height:92px;display:block;margin:0 auto 2px;border-radius:50%;background:rgba(0,0,0,.2);transition:background .2s,scale .2s}
+.sw label:hover canvas{scale:1.050}.sw input:checked+canvas{background:var(--cream)}.sw input:checked~span{font-weight:700;text-decoration:underline;text-decoration-color:var(--yarrow);text-decoration-thickness:4px;text-underline-offset:5px}
+.sw input:focus-visible+canvas{outline:3px solid var(--yarrow);outline-offset:3px}
+.wed input[type=date]{background:var(--cream);color:var(--bark);border:0;border-radius:3px;font-size:22px;padding:13px 16px;width:min(100%,300px)}
+.btn{justify-self:start;border:0;background:var(--yarrow);color:#241608;font-weight:700;font-size:22px;line-height:1;padding:20px 28px;border-radius:3px;cursor:pointer;transition:background .15s,translate .15s}
+.btn:hover{background:#f4bd45;translate:0 -2px}
+
+/* ---------- 5. hours on plates ---------- */
+.visit{position:relative;background:#3a2f28 url(img/barn.jpg) 30% 40%/cover;padding:clamp(60px,7vw,120px) var(--pad);isolation:isolate}
+.visit::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(24,16,11,.62)}
+.visit .h{display:grid;grid-template-columns:minmax(0,1.300fr) minmax(0,1fr);gap:24px clamp(30px,5vw,90px);align-items:end}
+.visit .now{font:400 clamp(27px,2.300vw,40px)/1.150 var(--head);color:var(--yarrow);text-wrap:balance;margin-bottom:10px}
+.visit .h a{font-weight:700;margin-right:22px;white-space:nowrap}
+.plates{list-style:none;padding:0;align-items:start;margin:clamp(40px,4.500vw,76px) 0 0;display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:clamp(12px,1.500vw,26px)}
+.plates li{position:relative;width:100%;grid-column:span 2;aspect-ratio:2.050;border-radius:9px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1;background:radial-gradient(circle at 18% 13%,#241a12 0 4px,transparent 5px),radial-gradient(circle at 82% 13%,#241a12 0 4px,transparent 5px),radial-gradient(60% 50% at 88% 100%,rgba(120,62,20,.5),transparent),linear-gradient(170deg,#ded8c6,#b9b09a);color:#5d5444;box-shadow:inset 0 0 0 2px rgba(255,255,255,.5),inset 0 0 0 5px rgba(90,78,58,.45),0 9px 12px rgba(0,0,0,.55);order:2}
+.plates li:nth-child(2){rotate:1.200deg}.plates li:nth-child(4){rotate:-1.400deg}
+.plates li:not(.off){grid-column:span 5;aspect-ratio:2.700;order:1;background:radial-gradient(circle at 15% 12%,#1a120c 0 7px,transparent 8px),radial-gradient(circle at 85% 12%,#1a120c 0 7px,transparent 8px),radial-gradient(50% 40% at 4% 100%,rgba(110,48,10,.6),transparent),linear-gradient(170deg,#f1bd41,#d1901c);color:#152a56;box-shadow:inset 0 0 0 3px rgba(255,240,190,.7),inset 0 0 0 9px #152a56,0 16px 20px rgba(0,0,0,.6)}
+.plates li:nth-child(6){rotate:-1deg}.plates li:nth-child(7){rotate:.8deg}
+.plates b{font-weight:700;font-size:clamp(17px,1.400vw,23px)}.plates span{font-weight:700;font-size:clamp(17px,1.400vw,23px);margin-top:7px}
+.plates li:not(.off) b{font-size:clamp(20px,2.100vw,36px);letter-spacing:.04em}.plates li:not(.off) span{font-size:clamp(27px,4.300vw,76px);letter-spacing:-.01em;margin-top:.12em;text-shadow:0 2px 0 rgba(255,255,255,.45)}
+footer{background:#14100c;color:#d8cab4;padding:26px var(--pad);font-size:16px}
+
+@media (max-width:860px){
+  body{font-size:20px}
+  .top{left:20px;right:20px;top:14px;font-size:18px}.top [data-now]{display:none}.top nav{width:100%;justify-content:space-between}
+  .hero::before{background:linear-gradient(rgba(18,12,8,.72),rgba(18,12,8,.08) 34% 58%,rgba(18,12,8,.86) 86%)}
+  .hero h1{font-size:min(17.500vw,11.500vh);top:64px;line-height:.88}.hero h1 span{display:inline}.hero h1 .o{display:block;padding-left:.28em}.hero .sub{display:none}
+  .tray{left:8px;right:8px;justify-content:space-between;gap:0;bottom:22px}.tray button,.tray canvas{width:min(15.600vw,68px);height:min(15.600vw,68px)}
+  .hint{left:20px;bottom:104px;font-size:20px}#off{right:14px;bottom:98px;font-size:17px;padding:13px 12px}
+  .barn .a{grid-column:1/13;height:122vw}.barn .t{grid-column:1/13;grid-row:2;padding:0 20px 44px}.barn .t h2{margin:40px 0 0;font-size:16vw}.barn .b{grid-column:2/13;grid-row:3;height:84vw}
+  .grow{grid-template-columns:minmax(0,1fr)}.grow .t{padding:54px 20px 40px}.grow img{height:104vw}
+  .wed{grid-template-columns:minmax(0,1fr);padding:54px 20px 60px}.sw{gap:8px 4px}.sw label{width:31%}
+  .visit .h{grid-template-columns:minmax(0,1fr)}.plates{grid-template-columns:repeat(6,minmax(0,1fr))}.plates li:not(.off){grid-column:1/-1;aspect-ratio:2.700}.plates li:not(.off) span{font-size:11vw}.plates li:not(.off) b{font-size:23px}.plates b,.plates span{font-size:15.500px}.plates li:nth-child(-n+3){grid-column:span 2}.plates li:nth-child(4),.plates li:nth-child(5){grid-column:span 3;aspect-ratio:3}
+}
+</style>
+</head>
+<body>
+<main>
+<section class="hero" id="hero">
+  <canvas id="cv" aria-hidden="true"></canvas>
+  <div class="top"><span data-now></span><nav aria-label="Contact"><a href="#visit">Hours and address</a><a href="tel:+13364148502">(336) 414-8502</a></nav></div>
+  <h1><span>The </span><span>Autumn </span><span class="o">Olive</span></h1>
+  <p class="sub">Dried flowers, wreaths and old furniture in a barn in Barto.</p>
+  <p class="hint" id="hint" aria-live="polite">Fill in the wreath</p>
+  <div class="tray" id="tray" role="group" aria-label="Dried flowers"></div>
+  <button id="off" type="button">Start over</button>
+</section>
+
+<section class="barn">
+  <img class="a" src="img/barn-inside.jpg" width="1200" height="1600" alt="Inside the barn: dried flowers hanging from the beams over a painted chest of drawers, two lamps and a carved Santa" loading="lazy">
+  <div class="t"><h2>Bring a warm coat</h2><p>One reviewer's advice, because it's a real barn. It's full of vintage decor, dried flowers and furniture that's been painted and refinished. It has 5.0 out of 5 from 13 Google reviews.</p></div>
+  <img class="b" src="img/sideboard.jpg" width="1200" height="1600" alt="A long sideboard repainted white and worn back at the edges, on the barn floor" loading="lazy">
+</section>
+
+<section class="grow">
+  <div class="t"><h2>Grown and dried right here</h2><p>Kevin and Diane grow the plants on the property and dry them for bunches, urns and wreaths. At Christmas they hold wreath-making afternoons in the barn, with hot chocolate. Call to ask about the next one.</p></div>
+  <img src="img/urn.jpg" width="1200" height="1600" alt="A black iron urn packed with dried white flowers, silver foliage, yellow yarrow and red celosia" loading="lazy">
+  <img src="img/wreath.jpg" width="1200" height="1600" alt="One of their wreaths on burlap: red celosia, yellow yarrow, cotton, pine cones and burlap roses on evergreens" loading="lazy">
+</section>
+
+<section class="wed" aria-labelledby="w">
+  <div><h2 id="w">Wedding flowers you can keep</h2><p>They do weddings in dried flowers. Pick what you like and this writes the email to Diane for you.</p></div>
+  <form id="ask">
+    <fieldset><legend>Flowers you like</legend><div class="sw" id="sw"></div></fieldset>
+    <div><label class="d" for="day">Wedding date</label><input type="date" id="day"></div>
+    <button class="btn">Write the email</button>
+  </form>
+</section>
+
+<section class="visit" id="visit">
+  <div class="h"><h2>Open on weekends</h2><div><p class="now" data-now></p><p>494 Gehman Rd, Barto, PA 19504<br><a href="https://www.google.com/maps/search/?api=1&amp;query=The+Autumn+Olive+494+Gehman+Rd+Barto+PA">Get directions</a><a href="tel:+13364148502">(336) 414-8502</a></p></div></div>
+  <ul class="plates" data-hours></ul>
+</section>
+</main>
+<footer>
+<p>Preview concept by Clearpath Web Design. Not the official Autumn Olive site yet. Photos were posted on Google Maps. The flowers in the wreath game are cut out of those photos.</p>
+</footer>
+<script>window.HOURS=[[[11,16]],null,null,null,null,null,[[10,17]]] /* Sunday first */</script>
+<script src="hours.js"></script>
+<script>
+/* A wreath on the barn wall. Every bloom is cut from the shop's own photos. */
+(() => {
+const $ = id => document.getElementById(id), cv = $('cv'), g = cv.getContext('2d'), calm = matchMedia('(prefers-reduced-motion:reduce)').matches, TAU = Math.PI * 2;
+const A = {"cel1":[0,0,164,184],"cel2":[168,0,151,144],"cel3":[323,0,158,159],"cel5":[485,0,147,180],"cel6":[636,0,169,155],"yar1":[809,0,128,201],"yar2":[0,205,111,114],"yar3":[115,205,80,113],"yar4":[199,205,150,121],"bur1":[353,205,196,166],"bur2":[553,205,164,168],"bur3":[721,205,121,134],"con1":[846,205,80,87],"con2":[0,377,82,90],"con3":[86,377,88,86],"cot1":[178,377,98,69],"cot2":[280,377,112,98],"cot3":[396,377,89,104],"str1":[489,377,42,39],"str2":[535,377,43,46],"g1":[582,377,88,136],"g3":[674,377,113,207],"g2":[791,377,121,99]};
+const KINDS = [['Celosia', ['cel1', 'cel2', 'cel3', 'cel5', 'cel6'], .38], ['Yarrow', ['yar4', 'yar2', 'yar1', 'yar3'], .32], ['Burlap roses', ['bur2', 'bur1', 'bur3'], .4], ['Cotton', ['cot3', 'cot2', 'cot1'], .27], ['Pine cones', ['con2', 'con3', 'con1'], .24], ['Strawflowers', ['str2', 'str1'], .13]];
+const sheet = new Image(); let W, H, D, cx, cy, R, ring, items = [], kind = 0, raf = 0, last = null, seed = 41;
+const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const pic = (x, k, s) => { const [a, b, w, h] = A[k], z = s / Math.max(w, h); x.drawImage(sheet, a, b, w, h, -w * z / 2, -h * z / 2, w * z, h * z); };
+
+/* one fir twig: a curved stem with two rows of needles */
+function fir(x, len, hue) {
+  const n = 26; for (const pass of [0, 1]) for (let i = 1; i < n; i++) { const t = i / n, px = len * t, py = Math.sin(t * 1.4) * len * .06, l = len * .2 * (1 - t * .55) * (.8 + rnd() * .35); for (const s of [-1, 1]) { const a = s * (.75 + rnd() * .35); x.strokeStyle = pass ? `hsl(${hue + rnd() * 16},${19 + rnd() * 15}%,${24 + rnd() * 17}%)` : `hsl(${hue},32%,11%)`; x.lineWidth = len * (pass ? .014 : .024); x.beginPath(); x.moveTo(px, py + pass * -.5); x.lineTo(px + Math.cos(a) * l, py + Math.sin(a) * l + (pass ? 0 : len * .015)); x.stroke(); } }
+  x.strokeStyle = '#4a3520'; x.lineWidth = len * .02; x.beginPath(); x.moveTo(0, 0); x.quadraticCurveTo(len * .5, len * .06, len, len * .058); x.stroke();
+}
+function wheat(x, len) { for (let i = 0; i < 9; i++) { const a = (i - 4) * .075 + rnd() * .05, l = len * (.75 + rnd() * .3); x.save(); x.rotate(a); x.strokeStyle = `hsl(${40 + rnd() * 6},${42 + rnd() * 16}%,${58 + rnd() * 18}%)`; x.lineWidth = len * .014; x.beginPath(); x.moveTo(0, 0); x.quadraticCurveTo(l * .5, len * .02, l * .72, 0); x.stroke(); for (let k = 0; k < 8; k++) for (const s of [-1, 1]) { x.save(); x.translate(l * (.7 + k * .038), 0); x.rotate(s * .5); x.fillStyle = `hsl(${39 + rnd() * 8},${40 + rnd() * 20}%,${56 + rnd() * 22}%)`; x.beginPath(); x.ellipse(len * .03, 0, len * .038, len * .013, 0, 0, 7); x.fill(); x.restore(); } x.restore(); } }
+
+function layout() {
+  const r = $('hero').getBoundingClientRect(); W = r.width; H = r.height; D = Math.min(2, devicePixelRatio || 1); const phone = W < 861; cv.width = W * D; cv.height = H * D;
+  if (phone) { cx = W * .5; R = Math.min(W * .315, H * .172); cy = H * .51; } else { R = Math.min(H * .29, W * .185); cx = W - W * .055 - R * 1.5; cy = 58 + (H - 58) * .5; }
+  seed = 41; ring = document.createElement('canvas'); ring.width = W * D; ring.height = H * D; const x = ring.getContext('2d'); x.scale(D, D); x.lineCap = 'round';
+  // nail and ribbon it hangs from
+  x.save(); x.shadowColor = 'rgba(0,0,0,.6)'; x.shadowBlur = 8 * D; x.shadowOffsetY = 4 * D; x.fillStyle = '#8c1a2c'; x.beginPath(); const y0 = phone ? cy - R * 1.72 : -10; x.moveTo(cx - R * .055, y0); x.lineTo(cx + R * .055, y0); x.lineTo(cx + R * .06, cy - R * .9); x.lineTo(cx - R * .06, cy - R * .9); x.fill(); x.restore(); x.fillStyle = 'rgba(255,190,180,.14)'; x.fillRect(cx - R * .05, y0, R * .012, cy - R - y0); x.fillRect(cx + R * .038, y0, R * .012, cy - R - y0); if (phone) { x.fillStyle = '#100b08'; x.beginPath(); x.arc(cx, y0 + 3, 4, 0, 7); x.fill(); }
+  // soft shadow on the boards
+  x.save(); x.strokeStyle = 'rgba(8,4,2,.55)'; x.lineWidth = R * .62; x.filter = `blur(${R * .07 * D}px)`; x.beginPath(); x.arc(cx + R * .05, cy + R * .11, R, 0, 7); x.stroke(); x.restore();
+  x.strokeStyle = '#1b2417'; x.lineWidth = R * .3; x.beginPath(); x.arc(cx, cy, R, 0, 7); x.stroke();
+  const put = (a, off, turn, fn) => { x.save(); x.translate(cx + Math.cos(a) * (R + off), cy + Math.sin(a) * (R + off)); x.rotate(a + Math.PI / 2 + turn); fn(); x.restore(); };
+  for (let i = 0; i < 26; i++) put(i / 26 * TAU + rnd() * .2, (rnd() - .4) * R * .2, (i % 2 ? -1 : 1) * (.55 + rnd() * .5), () => wheat(x, R * (.5 + rnd() * .14)));
+  for (let k = 0; k < 3; k++) for (let i = 0; i < 40; i++) { const a = (i + k / 3) / 40 * TAU, s = [1, -1, 0][k]; put(a, s * R * .1 + (rnd() - .5) * R * .08, -s * (.5 + rnd() * .5) + (k === 2 ? (rnd() - .5) * .5 : 0), () => fir(x, R * (.38 + rnd() * .14), 86 + rnd() * 42)); }
+  for (let i = 0; i < 9; i++) put(i / 9 * TAU + .3, (i % 2 ? .12 : -.08) * R, Math.PI / 2 * 1.02 + (rnd() - .5) * 1.1 + (i % 2 ? 0 : .7), () => { x.scale(i % 2 ? 1 : -1, 1); pic(x, ['g1', 'g3'][i % 2], R * .52); });
+}
+function draw(now) {
+  raf = 0; let busy = false; g.setTransform(D, 0, 0, D, 0, 0); g.clearRect(0, 0, W, H); g.drawImage(ring, 0, 0, W, H);
+  for (const t of items) { let z = 1; if (!calm && t.born) { const q = (now - t.born) / 380; if (q < 1) { busy = true; z = q <= 0 ? 0 : 1 + 2.2 * Math.pow(q - 1, 3) + 1.2 * Math.pow(q - 1, 2); z = Math.max(0, z); } else t.born = 0; } if (!z) continue;
+    const s = R * t.s, px = cx + t.x * R, py = cy + t.y * R; g.save(); g.translate(px, py); g.scale(z, z); g.shadowColor = 'rgba(6,3,0,.75)'; g.shadowBlur = R * .07 * D; g.shadowOffsetX = R * .02 * D; g.shadowOffsetY = R * .045 * D; g.rotate(t.r); pic(g, t.k, s); g.restore(); }
+  if (busy) wake();
+}
+const wake = () => { if (!raf) raf = requestAnimationFrame(draw); };
+function tuck(x, y, k = kind, delay = 0) { const [, set, s] = KINDS[k]; items.push({x, y, k: set[rnd() * set.length | 0], s: s * (.9 + rnd() * .22), r: (rnd() - .5) * 1.3, born: calm ? 0 : performance.now() + delay}); if (items.length > 90) items.shift(); wake(); }
+/* the emptiest place on the ring */
+function spot() { let best = -1, bx = 0, by = 0; for (let i = 0; i < 60; i++) { const a = rnd() * TAU, q = 1 + (rnd() - .5) * .34, x = Math.cos(a) * q, y = Math.sin(a) * q; let d = 9; for (const t of items) d = Math.min(d, Math.hypot(t.x - x, t.y - y) - t.s * .4); if (d > best) { best = d; bx = x; by = y; } } return [bx, by]; }
+const buttons = [];
+function pick(k) { kind = k; buttons.forEach((b, i) => b.setAttribute('aria-pressed', i === k)); }
+function start() { items = []; seed = 77; [[2, -2.55], [0, -2.1], [4, -1.72], [1, 2.45], [3, 2.05], [0, 1.68], [2, 1.2], [5, .92]].forEach(([k, a], i) => tuck(Math.cos(a) * (1 + (i % 2 ? .06 : -.05)), Math.sin(a) * (1 + (i % 2 ? .06 : -.05)), k, 500 + i * 90)); }
+const say = t => $('hint').textContent = t;
+function thumb(c, k, s) { c.width = c.height = 184; const x = c.getContext('2d'); x.translate(92, 92); pic(x, k, s); }
+
+sheet.onload = () => {
+  KINDS.forEach(([name, set], i) => {
+    const b = document.createElement('button'), c = document.createElement('canvas'); b.type = 'button'; b.setAttribute('aria-label', 'Add ' + name.toLowerCase()); thumb(c, set[0], [168, 164, 172, 150, 140, 100][i]); b.append(c); b.onclick = () => { pick(i); tuck(...spot()); say(name); }; buttons.push(b); $('tray').append(b);
+    const l = document.createElement('label'), q = document.createElement('canvas'), n = document.createElement('input'), t = document.createElement('span'); n.type = 'checkbox'; n.value = name.toLowerCase(); t.textContent = name; thumb(q, set[0], [140, 136, 140, 126, 118, 90][i]); l.append(n, q, t); $('sw').append(l); });
+  pick(0); layout(); start(); let w0 = W, h0 = H;
+  new ResizeObserver(() => { const r = $('hero').getBoundingClientRect(); if (Math.abs(r.width - w0) > 1 || Math.abs(r.height - h0) > 90) { w0 = r.width; h0 = r.height; layout(); wake(); } }).observe($('hero'));
+};
+sheet.src = 'img/stems.webp';
+const at = e => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left - cx) / R, (e.clientY - r.top - cy) / R]; }, on = ([x, y]) => { const d = Math.hypot(x, y); return d > .58 && d < 1.45; };
+cv.addEventListener('pointerdown', e => { if (e.pointerType === 'mouse') { const p = at(e); if (on(p)) { tuck(...p); last = p; say('Drag around to fill it in'); } } });
+cv.addEventListener('click', e => { if (e.pointerType && e.pointerType !== 'mouse') { const p = at(e); if (on(p)) { tuck(...p); say(KINDS[kind][0]); } } });
+addEventListener('pointermove', e => { if (!last) return; const p = at(e); if (on(p) && Math.hypot(p[0] - last[0], p[1] - last[1]) > KINDS[kind][2] * .95) { tuck(...p); last = p; } });
+addEventListener('pointerup', () => last = null);
+$('off').onclick = () => { start(); say('Fill in the wreath'); };
+$('ask').onsubmit = e => { e.preventDefault(); const f = [...document.querySelectorAll('#sw input:checked')].map(i => i.value), d = $('day').value, day = d ? new Date(d + 'T12:00').toLocaleDateString('en-US', {month: 'long', day: 'numeric', year: 'numeric'}) : ''; location.href = 'mailto:dianeeckardt93@gmail.com?subject=' + encodeURIComponent('Wedding flowers' + (day ? ' for ' + day : '')) + '&body=' + encodeURIComponent(`Hi Diane,\n\nWe're getting married${day ? ' on ' + day : ''} and would love dried flowers.${f.length ? ' We like ' + (f.length > 1 ? f.slice(0, -1).join(', ') + ' and ' + f.at(-1) : f[0]) + '.' : ''}\n\nCould we come see the barn?\n`); };
+})();
+</script>
+</body>
+</html>
