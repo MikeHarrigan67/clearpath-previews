@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Hogs Galore | Barbecue and meat market in Philipsburg, PA</title>
+<meta name="description" content="Ribs, pulled pork, wings in eleven sauces and an 8 dollar lunch at 330 Enterprise Dr, Philipsburg, PA.">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="motion.css">
+<style>
+*{box-sizing:border-box;margin:0}
+img{display:block;max-width:100%}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3{text-wrap:balance;font-weight:400}
+body{font:400 1.12rem/1.45 "Barlow Semi Condensed",sans-serif;background:#f6f1e7;color:#221a17}
+b,strong{font-weight:700}h1,h2{font-family:"Holtwood One SC",serif;font-weight:400;line-height:1.02}
+.pit{position:relative;height:100svh;min-height:640px;max-height:980px;overflow:hidden;background:#3d2f28}
+.pit>canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
+#grab{position:absolute;touch-action:none;cursor:grab;outline:0;border-radius:40% 40% 50% 50%}#grab.is-held{cursor:grabbing}#grab:focus-visible{outline:3px dashed #fff}
+.pit h1{position:absolute;left:4vw;top:4.5vh;font-size:clamp(3rem,8.6vw,8.8rem);color:#2f86c9;line-height:.88;-webkit-text-stroke:.09em #fff;paint-order:stroke fill;filter:drop-shadow(.03em .045em 0 #c6262c) drop-shadow(0 .06em .05em #0009);pointer-events:none}
+.pit h1 span{display:block}.pit h1 span+span{margin-left:.72em}
+.line{position:absolute;left:4vw;bottom:calc(3vh + 62px);max-width:min(21em,29vw);background:#fff;color:#221a17;padding:10px 16px;font-size:1.22rem;line-height:1.3;box-shadow:0 5px 0 #0005;transform:rotate(-1deg)}
+.line a{font-weight:700;color:#b01f25}
+.ctl{position:absolute;left:4vw;bottom:3vh;display:flex;gap:8px;align-items:center}
+.ctl button{min-height:46px;border:0;padding:0 18px;font-weight:700;background:#c6262c;color:#fff;box-shadow:0 4px 0 #7d1216}.ctl button:active{transform:translateY(3px);box-shadow:0 1px 0 #7d1216}
+.ctl #mute{background:#0008;box-shadow:none;font-weight:400;padding:0 12px}
+.sauces{position:absolute;right:3vw;top:4vh;width:min(270px,23vw);display:grid;grid-template-columns:1fr 1fr;gap:12px 6px}
+.sauces button{background:none;border:0;padding:4px 0;color:#fff;line-height:1.05;font-size:1.1rem;text-shadow:0 1px 3px #000;display:grid;justify-items:center;gap:5px}
+.sauces i{width:58px;height:58px;border-radius:50%;background:radial-gradient(circle at 36% 30%,#fff9 0 5%,#fff0 14%),radial-gradient(circle,var(--c) 0 58%,#0003 60% 63%,#f4f1ea 64% 69%,#cfc9bd 70%);box-shadow:0 5px 8px #0008;transition:transform .16s cubic-bezier(.2,.9,.3,1.3)}
+.sauces [aria-pressed=true] i{margin:5px 0 6px}.sauces button:active i{transform:scale(.9)}.sauces [aria-pressed=true] i{transform:scale(1.14);outline:4px solid #fff;outline-offset:1px}.sauces [aria-pressed=true]{font-weight:700}
+.lunch{background:#6d2438 linear-gradient(#0002,#0000 30%);color:#fff;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.85fr);gap:0;border-bottom:26px solid #b98a55}
+.lunch figure{margin:0;align-self:end}.lunch figure img{width:100%;height:100%;max-height:900px;object-fit:cover}
+.slate{margin:7vh 5vw 8vh;background:#1c1d1f radial-gradient(circle at 30% 20%,#ffffff12,#0000 50%);border:18px solid #a9783f;border-image:linear-gradient(100deg,#b98247,#8a5c2c 40%,#c08e55 70%,#8d602f) 18;box-shadow:0 18px 30px #0007;padding:clamp(18px,3vw,44px);transform:rotate(-.8deg)}
+.slate h2{font-size:clamp(2rem,4.4vw,4rem);color:#ffd95c}.slate>p{margin:8px 0 18px;font-size:1.2rem}
+.slate .cols{display:grid;grid-template-columns:1.2fr 1fr;gap:10px 30px}
+.slate label{display:block;position:relative;padding:7px 0 7px 34px;font-size:1.24rem;cursor:pointer}.slate input{position:absolute;opacity:0}
+.slate label:before{content:"";position:absolute;left:0;top:9px;width:20px;height:20px;border:2px solid #fff9;border-radius:46% 54% 50% 48%}
+.slate label:has(:checked){color:#ffd95c;font-weight:700}.slate label:has(:checked):after{content:"";position:absolute;left:5px;top:6px;width:8px;height:18px;border:solid #ffd95c;border-width:0 4px 4px 0;transform:rotate(38deg)}
+.slate label:has(:focus-visible){outline:2px solid #fff}
+.slate output{display:block;margin-top:22px;border-top:2px dashed #fff6;padding-top:14px;font-size:1.4rem;line-height:1.3}
+.board{background:#120c0a;padding:9vh 4vw 10vh;color:#1a1412}
+.board .lit{max-width:1360px;margin:auto;border:16px solid #070505;box-shadow:0 0 90px #3f63ff44,0 0 0 2px #333;background:#3a2417 repeating-linear-gradient(0deg,#5a3a24 0 30px,#4a2f1d 30px 33px);padding:14px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.nt{grid-column:1/-1;color:#fff;padding:4px 8px}.lit h2{grid-column:1/-1;color:#fff;font-size:clamp(1.8rem,4vw,3.6rem);padding:10px 8px}
+.lit img{width:100%;height:clamp(150px,20vw,290px);object-fit:cover;border:5px solid #2b49c9}
+.lit div{background:#fdfdfb;padding:18px 20px 22px;box-shadow:inset 0 0 30px #fff,0 0 22px #ffffff2e}.lit h3{font:400 1.25rem/1.1 "Holtwood One SC",serif;color:#23346f;margin-bottom:8px}.lit h3:nth-of-type(n+2){margin-top:20px}
+.come{display:grid;grid-template-columns:repeat(12,1fr);gap:0 28px;padding:9vh 4vw 8vh;background:#f6f1e7}
+.come>img{grid-column:1/9;grid-row:1;width:100%}.come .card{grid-column:8/13;grid-row:1;align-self:end;background:#fff;padding:28px 32px;margin-bottom:-40px;border-top:12px solid;border-image:repeating-linear-gradient(90deg,#c6262c 0 22px,#fff 22px 44px) 12;box-shadow:0 12px 26px #0003;z-index:1}
+.card h2{font-size:clamp(1.8rem,3vw,2.8rem);color:#1f6ea9}.card ul{list-style:none;padding:0;margin:12px 0}.card li{display:flex;justify-content:space-between;padding:4px 0}.card li.today{font-weight:700;color:#b01f25}
+.card .tel{font-size:2rem;font-weight:700;color:#b01f25;text-decoration:none}
+.come figure{margin:80px 0 0}.come figure:nth-of-type(1){grid-column:2/8}.come figure:nth-of-type(2){grid-column:8/12;margin-top:120px}.come figure img{width:100%;aspect-ratio:3/2;object-fit:cover}.come figcaption{padding-top:8px}
+footer{background:#120c0a;color:#d8cbbf;padding:22px 4vw;font-size:.95rem}
+@media(max-width:800px){.pit{height:calc(100svh - 24px);min-height:660px}.pit h1{font-size:15.5vw;top:14px;left:16px}
+.sauces{left:0;right:0;top:auto;bottom:0;width:auto;display:flex;gap:2px;overflow-x:auto;padding:8px 10px 10px;background:#1a1210cc;-webkit-mask:linear-gradient(90deg,#000 86%,#0003)}.sauces button{flex:0 0 78px;font-size:.92rem;align-content:start}.sauces i{width:46px;height:46px;margin-top:5px}
+.ctl{left:16px;bottom:128px}.line{max-width:none;left:16px;right:16px;top:calc(31vw + 22px);bottom:auto;font-size:1.06rem;padding:8px 12px}
+.lunch{grid-template-columns:1fr}.lunch figure img{max-height:360px}.slate{margin:36px 14px;padding:20px 16px;border-width:12px}.slate .cols{grid-template-columns:1fr 1fr;gap:4px 12px}.slate label{font-size:1.08rem;padding-left:28px}
+.board{padding:40px 10px}.board .lit{grid-template-columns:1fr;border-width:9px}.lit img:nth-of-type(n+2){display:none}
+.come{display:block;padding:0 0 40px}.come .card{margin:-26px 14px 0;position:relative;padding:22px}.come figure{margin:34px 14px 0!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="pit" data-game><canvas id="cv" tabindex="-1" aria-hidden="true"></canvas><h1><span>Hogs</span><span>Galore</span></h1>
+<div id="grab" tabindex="0" role="application" aria-label="Steel bowl with eight wings. Press space to toss, left and right arrows to move the bowl"></div>
+<div class="sauces" id="sauces" role="group" aria-label="Pick a wing sauce"></div>
+<p class="line" id="say" aria-live="polite">Flick the bowl up to toss the wings. Coat all eight.</p>
+<div class="ctl"><button id="toss">Toss</button><button id="mute">Sound: on</button></div></section>
+<section class="lunch"><div class="slate"><h2>Crazy $8 lunch</h2><p>Every day from 11 to 2. A sandwich and one side. Pick yours.</p><form class="cols" id="ord"><div id="sw"></div><div id="sd"></div></form><output id="slip" aria-live="polite"></output></div>
+<figure><img src="img/p1.jpg" alt="Bacon spilling out of a BLT on toasted bread, with a cup of mac and cheese on red checkered paper"></figure></section>
+<section class="board"><div class="lit"><h2>Up on the menu board</h2><img src="img/p8.jpg" alt="Two burger baskets piled with bacon over fries"><img src="img/p7.jpg" alt="Sausage sandwich with peppers and onions"><img src="img/p6.jpg" alt="Loaded fries with meat and white sauce">
+<div><h3>Finger-lickin' dinners</h3><p>Baby back ribs and St. Louis ribs, by the whole rack or half. BBQ chicken, Dynamic Duo, Sweet Bourbon Chop, The Oinker.</p><h3>Pick me up-petizers</h3><p>Wings, Hillbilly Fries, Loaded Fries, Bronco Buster Fries, cheese sticks, jalapeño poppers, breaded mushrooms, chicken tenders, onion rings, breaded pickles.</p></div>
+<div><h3>Substantial sandwiches</h3><p>Pulled pork, boneless rib, tuna melt, Belly Bustin' BLT, BBQ beef brisket, Rustlin' Reuben, Philly cheesesteak, Calamity Jane Chicken, Hot Pork N Gravy, hot or sweet Italian sausage, Cranberry Chop.</p><h3>Fixin's</h3><p>French fries, potato salad, macaroni salad, baked beans, coleslaw, mac and cheese, stewed tomatoes, sweet potato fries, baked potato, green beans.</p></div>
+<div><h3>Burgers</h3><p>Good Ol' Cheeseburger, Buffalo Bill BBQ, BLT, Pittsburger, Baconator, Cowboy, Phillipsburger, veggie.</p><h3>Wraps</h3><p>Pulled pork, Buffalo chicken, chicken salsa, Pittsburgh, Santa Fe chicken.</p><h3>Salads</h3><p>Pulled pork, BBQ chicken, Santa Fe chicken, crispy Buffalo chicken, Cranberry Chop, steak.</p></div><p class="nt">Read off a photo of the board, so a few things are missing and some may have changed.</p></div></section>
+<section class="come"><img src="img/p2.jpg" alt="Hogs Galore, a weathered wood building with a blue roof and red neon signs in the windows"><div class="card"><h2>Look for the blue roof</h2><p>330 Enterprise Dr, Philipsburg, PA 16866</p><ul data-hours></ul><p>Those are the restaurant's hours. There's a meat market inside too, so call about cuts and Christmas hams.</p><p style="margin-top:12px"><a class="tel" href="tel:+18143427060">814-342-7060</a><br><a href="https://www.google.com/maps/search/?api=1&query=Hogs+Galore+330+Enterprise+Dr+Philipsburg+PA">Get directions</a></p></div>
+<figure><img src="img/p10.jpg" alt="Green metal tables on a brick patio beside a field"><figcaption>Tables outside for warm days.</figcaption></figure><figure><img src="img/p3.jpg" alt="Dining room with dark red walls, metal stars and a tile floor"><figcaption>The dining room.</figcaption></figure></section>
+</main>
+<script src="play.js"></script>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Hogs Galore site yet. Photos were posted on Google Maps.</p></footer>
+<script>window.HOURS=[[[11,15]],[[11,17]],[[11,17]],[[11,17]],[[11,17]],[[11,17]],[[11,17]]] /* Sunday first */</script>
+<script src="hours.js"></script><script src="motion.js"></script>
+<script>
+(() => {
+const {calm, clamp, lerp, rand, spring, loop, canvas, drag, sound, bits, shake} = Play, $ = i => document.getElementById(i);
+const SAUCES = [['BBQ','#7a1f0c'],['Hot','#e2400f'],['Smokey','#4f1d0d'],['Hot Ranch','#ee9a5e'],['Butter Garlic','#e8c04a'],['Honey Mustard','#e0a211'],['Hot Garlic','#d8590f'],['Hot BBQ','#971f0c'],['BBQ Ranch','#b9704a'],['Applewood Smoked Bacon','#6b2a17'],['Hot BBQ Ranch','#c85a34']];
+const say = $('say'), grab = $('grab'), N = 8, G = 2300, spr = [], tint = [];
+let life, W = 0, H = 0, s = 1, R, r, floor, home = {}, bg, sauce = 0, tosses = 0, best = 0, phase = 'play', clock = 0, up = 0, still = 0, quiet = 0, down = 0, touched = false, glow = 1;
+const bx = spring({stiff: 520, damp: 40}), by = spring({stiff: 520, damp: 40}), tip = spring({stiff: 90, damp: 15}), drops = bits(110), jolt = shake();
+let wings = [];
+function fresh() { wings = Array.from({length: N}, (_, i) => ({i, k: i % 5, x: 0, y: 0, vx: 0, vy: 0, a: rand(0, 6.3), va: 0, coat: i ? .06 : .55, air: 0, out: false, z: 0})); place(); phase = 'play'; tosses = 0; tip.to = 0; $('toss').textContent = 'Toss'; }
+function place() { wings.forEach((w, i) => { w.x = home.x + ((i % 4) - 1.5) * r * 1.3; w.y = home.y - r * (.2 + (i >> 2) * 1.2); w.vx = w.vy = w.va = 0; }); }
+const g = canvas($('cv'), (_, w, h) => {
+  W = w; H = h; const m = w < 800; s = m ? Math.min(w / 460, h / 800) : Math.min(w / 1180, h / 660) * 1.12;
+  R = 178 * s * (m ? .9 : 1); r = 36 * s; floor = m ? h - 186 : h - 34 * s; home = {x: m ? w * .56 : w * .5, y: floor - (m ? 128 : 150) * s};
+  if (m) home.x = w * .54;
+  bx.snap(home.x); by.snap(home.y); wings.length ? place() : fresh();
+  Object.assign(grab.style, {left: home.x - R * 1.1 + 'px', top: home.y - R * .55 + 'px', width: R * 2.2 + 'px', height: R * 1.35 + 'px'});
+  scene(); life && life.wake();
+});
+// barn boards and the checkered paper, painted once
+function scene() {
+  const d = Math.min(2, devicePixelRatio || 1); bg = document.createElement('canvas'); bg.width = W * d; bg.height = H * d; const c = bg.getContext('2d'); c.scale(d, d);
+  const bw = Math.max(46, W / 22);
+  for (let x = 0, i = 0; x < W; x += bw, i++) {
+    const l = 21 + ((i * 37) % 11), gr = c.createLinearGradient(x, 0, x + bw, 0); gr.addColorStop(0, `hsl(22 18% ${l - 7}%)`); gr.addColorStop(.12, `hsl(24 20% ${l + 3}%)`); gr.addColorStop(1, `hsl(22 18% ${l}%)`); c.fillStyle = gr; c.fillRect(x, 0, bw + 1, H);
+    c.lineWidth = 1; for (let k = 0; k < 9; k++) { c.strokeStyle = k % 3 ? '#00000026' : '#ffe2c21c'; c.beginPath(); let q = x + 4 + ((k * 53 + i * 17) % (bw - 8)); c.moveTo(q, 0); for (let y = 0; y < H; y += 40) c.lineTo(q + Math.sin(y / 90 + k + i) * 2.2, y); c.stroke(); }
+    c.fillStyle = '#000a'; c.fillRect(x, 0, 2.5, H); c.fillStyle = '#0008'; c.beginPath(); c.arc(x + bw * .3, 30 + (i % 3) * 8, 2.4, 0, 7); c.fill();
+  }
+  let v = c.createRadialGradient(home.x, home.y - R, R * .4, home.x, home.y - R, Math.max(W, H) * .75); v.addColorStop(0, '#ffb86b45'); v.addColorStop(.4, '#0000'); v.addColorStop(1, '#000a'); c.fillStyle = v; c.fillRect(0, 0, W, H);
+  const top = floor - 74 * s, rows = 9, vy = top - 300 * s, y0 = H + 10; c.fillStyle = '#fff'; c.fillRect(0, top, W, H - top);
+  const yy = i => { const t = i / rows; return top + (H + 6 - top) * Math.pow(t, 1.55); }, cw = 58 * s, xx = (k, y) => home.x + k * cw * (y - vy) / (floor - vy);
+  c.fillStyle = '#d2262f'; for (let i = 0; i < rows; i++) { const a = yy(i), b = yy(i + 1); for (let k = -40; k < 40; k++) if ((k + i) & 1) { c.beginPath(); c.moveTo(xx(k, a), a); c.lineTo(xx(k + 1, a), a); c.lineTo(xx(k + 1, b), b); c.lineTo(xx(k, b), b); c.fill(); } }
+  v = c.createLinearGradient(0, top - 14, 0, H); v.addColorStop(0, '#0009'); v.addColorStop(.12, '#0003'); v.addColorStop(.5, '#0000'); v.addColorStop(1, '#0004'); c.fillStyle = v; c.fillRect(0, top - 14, W, H - top + 14);
+}
+const surf = x => { const d = (x - bx.x) / R; return by.x + R * .3 * (1 - d * d); };
+function step(dt) {
+  let live = bx.step(dt) | by.step(dt) | tip.step(dt) | drops.step(dt) | jolt.step(dt);
+  clock += dt;
+  if (phase === 'play' || phase === 'wait') {
+    let fly = 0, move = 0; const bv = Math.max(by.v, -1120 * s);
+    for (const w of wings) {
+      if (w.rest > 1) continue;
+      w.vy += G * s * dt; w.x += w.vx * dt; w.y += w.vy * dt; w.a += w.va * dt; let hit = false;
+      if (!w.out) {
+        const d = w.x - bx.x, y = surf(w.x) - r * .55;
+        if (Math.abs(d) < R * .94) {
+          if (w.y > y) {
+            const slope = -2 * R * .3 * d / (R * R), nx = slope, ny = -1, l = Math.hypot(nx, ny), rv = (w.vx - bx.v) * nx / l + (w.vy - bv) * ny / l;
+            w.y = y; hit = true; if (rv < 0) { if (rv < -260 * s) land(w, -rv); w.vx -= rv * nx / l * 1.08; w.vy -= rv * ny / l * 1.08; }
+            w.vx = lerp(w.vx, bx.v, .06); w.va *= .93; if (by.v < -200 * s) w.va = rand(-1, 1) * 11;
+          }
+        } else if (w.y > by.x + r * .5) { w.out = true; sound.slice(.7); }
+      }
+      if (w.out && w.y > floor - r * .1 + w.z) { if (w.vy > 200) { sound.thud(.8, .7); drops.burst(5, () => bit(w)); } w.y = floor - r * .1 + w.z; w.vy *= -.18; w.vx *= .9; w.va *= .7; hit = true; w.rest = (w.rest || 0) + dt; }
+      if (!hit) { w.air += dt; if (w.air > .06 && !w.out && touched && surf(w.x) - w.y > r * 2.7) { w.vx += ((home.x - w.x) * 5 - w.vx * 1.6) * dt; fly++; w.coat = Math.min(1, w.coat + dt * (.5 + Math.min(12, Math.abs(w.va)) * .022)); if (Math.random() < w.coat * dt * 3) drops.burst(1, () => bit(w)); } } else w.air = 0;
+      w.x = clamp(w.x, r, W - r); if (Math.hypot(w.vx, w.vy) > 26 * s) move = 1;
+    }
+    for (let i = 0; i < N; i++) for (let j = i + 1; j < N; j++) { const a = wings[i], b = wings[j]; if (a.out !== b.out || a.rest > 1 || b.rest > 1) continue; const dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 1, m = r * 1.3 - d; if (m > 0) { const f = m * .16 / d; a.x -= dx * f; b.x += dx * f; a.y -= dy * f; b.y += dy * f; const q = ((b.vx - a.vx) * dx + (b.vy - a.vy) * dy) / d; if (q < 0) { const p = q * .25 / d; a.vx += dx * p; a.vy += dy * p; b.vx -= dx * p; b.vy -= dy * p; } } }
+    if (fly >= 3 && !up && touched) { up = 1; tosses++; sound.slice(.8); if (tosses === 1) say.textContent = 'Catch them.'; } if (!fly && up) { up = 0; if (phase === 'play') tell(); }
+    still = move || fly ? 0 : still + dt; quiet = fly || Math.abs(by.v) > 1 || Math.abs(bx.v) > 1 ? 0 : quiet + dt; if (quiet > .35) still = 1; down = fly ? 0 : down + dt; live = live || quiet < 1.3;
+    const inn = wings.filter(w => !w.out);
+    if (phase === 'play' && touched && down > .16 && (!inn.length || inn.every(w => w.coat > .93))) { phase = 'wait'; clock = 0; say.textContent = 'Tipping them out...'; bx.to = home.x; by.to = home.y - R * .55; tip.to = 1; live = true; }
+    if (phase === 'wait') { live = true; if (clock > .75) serve(); }
+  } else if (phase === 'served') {
+    for (const w of wings) if (!w.out || w.sx) { w.sx && (live = w.sx.step(dt) | w.sy.step(dt) | live, w.x = w.sx.x, w.y = w.sy.x); if (w.sy && !w.down && w.sy.x > w.sy.to - r * .25) { w.down = 1; sound.thud(1.2, .6); drops.burst(4, () => bit(w)); jolt.hit(2.5); } }
+  }
+  if (glow > 0 && touched) { glow -= dt * 3; live = true; }
+  return !!live;
+}
+const bit = w => ({x: w.x, y: w.y, vx: w.vx * .4 + rand(-130, 130), vy: w.vy * .3 - rand(40, 230), size: rand(2, 6) * s, fade: 1.2});
+function land(w, v) { if (w.coat > .1) drops.burst(Math.min(5, v / 220 | 0), () => bit(w)); sound.thud(rand(1.1, 1.5), clamp(v / 1400, .15, .7)); if (v > 900 * s) { life.stop(42); jolt.hit(3.5); } }
+function tell() { const c = wings.filter(w => !w.out), a = c.reduce((t, w) => t + w.coat, 0) / (c.length || 1), lost = N - c.length; say.textContent = lost && a < .9 ? `${lost === 1 ? 'One' : lost} on the table. Catch the rest.` : a < .45 ? 'Good. Higher tosses coat faster.' : a < .8 ? 'Getting glossy. Keep them in the bowl.' : 'Nearly there. One more.'; }
+function serve() {
+  phase = 'served'; clock = 0; const inn = wings.filter(w => !w.out), n = inn.length, cx = home.x; inn.forEach((w, i) => { const row = i < 5 ? 0 : 1; w.sx = spring({x: w.x, stiff: 150, damp: 19}); w.sy = spring({x: w.y, stiff: 170, damp: 17}); w.sx.to = cx + ((row ? i - 6 : i - 2)) * r * 1.35; w.sy.to = floor - r * (.55 + row * .95); w.sy.kick(rand(-500, -200)); w.a = rand(-.5, .5) + (i & 1 ? 0 : 2.6); });
+  bx.to = W < 800 ? -R * 1.6 : W + R * 1.4; by.to = home.y - R * .1; tip.to = 0;
+  const nm = SAUCES[sauce][0], better = n > best || !best; best = Math.max(best, n);
+  setTimeout(() => {
+    if (phase !== 'served') return; const t = n === N && tosses <= 5 ? `All eight in ${tosses} tosses. Somebody get this one an apron.` : n === N ? `All eight made it, in ${tosses} tosses. Neat and tidy.` : n >= 5 ? `${n} of 8, sauced right. The table got the rest.` : n ? `${n} made it. The table ate better than you did.` : 'None made it. The napkins are over there.';
+    say.innerHTML = `${t} Real ones come in ${nm} too. <a style="white-space:nowrap" href="tel:+18143427060">Call 814-342-7060</a>`; if (n === N) { sound.win(); drops.burst(calm ? 3 : 46, () => ({x: home.x + rand(-R, R), y: floor - r, vx: rand(-320, 320), vy: rand(-900, -300), size: rand(3, 8) * s, fade: .8})); } $('toss').textContent = best < N ? `Again (best ${best} of 8)` : 'Again'; life.wake();
+  }, calm ? 200 : 900);
+}
+function wing(w) {
+  const im = spr[w.k]; if (!im || !im.width) return; const k = r * 2.75 / Math.max(im.width, im.height), t = tint[w.k];
+  g.save(); g.translate(w.x, w.y); g.rotate(w.a); g.scale(k, k); g.drawImage(im, -im.width / 2, -im.height / 2); if (t) { g.globalAlpha = Math.min(1, w.coat * 1.05); g.drawImage(t, -im.width / 2, -im.height / 2); } g.restore();
+}
+function draw() {
+  if (!bg) return; g.drawImage(bg, 0, 0, W, H); g.save(); g.translate(jolt.x, jolt.y);
+  const x = bx.x, y = by.x, hgt = clamp((home.y - y) / (R * 2), 0, 1);
+  g.fillStyle = `rgba(0,0,0,${.42 - hgt * .25})`; g.beginPath(); g.ellipse(x, floor - 4 * s, R * (.72 + hgt * .3), R * .13, 0, 0, 7); g.fill();
+  if (phase === 'served') { g.fillStyle = '#0005'; g.beginPath(); g.ellipse(home.x, floor + r * .1, r * 4.2, r * .7, 0, 0, 7); g.fill(); }
+  const rot = tip.x * -.5; g.save(); g.translate(x, y); g.rotate(rot);
+  let q = g.createLinearGradient(-R, 0, R, 0); q.addColorStop(0, '#6f757b'); q.addColorStop(.3, '#aab0b5'); q.addColorStop(.55, '#7c8288'); q.addColorStop(1, '#c9ced2'); g.fillStyle = q; g.beginPath(); g.ellipse(0, 0, R, R * .26, 0, 0, 7); g.fill();
+  g.save(); g.clip(); g.fillStyle = '#0005'; g.beginPath(); g.ellipse(0, -R * .1, R, R * .26, 0, 0, 7); g.fill(); g.globalAlpha = .9; g.fillStyle = SAUCES[sauce][1]; g.beginPath(); g.ellipse(0, R * .12, R * .78, R * .19, 0, 0, 7); g.fill(); g.fillStyle = '#fff6'; g.beginPath(); g.ellipse(-R * .35, R * .02, R * .16, R * .022, -.1, 0, 7); g.fill(); g.restore(); g.restore();
+  if (phase !== 'served') for (const w of wings) if (!w.out) wing(w);
+  g.save(); g.translate(x, y); g.rotate(rot);
+  g.beginPath(); g.moveTo(-R, 0); g.ellipse(0, 0, R, R * .26, 0, Math.PI, 0, true); g.bezierCurveTo(R * .98, R * .48, R * .62, R * .8, R * .4, R * .82); g.lineTo(-R * .4, R * .82); g.bezierCurveTo(-R * .62, R * .8, -R * .98, R * .48, -R, 0);
+  q = g.createLinearGradient(-R, 0, R, 0); [[0, '#4d5358'], [.1, '#9ea5aa'], [.2, '#f6f8f9'], [.28, '#b8bec3'], [.5, '#767d83'], [.72, '#a3aab0'], [.84, '#eceff1'], [.92, '#8a9197'], [1, '#3f4449']].forEach(a => q.addColorStop(...a)); g.fillStyle = q; g.fill();
+  q = g.createLinearGradient(0, R * .2, 0, R * .84); q.addColorStop(0, '#0000'); q.addColorStop(.75, '#c62b2b38'); q.addColorStop(1, '#0009'); g.fillStyle = q; g.fill();
+  g.strokeStyle = '#ffffffb0'; g.lineWidth = 5 * s; g.beginPath(); g.ellipse(0, 0, R, R * .26, 0, Math.PI, 0, true); g.stroke(); g.strokeStyle = '#30353a'; g.lineWidth = 1.5 * s; g.beginPath(); g.ellipse(0, 3 * s, R, R * .26, 0, Math.PI, 0, true); g.stroke();
+  g.fillStyle = SAUCES[sauce][1]; g.beginPath(); g.moveTo(R * .3, R * .245); g.quadraticCurveTo(R * .33, R * .5, R * .36, R * .5); g.quadraticCurveTo(R * .4, R * .48, R * .4, R * .235); g.fill();
+  if (glow > 0) { g.globalAlpha = glow; g.strokeStyle = g.fillStyle = '#fff'; g.lineWidth = 9 * s; g.lineCap = g.lineJoin = 'round'; g.beginPath(); g.moveTo(0, R * .72); g.lineTo(0, R * .4); g.moveTo(-R * .1, R * .5); g.lineTo(0, R * .39); g.lineTo(R * .1, R * .5); g.stroke(); }
+  g.restore();
+  for (const w of wings) if (w.out || phase === 'served') wing(w);
+  g.fillStyle = SAUCES[sauce][1]; drops.draw(g, (c, b) => { c.beginPath(); c.ellipse(0, 0, b.size, b.size * .7, 0, 0, 7); c.fill(); }); g.restore();
+}
+life = loop($('cv'), step, draw);
+function pour(i, quiet) {
+  sauce = i; const [, col] = SAUCES[i];
+  spr.forEach((im, k) => { if (!im.width) return; const c = document.createElement('canvas'); c.width = im.width; c.height = im.height; const q = c.getContext('2d'); q.drawImage(im, 0, 0); q.globalCompositeOperation = 'source-atop'; q.globalAlpha = .62; q.fillStyle = col; q.fillRect(0, 0, c.width, c.height); q.globalCompositeOperation = 'overlay'; q.globalAlpha = .55; q.drawImage(im, 0, 0); q.globalCompositeOperation = 'source-atop'; q.globalAlpha = .75; q.strokeStyle = '#fff'; q.lineCap = 'round'; for (let n = 0; n < 9; n++) { q.lineWidth = 2 + n % 3 * 2; const a = c.width * (.2 + (n * .37 % 1) * .6), b = c.height * (.18 + (n * .61 % 1) * .55); q.beginPath(); q.moveTo(a, b); q.quadraticCurveTo(a + 14, b - 7, a + 24 + n * 2, b + 1); q.globalAlpha = .28 + n % 2 * .3; q.stroke(); } tint[k] = c; });
+  [...$('sauces').children].forEach((b, k) => b.setAttribute('aria-pressed', k === i)); if (!quiet) { sound.unlock(); sound.pop(.6); wings.forEach(w => { if (phase === 'play') w.coat = Math.min(w.coat, .3); }); by.kick(180); touched = true; } life.wake();
+}
+SAUCES.forEach(([n, c], i) => { const b = document.createElement('button'); b.innerHTML = `<i style="--c:${c}"></i>${n}`; b.onclick = () => { if (phase === 'served') again(); pour(i); }; $('sauces').append(b); });
+for (let i = 0; i < 5; i++) { spr[i] = new Image(); spr[i].onload = () => pour(sauce, true); spr[i].src = `img/w${i + 1}.webp`; }
+function again() { drops.list.length = 0; quiet = still = 0; up = 0; fresh(); bx.to = home.x; by.to = home.y; bx.snap(home.x); by.snap(home.y); say.textContent = 'Eight more, dry as a bone. Flick the bowl up.'; life.wake(); }
+function toss() { touched = true; if (phase === 'served') return again(); if (phase !== 'play') return; sound.unlock(); by.to = home.y + 26 * s; setTimeout(() => { by.to = home.y - 142 * s; life.wake(); setTimeout(() => { by.to = home.y; bx.to = lerp(bx.to, home.x, .5); life.wake(); }, 135); }, 110); life.wake(); }
+let ox, oy;
+drag(grab, {start() { touched = true; if (phase === 'served') { again(); } ox = bx.x; oy = by.x; life.wake(); }, move(p) { if (phase !== 'play') return; bx.to = clamp(ox + p.dx, R * .5, W - R * .5); by.to = clamp(oy + p.dy, home.y - 330 * s, home.y + 42 * s); life.wake(); }, end() { if (phase !== 'play') return; bx.to = clamp(bx.x, R * .8, W - R * .8); by.to = home.y; life.wake(); }, tap: toss});
+$('toss').onclick = toss; sound.muteButton($('mute'));
+grab.addEventListener('keydown', e => { if (e.key === ' ' || e.key === 'Enter' || e.key === 'ArrowUp') { e.preventDefault(); toss(); } if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); bx.to = clamp(bx.to + (e.key === 'ArrowLeft' ? -40 : 40) * s, R, W - R); life.wake(); } });
+// $8 lunch
+const S = ["Belly Bustin' BLT", 'Pulled pork sandwich', 'Pulled pork wrap', 'Hot Italian sausage', 'Sweet Italian sausage', 'Grilled chicken sandwich'], D = ['Mac and cheese', 'Fries', 'Potato salad', 'Baked beans', 'Macaroni salad', 'Coleslaw'];
+const list = (el, a, n) => el.innerHTML = a.map((t, i) => `<label><input type="radio" name="${n}" value="${t}"${i ? '' : ' checked'}>${t}</label>`).join(''); list($('sw'), S, 'a'); list($('sd'), D, 'b');
+const slip = () => { const f = new FormData($('ord')); $('slip').textContent = `“I'll have the ${f.get('a').replace(/^(Pulled|Hot|Sweet|Grilled)/, m => m === 'Sweet' || m === 'Hot' ? m.toLowerCase() : m.toLowerCase())} with ${f.get('b').toLowerCase()}, please.” That's $8.`; }; $('ord').onchange = () => { slip(); sound.tick(); }; slip();
+})();
+</script>
+</body>
+</html>
