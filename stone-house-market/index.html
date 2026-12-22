@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Stone House Market | Hoagies, groceries and ice cream in Reedsville, PA</title>
+<meta name="description" content="Hoagies, deli meats, produce, Penn State Creamery ice cream and country goods at 33 S Main St, Reedsville, PA.">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="motion.css">
+<style>
+*{box-sizing:border-box;margin:0}
+img{display:block;max-width:100%}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3{text-wrap:balance;font-weight:400}
+:root{--red:#a3221f;--pine:#d9a35c;--ink:#2a1d14}
+body{font:400 1.12rem/1.5 Karla,sans-serif;background:#efe4d0;color:var(--ink)}b,strong{font-weight:700}
+h1,h2{font-family:"Sansita Swashed",serif;font-weight:700;line-height:.95}
+.iron{position:relative;height:100svh;min-height:660px;max-height:960px;overflow:hidden;background:#b9bfc2}
+.iron canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#grab{position:absolute;width:190px;height:96px;margin:-48px 0 0 -95px;touch-action:none;cursor:grab;outline:0;border-radius:40px}#grab.is-held{cursor:grabbing}#grab:focus-visible{outline:3px dashed var(--red)}
+.iron h1{position:absolute;left:4vw;top:5vh;color:var(--red);font-size:clamp(3.4rem,8.8vw,9rem);text-shadow:0 2px 0 #fff9,0 -1px 0 #0004;pointer-events:none}
+.iron h1 span,.iron h1 i{display:block;font-style:normal}
+.side{position:absolute;left:4vw;bottom:5vh;width:min(330px,28vw)}
+#say{font-size:1.3rem;line-height:1.35;background:#fffaf0;padding:14px 18px;box-shadow:3px 4px 0 #0003}#say a{font-weight:700;color:var(--red)}
+.side div{display:flex;gap:8px;margin-top:12px}.side button{min-height:48px;padding:0 20px;border:0;font-weight:700;background:var(--red);color:#fff;box-shadow:0 4px 0 #5f100e}.side button:active{transform:translateY(3px);box-shadow:0 1px 0 #5f100e}.side button:disabled{opacity:.6}
+.side #mute{background:#2a1d14;font-weight:400;box-shadow:none;padding:0 14px}
+.week{background:var(--red);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:4vw;padding:10vh 4vw;align-items:center;color:#fff}
+.week h2{font-size:clamp(2.6rem,6vw,6rem);margin-bottom:26px}
+.waffle{list-style:none;padding:16px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;background:#d9963a linear-gradient(135deg,#eab45c,#c67d26);border-radius:34px 42px 30px 46px;box-shadow:0 10px 0 #8f541a,0 22px 30px #0006;color:#3a1d08}
+.waffle li{aspect-ratio:1;border-radius:9px;background:#8d4f10;box-shadow:inset 7px 9px 9px #6d3b0ccc,inset -3px -3px 5px #f1c67a88;padding:12% 11%;display:flex;flex-direction:column;justify-content:space-between;color:#fff6df;font-size:clamp(.92rem,1.25vw,1.2rem);line-height:1.2;text-shadow:0 1px 2px #5a2f0a}
+.waffle li b{font-size:1.1em}.waffle li.today{background:radial-gradient(circle at 60% 40%,#8c3a08,#5e2205);box-shadow:inset 5px 6px 8px #2d0f0299,inset -12px -8px 0 -8px #ffdf9a99}
+.waffle li.butter{background:#ffe680;color:#4b2a08;text-shadow:none;box-shadow:inset 0 0 0 5px #fff3b5,4px 6px 7px #6d3b0c99;transform:rotate(-5deg)}.waffle a{font-weight:700}
+.week figure{margin:0;transform:rotate(2deg)}.week img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:60% 90%;border:12px solid #fff}.week figcaption{padding-top:12px}
+.cream{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);background:#c9ced1 repeating-linear-gradient(90deg,#aeb4b8 0,#e9edef 9px,#c9ced1 17px,#a5abaf 26px)}
+.cream img{width:100%;height:100%;object-fit:cover}.cream div{margin:9vh 5vw;background:#fffaf0;padding:clamp(22px,4vw,56px);box-shadow:6px 8px 0 #0002;align-self:center}
+.cream h2{color:var(--red);font-size:clamp(2.2rem,4.6vw,4.6rem)}.flav{font:700 clamp(1.5rem,2.6vw,2.6rem)/1.22 "Sansita Swashed",serif;margin:22px 0}.flav span{color:#5b8f0c}.flav span:nth-of-type(3n+1){color:#b4562b}.flav span:nth-of-type(3n+2){color:#5a3018}
+.shelves{padding:10vh 0 6vh;background:#22201f}.shelves h2{color:#fff;font-size:clamp(2.4rem,5.4vw,5.4rem);padding:0 4vw;max-width:12em}
+.shelf{display:flex;align-items:flex-end;gap:3vw;padding:46px 5vw 0;border-bottom:30px solid #c98f4a;border-image:linear-gradient(#e3b270,#c48a45 40%,#8a5a26) 30;color:#fff}
+.shelf img{width:auto;min-width:0;object-fit:cover;box-shadow:12px 0 18px -8px #000}.shelf p{padding-bottom:26px;max-width:17em;font-size:1.2rem}
+.find{padding:9vh 4vw;display:flex;flex-wrap:wrap;gap:20px 7vw;align-items:end;background:#efe4d0}.find h2{font-size:clamp(2.6rem,6vw,6.4rem);color:var(--red)}.find p{font-size:1.25rem}.find a{font-weight:700}
+footer{background:#22201f;color:#d8d0c6;padding:20px 4vw;font-size:.95rem}
+@media(max-width:800px){.iron{height:calc(100svh - 20px);min-height:680px}.iron h1{font-size:15.4vw;top:14px;left:16px;white-space:nowrap}.iron h1 i{display:inline}
+.side{left:14px;right:14px;bottom:14px;width:auto}#say{font-size:1.08rem;padding:10px 14px}
+.week{grid-template-columns:1fr;padding:44px 14px}.waffle{grid-template-columns:1fr 1fr;gap:12px}.waffle li{aspect-ratio:1.45;font-size:1.02rem;padding:9% 10%}.week figure{margin:14px 10px 0}
+.cream{grid-template-columns:1fr}.cream div{margin:-40px 14px 40px;position:relative}
+.shelves{padding-top:48px}.shelf{flex-wrap:wrap;gap:14px;padding:26px 14px 0}.shelf>*{flex:1 1 40%!important}.shelf p{flex-basis:100%!important;padding-bottom:16px}.shelf img:last-child{aspect-ratio:16/10!important;object-position:50% 75%}.find{padding:44px 16px}}
+</style>
+</head>
+<body>
+<main>
+<section class="iron" data-game><canvas id="cv" tabindex="-1" aria-hidden="true"></canvas><h1><span>Stone <i>House</i></span><span>Market</span></h1>
+<div id="grab" tabindex="0" role="button" aria-label="Waffle iron handle. Press space to shut or lift the lid"></div>
+<div class="side"><p id="say" aria-live="polite">Pull the lid shut. This sandwich is missing its top.</p><div><button id="lid">Shut the lid</button><button id="mute">Sound: on</button></div></div></section>
+<section class="week"><div><h2>In at six, most mornings</h2><ul class="waffle" id="wk" data-hours></ul></div><figure><img src="img/p2.jpg" alt="Ham in a folded waffle, in a green basket with a cup of soup"><figcaption>The real one, ham and all, at one of the tables.</figcaption></figure></section>
+<section class="cream"><img src="img/p1.jpg" alt="Chalkboard listing hand dipped Penn State Creamery ice cream flavors"><div><h2>Penn State Creamery, hand dipped</h2><p class="flav"><span>Chocolate,</span> <span>Happy Happy Joy Joy,</span> <span>Peanut Butter Swirl,</span> <span>Strawberry Cheesecake,</span> <span>Death by Chocolate,</span> <span>Butter Pecan,</span> <span>Chocolate Marshmallow,</span> <span>Vanilla Bean.</span></p><p>One scoop is $4 and a half scoop is $3, in a waffle cone, a regular cone or a dish. That's how the board read when it was photographed, so flavors and prices may have changed.</p></div></section>
+<section class="shelves"><h2>Come in for a hoagie, leave with a candle</h2>
+<div class="shelf"><img style="flex:0 1 32%;aspect-ratio:4/5" src="img/p6.jpg" alt="Deli case with cheese, meats and salads"><img style="flex:0 1 24%;aspect-ratio:1" src="img/p5.jpg" alt="Wooden tables beside shelves of groceries"><p>Meat and cheese from the case, hoagies, produce and pantry shelves, with tables to sit down and eat. They carry local beef too.</p></div>
+<div class="shelf"><p>Then the country goods: woven throws and runners, braided mats, jar candles and dried flowers.</p><img style="flex:0 1 25%;aspect-ratio:1" src="img/p4.jpg" alt="Shelves of folded woven textiles and braided mats"><img style="flex:0 1 30%;aspect-ratio:5/6" src="img/p7.jpg" alt="Jar candles and wax melts on dark wooden shelves"><img style="flex:0 1 19%;aspect-ratio:3/4" src="img/p3.jpg" alt="Old ladder, metal star and a rack of bagged snacks"></div></section>
+<section class="find"><h2>33 South<br>Main Street</h2><p>Reedsville, PA 17084<br><a href="tel:+17176672286">717-667-2286</a><br><a href="https://www.google.com/maps/search/?api=1&query=Stone+House+Market+33+S+Main+St+Reedsville+PA">Get directions</a></p><p data-now></p></section>
+</main>
+<script src="play.js"></script>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Stone House Market site yet. Photos were posted on Google Maps.</p></footer>
+<script>window.HOURS=[[[9,21]],[[6,21]],[[6,21]],[[6,21]],[[6,21]],[[6,21]],[[7,21]]] /* Sunday first */</script>
+<script src="hours.js"></script><script src="motion.js"></script>
+<script>
+(() => {
+const {calm, clamp, lerp, rand, spring, loop, canvas, drag, sound, bits, shake} = Play, $ = i => document.getElementById(i);
+const cv = $('cv'), grab = $('grab'), say = $('say'), btn = $('lid'), P = .66, sP = Math.sin(P), cP = Math.cos(P), D = 9, OPEN = 1.36;
+let life, W = 0, H = 0, m = false, S = 1, cx, cy, bkt, bg, cook = 0, T = 7.5, phase = 'raw', clock = 0, shut = false, wasShut = false, best = 9, bestName = '', round = 0, hint = 1, touched = false, said = 0, stuck = 0, col = 0;
+const lid = spring({x: OPEN, stiff: 230, damp: 24}), pop = spring({stiff: 260, damp: 13}), fly = spring({stiff: 60, damp: 13}), sq = spring({stiff: 420, damp: 12}), jolt = shake(), steam = bits(90), crumbs = bits(60), hiss = sound.rub(2600, .5);
+// world to screen: iron is one unit in radius, hinge at the back
+const pr = (x, y, z, c = [cx, cy, S]) => { const d = y * sP + z * cP, k = D / (D - d); return [c[0] + x * c[2] * k, c[1] + (z * sP - y * cP) * c[2] * k]; };
+const HZ = -1.12, HY = .1, onLid = (x, h, z) => { const a = lid.x, q = z - HZ; return pr(x, HY + q * Math.sin(a) + h * Math.cos(a), HZ + q * Math.cos(a) - h * Math.sin(a)); };
+const ring = (R, f, n = 44) => Array.from({length: n}, (_, i) => f(Math.cos(i / n * 6.2832) * R, Math.sin(i / n * 6.2832) * R));
+const poly = (g, p) => { g.beginPath(); p.forEach((q, i) => i ? g.lineTo(q[0], q[1]) : g.moveTo(q[0], q[1])); g.closePath(); };
+const area = p => p.reduce((t, a, i) => { const b = p[(i + 1) % p.length]; return t + a[0] * b[1] - b[0] * a[1]; }, 0);
+const hull = pts => { const p = [...pts].sort((a, b) => a[0] - b[0] || a[1] - b[1]), x = (o, a, b) => (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0]), h = a => { const s = []; for (const q of a) { while (s.length > 1 && x(s[s.length - 2], s[s.length - 1], q) <= 0) s.pop(); s.push(q); } s.pop(); return s; }; return h(p).concat(h(p.reverse())); };
+const mix = (a, b, t) => a.map((v, i) => lerp(v, b[i], t)), rgb = (c, k = 1) => `rgb(${c.map(v => clamp(v * k, 0, 255) | 0)})`;
+const STOPS = [[0, [246, 229, 180]], [.5, [240, 208, 135]], [.85, [226, 164, 72]], [1.05, [203, 128, 44]], [1.35, [132, 72, 28]], [1.8, [48, 30, 22]]];
+const tone = c => { for (let i = 1; i < STOPS.length; i++) if (c <= STOPS[i][0]) return mix(STOPS[i - 1][1], STOPS[i][1], (c - STOPS[i - 1][0]) / (STOPS[i][0] - STOPS[i - 1][0])); return STOPS[5][1]; };
+const metal = (g, x0, x1, dark) => { const q = g.createLinearGradient(x0, 0, x1, 0); (dark ? [[0, '#191919'], [.2, '#4d4d4f'], [.35, '#2a2a2b'], [1, '#0e0e0e']] : [[0, '#596066'], [.1, '#aeb6bb'], [.22, '#fbfcfc'], [.33, '#c2c9cd'], [.6, '#8b9399'], [.84, '#e8ecee'], [1, '#565d62']]).forEach(a => q.addColorStop(...a)); return q; };
+const g = canvas(cv, (_, w, h) => {
+  W = w; H = h; m = w < 800; S = m ? Math.min(w * .28, (h - 335) / 4.85) : Math.min(w * .15, h * .235); cx = m ? w * .47 : w * .585; cy = m ? 178 + S * 2.6 : h * .725; bkt = m ? [w * .7, cy + S * 1.46, S * .48] : [Math.min(w * .845, cx + S * 2.2), h * .78, S * .53]; scene(); life && life.wake();
+});
+function scene() {
+  const d = Math.min(2, devicePixelRatio || 1), top = cy - S * 1.15; bg = document.createElement('canvas'); bg.width = W * d; bg.height = H * d; const c = bg.getContext('2d'); c.scale(d, d);
+  for (let x = 0; x < W; x += 30) { const q = c.createLinearGradient(x, 0, x + 30, 0); [[0, '#9aa2a7'], [.28, '#eef2f3'], [.5, '#cdd4d7'], [.8, '#8d969b'], [1, '#9aa2a7']].forEach(a => q.addColorStop(...a)); c.fillStyle = q; c.fillRect(x, 0, 31, top); }
+  for (let i = 0; i < 260; i++) { c.fillStyle = `rgba(${120 + i % 40},${70 + i % 20},30,${.05 + (i % 7) / 50})`; c.fillRect((i * 97.3) % W, (i * i * 13.7) % top, 1 + i % 3, 4 + i % 22); }
+  let q = c.createLinearGradient(0, 0, 0, top); q.addColorStop(0, '#fff3'); q.addColorStop(.75, '#0000'); q.addColorStop(1, '#0006'); c.fillStyle = q; c.fillRect(0, 0, W, top);
+  q = c.createLinearGradient(0, top, 0, H); q.addColorStop(0, '#b67c3c'); q.addColorStop(.3, '#dba764'); q.addColorStop(1, '#c58a48'); c.fillStyle = q; c.fillRect(0, top, W, H);
+  c.fillStyle = '#7c4f22'; c.fillRect(0, top, W, 3); c.fillStyle = '#ffe2ae88'; c.fillRect(0, top + 3, W, 2);
+  for (let r = 0, y = top + 6; y < H; r++) { const h = 34 + r * 26; c.fillStyle = '#6b411a88'; c.fillRect(0, y + h, W, 2 + r * .5); c.strokeStyle = '#8a572538'; c.lineWidth = 1.2; for (let k = 1; k < 6; k++) { c.beginPath(); for (let x = -10; x <= W + 20; x += 24) c.lineTo(x, y + h * k / 6 + Math.sin(x / 130 + k * 1.7 + r * 3) * h * .06); c.stroke(); } for (let k = 0; k < 2; k++) { const kx = (r * 613 + k * 871 + 260) % W, ky = y + h * .5; c.fillStyle = '#7a4519aa'; c.beginPath(); c.ellipse(kx, ky, 11 + r * 2, h * .11, 0, 0, 7); c.fill(); c.strokeStyle = '#8a572566'; c.beginPath(); c.ellipse(kx, ky, 24 + r * 3, h * .22, 0, 0, 7); c.stroke(); } y += h; }
+  basketBack(c);
+}
+// the green basket, paper, bottom waffle and ham are waiting from the start
+function basketBack(c) {
+  const [x, y, s] = bkt, w = s * 1.62; c.fillStyle = '#0004'; c.beginPath(); c.ellipse(x + 8, y + s * 1.02, w * .92, s * .42, 0, 0, 7); c.fill();
+  c.fillStyle = '#5f9d0b'; c.beginPath(); c.ellipse(x, y + s * .16, w, s * .86, 0, 0, 7); c.fill(); c.fillStyle = '#3f6d06'; c.beginPath(); c.ellipse(x, y + s * .2, w * .92, s * .74, 0, 0, 7); c.fill();
+  c.fillStyle = '#fbfaf6'; c.beginPath(); for (let i = 0; i <= 40; i++) { const a = i / 40 * 6.2832, k = 1 + (i % 4 === 0 ? .2 : i % 2 ? -.02 : .07) * (Math.sin(a) < .3 ? 1.1 : .2); c.lineTo(x + Math.cos(a) * w * .95 * k, y + s * .1 + Math.sin(a) * s * .78 * k); } c.fill();
+  c.strokeStyle = '#cfccc2'; c.lineWidth = 1.5; for (let i = 0; i < 13; i++) { const a = 3.3 + i * .23; c.beginPath(); c.moveTo(x + Math.cos(a) * w * .5, y + s * .1 + Math.sin(a) * s * .4); c.lineTo(x + Math.cos(a) * w * 1.02, y + s * .1 + Math.sin(a) * s * .86); c.stroke(); }
+  waffle(c, [x, y + s * .22, s], tone(1), 0);
+  for (let i = 0; i < 7; i++) { const a = i * .9 + .3, hx = x + Math.cos(a) * s * .5, hy = y + s * .0 + Math.sin(a) * s * .3, q = c.createLinearGradient(hx, hy - s * .2, hx, hy + s * .2); q.addColorStop(0, '#f3a2a0'); q.addColorStop(1, '#c65d66'); c.fillStyle = q; c.beginPath(); c.ellipse(hx, hy, s * .5, s * .2, Math.sin(i * 2) * .3, 0, 7); c.fill(); c.strokeStyle = '#f8c9c3'; c.lineWidth = 2; c.beginPath(); c.ellipse(hx, hy, s * .46, s * .16, Math.sin(i * 2) * .3, .3, 2.6); c.stroke(); }
+}
+function basketFront(c) {
+  const [x, y, s] = bkt, w = s * 1.62; c.save(); c.beginPath(); c.moveTo(x - w, y + s * .16); c.ellipse(x, y + s * .16, w, s * .86, 0, Math.PI, 0, true); c.bezierCurveTo(x + w * .95, y + s * .7, x + w * .7, y + s * 1.35, x, y + s * 1.38); c.bezierCurveTo(x - w * .7, y + s * 1.35, x - w * .95, y + s * .7, x - w, y + s * .16); const q = c.createLinearGradient(x - w, 0, x + w, 0); [[0, '#5c9a08'], [.25, '#b5ee3c'], [.55, '#8ed31b'], [1, '#4b8006']].forEach(a => q.addColorStop(...a)); c.fillStyle = q; c.fill(); c.clip();
+  c.fillStyle = '#35590599'; for (let i = -9; i <= 9; i++) { const a = i / 9.6, e = Math.sqrt(1 - a * a); c.beginPath(); c.ellipse(x + a * w * .93, y + s * .16 + e * s * 1.02, s * .045 * (1 - Math.abs(a) * .4), s * .105, -a * .6, 0, 7); c.fill(); } c.restore();
+  c.strokeStyle = '#d6ff7a'; c.lineWidth = Math.max(3, s * .06); c.beginPath(); c.ellipse(x, y + s * .17, w, s * .86, 0, Math.PI, 0, true); c.stroke();
+}
+function waffle(c, at, base, y, squash = 0) {
+  const R = .96 * (1 + squash * .1), t = .2 * (1 - squash * .5), f = (h) => (x, z) => pr(x, y + h, z, at), a = ring(R, f(0)), b = ring(R, f(t));
+  poly(c, hull(a.concat(b))); c.fillStyle = rgb(base, .72); c.fill(); poly(c, b); const q = c.createLinearGradient(at[0] - at[2], 0, at[0] + at[2], at[2]); q.addColorStop(0, rgb(base, 1.16)); q.addColorStop(.55, rgb(base)); q.addColorStop(1, rgb(base, .88)); c.fillStyle = q; c.fill(); c.save(); c.clip();
+  const n = 6, u = 2 * R / n; for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) { const x = -R + i * u + u * .15, z = -R + j * u + u * .15, v = u * .7, h = y + t, p = [[x, z], [x + v, z], [x + v, z + v], [x, z + v]].map(([X, Z]) => pr(X, h, Z, at)), o = [[x + v * .16, z + v * .3], [x + v * .9, z + v * .3], [x + v * .9, z + v], [x + v * .16, z + v]].map(([X, Z]) => pr(X, h, Z, at)); poly(c, p); c.fillStyle = rgb(base, .56); c.fill(); poly(c, o); c.fillStyle = rgb(base, .8); c.fill(); c.strokeStyle = rgb(base, 1.28); c.lineWidth = Math.max(1, at[2] * .012); c.beginPath(); c.moveTo(...p[3]); c.lineTo(...p[2]); c.lineTo(...p[1]); c.stroke(); }
+  c.restore(); c.fillStyle = '#fff5'; for (let i = 0; i < 5; i++) { const e = pr(-.55 + i * .22, y + t, -.32 - i * .06, at); c.beginPath(); c.ellipse(e[0], e[1], at[2] * .035, at[2] * .012, -.3, 0, 7); c.fill(); }
+}
+function pegs(f, light) { const n = 6, u = 2 / n; for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) { const x = -1 + i * u + u * .2, z = -1 + j * u + u * .2, v = u * .6; if (Math.hypot(x + v / 2, z + v / 2) > .9) continue; const p = [[x, z], [x + v, z], [x + v, z + v], [x, z + v]].map(a => f(...a)); poly(g, p); g.fillStyle = light; g.fill(); g.strokeStyle = '#9a9a9c88'; g.lineWidth = 1; g.beginPath(); g.moveTo(...p[3]); g.lineTo(...p[0]); g.lineTo(...p[1]); g.stroke(); } }
+const steaming = () => { const c = cook; return c < .12 ? c / .12 * .7 : c < .72 ? 1 : c < 1 ? lerp(1, .1, (c - .72) / .28) : c < 1.3 ? .08 : .5; };
+function result(c) { const d = Math.abs(c - 1.03); return c < .85 ? ['pale', 'Pale and floppy. Next time wait until the steam dies down.'] : c > 1.6 ? ['burnt', "That's a roofing shingle now. Somebody open a window."] : c > 1.22 ? ['extra crispy', 'Extra crispy. Some people order it that way.'] : d < .07 ? ['perfect', 'Perfect gold, edge to edge.'] : ['golden', 'Golden, with a good crisp edge. Nice lift.']; }
+function step(dt) {
+  clock += dt; const v0 = lid.v, x0 = lid.x; let live = lid.step(dt) | pop.step(dt) | sq.step(dt) | steam.step(dt) | crumbs.step(dt) | jolt.step(dt);
+  if (lid.x < .02 && lid.v <= 0) { if (!shut) { shut = true; const hard = clamp(-v0 / 7, .25, 1); sound.thud(.8, hard); sound.ring(.32); life.stop(45); jolt.hit(5 * hard); crumbs.burst(8, () => { const a = rand(0, 6.3), p = pr(Math.cos(a), .1, Math.sin(a)); return {x: p[0], y: p[1], vx: Math.cos(a) * 160, vy: rand(-160, -40), size: rand(2, 5), batter: 1}; }); if (phase === 'raw') { phase = 'cook'; say.textContent = 'Watch the steam. When it slows down, lift.'; } btn.textContent = 'Lift the lid'; } lid.x = 0; lid.v = Math.max(0, -lid.v * .16); if (lid.v < .2) lid.v = 0; }
+  if (shut && lid.x > .1) { shut = false; sound.pop(.5); if (phase === 'cook') for (let i = 0; i < 8; i++) puff(1); }
+  if (phase === 'cook') {
+    live = true; const r = steaming();
+    if (shut) { cook += dt / T; if (Math.random() < r * dt * 34) puff(r); hiss.set(r * .55, .8 + r * .4); const s = cook > 1.35 ? 3 : cook > .93 ? 2 : cook > .25 ? 1 : 0; if (s > said) { said = s; if (!round || s === 3) say.textContent = ['', 'Steaming hard. Leave it alone.', 'The steam is dying down...', "That's smoke. Lift, lift!"][s]; } }
+    else hiss.set(.12);
+    if (lid.x > .92) { if (cook < .42) { if (!stuck) { stuck = 1; say.textContent = 'Still batter, and it sticks. Shut it again.'; btn.textContent = 'Shut the lid'; sound.slice(.5); } } else { phase = 'show'; clock = 0; col = cook; hiss.set(0); say.textContent = 'And...'; pop.kick(3.2); btn.disabled = true; sound.slice(.8); } } else if (lid.x < .4) stuck = 0;
+  }
+  if (phase === 'show') { live = true; if (clock > .85) { phase = 'fly'; fly.snap(0); fly.to = 1; sound.slice(1.2); } }
+  if (phase === 'fly') { live = true; fly.step(dt); if (fly.x > .985) { phase = 'done'; fly.snap(1); land(); } }
+  if (touched && hint > 0) { hint -= dt * 3; live = true; }
+  if (phase === 'done' && col > 1.6 && clock < 5 && Math.random() < dt * 9) { smoke(bkt[0] + rand(-20, 20), bkt[1] - bkt[2] * .3); live = true; }
+  if (phase === 'done' && col > 1.6 && clock < 5) live = true;
+  return !!live;
+}
+function puff(r) { const a = rand(0, 6.3), p = pr(Math.cos(a) * 1.05, .14, Math.sin(a) * 1.05); steam.burst(1, () => ({x: p[0], y: p[1], vx: rand(-16, 16) + Math.cos(a) * 26, vy: -rand(60, 130) * (S / 200), gravity: -40, drag: .5, fade: rand(.55, .8), size: rand(.1, .2) * S, dark: cook > 1.3, vr: 0})); }
+function smoke(x, y) { steam.burst(1, () => ({x, y, vx: rand(-10, 10), vy: -70, gravity: -30, drag: .4, fade: .5, size: 16, dark: 1, vr: 0})); }
+function land() {
+  clock = 0; sq.kick(12); sound.thud(1.1, .7); life.stop(50); jolt.hit(3); const [name, line] = result(col), off = Math.abs(col - 1.03), good = name === 'perfect' || name === 'golden'; if (off < best) { best = off; bestName = name; }
+  crumbs.burst(good && !calm ? 34 : 8, () => ({x: bkt[0] + rand(-1, 1) * bkt[2], y: bkt[1] - bkt[2] * .3, vx: rand(-260, 260), vy: rand(-520, -120), size: rand(2, 6), fade: .9}));
+  setTimeout(() => { if (phase !== 'done') return; if (good) sound.win(); say.innerHTML = `${line} Stone House opens at 6 on weekdays. <a href="tel:+17176672286" style="white-space:nowrap">Call 717-667-2286</a>`; btn.disabled = false; btn.textContent = round || !good ? `Again (best: ${bestName})` : 'Make another'; round++; life.wake(); }, 380);
+}
+function again() { phase = 'raw'; cook = 0; said = 0; stuck = 0; T = rand(5.6, 8.6); pop.snap(0); lid.to = OPEN; steam.list.length = 0; say.textContent = 'Fresh batter in. Pull the lid shut.'; btn.textContent = 'Shut the lid'; life.wake(); }
+function plate() {
+  const o = ring(1.2, (x, z) => pr(x, 0, z)), b = ring(1.12, (x, z) => pr(x, -.42, z)); g.fillStyle = '#0006'; const f = pr(.06, -.46, .1); g.beginPath(); g.ellipse(f[0], f[1], S * 1.42, S * .84, 0, 0, 7); g.fill();
+  poly(g, hull(o.concat(b))); g.fillStyle = metal(g, cx - S * 1.2, cx + S * 1.2); g.fill(); const lamp = pr(.62, -.2, 1.02); g.fillStyle = phase === 'cook' ? '#ff5a2a' : '#5d1c10'; g.beginPath(); g.arc(lamp[0], lamp[1], S * .035, 0, 7); g.fill(); g.strokeStyle = '#0008'; g.lineWidth = 2; g.stroke();
+  poly(g, o); g.fillStyle = '#3a3b3d'; g.fill(); g.strokeStyle = '#f4f6f6'; g.lineWidth = S * .018; g.stroke(); poly(g, ring(1.04, (x, z) => pr(x, .01, z))); g.fillStyle = '#1b1b1c'; g.fill(); pegs((x, z) => pr(x, .02, z), '#333336');
+}
+function drawLid() {
+  const inn = ring(1.16, (x, z) => onLid(x, 0, z)), out = ring(1.16, (x, z) => onLid(x, .3, z)), dome = ring(.98, (x, z) => onLid(x, .4, z)), h = pr(0, 0, HZ - .04);
+  g.fillStyle = '#2c2f31'; const h1 = pr(-.42, .16, HZ), h2 = pr(.42, .16, HZ), h3 = pr(.42, -.2, HZ), h4 = pr(-.42, -.2, HZ); poly(g, [h1, h2, h3, h4]); g.fill();
+  const face = area(inn) < 0, a = onLid(0, .16, 1.1), b = onLid(0, .16, 1.42), arm = () => { g.lineCap = 'round'; g.strokeStyle = '#111'; g.lineWidth = S * .24; g.beginPath(); g.moveTo(...a); g.lineTo(...b); g.stroke(); const p = onLid(-.34, .16, 1.42), q = onLid(.34, .16, 1.42); g.lineWidth = S * .2; g.strokeStyle = '#5f3413'; g.beginPath(); g.moveTo(...p); g.lineTo(...q); g.stroke(); g.lineWidth = S * .15; g.strokeStyle = '#a9652b'; g.beginPath(); g.moveTo(p[0], p[1] - S * .015); g.lineTo(q[0], q[1] - S * .015); g.stroke(); g.lineWidth = S * .03; g.strokeStyle = '#f5c68a'; g.beginPath(); g.moveTo(p[0], p[1] - S * .05); g.lineTo(q[0], q[1] - S * .05); g.stroke(); };
+  if (!face) { poly(g, hull(inn.concat(out))); g.fillStyle = metal(g, cx - S * 1.2, cx + S * 1.2); g.fill(); poly(g, hull(out.concat(dome))); g.fillStyle = metal(g, cx - S * 1.3, cx + S); g.fill(); poly(g, dome); const c0 = onLid(-.3, .4, -.3), q = g.createRadialGradient(c0[0], c0[1], 4, c0[0], c0[1], S * 1.5); q.addColorStop(0, '#fff'); q.addColorStop(.3, '#cfd5d8'); q.addColorStop(.75, '#8e979c'); q.addColorStop(1, '#5e666b'); g.fillStyle = q; g.fill(); g.strokeStyle = '#ffffff55'; g.lineWidth = 1; for (const r of [.8, .62, .44]) { poly(g, ring(r, (x, z) => onLid(x, .4, z))); g.stroke(); } arm(); }
+  else { arm(); poly(g, hull(inn.concat(out))); g.fillStyle = metal(g, cx - S * 1.2, cx + S * 1.2); g.fill(); poly(g, inn); g.fillStyle = '#3a3b3d'; g.fill(); g.strokeStyle = '#f4f6f6aa'; g.lineWidth = S * .014; g.stroke(); poly(g, ring(1.03, (x, z) => onLid(x, 0, z))); g.fillStyle = '#19191a'; g.fill(); pegs((x, z) => onLid(x, -.02, z), '#3b3b3f'); }
+  return onLid(0, .16, 1.42);
+}
+function batter() {
+  const c = tone(cook), q = clamp(1 - lid.x / .5, 0, 1), R = phase === 'raw' ? lerp(.74, 1, q) : 1; if (phase === 'raw' || cook < .42) { const p = ring(R, (x, z) => { const a = Math.atan2(z, x), k = 1 + Math.sin(a * 3 + 1) * .05 + Math.sin(a * 5) * .035; return pr(x * k, .07, z * k); }, 60); poly(g, p.map(a => [a[0], a[1] + S * .05])); g.fillStyle = rgb(c, .74); g.fill(); poly(g, p); const e = pr(-.3, .1, -.3), w = g.createRadialGradient(e[0], e[1], 2, e[0], e[1], S * 1.1); w.addColorStop(0, rgb(c, 1.08)); w.addColorStop(1, rgb(c, .93)); g.fillStyle = w; g.fill(); g.fillStyle = '#fff9'; g.beginPath(); g.ellipse(e[0], e[1], S * .17, S * .05, -.25, 0, 7); g.fill(); g.strokeStyle = rgb(c, .84); g.lineWidth = 2; for (let i = 0; i < 6; i++) { const o = pr(Math.cos(i * 2.1) * .4, .08, Math.sin(i * 2.1) * .45 + .1); g.beginPath(); g.arc(o[0], o[1], S * (.02 + i % 3 * .012), 0, 7); g.stroke(); } }
+  else waffle(g, [cx, cy, S], c, .02 + Math.max(0, pop.x) * .5);
+}
+function draw() {
+  if (!bg) return; g.drawImage(bg, 0, 0, W, H); g.save(); g.translate(jolt.x, jolt.y); plate(); let hd; const back = lid.x > .7;
+  if (back) { hd = drawLid(); if (phase !== 'fly' && phase !== 'done') batter(); } else { if (phase !== 'fly' && phase !== 'done') batter(); hd = drawLid(); }
+  if (phase === 'cook' && !back && cook > .1) { g.strokeStyle = rgb(tone(cook * .9)); g.lineWidth = S * .05; g.lineCap = 'round'; for (const a of [.42, .98, 2.4]) { g.beginPath(); for (let i = 0; i < 6; i++) g.lineTo(...pr(Math.cos(a + i * .04) * 1.15, .06, Math.sin(a + i * .04) * 1.15)); g.stroke(); } }
+  if (phase === 'fly' || phase === 'done') { const t = phase === 'done' ? 1 : clamp(fly.x, 0, 1), s = lerp(S, bkt[2] * 1.02, t), ex = bkt[0], ey = bkt[1] - bkt[2] * .1; waffle(g, [lerp(cx, ex, t), lerp(cy, ey, t) - Math.sin(t * Math.PI) * S * 1.5, s], tone(col), 0, clamp(sq.x, -.4, .8)); }
+  basketFront(g);
+  crumbs.draw(g, (c, b) => { c.fillStyle = b.batter ? '#f4e2ae' : rgb(tone(col || 1)); c.fillRect(-b.size / 2, -b.size / 2, b.size, b.size * .8); });
+  for (const b of steam.list) { const r = b.size * (1.6 - b.life), q = g.createRadialGradient(b.x, b.y, 0, b.x, b.y, r * 2.2); const a = Math.min(.5, b.life * .6); q.addColorStop(0, b.dark ? `rgba(60,55,52,${a})` : `rgba(255,255,255,${a})`); q.addColorStop(1, b.dark ? 'rgba(60,55,52,0)' : 'rgba(255,255,255,0)'); g.fillStyle = q; g.fillRect(b.x - r * 2.2, b.y - r * 2.2, r * 4.4, r * 4.4); }
+  if (hint > 0) { g.globalAlpha = hint; g.strokeStyle = '#a3221f'; g.lineWidth = S * .055; g.lineCap = g.lineJoin = 'round'; const x = hd[0] + S * .62, y = hd[1]; g.beginPath(); g.moveTo(x, y - S * .1); g.quadraticCurveTo(x + S * .22, y + S * .3, x + S * .12, y + S * .7); g.moveTo(x - S * .02, y + S * .55); g.lineTo(x + S * .11, y + S * .72); g.lineTo(x + S * .27, y + S * .58); g.stroke(); g.globalAlpha = 1; }
+  g.restore(); grab.style.left = hd[0] + 'px'; grab.style.top = hd[1] + 'px';
+}
+life = loop(cv, step, draw);
+const handleY = a => { const o = lid.x; lid.x = a; const y = onLid(0, .16, 1.42)[1]; lid.x = o; return y; }, angle = y => { let b = 0, e = 1e9; for (let a = 0; a <= OPEN; a += .03) { const d = Math.abs(handleY(a) - y); if (d < e) { e = d; b = a; } } return b; };
+let off = 0; const py = p => p.y + grab.getBoundingClientRect().top - cv.getBoundingClientRect().top;
+function toggle() { sound.unlock(); touched = true; if (phase === 'done') { if (!btn.disabled) again(); return; } if (phase === 'show' || phase === 'fly') return; lid.to = lid.to > .7 ? -.05 : OPEN; if (lid.to < 0) lid.kick(-3); life.wake(); }
+drag(grab, {start(p) { touched = true; if (phase === 'done') { if (!btn.disabled) again(); return false; } if (phase === 'show' || phase === 'fly') return false; off = py(p) - handleY(lid.x); life.wake(); }, move(p) { if (phase === 'show' || phase === 'fly') return; const a = angle(py(p) - off); lid.to = a < .1 ? -.05 : a; life.wake(); }, end(p) { if (phase === 'show' || phase === 'fly') return; lid.to = lid.x < .6 && p.vy > -300 ? -.05 : lid.x < .2 ? -.05 : OPEN; life.wake(); }, tap: toggle});
+btn.onclick = toggle; sound.muteButton($('mute')); grab.addEventListener('keydown', e => { if ([' ', 'Enter', 'ArrowDown', 'ArrowUp'].includes(e.key)) { e.preventDefault(); if (!e.repeat) toggle(); } });
+const li = document.createElement('li'); li.className = 'butter'; li.innerHTML = '<b>Call ahead</b><a href="tel:+17176672286">717-667-2286</a>'; $('wk').append(li);
+})();
+</script>
+</body>
+</html>
