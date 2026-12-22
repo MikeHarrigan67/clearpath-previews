@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Ochs Farm Market, Drums PA</title>
+<meta name="description" content="Fifth and sixth generation farm market in Drums, PA: hanging baskets, fruit, vegetables, eggs and bulk foods.">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="motion.css">
+<style>
+*{box-sizing:border-box;margin:0}
+img{display:block;max-width:100%}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3{text-wrap:balance;font-weight:400}
+:root{--roof:#4f8a63;--deep:#15484a;--board:#f3ead6;--pink:#d81e6e;--ink:#16302b}
+body{font:400 18px/1.55 "Hanken Grotesk",sans-serif;color:var(--ink);background:var(--board);overflow-x:hidden}
+h1,h2,.sign{font-family:Caprasimo,serif;line-height:.98}
+.house{position:relative;height:100svh;min-height:640px;max-height:980px;overflow:hidden;background:#33502c}
+.house>img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.house:after{content:"";position:absolute;inset:0;background:linear-gradient(#0b1f1a00 55%,#0b1f1ae0),radial-gradient(ellipse 75% 62% at 12% 12%,#0b1f1af0 20%,#0b1f1ab0 55%,#0b1f1a00);pointer-events:none}
+.house header{position:absolute;z-index:2;left:clamp(18px,4vw,60px);top:clamp(16px,3vw,36px);color:#fff}
+.house h1{font-size:clamp(3rem,8.4vw,8.2rem);text-shadow:0 3px 30px #0008}
+.house header p{max-width:25em;margin-top:.7em;text-wrap:pretty;font-size:1.15rem;text-shadow:0 1px 8px #000a}
+#bk{position:absolute;z-index:2;right:clamp(-30px,9vw,170px);top:-10px;width:min(430px,46vw);height:auto;overflow:visible;cursor:grab;touch-action:pan-y;filter:drop-shadow(0 22px 20px #0007)}
+#sw{transform-origin:200px 0}
+.fl{transform-box:fill-box;transform-origin:center;animation:pop .45s cubic-bezier(.2,1.6,.4,1)}
+@keyframes pop{from{transform:scale(0)}}
+.bench{position:absolute;z-index:3;left:0;right:0;bottom:0;padding:14px clamp(18px,4vw,60px) 18px;color:#fff;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end}
+.bench p{flex:1 1 230px;font-size:1.05rem;max-width:27em}
+.cell{width:84px;border:0;background:#1d2421;border-radius:4px 4px 12px 12px;padding:6px 4px 7px;color:#fff;font-size:.84rem;line-height:1.1;box-shadow:inset 0 0 0 2px #39433e;transition:transform .16s}
+.cell svg{display:block;width:56px;height:46px;margin:0 auto 4px}
+.cell:hover{transform:translateY(-5px)}.cell:active{transform:translateY(2px)}
+a:focus-visible,button:focus-visible{outline:3px solid #ffd34d;outline-offset:3px}
+.roof{position:relative;background:repeating-linear-gradient(98deg,#4a8560 0 26px,#6ba381 27px 30px,#3b6f4e 31px 34px);padding:clamp(70px,9vw,130px) 20px clamp(60px,7vw,100px);display:grid;justify-items:center}
+.roof:after{content:"";position:absolute;left:0;right:0;bottom:0;height:16px;background:linear-gradient(#fbfbf7,#b9c0ba)}
+.sign{background:var(--board);color:var(--deep);border-radius:26px;padding:clamp(20px,3vw,38px);box-shadow:0 0 0 7px var(--board),inset 0 0 0 5px var(--deep),12px 20px 0 #24493485;width:min(660px,100%);text-align:center;transform:rotate(-1deg)}
+.sign h2{font-size:clamp(2.1rem,5vw,3.6rem)}
+.sign ul{list-style:none;padding:0;margin:18px auto 12px;max-width:430px;font:400 1.1rem/1.75 "Hanken Grotesk",sans-serif}
+.sign li{display:flex;justify-content:space-between;border-bottom:1.5px dotted #15484a66}.sign li.today{font-weight:700;color:#a8124f}
+.sign p{font:700 1.02rem/1.4 "Hanken Grotesk",sans-serif}
+.tables{display:grid;grid-template-columns:1.35fr 1fr;align-items:stretch}
+.tables img{width:100%;height:100%;object-fit:cover;min-height:420px}
+.tables div{padding:clamp(30px,5vw,80px)}
+.tables h2,.horse h2{font-size:clamp(2.2rem,4.6vw,4rem);margin-bottom:.5em}
+.tables p+p,.horse p+p{margin-top:.9em}
+.horse{display:grid;grid-template-columns:repeat(12,1fr);background:#bfe0ee;overflow:hidden}
+.horse img{grid-column:1/6;width:100%;height:min(720px,90vw);object-fit:cover;object-position:30% 30%}
+.horse p{font-size:1.3rem}.horse div{grid-column:6/13;align-self:center;padding:40px clamp(20px,4vw,60px)}
+.go{background:var(--pink);color:#fff;padding:clamp(40px,6vw,80px) clamp(18px,4vw,60px)}
+.go a{font-family:Caprasimo,serif;font-size:clamp(2.6rem,9vw,8rem);line-height:1;text-decoration:none;display:block}
+.go p{font-size:1.15rem;margin-top:14px}.go p a{display:inline;font:inherit;font-weight:700;text-decoration:underline}
+footer{padding:22px clamp(18px,4vw,60px) 34px;background:var(--ink);color:#dfe9e2;font-size:.92rem}
+@media(max-width:760px){#bk{right:-24px;top:262px;width:64vw}.house:after{background:linear-gradient(#0b1f1ae8,#0b1f1ab8 40%,#0b1f1a00 58%,#0b1f1ae0)}.house h1{font-size:4rem}.house header p{max-width:14.5em;font-size:1.02rem}.bench{gap:8px}.bench p{flex-basis:100%}.cell{width:calc(20% - 7px);font-size:.76rem}.cell svg{width:44px;height:38px}
+.tables,.horse{display:block}.tables img{min-height:0;height:74vw}.horse img{height:100vw}.sign{border-radius:20px}}
+@media(prefers-reduced-motion:reduce){.fl{animation:none}}
+</style>
+</head>
+<body>
+<main>
+<section class="house">
+<img src="img/p1.jpg" alt="Inside the Ochs greenhouse, long benches of white, orange and purple flowers under rows of hanging baskets">
+<header><h1>Ochs<br>Farm Market</h1><p>A fifth and sixth generation farm in Drums. Fruit, vegetables, eggs, and a greenhouse full of hanging baskets.</p></header>
+<svg id="bk" viewBox="0 0 400 520" role="img" aria-label="A hanging basket you can fill with flowers"><g id="sw"><path d="M200 -600V150M200 150L62 300M200 150L338 300" stroke="#e8e8e0" stroke-width="4" fill="none"/><circle cx="200" cy="150" r="9" fill="#e8e8e0"/><g id="back"></g><path d="M52 296H348L306 430Q200 462 94 430Z" fill="#f4f4ef"/><path d="M52 296H348L343 314H57Z" fill="#d5d8d0"/><path d="M94 430Q200 462 306 430L316 398Q200 430 84 398Z" fill="#dfe1da"/><ellipse cx="200" cy="296" rx="147" ry="20" fill="#3a2618"/><g id="fr"></g></g></svg>
+<div class="bench"><p id="say" aria-live="polite">There's a basket on the hook. Tap a flower to tuck it in, then give the basket a push.</p><span id="cells" style="display:contents"></span></div>
+</section>
+<section class="roof"><div class="sign"><h2>Come by the market</h2><ul data-hours></ul><p data-now></p><p style="margin-top:8px">399 E County Rd, Drums</p></div></section>
+<section class="tables"><img src="img/p2.jpg" alt="Rows of seedlings and potted flowers on white-legged tables outside the green-roofed market"><div><h2>Walk between the tables to the door</h2><p>In planting season the lot fills with vegetable starts, herbs and flowers in pots.</p><p>Inside there's fresh fruit and veggies, bulk foods and cage-free eggs. Shoppers also talk about the sweet corn, homemade bread, jams and local honey.</p><p>Need something held for you, or a lot of it? Call and ask.</p></div></section>
+<section class="horse"><img src="img/p5.jpg" alt="A dark brown horse looking over the metal fence at the farm"><div><h2>Say hello at the fence</h2><p>Families who stop for dinner vegetables say the kids got to pet the horses, and that nobody at the farm was in a hurry to send them off.</p><p>Visitors rate the market 4.8 out of 5 across 311 Google reviews.</p></div></section>
+<section class="go"><a href="tel:+15707883163">570-788-3163</a><p>399 E County Rd, Drums, PA 18222. <a href="https://www.google.com/maps/search/?api=1&query=Ochs+Farm+Market+399+E+County+Rd+Drums+PA">Get directions</a> or <a href="mailto:ochsfarm@frontiernet.net">email the farm</a>.</p></section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Ochs Farm Market site yet. Photos were posted on Google Maps.</p></footer>
+<script>window.HOURS=[null,[[9,17]],[[9,17]],[[9,17]],'Call for hours','Call for hours','Call for hours'] /* Sunday first */</script>
+<script src="hours.js"></script><script src="motion.js"></script>
+<script>
+(function(){
+var K=[['Pink','#ec3d8c','#ffd9ea',6],['Red','#d8232a','#8e0d18',5],['White','#fbfbff','#f5d13b',5],['Purple','#6d35b8','#2b0f5c',5],['Trailing','#7fae45','#4e7f2c',0]];
+function bloom(k,s){var a='',n=K[k][3];if(!n){for(var i=0;i<6;i++)a+='<ellipse cx="'+(i%2?9:-9)+'" cy="'+(i*17-8)+'" rx="11" ry="7" transform="rotate('+(i%2?28:-28)+' 0 '+(i*17)+')" fill="'+(i%2?K[k][1]:K[k][2])+'"/>';return '<path d="M0 -14V96" stroke="#4e7f2c" stroke-width="3"/>'+a}
+for(i=0;i<n;i++)a+='<ellipse cx="0" cy="-12" rx="9.5" ry="13" transform="rotate('+i*360/n+')" fill="'+K[k][1]+'" stroke="#0002"/>';return a+'<circle r="6" fill="'+K[k][2]+'"/>'}
+var c=document.getElementById('cells');K.forEach(function(k,i){var b=document.createElement('button');b.className='cell';b.innerHTML='<svg viewBox="-34 -28 68 56"><path d="M-26 18Q-10 -6 0 18Q10 -6 26 18Z" fill="#4e7f2c"/><g transform="translate('+(i==4?'0 -14) scale(.55':'0 0) scale(1')+')">'+bloom(i)+'</g></svg>'+k[0];b.onclick=function(){add(i)};c.appendChild(b)});
+var fr=document.getElementById('fr'),bk=document.getElementById('back'),n=0,sl=[[200,268],[140,276],[262,274],[100,290],[302,288],[170,246],[232,244],[120,256],[284,254],[200,226],[80,304],[322,302],[156,300],[246,300],[200,298]],say=document.getElementById('say'),cnt=[0,0,0,0,0],tr=0;
+function add(k,q){if(n>=sl.length+4){fr.innerHTML=bk.innerHTML='';n=0;tr=0;cnt=[0,0,0,0,0]}
+var g=document.createElementNS('http://www.w3.org/2000/svg','g'),p=k==4?[[74,318],[324,316],[130,330],[272,328]][tr++%4]:sl[(n-tr+15)%15];if(k==4&&tr>4)p=[90+Math.random()*220,322];
+g.setAttribute('transform','translate('+p+') rotate('+(Math.random()*40-20)*(k==4?.3:1)+') scale('+(k==4?1:1.45)+')');g.innerHTML='<g class="fl">'+(k==4?'':'<circle r="25" fill="#3f7a35"/><ellipse cx="18" cy="14" rx="16" ry="8" fill="#5c9a44"/>')+bloom(k)+'</g>'+(k==4?'':'<g class="fl" transform="translate(-20 10) scale(.7)">'+bloom(k)+'</g>');(k==4?fr:n%3==0&&n<9?bk:fr).appendChild(g);cnt[k]++;n++;v+=(p[0]<200?-1:1)*.012;kick();
+if(!q)say.textContent=n<7?['Plenty of room yet. Keep going.','Nice. A trailing one spills over the edge.','Filling in. Mix the colors if you like.'][n%3]:n<19?'That one could hang on a porch. The greenhouse has rows and rows of real ones in season.':'Full basket. Tap again to start a new one.'}
+var mx=innerWidth<760?.05:.09,a=0,v=0,run=0,sw=document.getElementById('sw'),el=document.getElementById('bk'),d=null;
+function kick(){if(!run){run=1;requestAnimationFrame(st)}}
+function st(){if(d==null){v+=-a*.012;v*=.985;a+=v}if(a>mx){a=mx;v*=-.3}if(a<-mx*1.8){a=-mx*1.8;v*=-.3}sw.setAttribute('transform','rotate('+a*57.3+' 200 -300)');if(d!=null||Math.abs(a)+Math.abs(v)>.0006)requestAnimationFrame(st);else run=0}
+el.addEventListener('pointerdown',function(e){d=e.clientX-a*500;el.setPointerCapture(e.pointerId);kick()});
+el.addEventListener('pointermove',function(e){if(d!=null){var na=Math.max(-.35,Math.min(.35,-(e.clientX-d)/-500));na=-na;v=(na-a)*.5;a=na}});
+['pointerup','pointercancel'].forEach(function(t){el.addEventListener(t,function(){d=null})});
+[0,2,0,4].forEach(function(k){add(k,1)});if(matchMedia('(prefers-reduced-motion:reduce)').matches){v=0}
+})();
+</script>
+</body>
+</html>
