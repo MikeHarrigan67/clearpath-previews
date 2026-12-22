@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Sophistiqué French Bakery, Allentown</title>
+<meta name="description" content="Croissants, tarts, macarons and baguettes by Chef Sophie at 960 W Hamilton Street, Allentown.">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="motion.css">
+<style>
+:root{--ink:#17191b;--pink:#ff6f91;--butter:#f7d066;--dough:#fff3d2;--crust:#8a3d14}
+*{box-sizing:border-box;margin:0}
+body{font:400 18px/1.55 Jost,sans-serif;color:var(--ink);background:var(--butter)}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--crust);outline-offset:3px}
+h1,h2{font-family:Damion,cursive;font-weight:400;line-height:.95}
+.fascia{background:var(--ink);color:#fff;padding:22px 4vw 0;overflow:hidden}
+.fascia .row{display:flex;justify-content:space-between;gap:20px;font-weight:600}
+.fascia h1{font-size:clamp(76px,20.5vw,330px);color:var(--pink);text-align:center;line-height:.82;padding:.06em 0 .12em}
+.sub{font:600 clamp(22px,3.1vw,46px)/1 Jost;letter-spacing:.09em;text-transform:uppercase;text-align:center;margin:0 0 30px}
+h2{text-wrap:balance}
+.awn{height:34px;background:repeating-linear-gradient(90deg,#2b2f32 0 26px,#1d2022 26px 30px);clip-path:polygon(1.2% 0,98.8% 0,100% 100%,0 100%)}
+.bench{padding:34px 4vw 60px;min-height:46vh;position:relative}
+.bench .say{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:24px}
+.say p{max-width:34em;font-size:20px}
+.count{font:600 20px Jost;white-space:nowrap}.count b{font:400 64px/.8 Damion;color:var(--crust);margin-right:8px}
+.slabbox{height:170px;perspective:1400px;position:relative;filter:drop-shadow(0 16px 12px #9b701e66);transition:height .8s}
+.slab{position:absolute;left:50%;bottom:0;width:100%;height:150px;translate:-50% 0;display:flex;transform-style:preserve-3d}
+.slab i{flex:1;background:var(--lay);backface-visibility:visible;transition:transform .75s cubic-bezier(.5,0,.3,1)}
+.slab i:first-child{border-radius:14px 0 0 14px;transform-origin:right}.slab i:last-child{border-radius:0 14px 14px 0;transform-origin:left}
+.slab.f1 i:first-child{transform:rotateY(179deg)}.slab.f2 i:last-child{transform:rotateY(-179.5deg) translateZ(-2px)}
+.loaf{position:absolute;inset:0;border-radius:14px;overflow:hidden;clip-path:inset(60% 34% 0 34% round 60px);opacity:0;transition:clip-path 1.1s cubic-bezier(.2,.8,.2,1),opacity .3s;pointer-events:none}
+.loaf img{object-position:50% 72%}
+.baked .slab{opacity:0;transition:opacity .4s .3s}.baked .slabbox{height:min(42vh,480px)}.baked .loaf{opacity:1;clip-path:inset(0 round 14px)}
+.act{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+button,.btn{font:600 18px Jost;border:0;border-radius:4px;padding:15px 24px;background:var(--ink);color:#fff;cursor:pointer;text-decoration:none;display:inline-block;transition:transform .15s,background .2s}
+button:hover,.btn:hover{background:#33383c}button:active{transform:scale(.97)}
+.line{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.line:hover{background:#0001}
+.tray{display:grid;grid-template-columns:7fr 5fr;background:#fff8e6}
+.tray figure{height:min(92vh,900px);overflow:hidden}
+.tray div{padding:7vw 5vw;align-self:center}
+h2{font-size:clamp(52px,7vw,108px);margin-bottom:.25em}
+.tray p{font-size:21px}
+.board{background:var(--ink);color:#fff;padding:90px 6vw 100px;position:relative}
+.board h2{color:var(--pink)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px 9vw}
+.board ul{list-style:none;padding:0}
+.board li{display:flex;gap:12px;align-items:baseline;padding:9px 0;font-size:21px}
+.board li::after{content:"";order:1;flex:1;border-bottom:2px dotted #6b7277}
+.board li b{order:2;font-weight:600;color:var(--butter)}
+.board small{display:block;margin-top:34px;color:#c9ced1;font-size:16px;max-width:44em}
+.strip{display:grid;grid-template-columns:5fr 4fr;gap:0;height:min(100vh,860px)}
+.strip figure{position:relative;overflow:hidden}
+figcaption{position:absolute;left:0;bottom:0;background:var(--butter);padding:8px 16px;font-weight:600}
+.visit{display:grid;grid-template-columns:1fr minmax(300px,440px);gap:7vw;padding:100px 6vw 110px;align-items:center}
+.aframe{background:var(--ink);color:#fff;border:16px solid #c78546;border-bottom-width:22px;padding:34px 28px;transform:rotate(-1.6deg);box-shadow:26px 30px 0 -6px #d9a93a}
+.aframe h3{font:400 52px/1 Damion;color:var(--pink);text-align:center;margin-bottom:18px}
+.aframe ul{list-style:none;padding:0}.aframe li{display:flex;justify-content:space-between;gap:14px;padding:5px 0;font-size:17px}
+.aframe .today{color:var(--butter);font-weight:600}
+.aframe p{margin-top:16px;border-top:2px solid #555;padding-top:14px;font-size:17px}
+.visit p{font-size:22px;max-width:30em}.visit .act{margin-top:26px}
+footer{background:var(--ink);color:#c9ced1;padding:26px 6vw;font-size:15px}
+@media(max-width:760px){
+.fascia .row span:first-child{display:none}.fascia h1{font-size:20.5vw}.sub{font-size:22px!important;margin-top:12px!important}.slab{height:120px!important}.slabbox{height:140px!important}
+.bench{padding-top:26px}.bench .say{display:block}.count{margin-top:16px;display:block}
+.slab{height:92px}.slabbox{height:130px}.baked .slabbox{height:78vw!important}
+.tray,.cols,.visit{grid-template-columns:1fr}.tray figure{height:112vw}.strip{grid-template-columns:1fr;height:auto}.strip figure{height:105vw}
+.board li{font-size:18px}.act>*{flex:1 1 auto;text-align:center}.aframe{margin-right:14px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<header class="fascia">
+<div class="row"><span>960 W Hamilton St, Allentown</span><a href="tel:+16106182311">(610) 618-2311</a></div>
+<h1>Sophistiqué</h1><p class="sub">French bakery</p>
+<div class="awn" aria-hidden="true"></div>
+</header>
+<section class="bench" id="bench" aria-label="Fold a croissant dough">
+<div class="say"><p id="say">One sheet of butter between two sheets of dough. Fold it in three and see how a croissant gets its layers.</p><span class="count" aria-live="polite"><b id="n">1</b><span id="nl">layer of butter</span></span></div>
+<div class="slabbox"><div class="slab" id="slab" aria-hidden="true"><i></i><i></i><i></i></div><div class="loaf"><img src="img/p4.jpg" alt="Glossy croissants and pains au chocolat packed in a bakery box"></div></div>
+<div class="act"><button id="go">Fold it in three</button><a class="btn line" href="#board">See the menu</a></div>
+</section>
+<section class="tray">
+<figure data-m="reveal"><img src="img/p2.jpg" alt="Tray of raspberry pistachio tarts, chocolate tarts, macarons and small croissants" loading="lazy"></figure>
+<div><h2>By Chef Sophie, since 2024</h2><p>Croissants, quiches, jambon beurre, macarons and tarts from a women-owned bakery on Hamilton Street. Reviewers say the same thing often enough to repeat it here: come early, because the good trays empty first.</p></div>
+</section>
+<section class="board" id="board">
+<h2>On the board</h2>
+<div class="cols">
+<ul><li>Ham and Swiss croissant<b>$8.50</b></li><li>Turkey cheddar croissant<b>$8.50</b></li><li>Spinach artichoke danish<b>$8.50</b></li><li>Tomato pesto danish<b>$7.50</b></li><li>Espresso<b>$3.50</b></li><li>Cortado<b>$4.50</b></li><li>Cappuccino<b>$5</b></li></ul>
+<ul><li>Americano<b>$4</b></li><li>Latte<b>$6</b></li><li>Iced latte<b>$6.50</b></li><li>Cold brew<b>$6</b></li><li>Chai latte<b>$6.50</b></li><li>Hot tea<b>$4</b></li><li>Iced tea<b>$4.50</b></li></ul>
+</div>
+<small>Prices were read from photos of the shop's boards and may have changed. Call to ask what's in the case today.</small>
+</section>
+<section class="strip">
+<figure><img data-m="parallax" src="img/p7.jpg" alt="Baguettes with a deep golden, floured crust" loading="lazy"><figcaption>Baguettes</figcaption></figure>
+<figure><img data-m="parallax" src="img/p6.jpg" alt="Lemon tarts with waves of toasted meringue" loading="lazy"><figcaption>Lemon meringue tarts</figcaption></figure>
+</section>
+<section class="visit">
+<div><h2>Look for the French flag</h2><p>960 W Hamilton Street, Allentown, PA 18101. The black shopfront with the pink script sign.</p>
+<div class="act"><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=960+W+Hamilton+St+Allentown+PA+18101">Get directions</a><a class="btn line" href="tel:+16106182311">Call (610) 618-2311</a><a class="btn line" href="https://www.instagram.com/sophistiquefrenchbakery/">See Instagram</a></div></div>
+<div class="aframe"><h3>Fresh today?</h3><ul data-hours></ul><p>The bakery takes a team break from December 24 through January 5.</p></div>
+</section>
+<img src="img/p1.jpg" alt="The bakery at dusk, black shopfront lit from inside under a French flag" loading="lazy" style="height:min(110vw,820px);object-position:50% 58%">
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Sophistiqué site yet. Photos were posted on Google Maps.</p></footer>
+<script>window.HOURS=['Call for hours','Call for hours',[[7.5,14]],'Call for hours','Call for hours','Call for hours','Call for hours']</script>
+<script src="hours.js"></script><script src="motion.js"></script>
+<script>
+(()=>{const $=i=>document.getElementById(i),slab=$('slab'),go=$('go'),bench=$('bench'),rm=matchMedia('(prefers-reduced-motion:reduce)').matches,w=ms=>new Promise(r=>setTimeout(r,rm?0:ms));let k=0;
+const say=['One sheet of butter between two sheets of dough. Fold it in three and see how a croissant gets its layers.','Rolled out again, and one layer is now three. Rest it, chill it, fold again.','Nine. The dough is getting silky and the butter is still cold.','Twenty-seven sheets of butter, each thinner than paper. Time for the oven.','Steam pushes every layer apart, and this is what comes out.'];
+function lay(b){const p=100/(2*b+1);let s=[];for(let i=0;i<2*b+1;i++){const c=i%2?'#f0b92c':(i==0||i==2*b?'#fffaf0':'#fff3d2');s.push(`${c} ${i*p}% ${(i+1)*p}%`)}return`linear-gradient(${s.join(',')})`}
+const set=()=>{slab.style.setProperty('--lay',lay(3**Math.min(k,3)));$('n').textContent=3**Math.min(k,3);$('nl').textContent=k?'layers of butter':'layer of butter';$('say').textContent=say[k]};set();
+go.onclick=async()=>{go.disabled=true;if(k==4){k=0;bench.classList.remove('baked');set();go.textContent='Fold it in three'}
+else if(k==3){k=4;bench.classList.add('baked');set();go.textContent='Start a new sheet'}
+else{slab.classList.add('f1');await w(520);slab.classList.add('f2');await w(800);k++;const a=slab.querySelectorAll('i');a.forEach(e=>e.style.transition='none');slab.classList.remove('f1','f2');set();if(!rm)slab.animate([{width:'34%',height:'150px'},{width:'100%',height:getComputedStyle(slab).height}],{duration:900,easing:'cubic-bezier(.3,.9,.3,1)'});slab.offsetWidth;a.forEach(e=>e.style.transition='');await w(900);go.textContent=k==3?'Bake it':'Fold it again'}
+go.disabled=false}})();
+</script>
+</body></html>
