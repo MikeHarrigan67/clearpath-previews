@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Hamburg Sweet Treats, State Street, Hamburg, PA</title>
+<meta name="description" content="Leiby's ice cream, house-made cheesecake and chocolate covered strawberries on State Street in Hamburg. Dip one yourself.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+/* The shopfront: a wine-red awning with white cut letters, pink window panels, a teal door frame, cream brick. The first screen is that pink window with a dipping bowl on the sill. */
+:root{--awn:#97123f;--awn2:#6d0a2b;--pink:#f0a5c6;--pale:#fbdbe8;--teal:#0f6474;--choc:#3a1c12;--cream:#fbf3dc;--ink:#33101d;--cut:"Cinzel",Georgia,serif;--pad:clamp(18px,4.6vw,80px)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;background:var(--awn2)}
+body{font:400 19px/1.55 Karla,sans-serif;color:var(--ink);background:var(--cream);overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}a{color:inherit;text-underline-offset:.2em}
+h1,h2{font:700 1em/1.02 var(--cut);text-wrap:balance}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.hero{min-height:100svh;display:grid;grid-template-rows:auto 1fr;background:var(--pink)}
+.awn{position:relative;z-index:2;background:linear-gradient(#b21a4e,var(--awn) 60%,var(--awn2));color:#fff;padding:14px var(--pad) 18px;box-shadow:0 18px 34px -10px #6d0a2b99;border-bottom:clamp(12px,2vh,22px) solid var(--awn2)}
+.awn nav{display:flex;gap:26px;font-weight:700;font-size:17px}.awn nav span{margin-right:auto}
+h1{text-align:center;font-size:clamp(44px,min(8vw,15svh),144px);letter-spacing:.035em;margin-top:.04em;text-shadow:0 .025em 0 #4b0419}h1 i{font-style:normal;font-size:1.22em;line-height:.8}
+h1 small{display:block;font-size:.2em;letter-spacing:.4em;margin:0 0 .12em .4em;text-shadow:none}
+.win{position:relative;min-height:500px;overflow:hidden;background:radial-gradient(60% 90% at 50% 20%,#ffd9ea,var(--pink) 60%,#e07faa)}
+#c{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}#c.on{cursor:grabbing}
+.say{position:absolute;left:var(--pad);top:clamp(28px,6vh,74px);width:min(25vw,330px);pointer-events:none}.say h2{font-size:clamp(30px,3.2vw,54px);color:var(--awn2)}.say p{margin-top:12px;font-size:20px;min-height:4.6em}
+.ctl{position:absolute;right:var(--pad);top:clamp(28px,6vh,74px);display:grid;gap:10px;width:min(21vw,232px)}
+.ctl button{min-height:50px;padding:8px 16px;border:0;border-radius:99px;background:#fff;font-weight:700;display:flex;align-items:center;gap:12px;box-shadow:0 3px 0 #b9537f;transition:transform .14s,box-shadow .14s}
+.ctl button:active{transform:translateY(3px);box-shadow:0 0 0 #b9537f}.ctl i{width:24px;height:24px;border-radius:50%;background:var(--k);box-shadow:inset 0 3px 0 #fff5,0 0 0 1px #0003}.ctl [aria-pressed=true]{background:var(--teal);color:#fff;box-shadow:0 3px 0 #06343d}.ctl [data-t]+[data-t]{margin-top:0}
+.ctl .set{background:var(--awn);color:#fff;justify-content:center;box-shadow:0 3px 0 var(--awn2)}
+@media(hover:hover){.ctl button:hover{transform:translateY(-2px)}}
+
+.case{position:relative}.case img{height:min(66vw,98vh);object-position:50% 58%}
+.case p{position:absolute;left:var(--pad);bottom:clamp(20px,4vw,56px);background:var(--cream);padding:14px 22px;font-size:20px;max-width:22em}
+.list{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);background:var(--teal);color:#fff}
+.list .t{padding:clamp(48px,6.5vw,116px) var(--pad)}.list h2{font-size:clamp(38px,5vw,90px)}
+.list ul{list-style:none;padding:0;margin-top:clamp(24px,3vw,46px)}.list li{font:700 clamp(23px,2.35vw,42px)/1.15 var(--cut);padding:.5em 0;border-top:2px solid #ffffff40}.list li span{display:block;font:400 18px/1.5 Karla,sans-serif;margin-top:4px;color:#dff2f5}
+.list figure{position:relative;margin:0;min-height:100%}.list figure img{position:absolute;inset:0;object-position:50% 40%}
+.tray{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--pale)}
+.tray .p{padding:clamp(24px,4vw,70px)}.tray .p img{border-radius:50%;aspect-ratio:1;height:auto;object-position:50% 47%;box-shadow:0 30px 40px -18px #6d0a2b66}
+.tray .t{align-self:center;padding:clamp(30px,4vw,70px) var(--pad) clamp(30px,4vw,70px) 0}.tray h2{font-size:clamp(38px,4.8vw,88px);color:var(--awn)}.tray p{margin-top:1.1em;max-width:30em}
+.front{background:var(--awn);color:#fff}.front>img{height:min(70vw,88vh);object-position:50% 45%}
+.visit{padding:clamp(44px,5.6vw,96px) var(--pad);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px clamp(36px,7vw,130px)}
+.visit h2{font-size:clamp(36px,4.8vw,88px)}.visit address{font-style:normal;margin-top:20px;font-size:20px;line-height:1.75}.visit :focus-visible{outline-color:#fff}
+.hrs{list-style:none;padding:0;align-self:start}.hrs li{display:flex;justify-content:space-between;gap:20px;padding:9px 0;border-bottom:1px solid #ffffff45;font-size:20px}.hrs .today{color:#ffd0e0}
+footer{background:var(--awn2);color:#ffd9e6;padding:20px var(--pad);font-size:16px}
+@media(max-width:800px){
+  .awn{padding:10px 16px 12px}.awn nav{justify-content:space-between;font-size:16px}.awn nav span{display:none}h1{font-size:12.300vw;margin-top:6px;letter-spacing:.01em}h1 small{font-size:.3em}
+  .ctl [aria-pressed=true]{background:var(--choc);box-shadow:0 0 0 3px #fff}.win{min-height:640px}.say{left:16px;right:16px;top:16px;width:auto;text-align:center}.say h2{font-size:8.4vw}.say p{font-size:18px;margin-top:4px;min-height:3.1em;line-height:1.4}
+  .ctl{left:12px;right:12px;top:auto;bottom:14px;width:auto;grid-template-columns:repeat(6,1fr);gap:8px}.ctl button{grid-column:span 2;justify-content:center;padding:6px;gap:7px;min-height:46px;font-size:17px}.ctl i{width:18px;height:18px}
+  .case img{height:88vw}.case p{position:static;max-width:none;font-size:19px;padding:16px}
+  .list,.tray,.visit{grid-template-columns:minmax(0,1fr)}.list h2,.tray h2,.visit h2{font-size:10vw}.list li{font-size:6.300vw}.list figure{height:100vw;min-height:0}
+  .tray .p{padding:34px 26px 0}.tray .t{padding:26px 16px 50px}.front>img{height:100vw}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero">
+  <div class="awn"><nav aria-label="Contact"><span data-now></span><a href="#visit">Hours and address</a><a href="tel:+14849441958">(484) 944-1958</a></nav><h1><small>Hamburg</small><i>S</i>WEET <i>T</i>REATS</h1></div>
+  <div class="win"><canvas id="c" role="img" tabindex="0" aria-label="A strawberry held over a bowl of melted chocolate. Drag it down to dip it, or use the down and up arrow keys."></canvas>
+    <div class="say"><h2>Dip one</h2><p id="tip" aria-live="polite">Pull the strawberry down into the chocolate.</p></div>
+    <div class="ctl" role="group" aria-label="Chocolate and toppings">
+      <button type="button" data-k="0" aria-pressed="true" style="--k:#3a1a10"><i></i>Dark</button><button type="button" data-k="1" aria-pressed="false" style="--k:#7c4527"><i></i>Milk</button><button type="button" data-k="2" aria-pressed="false" style="--k:#f6ead0"><i></i>White</button>
+      <button type="button" data-t="d"><i style="--k:repeating-linear-gradient(35deg,#fff 0 3px,#7c4527 3px 7px)"></i>Drizzle</button><button type="button" data-t="s"><i style="--k:radial-gradient(circle at 30% 35%,#ef5c98 0 3px,#0000 4px),radial-gradient(circle at 68% 62%,#ef5c98 0 3px,#0000 4px),#fff"></i>Sprinkles</button><button type="button" class="set" id="set">Set it down</button></div></div>
+</section>
+
+<section class="case"><img src="img/p6.jpg" width="1800" height="1350" alt="The dessert case: white and dark chocolate covered strawberries on two plates, with a chalk sign reading 2.00"><p>The real ones. The sign in the case said 2.00 each. Call for today's.</p></section>
+
+<section class="list"><div class="t"><h2>Come hungry</h2><ul>
+  <li>Leiby's ice cream<span>Hard scoops, and soft serve in flavors that change every week</span></li><li>Cheesecake<span>Made here, including a cinnamon roll one</span></li><li>Ice cream nachos<span>Yes, nachos</span></li><li>Sundaes and milkshakes</li><li>Cakes, pies, cupcakes, cookies and candy</li></ul></div>
+  <figure><img src="img/p5.jpg" width="1350" height="1800" alt="A red, white and blue swirled shake under whipped cream and a cherry" loading="lazy"></figure></section>
+
+<section class="tray"><div class="p" data-m="reveal"><img src="img/p4.jpg" width="1440" height="1800" alt="A round tray of chocolate dipped strawberries, bananas and pineapple with white drizzle" loading="lazy"></div><div class="t"><h2>Whole trays, too</h2><p>This one has strawberries, bananas and pineapple, dipped and drizzled. Call ahead and ask what they can put together: <a href="tel:+14849441958">(484) 944-1958</a></p><p>The shop has 4.6 out of 5 from 226 Google reviews, and it stays open through the winter.</p></div></section>
+
+<section class="front" id="visit"><img src="img/p3.jpg" width="1350" height="1800" alt="Sweet Treats on State Street: a wine-red awning, benches and orange tables on the sidewalk" loading="lazy">
+  <div class="visit"><div><h2>Under the red awning</h2><address><strong data-now></strong><br>234 State St, Hamburg, PA 19526<br><a href="https://www.google.com/maps/search/?api=1&query=Hamburg+Sweet+Treats+234+State+St+Hamburg+PA+19526">Get directions</a><br><a href="tel:+14849441958">(484) 944-1958</a><br><a href="mailto:hamburgsweettreats@gmail.com">hamburgsweettreats@gmail.com</a></address></div><ul class="hrs" data-hours></ul></div></section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Hamburg Sweet Treats site yet. Photos were posted on Google Maps. The strawberry you dip is a drawing.</p></footer>
+<script>window.HOURS=[[[13,21]],[[16,21]],null,[[16,21]],'Call for hours','Call for hours',[[13,21]]] /* Sunday first */</script>
+<script src="hours.js"></script><script src="motion.js"></script>
+<script>
+const cv = document.getElementById('c'), g = cv.getContext('2d'), tip = document.getElementById('tip'), still = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const K = [['#3a1a10', '#7d4a35', '#210c06'], ['#7c4527', '#b87b54', '#55290f'], ['#f6ead0', '#fffdf4', '#d5bf95']], NAME = ['dark', 'milk', 'white'];
+let W, H, D, u, bx, by, rest, pool, k = 0, held = null, raf = 0, last = 0, wob = 0, vel = 0, done = [], drops = [], ripple = 0;
+const fresh = () => ({coat: 0, k: 0, driz: [], spr: [], drizT: 0}); let B = fresh();
+// strawberry outline in units of its own half width: shoulders at the top, tip at y 1.35
+const berry = c => { c.beginPath(); c.moveTo(0, -.92); c.bezierCurveTo(.5, -1.12, 1.02, -.82, 1, -.28); c.bezierCurveTo(.97, .42, .42, 1.2, 0, 1.36); c.bezierCurveTo(-.42, 1.2, -.97, .42, -1, -.28); c.bezierCurveTo(-1.02, -.82, -.5, -1.12, 0, -.92); c.closePath(); };
+const seeds = []; for (let r = 0; r < 9; r++) for (let i = -4; i <= 4; i++) seeds.push([(i + (r % 2) / 2) * .25, -.72 + r * .23]);
+function paint(c, b) { // one berry at the origin
+  let G = c.createRadialGradient(-.35, -.4, .05, 0, .1, 1.5); G.addColorStop(0, '#ff5a4e'); G.addColorStop(.45, '#d81f2c'); G.addColorStop(1, '#7c0a1a'); berry(c); c.fillStyle = G; c.fill(); c.save(); berry(c); c.clip();
+  for (const [x, y] of seeds) { const sq = Math.sqrt(Math.max(0, 1 - x * x)); c.fillStyle = '#7c0a1a88'; c.beginPath(); c.ellipse(x, y + .012, .036 * sq + .008, .056, 0, 0, 7); c.fill(); c.fillStyle = '#f7d376'; c.beginPath(); c.ellipse(x, y, .02 * sq + .006, .037, 0, 0, 7); c.fill(); }
+  c.fillStyle = '#ffffff50'; c.beginPath(); c.ellipse(-.46, -.42, .1, .27, .35, 0, 7); c.fill(); c.restore();
+  if (b.coat > .03) { const [m, hi, lo] = K[b.k], y = 1.36 - b.coat * 2.02; c.save(); c.save(); c.scale(1.035, 1.03); berry(c); c.restore(); c.clip();
+    const edge = o => { c.beginPath(); c.moveTo(-1.2, y + .1 + o); for (let x = -1.2; x <= 1.21; x += .06) c.lineTo(x, y + o + Math.sin(x * 5 + 1) * .05 + Math.sin(x * 11) * .02 + x * x * -.06); c.lineTo(1.2, 1.6); c.lineTo(-1.2, 1.6); c.closePath(); };
+    edge(-.03); c.fillStyle = '#4a040c70'; c.fill(); edge(0); G = c.createLinearGradient(-1, 0, 1, .3); G.addColorStop(0, lo); G.addColorStop(.28, m); G.addColorStop(.7, m); G.addColorStop(1, lo); c.fillStyle = G; c.fill(); c.clip();
+    G = c.createLinearGradient(-.75, 0, -.2, 0); G.addColorStop(0, hi + '00'); G.addColorStop(.5, hi); G.addColorStop(1, hi + '00'); c.fillStyle = G; c.beginPath(); c.ellipse(-.46, .02, .15, .66, .2, 0, 7); c.fill(); c.fillStyle = '#ffffffb0'; c.beginPath(); c.ellipse(-.5, -.16, .04, .2, .25, 0, 7); c.fill();
+    c.lineCap = c.lineJoin = 'round'; for (const [col, n] of b.driz) { const all = 150, stop = Math.min(all, n), turns = Math.max(2, (1.36 - y) * 4.2); for (const [o, s, w] of [[.022, K[b.k][2] + '88', .06], [0, col, .052]]) { c.strokeStyle = s; c.lineWidth = w; c.beginPath(); for (let i = 0; i <= stop; i++) { const t = i / all, ph = t * turns * 6.283, x = Math.sin(ph) * 1.12, yy = y + .06 + t * (1.36 - y) + o - x * .13 + Math.sin(ph * .37) * .03; i ? c.lineTo(x, yy) : c.moveTo(x, yy); } c.stroke(); } }
+    c.restore(); c.save(); berry(c); c.clip(); for (const s of b.spr) if (s.y > y + .05) { c.save(); c.translate(s.x, s.y); c.rotate(s.a); c.strokeStyle = '#0004'; c.lineWidth = .05; c.beginPath(); c.moveTo(-.05, .02); c.lineTo(.05, .02); c.stroke(); c.strokeStyle = s.c; c.lineWidth = .046; c.beginPath(); c.moveTo(-.05, 0); c.lineTo(.05, 0); c.stroke(); c.restore(); }
+    c.restore(); }
+  // leaves
+  for (let i = 0; i < 9; i++) { const a = Math.PI + (i + .5) / 9 * Math.PI, f = i % 2, l = f ? .86 : .72, d = Math.abs(Math.cos(a)); c.save(); c.translate(0, -.93); c.rotate(Math.cos(a) * -1.45); c.fillStyle = f ? '#3f8f36' : '#2c6f2a'; c.beginPath(); c.moveTo(0, -.06); c.bezierCurveTo(.2, .1, .17, .42, 0, l * (.62 + d * .3)); c.bezierCurveTo(-.17, .42, -.2, .1, 0, -.06); c.fill(); c.strokeStyle = '#a7d487aa'; c.lineWidth = .018; c.beginPath(); c.moveTo(0, 0); c.lineTo(0, l * .5); c.stroke(); c.restore(); }
+  c.strokeStyle = '#3a7a30'; c.lineWidth = .1; c.lineCap = 'round'; c.beginPath(); c.moveTo(0, -.9); c.quadraticCurveTo(.02, -1.18, .13, -1.36); c.stroke();
+}
+function cup(x, y, s, b) { g.save(); g.translate(x, y); g.scale(s, s); g.fillStyle = '#6d0a2b33'; g.beginPath(); g.ellipse(0, 1.2, 1.15, .22, 0, 0, 7); g.fill(); g.save(); g.translate(0, -.28); paint(g, b); g.restore();
+  g.beginPath(); for (let i = 0; i <= 18; i++) { const t = i / 9 - 1; g.lineTo(t * 1.2, .36 + (i % 2 ? .13 : 0) + (1 - t * t) * .2); } g.lineTo(.84, 1.22); g.lineTo(-.84, 1.22); g.closePath(); g.fillStyle = '#fff'; g.fill(); g.strokeStyle = '#e3b3c6'; g.lineWidth = .03; for (let i = 1; i < 18; i++) { const t = i / 9 - 1; g.beginPath(); g.moveTo(t * 1.2, .5 + (1 - t * t) * .2); g.lineTo(t * .84, 1.2); g.stroke(); } g.restore(); }
+function draw() {
+  g.setTransform(D, 0, 0, D, 0, 0); g.clearRect(0, 0, W, H); const [m, hi, lo] = K[k], sill = pool + u * .62, R = u * 2.15;
+  // sill
+  g.fillStyle = '#fbf3dc'; g.fillRect(0, sill, W, H); g.fillStyle = '#e6d3ab'; g.fillRect(0, sill, W, u * .06); g.fillStyle = '#0f6474'; g.fillRect(0, sill + u * .85, W, H);
+  g.fillStyle = '#6d0a2b38'; g.beginPath(); g.ellipse(bx, sill + u * .56, R * .92, u * .2, 0, 0, 7); g.fill();
+  // bowl back and chocolate surface
+  g.fillStyle = '#d9e6ea'; g.beginPath(); g.ellipse(bx, pool, R, u * .5, 0, 0, 7); g.fill(); const PR = R * .93, py = pool + u * .04; let G = g.createLinearGradient(bx - PR, 0, bx + PR, 0); G.addColorStop(0, lo); G.addColorStop(.35, m); G.addColorStop(.55, hi); G.addColorStop(.75, m); G.addColorStop(1, lo); g.fillStyle = G; g.beginPath(); g.ellipse(bx, py, PR, u * .43, 0, 0, 7); g.fill();
+  if (ripple > .02) { g.strokeStyle = hi + 'aa'; g.lineWidth = u * .03; for (const q of [.42, .64]) { g.beginPath(); g.ellipse(bx, py, PR * (q + (1 - ripple) * .28), u * .43 * (q + (1 - ripple) * .28), 0, 0, 7); g.globalAlpha = ripple; g.stroke(); g.globalAlpha = 1; } }
+  // drip thread
+  for (const d of drops) { g.fillStyle = K[d.k][0]; g.beginPath(); g.ellipse(bx + d.x, d.y, u * .045, u * .075, 0, 0, 7); g.fill(); }
+  // the berry, cut off where it enters the pool
+  g.save(); if (by + u * 1.36 > py) { g.beginPath(); g.rect(0, 0, W, py); g.ellipse(bx, py, u * 1.03, u * .17, 0, 0, Math.PI); g.clip(); } g.translate(bx, by); g.rotate(wob); g.scale(u, u); paint(g, B); g.restore();
+  if (by + u * 1.3 > py) { const dep = Math.min(1, (by + u * 1.36 - py) / (u * 1.2)); g.strokeStyle = hi; g.lineWidth = u * .035; g.beginPath(); g.ellipse(bx, py, u * (.3 + .76 * Math.sqrt(dep)), u * .17, 0, .15, Math.PI - .15); g.stroke(); }
+  // bowl front: clear teal glass
+  g.beginPath(); g.moveTo(bx - R, pool); g.ellipse(bx, pool, R, u * .5, 0, Math.PI, 0, true); g.bezierCurveTo(bx + R * .98, sill + u * .3, bx + R * .55, sill + u * .58, bx, sill + u * .6); g.bezierCurveTo(bx - R * .55, sill + u * .58, bx - R * .98, sill + u * .3, bx - R, pool); G = g.createLinearGradient(bx - R, 0, bx + R, 0); G.addColorStop(0, '#0f6474'); G.addColorStop(.25, '#3ba3b4'); G.addColorStop(.6, '#1c7e90'); G.addColorStop(1, '#0a4854'); g.fillStyle = G; g.fill(); g.strokeStyle = '#d8f3f6'; g.lineWidth = u * .05; g.beginPath(); g.ellipse(bx, pool, R, u * .5, 0, 0, Math.PI); g.stroke(); g.strokeStyle = '#ffffff70'; g.lineWidth = u * .09; g.lineCap = 'round'; g.beginPath(); g.ellipse(bx, pool + u * .2, R * .86, u * .74, 0, 2.2, 2.75); g.stroke();
+  // finished ones along the sill
+  const n = done.length, s = u * (W < 700 ? .3 : .42); done.forEach((b, i) => { const side = i % 2 ? 1 : -1, j = i >> 1, x = W < 700 ? W * .08 + i * (W * .84 / 5) : bx + side * (R + s * 1.7 + j * s * 2.6); cup(x, W < 700 ? sill + u * .95 : sill + u * .1, s, b); });
+}
+function step(t) { const dt = Math.min(.04, (t - last) / 1000 || .016); last = t; let live = false;
+  if (!held && !keyed) { const d = rest - by; if (Math.abs(d) > .5) { by += d * Math.min(1, dt * 4.2); live = true; } else by = rest; }
+  vel += -wob * 60 * dt; vel *= Math.exp(-3 * dt); wob += vel * dt; if (Math.abs(wob) + Math.abs(vel) > .004) live = true; else wob = vel = 0;
+  const deep = (by + u * 1.36 - (pool + u * .04)) / (u * 2.02); if (deep > .02) { ripple = 1; const c = Math.min(.86, deep); if (B.k !== k && c > .1) { B.k = k; B.coat = c; B.driz = []; B.spr = []; wet = 1; } else if (c > B.coat) { B.coat = c; wet = 1; } if (B.coat > .8) say(`That's a full coat of ${NAME[k]} chocolate. Lift it out.`); }
+  else if (ripple > .02) { ripple *= Math.exp(-2.6 * dt); live = true; }
+  if (wet > 0 && deep < 0) { live = true; const p = wet; wet -= dt * .8; if (Math.floor(p * 5) !== Math.floor(wet * 5) && wet > 0) drops.push({x: 0, y: by + u * 1.38, v: 0, k: B.k}); if (wet <= 0) { wet = 0; if (!B.driz.length && !B.spr.length) say(B.coat > .35 ? 'Now a drizzle, sprinkles, or both.' : 'Just the tip. Dip deeper, or dress it as it is.'); } }
+  drops = drops.filter(d => { d.v += 1500 * dt; d.y += d.v * dt; if (d.y > pool) { ripple = Math.max(ripple, .5); return false; } return true; }); if (drops.length) live = true;
+  for (const d of B.driz) if (d[1] < 150) { d[1] += dt * 190; live = true; }
+  draw(); raf = live || held ? requestAnimationFrame(step) : 0; }
+let wet = 0, keyed = false; const wake = () => { if (!raf) { last = performance.now(); raf = requestAnimationFrame(step); } }, say = s => { if (tip.textContent !== s) tip.textContent = s; };
+cv.addEventListener('pointerdown', e => { const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top; if (Math.abs(x - bx) > u * 1.5 || y < by - u * 1.7 || y > by + u * 1.8) return; held = {o: y - by, x}; keyed = false; cv.setPointerCapture(e.pointerId); cv.classList.add('on'); wake(); });
+cv.addEventListener('pointermove', e => { if (!held) return; const r = cv.getBoundingClientRect(), y = e.clientY - r.top, x = e.clientX - r.left; by = Math.max(u * 1.5, Math.min(pool + u * .45, y - held.o)); if (!still) vel += (x - held.x) * .004; held.x = x; wake(); });
+const up = () => { held = null; cv.classList.remove('on'); wake(); }; cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
+cv.addEventListener('keydown', e => { if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return; e.preventDefault(); keyed = true; by = Math.max(rest, Math.min(pool + u * .45, by + (e.key === 'ArrowDown' ? 1 : -1) * u * .3)); wake(); }); cv.addEventListener('blur', () => { keyed = false; wake(); });
+document.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { k = +b.dataset.k; document.querySelectorAll('[data-k]').forEach(x => x.setAttribute('aria-pressed', x === b)); say(`${b.textContent.trim()} chocolate is in the bowl. Dip away.`); ripple = 1; wake(); });
+document.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { if (B.coat < .1) return say('Dip it first, so there is something for it to stick to.'); if (b.dataset.t === 'd') { B.driz = [...B.driz.slice(-1), [B.k === 2 ? '#5a2c17' : B.driz.length % 2 ? '#f08cb6' : '#fff6e2', still ? 150 : 0]]; say('Drizzled.'); } else { for (let i = 0; i < 46; i++) B.spr.push({x: Math.random() * 1.8 - .9, y: Math.random() * 2 - .6, a: Math.random() * 3.1, c: ['#ef5c98', '#fff', '#f9b6d2'][i % 3]}); B.spr = B.spr.slice(-110); say('Pink and white, like the ones in the case.'); } if (!still) vel += .9; wake(); });
+document.getElementById('set').onclick = () => { if (B.coat < .1) return say('That one is still bare. Dip it first.'); done.push(B); if (done.length > 6) done.shift(); B = fresh(); wet = 0; by = -u * 1.6; say(done.length < 6 ? 'In its paper cup. Here comes the next one.' : 'Half a dozen. The real ones are at 234 State Street.'); wake(); };
+function size() { W = cv.clientWidth; H = cv.clientHeight; D = Math.min(2, devicePixelRatio || 1); cv.width = W * D; cv.height = H * D; const m = W < 800; u = m ? Math.min(W * .19, H * .118) : Math.min(H * .165, W * .1); bx = W / 2; pool = m ? H - 270 : H - u * 1.500; rest = pool - u * (m ? 2.15 : 2.35); by = rest; draw(); }
+new ResizeObserver(size).observe(cv);
+</script>
+</body>
+</html>
