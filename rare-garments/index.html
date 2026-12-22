@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>RARE Garments, Phoenixville, PA</title>
+<meta name="description" content="Vintage and streetwear bought, sold and traded at 32 Gay St, Phoenixville, Pennsylvania. Tees, denim, jerseys, jackets and sneakers. Call (610) 242-9300.">
+<meta name="theme-color" content="#8f0f18">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{
+  --red:#a81420;    /* the racing jacket */
+  --wool:#0f3f2b;   /* the varsity jacket */
+  --gold:#e7ad2f;   /* its letter */
+  --tin:#e9eae6;    /* the pressed ceiling */
+  --ink:#121011;
+  --head:'Graduate',serif;
+  --text:'Sofia Sans Semi Condensed',sans-serif;
+  --out:cubic-bezier(.23,1,.32,1);
+  --pad:clamp(20px,4.4vw,72px);
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+main{overflow-x:clip}
+body{font:400 21px/1.42 var(--text);color:var(--ink);background:var(--tin)}
+img,canvas{display:block}
+img{width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em}
+h1,h2{font-family:var(--head);font-weight:400;line-height:.96;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(44px,6.400vw,106px)}
+p{text-wrap:pretty}
+:focus-visible{outline:3px solid #fff;outline-offset:4px;border-radius:3px}
+
+/* ---------- 1. the zipped jacket, and the shop behind it ---------- */
+.jacket{position:relative;height:max(100svh,700px);max-height:1080px;overflow:hidden;background:#0d0b0b;color:#fff;isolation:isolate}
+.behind{position:absolute;inset:0}
+.behind img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.behind::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(12,8,8,.6),rgba(12,8,8,.05) 12% 40%,rgba(12,8,8,.9) 84%)}
+.behind div{position:absolute;z-index:1;left:20%;right:20%;bottom:158px;text-align:center}
+.behind b{display:block;font:400 clamp(38px,5.200vw,86px)/1 var(--head)}
+.behind p{margin:12px auto 0;font-size:23px;max-width:24em}
+.behind a{font-weight:700;white-space:nowrap;display:inline-block}
+#coat{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.top{position:absolute;z-index:4;left:var(--pad);right:var(--pad);top:20px;display:flex;justify-content:space-between;gap:20px;font-weight:700;font-size:19px;text-shadow:0 1px 6px rgba(30,0,4,.9)}
+.top a{padding:7px 0;margin:-7px 0}.top nav{display:flex;gap:26px}
+#pull{position:absolute;z-index:5;left:50%;top:0;width:96px;height:150px;margin:-26px 0 0 -48px;cursor:grab;touch-action:none;border-radius:8px}
+#pull:active{cursor:grabbing}
+#hint{position:absolute;left:calc(100% - 8px);top:2px;white-space:nowrap;background:#fff;color:var(--ink);font-weight:700;font-size:18px;line-height:1;padding:11px 14px;border-radius:2px;transition:opacity .25s}
+#hint::before{content:"";position:absolute;right:100%;top:50%;margin-top:-7px;border:7px solid transparent;border-right-color:#fff;border-left:0}
+#hint.off{opacity:0}
+
+/* ---------- 2. the jersey ---------- */
+.town{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));background:var(--tin)}
+.town .kicks.kicks{grid-column:8/13;grid-row:1;height:min(41vw,620px);object-position:50% 42%;align-self:start}
+.town img{grid-row:1;grid-column:1/8;height:min(74vw,1120px);object-fit:cover;object-position:50% 50%}
+.town div{grid-row:1;grid-column:8/13;align-self:end;padding:0 var(--pad) clamp(50px,6vw,100px) clamp(24px,3.400vw,56px)}
+.town h2{margin-left:-2.400em;color:#fff;background:#3c2a86;width:max-content;max-width:calc(100% + 2.400em);padding:.22em .34em .24em;box-shadow:inset 0 0 0 5px #3c2a86,inset 0 0 0 8px #fff}
+.town p{margin-top:30px;font-size:23px}
+
+/* ---------- 3. the care label ---------- */
+.stock{position:relative;background:var(--wool);color:#fff;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:center;overflow:hidden}
+.stock::before{content:"";position:absolute;inset:0;background:url(img/leather.jpg) 0 0/300px;mix-blend-mode:soft-light;opacity:.75}
+.stock>*{position:relative}
+/* satin label, sewn in at the top edge */
+.label{grid-column:2/7;align-self:start;background:linear-gradient(96deg,#d9d6cb,#fbfaf4 18%,#efece1 46%,#fffefa 70%,#d6d2c5);color:var(--ink);padding:clamp(56px,6vw,96px) clamp(26px,3vw,48px) clamp(40px,4vw,64px);margin:0 0 clamp(60px,7vw,120px);box-shadow:0 18px 30px -8px rgba(0,16,8,.75);transform-origin:50% 0;rotate:-1deg}
+.label::before{content:"";position:absolute;left:10px;right:10px;top:16px;border-top:4px dashed var(--red)}
+.label h2{font-size:clamp(38px,4.300vw,70px)}
+.label ul{list-style:none;padding:0;margin-top:24px;font-size:clamp(23px,1.900vw,29px);line-height:1.2}
+.label li{padding:9px 0;border-top:2px solid var(--ink)}
+.label .wash{border-top:6px solid var(--ink);padding-top:14px;font-weight:700;font-size:21px}
+.stock .pic{grid-column:7/13;align-self:stretch;margin-left:clamp(24px,4vw,70px)}
+.stock .pic img{height:100%;max-height:1080px;object-fit:cover}
+
+/* ---------- 4. Grant ---------- */
+.grant{position:relative;background:var(--ink);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.080fr)}
+.grant .txt{align-self:center;padding:clamp(70px,8vw,150px) clamp(24px,4vw,70px) clamp(70px,8vw,150px) var(--pad)}
+.grant p{margin-top:24px;font-size:24px;max-width:24em}
+.grant img{height:100%;max-height:1080px;object-fit:cover;object-position:50% 40%}
+
+/* ---------- 5. sell ---------- */
+.sell{background:var(--gold);padding:clamp(70px,8vw,140px) var(--pad);display:grid;grid-template-columns:minmax(0,1.500fr) minmax(0,1fr);gap:30px clamp(30px,6vw,110px);align-items:end}
+.sell h2{font-size:clamp(56px,10.400vw,176px);line-height:.9}
+.sell p{font-size:24px}
+.btn{display:inline-flex;align-items:center;min-height:54px;padding:0 24px;margin-top:22px;background:var(--ink);color:#fff;font-weight:700;font-size:21px;text-decoration:none;border-radius:2px;transition:transform .13s var(--out),background .15s}
+.btn:active{transform:scale(.97)}
+@media (hover:hover){.btn:hover{background:var(--red)}}
+
+/* ---------- 6. the window ---------- */
+.gay{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.150fr);background:var(--tin);align-items:center}
+.gay img{max-height:820px;height:100%;object-position:50% 80%;object-fit:cover}
+.gay .txt{padding:clamp(60px,7vw,120px) var(--pad) clamp(46px,5vw,90px) clamp(26px,5vw,90px)}
+.gay h2{color:var(--red)}
+address{font-style:normal;font-size:25px;margin-top:26px}
+address a{display:inline-block;padding:5px 20px 5px 0;font-weight:700}
+
+/* ---------- 7. the week, as woven neck labels ---------- */
+.week{background:var(--red);color:#fff;padding:clamp(54px,6vw,96px) var(--pad) clamp(70px,7vw,120px);position:relative}
+.week::before{content:"";position:absolute;inset:0;background:url(img/leather.jpg) 0 0/300px;mix-blend-mode:hard-light;opacity:.5}
+.week>*{position:relative}
+.week .now{font:400 clamp(30px,3.600vw,58px)/1.05 var(--head)}
+.week ul{list-style:none;padding:0;margin-top:clamp(34px,4vw,62px);display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:clamp(8px,1vw,16px)}
+.week li{background:repeating-linear-gradient(0deg,rgba(255,255,255,.05) 0 1px,transparent 1px 3px),linear-gradient(100deg,#0d0c0d,#2b282a 40%,#131112);color:var(--gold);padding:18px 8px 17px;text-align:center;box-shadow:0 8px 12px -3px rgba(40,0,4,.7);position:relative}
+.week li::before,.week li::after{content:"";position:absolute;top:7px;bottom:7px;width:0;border-left:3px dashed #f7eccb}
+.week li::before{left:5px}.week li::after{right:5px}
+.week li b{display:block;font:400 clamp(17px,1.500vw,25px)/1.1 var(--head);letter-spacing:-.03em}
+.week li span{display:block;margin-top:7px;font-weight:700;font-size:clamp(15px,1.250vw,20px);line-height:1.15;color:#fff}
+.week li.off{color:#a39d95}.week li.off span{color:#a39d95}
+.week li.today{outline:4px solid #fff}
+.week .reg{margin-top:24px}
+footer{background:var(--ink);color:#d2ccc6;padding:24px var(--pad);font-size:17px}
+
+@media (max-width:860px){
+  .top{left:0;right:0;top:0;padding:13px 16px 30px;background:linear-gradient(rgba(12,6,8,.92) 45%,transparent);font-size:17.500px}.top [data-now]{display:none}.top nav{width:100%;justify-content:space-between}
+  .behind div{left:19%;right:19%;bottom:158px}.behind b{font-size:10vw}.behind p{font-size:18px}
+  #hint{left:50%;top:-40px;translate:-50% 0}#hint::before{right:auto;left:50%;top:100%;margin:0 0 0 -7px;border:7px solid transparent;border-top-color:#fff;border-bottom:0}
+  h2{font-size:12.400vw}
+  .town{display:block}.town .kicks.kicks{display:none}.town img{height:122vw}.town div{padding:0 var(--pad) 56px}.town h2{font-size:9.6vw;margin:-1em 0 0;position:relative;max-width:100%}
+  .stock{display:block}.label{margin:0 var(--pad) 50px}.stock .pic{margin:0}.stock .pic img{height:112vw}.label h2{font-size:10.500vw}
+  .grant{grid-template-columns:minmax(0,1fr)}.grant .txt{padding:62px var(--pad) 44px}.grant img{height:118vw}
+  .sell{grid-template-columns:minmax(0,1fr)}.sell h2{font-size:17vw}
+  .gay{grid-template-columns:minmax(0,1fr)}.gay img{height:120vw;object-position:50% 80%}.gay .txt{padding:50px var(--pad) 54px}
+  .week ul{grid-template-columns:1fr 1fr}.week li:last-child{grid-column:1/3}.week li b{font-size:21px}.week li span{font-size:18px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="jacket" id="jacket">
+  <h1>RARE Garments</h1>
+  <div class="behind"><img src="img/varsity.jpg" width="1350" height="1800" alt="Inside the shop: a green varsity jacket with a gold letter, sailboat shorts and a red, white and blue jacket on a chrome rack"><div><b>Buy, sell, trade</b><p>Vintage and streetwear on Gay Street in Phoenixville. <a href="tel:+16102429300">Call (610) 242-9300</a></p></div></div>
+  <canvas id="coat" aria-hidden="true"></canvas>
+  <div class="top"><span data-now></span><nav aria-label="Contact"><a href="#visit">Hours and address</a><a href="tel:+16102429300">(610) 242-9300</a></nav></div>
+  <div id="pull" role="slider" tabindex="0" aria-orientation="vertical" aria-label="Zipper" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="hint">Pull the zipper down</span></div>
+</section>
+
+<section class="town">
+  <img src="img/jersey.jpg" width="1350" height="1800" alt="A purple Phoenixville number 33 jersey and a black tank hanging under a pressed tin ceiling, above rows of caps" loading="lazy">
+  <img class="kicks" src="img/sneakers.jpg" alt="Sneakers on a black slat wall" loading="lazy">
+  <div><h2>Number 33, Phoenixville</h2><p>Some of it is from right here. The jerseys hang under an old pressed tin ceiling, above a wall of caps.</p></div>
+</section>
+
+<section class="stock">
+  <div class="label"><h2>What it's made of</h2><ul><li>Band and rap tees</li><li>Workwear and denim</li><li>Jerseys and racing jackets</li><li>Sneakers</li><li>Designer</li><li class="wash">1930s to Y2K. Stock changes, so come look.</li></ul></div>
+  <div class="pic"><img src="img/rack.jpg" width="1350" height="1800" alt="A long black pipe rack of jackets, jerseys and shirts below framed portraits" loading="lazy"></div>
+</section>
+
+<section class="grant">
+  <div class="txt"><h2>Grant knows the real ones</h2><p>He owns the shop. Google reviewers say he can tell an authentic piece from a fake. It has 5.0 out of 5 from 24 reviews.</p></div>
+  <img src="img/racing.jpg" width="1350" height="1800" alt="A red leather racing jacket with a white band and sewn patches, on a rack" loading="lazy">
+</section>
+
+<section class="sell">
+  <h2>We're buying daily</h2>
+  <div><p>Got a closet, an attic or one good jacket? Bring it in during open hours, or email to ask.</p><a class="btn" href="mailto:raregrmnts@gmail.com?subject=I%20have%20something%20to%20sell&amp;body=Hi%20Grant%2C%0A%0AWhat%20it%20is%3A%0ASize%20and%20condition%3A%0ASell%20or%20trade%3A%0A">Email the shop</a></div>
+</section>
+
+<section class="gay" id="visit">
+  <img src="img/window.jpg" width="1081" height="1461" alt="The shop window with a white globe and letter R, the words Buy, Sell, Trade, and a yellow dog looking out" loading="lazy">
+  <div class="txt"><h2>Look for the dog in the window</h2><address>32 Gay St<br>Phoenixville, PA 19460<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=RARE+Garments%2C+32+Gay+St%2C+Phoenixville%2C+PA+19460">Get directions</a><a href="https://www.instagram.com/raregrmnts/">@raregrmnts on Instagram</a></address></div>
+</section>
+<section class="week" aria-label="Hours"><p class="now" data-now></p><ul data-hours></ul><p class="reg">Most weeks it's Wednesday to Saturday noon to 7 PM, and Sunday 11 AM to 7 PM.</p></section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official RARE Garments site yet. Photos were posted on Google Maps. The red jacket you unzip is a drawing, not a piece in stock.</p></footer>
+<script>window.HOURS=[[[11,19]],null,null,[[12,19]],'Call for hours','Call for hours',[[12,19]]] /* Sunday first */</script>
+<script src="hours.js"></script>
+<script>
+/* One flat painting of a zipped jacket front, cut down the middle. Each row of it slides outward by how far the zipper is below it. */
+(() => {
+const $ = id => document.getElementById(id), host = $('jacket'), cv = $('coat'), g = cv.getContext('2d'), pull = $('pull'), calm = matchMedia('(prefers-reduced-motion:reduce)').matches, clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const hide = new Image(); let W, H, D, flat, at = 0, want = 0, sway = 0, raf = 0, phone = false, tooth, first = true;
+function paint() {
+  const r = host.getBoundingClientRect(); W = r.width; H = r.height; D = Math.min(2, devicePixelRatio || 1); cv.width = Math.round(W * D); cv.height = Math.round(H * D); phone = W < 861; const cx = W / 2;
+  flat = document.createElement('canvas'); flat.width = cv.width; flat.height = cv.height; const x = flat.getContext('2d'); x.scale(D, D);
+  const grain = a => { x.save(); x.globalCompositeOperation = 'hard-light'; x.globalAlpha = a; const p = x.createPattern(hide, 'repeat'); p.setTransform(new DOMMatrix().scale(phone ? .3 : .42)); x.fillStyle = p; x.fillRect(0, 0, W, H); x.restore(); };
+  x.fillStyle = '#a5131f'; x.fillRect(0, 0, W, H);
+  // chest shape: light from upper left, falling off to the sides
+  let l = x.createLinearGradient(0, 0, W, 0); l.addColorStop(0, 'rgba(24,0,4,.78)'); l.addColorStop(.17, 'rgba(255,90,80,.1)'); l.addColorStop(.32, 'rgba(255,130,110,.26)'); l.addColorStop(.47, 'rgba(60,0,6,.3)'); l.addColorStop(.53, 'rgba(60,0,6,.34)'); l.addColorStop(.68, 'rgba(255,120,100,.2)'); l.addColorStop(.85, 'rgba(40,0,6,.16)'); l.addColorStop(1, 'rgba(24,0,4,.82)'); x.fillStyle = l; x.fillRect(0, 0, W, H);
+  l = x.createLinearGradient(0, 0, 0, H); l.addColorStop(0, 'rgba(20,0,4,.46)'); l.addColorStop(.14, 'rgba(20,0,4,0)'); l.addColorStop(.7, 'rgba(20,0,4,0)'); l.addColorStop(1, 'rgba(20,0,4,.55)'); x.fillStyle = l; x.fillRect(0, 0, W, H);
+  // soft folds
+  for (const s of [-1, 1]) for (let i = 0; i < 4; i++) { const y = H * (.64 + i * .1), a = cx + s * W * .06, b = cx + s * W * .46; for (const [o, c] of [[0, 'rgba(30,0,4,.34)'], [-9, 'rgba(255,140,120,.17)']]) { x.beginPath(); x.moveTo(a, y + 30 + o); x.quadraticCurveTo(cx + s * W * .25, y - 24 + i * 10 + o, b, y - 50 + o); x.lineWidth = 15; x.strokeStyle = c; x.filter = 'blur(9px)'; x.stroke(); x.filter = 'none'; } }
+  const stitch = (path, c = 'rgba(255,214,190,.82)', w = 2) => { x.save(); x.setLineDash([8, 5]); x.lineWidth = w; x.lineCap = 'round'; x.strokeStyle = 'rgba(30,0,4,.6)'; x.translate(0, 1.5); path(); x.stroke(); x.translate(0, -1.5); x.strokeStyle = c; path(); x.stroke(); x.restore(); };
+  const seam = f => { x.save(); x.lineWidth = 7; x.strokeStyle = 'rgba(28,0,4,.62)'; f(); x.stroke(); x.translate(-2, -3); x.lineWidth = 2; x.strokeStyle = 'rgba(255,150,130,.4)'; f(); x.stroke(); x.restore(); };
+  // shoulder and side seams
+  for (const s of [-1, 1]) { const f = d => () => { x.beginPath(); x.moveTo(cx + s * (W * .13 + d), -5); x.bezierCurveTo(cx + s * (W * .2 + d), H * .14, cx + s * (W * .36 + d), H * .19, cx + s * (W * .52 + d), H * .2); }; seam(f(0)); stitch(f(12)); const k = d => () => { x.beginPath(); x.moveTo(cx + s * (W * .4 + d), H * .62); x.quadraticCurveTo(cx + s * (W * .37 + d), H * .84, cx + s * (W * .385 + d), H + 5); }; seam(k(0)); stitch(k(-11)); }
+  // white chest band, piped in black
+  const by = H * (phone ? .27 : .25), bh = phone ? Math.min(H * .23, W * .48) : Math.min(H * .4, W * .245); x.save(); x.shadowColor = 'rgba(30,0,4,.6)'; x.shadowBlur = 12; x.shadowOffsetY = 5; x.fillStyle = '#141112'; x.fillRect(-20, by - 13, W + 40, bh + 26); x.restore(); l = x.createLinearGradient(0, 0, W, 0); l.addColorStop(0, '#77706c'); l.addColorStop(.18, '#ded8d0'); l.addColorStop(.33, '#fbf8f1'); l.addColorStop(.48, '#cfc8c0'); l.addColorStop(.53, '#c9c1b9'); l.addColorStop(.68, '#f7f3ec'); l.addColorStop(.86, '#cfc8c0'); l.addColorStop(1, '#6d6562'); x.fillStyle = l; x.fillRect(0, by, W, bh); grain(.62);
+  for (const y of [by + 9, by + bh - 9]) stitch(() => { x.beginPath(); x.moveTo(0, y); x.lineTo(W, y); }, 'rgba(20,14,14,.6)');
+  // the name, as cut twill letters sewn on: black over gold, two each side of the zipper
+  const gap = phone ? 20 : W * .028, size = bh * .98, tw = (t, px, col, grow) => { x.lineJoin = 'round'; x.lineWidth = grow; x.strokeStyle = x.fillStyle = col; if (grow) x.strokeText(t, px, 0); x.fillText(t, px, 0); };
+  x.save(); x.textBaseline = 'alphabetic'; x.font = `400 ${size}px Graduate`; const m = x.measureText('R'), cap = m.actualBoundingBoxAscent, half = Math.max(x.measureText('RA').width, x.measureText('RE').width) * 1.04, room = cx - gap - (phone ? 14 : W * .05), k = Math.min(room / half, bh * .8 / cap); 
+  for (const [t, s] of [['RA', -1], ['RE', 1]]) { x.save(); const w = x.measureText(t).width; x.translate(s < 0 ? cx - gap - w * k : cx + gap, by + bh / 2 + cap * k / 2); x.scale(k, k); x.shadowColor = 'rgba(20,6,6,.55)'; x.shadowBlur = 9 * D; x.shadowOffsetY = 5 * D; tw(t, 0, '#e3a72b', size * .075); x.shadowColor = 'transparent'; tw(t, 0, '#fff7e4', size * .026); tw(t, 0, '#171314', 0); // twill weave and zigzag edge
+    x.globalCompositeOperation = 'source-atop'; x.setLineDash([size * .012, size * .016]); x.lineWidth = size * .017; x.strokeStyle = 'rgba(231,173,47,.95)'; x.strokeText(t, 0, 0); x.setLineDash([]); x.restore(); }
+  x.restore();
+  // chain-stitched second word
+  x.save(); const gs = phone ? W * .068 : Math.min(W * .038, H * .068), gy = by + bh + gs * 2.05; x.font = `400 ${gs}px Graduate`; x.fillStyle = '#ffd98a'; x.strokeStyle = 'rgba(40,0,4,.75)'; x.lineWidth = gs * .13; x.lineJoin = 'round'; for (const [t, s] of [['GARM', -1], ['ENTS', 1]]) { let u = s < 0 ? cx - gap * 1.1 : cx + gap * 1.1; const c = s < 0 ? [...t].reverse() : [...t]; for (const q of c) { const w = x.measureText(q).width + gs * .16; if (s < 0) u -= w; x.strokeText(q, u, gy + 2); x.fillText(q, u, gy); if (s > 0) u += w; } } x.restore();
+  // round and square patches that carry the shop's own words
+  const patch = (px, py, R, rot, bg, fg, lines, sq) => { x.save(); x.translate(px, py); x.rotate(rot); const shape = q => { x.beginPath(); sq ? x.roundRect(-R * 1.25 + q, -R * .62 + q, R * 2.5 - q * 2, R * 1.24 - q * 2, 7) : x.arc(0, 0, R - q, 0, 7); }; x.shadowColor = 'rgba(20,0,4,.7)'; x.shadowBlur = 9 * D; x.shadowOffsetY = 4 * D; shape(0); x.fillStyle = fg; x.fill(); x.shadowColor = 'transparent'; shape(R * .09); x.fillStyle = bg; x.fill(); x.save(); x.clip(); x.strokeStyle = 'rgba(255,255,255,.1)'; x.lineWidth = 1; for (let i = -R * 2; i < R * 3; i += 3) { x.beginPath(); x.moveTo(i, -R * 1.3); x.lineTo(i - R * .8, R * 1.3); x.stroke(); } x.restore(); shape(R * .045); x.setLineDash([2.5, 2.5]); x.lineWidth = R * .07; x.strokeStyle = 'rgba(0,0,0,.28)'; x.stroke(); x.setLineDash([]); x.fillStyle = fg; x.textAlign = 'center'; x.textBaseline = 'middle'; lines.forEach(([t, z, dy]) => { x.font = `400 ${R * z}px Graduate`; x.fillText(t, 0, R * dy); }); x.restore(); };
+  if (phone) { patch(W * .2, H * .72, 50, -.12, '#0f3f2b', '#ffd98a', [['BUYING', .36, -.18], ['DAILY', .4, .24]]); patch(W * .8, H * .735, 47, .07, '#171314', '#fff7e4', [['32 GAY ST', .37, -.12], ['PHOENIXVILLE', .24, .24]], 1); }
+  else { const R = Math.min(W * .062, H * .1); patch(W * .19, H * .81, R, -.12, '#0f3f2b', '#ffd98a', [['BUYING', .36, -.18], ['DAILY', .4, .24]]); patch(W * .805, H * .8, R * .98, .06, '#171314', '#fff7e4', [['32 GAY ST', .4, -.12], ['PHOENIXVILLE', .255, .25]], 1); }
+  // zipper placket
+  for (const s of [-1, 1]) { x.save(); x.fillStyle = 'rgba(20,0,4,.34)'; x.fillRect(cx + (s < 0 ? -30 : 0), 0, 30, H); x.fillStyle = '#1a1214'; x.fillRect(cx + (s < 0 ? -12 : 0), 0, 12, H); x.restore(); stitch(() => { x.beginPath(); x.moveTo(cx + s * 34, 0); x.lineTo(cx + s * 34, H); }); }
+  tooth = document.createElement('canvas'); tooth.width = 15 * D; tooth.height = 8 * D; const t = tooth.getContext('2d'); t.scale(D, D); l = t.createLinearGradient(0, 0, 0, 7); l.addColorStop(0, '#fff2c0'); l.addColorStop(.4, '#d9a53c'); l.addColorStop(1, '#6d4611'); t.fillStyle = 'rgba(0,0,0,.5)'; t.fillRect(0, 1.5, 14, 6); t.fillStyle = l; t.beginPath(); t.roundRect(0, 0, 13, 6, 2); t.fill();
+}
+/* half width of the opening at height y */
+const Y0 = () => phone ? 96 : 74, tabY = () => Y0() + at * (H - Y0() + 60), side = () => at > .62 ? (at - .62) / .38 : 0;
+const open = y => { const d = tabY() - y; if (d <= 0) return 0; const e = side(), full = W * (phone ? .42 : .335), w = Math.pow(d / H, 1.35) * W * (phone ? .5 : .34) + Math.min(1, d / 40) * 3; return w * (1 - e) + full * e * Math.min(1, .84 + d / H * .2) + Math.sin(y * .02 + sway * 6) * sway * 7; };
+function draw() {
+  g.setTransform(D, 0, 0, D, 0, 0); g.clearRect(0, 0, W, H); const cx = W / 2, ty = tabY(), S = 3, cut = Math.min(H, Math.max(0, ty));
+  if (cut < H) g.drawImage(flat, 0, cut * D, W * D, (H - cut) * D, 0, cut, W, H - cut);
+  // shadow the coat throws on the shop
+  if (cut > 0) { g.save(); g.beginPath(); g.moveTo(cx - open(0) - 40, 0); for (let y = 0; y <= cut; y += 12) g.lineTo(cx - open(y), y); for (let y = cut; y >= 0; y -= 12) g.lineTo(cx + open(y), y); g.lineTo(cx + open(0) + 40, 0); g.clip(); for (const s of [-1, 1]) { g.beginPath(); for (let y = -10; y <= cut + 10; y += 12) g.lineTo(cx + s * open(Math.max(0, y)), y); g.lineWidth = 70; g.strokeStyle = 'rgba(8,2,2,.36)'; g.stroke(); g.lineWidth = 34; g.stroke(); } g.restore(); }
+  for (let y = 0; y < cut; y += S) { const w = open(y), h = Math.min(S, cut - y), hw = cx * D; g.drawImage(flat, 0, y * D, hw, h * D, -w, y, cx, h + .6); g.drawImage(flat, hw, y * D, hw, h * D, cx + w, y, cx, h + .6); }
+  // roll of the open edge
+  for (const s of [-1, 1]) if (cut > 0) { g.beginPath(); for (let y = 0; y <= cut; y += 10) g.lineTo(cx + s * (open(y) + 24), y); g.lineWidth = 16; g.strokeStyle = s < 0 ? 'rgba(255,170,150,.16)' : 'rgba(20,0,4,.3)'; g.stroke(); }
+  // teeth
+  for (let y = 2, i = 0; y < H; y += 8, i++) { const w = open(y); if (w < 1) { g.drawImage(tooth, cx - 8 + (i % 2 ? 1.5 : -1.5), y, 14, 7); continue; } const a = Math.atan2(open(y + 8) - w, 8); for (const s of [-1, 1]) { g.save(); g.translate(cx + s * w, y); g.rotate(-s * a); s < 0 ? g.drawImage(tooth, -9, 0, 14, 7) : g.drawImage(tooth, -5, 0, 14, 7); g.restore(); } }
+  // slider body and a hanging pull
+  const sy = Math.min(ty, H - 118), sx = cx + side() * open(sy); { g.save(); g.translate(sx, sy); g.shadowColor = 'rgba(0,0,0,.65)'; g.shadowBlur = 10; g.shadowOffsetY = 6; let l = g.createLinearGradient(-22, 0, 22, 0); l.addColorStop(0, '#8a5c18'); l.addColorStop(.3, '#ffe9ad'); l.addColorStop(.55, '#cf9630'); l.addColorStop(1, '#6b430d'); g.fillStyle = l; g.beginPath(); g.moveTo(-23, -16); g.quadraticCurveTo(0, -25, 23, -16); g.lineTo(15, 25); g.quadraticCurveTo(0, 31, -15, 25); g.closePath(); g.fill(); g.shadowColor = 'transparent'; g.fillStyle = 'rgba(60,34,4,.6)'; g.fillRect(-4, -10, 8, 26); g.rotate(sway * .5); g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 9; g.shadowOffsetY = 6; g.strokeStyle = l; g.lineWidth = 6; g.beginPath(); g.ellipse(0, 20, 8, 13, 0, 0, 7); g.stroke(); g.fillStyle = '#19191b'; g.beginPath(); g.roundRect(-15, 30, 30, 76, 5); g.fill(); g.shadowColor = 'transparent'; g.strokeStyle = 'rgba(231,173,47,.95)'; g.setLineDash([4, 3]); g.lineWidth = 1.6; g.beginPath(); g.roundRect(-11, 34, 22, 68, 3); g.stroke(); g.setLineDash([]); g.fillStyle = '#ffd98a'; g.font = '400 23px Graduate'; g.textAlign = 'center'; g.fillText('R', 0, 77); g.restore(); }
+  pull.style.top = sy + 'px'; pull.style.left = sx + 'px'; document.querySelector('.behind div').inert = at < .5;
+}
+function tick() { raf = 0; const d = want - at; at = calm ? want : at + d * .2; sway = calm ? 0 : sway * .93 + d * .09; if (Math.abs(d) < .0004 && Math.abs(sway) < .002) { at = want; sway = 0; } draw(); if (at !== want || sway) wake(); }
+const wake = () => { if (!raf) raf = requestAnimationFrame(tick); };
+function set(v) { want = clamp(v, 0, 1); const n = Math.round(want * 100); pull.setAttribute('aria-valuenow', n); pull.setAttribute('aria-valuetext', n > 95 ? 'Open' : n < 4 ? 'Zipped' : n + ' percent open'); wake(); }
+let grab = null; const used = () => $('hint').classList.add('off');
+pull.addEventListener('pointerdown', e => { pull.setPointerCapture(e.pointerId); grab = {y: e.clientY, v: want, m: false}; e.preventDefault(); });
+pull.addEventListener('pointermove', e => { if (!grab) return; if (Math.abs(e.clientY - grab.y) > 5) { grab.m = true; used(); } set(grab.v + (e.clientY - grab.y) / (H - Y0() - 90)); });
+const drop = () => { if (!grab) return; const m = grab.m; grab = null; if (!m) { used(); set(want > .5 ? .13 : 1); } else if (want > .72) set(1); }; pull.addEventListener('pointerup', drop); pull.addEventListener('pointercancel', drop);
+pull.addEventListener('keydown', e => { const s = {ArrowDown: .1, ArrowRight: .1, ArrowUp: -.1, ArrowLeft: -.1, Home: -2, End: 2}[e.key]; if (!s && e.key !== 'Enter' && e.key !== ' ') return; e.preventDefault(); used(); set(s ? want + s : want > .5 ? 0 : 1); });
+Promise.all([new Promise(ok => { hide.onload = ok; hide.src = 'img/leather.jpg'; }), document.fonts.load('80px Graduate', 'RAEGMNTS')]).then(() => { paint(); draw(); let w = W, h = H; new ResizeObserver(() => { const r = host.getBoundingClientRect(); if (Math.abs(r.width - w) > 1 || Math.abs(r.height - h) > 90) { w = r.width; h = r.height; paint(); draw(); } }).observe(host); setTimeout(() => { if (!want) set(.13); }, 500); });
+})();
+</script>
+</body>
+</html>
