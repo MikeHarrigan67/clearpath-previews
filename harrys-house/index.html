@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>harry's HOUSE Gallery | Art, vintage and gifts in Glenside, PA</title>
+<meta name="description" content="Art gallery, vintage and gift shop at 279 N Keswick Ave in Glenside, PA. Couture clothing and local art upstairs, thrift sorted by color in the Rainbow Room downstairs.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+:root{--ink:#1C2430;--deep:#131922;--plum:#4A2A45;--red:#F0402E;--lime:#B7F02A;--violet:#3A2BC4;--amber:#FFC46B;--plaster:#E9DFD6;--out:cubic-bezier(.23,1,.32,1);--pad:clamp(20px,4vw,64px)}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--ink);color:var(--plaster);font:400 18px/1.55 Jost,"Century Gothic",sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+h2{font:400 clamp(44px,6.6vw,104px)/.98 Gloock,Georgia,serif;letter-spacing:-.015em;text-wrap:balance}
+p{max-width:58ch;text-wrap:pretty}
+figcaption{font-size:16px;line-height:1.4;margin-top:12px}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;font-weight:500;font-size:18px;line-height:1.2;text-decoration:none;white-space:nowrap;border-radius:3px;transition:transform .16s var(--out),background-color .2s}
+.btn:active{transform:scale(.97)}
+.btn.red{background:var(--red);color:#16090a}
+.btn.pla{background:var(--plaster);color:var(--ink)}
+.btn.ink{background:var(--ink);color:var(--plaster)}
+.btn.line{box-shadow:inset 0 0 0 1.5px currentColor}
+@media(hover:hover) and (pointer:fine){.btn.red:hover{background:#ff5a48}.btn.pla:hover{background:#fff}.btn.ink:hover{background:#2c384a}.btn.line:hover{background:rgba(233,223,214,.12)}}
+
+/* ---------- hero: the wall, the lamp, the shelf ---------- */
+.hero{position:relative;height:100svh;min-height:640px;max-height:1200px;display:flex;flex-direction:column;overflow:hidden;background:var(--ink);isolation:isolate}
+#lamp{position:absolute;inset:0;width:100%;height:100%;z-index:-1;touch-action:pan-y;cursor:grab;outline-offset:-6px}
+#lamp.hot{cursor:crosshair}#lamp.push{cursor:grabbing}#lamp.pull{cursor:pointer}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;padding:24px var(--pad) 0;pointer-events:none}
+.top p{font-size:19px;line-height:1.35}
+.top a{pointer-events:auto}
+h1{position:relative;margin-top:auto;display:grid;grid-template-columns:1fr clamp(130px,12.5vw,220px) 1fr;align-items:baseline;padding:0 var(--pad);font-weight:400;pointer-events:none;color:var(--plaster);line-height:1;margin-bottom:46px}
+#call2,.where{display:none}
+.ha{font:400 min(13.4vw,25vh)/1 Gloock,Georgia,serif;letter-spacing:-.03em;justify-self:end;padding-bottom:.08em}
+.ho{grid-column:3;font:400 min(10.2vw,19vh)/1 Jost,"Century Gothic",sans-serif;letter-spacing:.075em;justify-self:start}
+.shelf{position:relative;margin-top:6px;background:#10151d;padding:0 var(--pad) 18px;display:grid;grid-template-columns:auto 1fr;gap:0 30px;align-items:center;min-height:112px}
+.shelf:before{content:"";position:absolute;left:0;right:0;top:0;height:14px;background:linear-gradient(#8a5f3c,#6a4427 45%,#3a2415);box-shadow:0 10px 18px rgba(0,0,0,.55)}
+.spools{display:flex;gap:10px;position:absolute;left:var(--pad);top:-52px}
+.spool{width:54px;height:62px;padding:0 4px;display:grid;place-items:end center;transition:transform .22s var(--out)}
+.spool svg{display:block;width:46px;height:56px;overflow:visible}
+.spool{transform-origin:50% 96%}.spool[aria-pressed=true]{transform:scale(1.26)}
+.spool:active{transform:scale(.95)}
+.spool[hidden]{display:none}
+.acts{display:flex;gap:10px;margin-top:26px}
+.how{margin-top:26px;font-size:17px;line-height:1.35;max-width:44ch}
+.how b{font-weight:500;color:var(--amber)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#wind{touch-action:manipulation;user-select:none;-webkit-user-select:none}
+
+/* ---------- front at night ---------- */
+.front{position:relative;background:#0b0d10}
+.front .pic{height:min(98vh,72vw);min-height:560px;overflow:hidden}
+.front img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.front .say{display:grid;grid-template-columns:7fr 5fr;gap:24px 6vw;align-items:end;padding:44px var(--pad) 84px}
+.front .say p{font-size:21px}
+
+/* ---------- upstairs ---------- */
+.up{background:var(--plum);position:relative}
+.up .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,740px);gap:0 clamp(28px,5vw,88px);align-items:stretch}
+.up .txt{padding:96px 0 48px var(--pad);display:flex;flex-direction:column;justify-content:space-between;gap:48px}
+.up ul{list-style:none;padding:0}
+.up li{font:400 clamp(28px,2.9vw,44px)/1.12 Gloock,Georgia,serif;padding:15px 0;border-top:1px solid rgba(233,223,214,.32)}
+.up li:last-child{border-bottom:1px solid rgba(233,223,214,.32)}
+.up .room{width:100%;aspect-ratio:1;object-fit:cover}
+.up .signs{display:grid;grid-template-columns:minmax(0,860px) 1fr;gap:20px 32px;align-items:end;padding:36px var(--pad) 84px}
+.up .signs img{width:100%}
+.up .signs p{font-size:17px;max-width:26ch}
+
+/* ---------- rainbow room ---------- */
+.rain{background:var(--ink);padding:104px 0 0;position:relative}
+.rain .hd{display:grid;grid-template-columns:7fr 5fr;gap:20px 6vw;align-items:end;padding:0 var(--pad)}
+.rain .hd p{font-size:20px}
+#rack{display:block;width:100%;height:clamp(400px,46vw,620px);touch-action:pan-y;cursor:ew-resize;margin-top:30px}
+.bar{display:flex}
+.bar button{flex:1;min-width:0;min-height:62px;font-size:17px;font-weight:500;color:#10151d;padding:0 2px;transition:flex-grow .28s var(--out);background:var(--c)}
+.bar button.lt{color:#fff}
+.bar button[aria-pressed=true]{flex-grow:1.9}
+.bar button:focus-visible{outline:3px solid #fff;outline-offset:-6px}
+.rain .ft{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;padding:28px var(--pad) 88px}
+.rain .ft p{font-size:17px}
+
+/* ---------- made for you ---------- */
+.made{background:var(--plaster);color:var(--ink);position:relative;padding:0 0 112px}
+.made .grid{display:grid;grid-template-rows:auto auto 1fr;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 24px;padding:0 var(--pad)}
+.made .crow{grid-column:1/7;grid-row:1/4;margin-left:calc(var(--pad)*-1)}
+.made .crow img{width:100%}
+.made .crow figcaption{padding-left:var(--pad)}
+.made h2{grid-column:7/13;grid-row:1;padding-top:96px;font-size:clamp(44px,5.6vw,88px)}
+.made .jobs{grid-column:7/12;grid-row:2;padding-top:36px}
+.made dt{font:400 clamp(26px,2.3vw,34px)/1.15 Gloock,Georgia,serif;margin-top:22px}
+.made dd{margin:4px 0 0;font-size:18px}
+.made .ask{grid-column:7/13;grid-row:3;padding-top:34px;display:flex;flex-wrap:wrap;gap:12px;align-self:start}
+.made .lamps{display:grid;grid-template-columns:7fr 5fr;gap:24px;padding:88px var(--pad) 0;align-items:end}
+.made .lamps .a img{width:100%;aspect-ratio:5/4;object-fit:cover;object-position:60% 45%}
+.made .lamps .b img{width:100%;aspect-ratio:1}
+
+/* ---------- show night ---------- */
+.show{background:var(--red);color:#180c10;position:relative}
+.show .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(24px,4vw,64px)}
+.show .big{grid-column:1/3;display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:28px;align-items:start;padding:0 var(--pad) 0 0}
+.show .big img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:50% 40%}
+.show .big figcaption{max-width:24ch;margin:28px 0 0;font-size:18px}
+.show .t{padding:64px 0 100px var(--pad)}
+.show .t p{font-size:20px;margin:26px 0 30px}
+.show .duo{display:grid;grid-template-columns:5fr 6fr;gap:20px;align-items:start;padding:64px var(--pad) 0 0}
+.show .duo figure:first-child{margin-top:-96px}.show .duo figure+figure{margin-top:-330px}
+.show .duo img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.show .duo figure+figure img{aspect-ratio:5/6}
+
+/* ---------- reviews ---------- */
+.rev{padding:120px var(--pad);display:grid;grid-template-columns:3fr 9fr;gap:32px 5vw;align-items:start}
+.rev .n{font:400 clamp(96px,13vw,200px)/.8 Gloock,Georgia,serif;color:var(--amber)}
+.rev .n+p{margin-top:26px;max-width:22ch}
+.rev ul{list-style:none;padding:0}
+.rev li{font:400 clamp(26px,3.1vw,46px)/1.2 Gloock,Georgia,serif;text-wrap:balance}
+.rev li+li{margin-top:.75em}
+.rev small{display:block;font-size:17px;margin-top:34px}
+
+/* ---------- visit: the hours are strung ---------- */
+.visit{background:var(--violet);position:relative;padding:96px 0 104px}
+.visit .hd{padding:0 var(--pad);display:grid;grid-template-columns:7fr 5fr;gap:24px 6vw;align-items:end}
+.visit h2 a{text-decoration:none}
+.visit .hd p{font-size:21px}
+.visit .hd p b{font-weight:500;color:var(--amber)}
+.board{position:relative;margin:56px var(--pad) 0;display:grid;grid-template-columns:minmax(300px,430px) 1fr;--row:62px}
+.board ul{list-style:none;padding:0;margin:0}
+.board li{height:var(--row);display:flex;align-items:center;justify-content:space-between;gap:16px;padding-right:26px;font-size:21px;line-height:1.15}
+.board li b{font-weight:400}
+.board li.today b{font-weight:500;color:var(--amber)}
+.board li.today b:after{content:", today"}
+.board li.off{color:#c9c2ee}
+.board svg{width:100%;height:calc(var(--row)*7);display:block;overflow:visible}
+.board text{font:400 18px Jost,sans-serif;fill:var(--plaster)}
+.visit .do{display:flex;flex-wrap:wrap;gap:12px;padding:52px var(--pad) 0;align-items:center}
+footer{background:var(--deep);padding:28px var(--pad) 34px;font-size:16px}
+footer p{max-width:none}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.5;mix-blend-mode:soft-light;z-index:0}
+.grain~*{position:relative}
+
+@media(max-width:1100px) and (min-width:821px){.how{max-width:36ch}}
+@media(max-width:820px){
+ body{font-size:17px}
+ .hero{height:auto;min-height:100svh;max-height:none}
+ .top{padding-top:14px;justify-content:center}
+ .top p{display:none}.top .btn{display:none}
+ h1{display:block;text-align:center;margin-top:calc(min(102vw,48svh));padding:0 10px}
+ .ha,.ho{justify-self:stretch}
+ .ha{display:block;font-size:min(29vw,17.2svh);line-height:.9;padding:0}
+ .ho{display:block;text-align:left;font-size:min(12vw,7.2svh);line-height:1;letter-spacing:.15em;margin:0 0 0 7.4vw}
+ .shelf{display:flex;flex-direction:column;align-items:stretch;margin-top:58px;padding-bottom:16px}
+ .spools{position:relative;left:0;top:0;justify-content:space-between;margin-top:-52px;gap:0}
+ .spool{width:50px;padding:0 2px}
+ .acts{margin-top:10px;display:grid;grid-template-columns:1fr 1fr}.acts .btn{padding:8px 10px}
+ h1{margin-bottom:0}.acts #call2{display:inline-flex;grid-column:1/3;order:-1}
+ .where{display:block;margin-top:26px;font-size:18px;line-height:1.3}
+ .how{margin-top:12px;min-height:22px;font-size:16px}
+ .front .pic{height:auto;min-height:0}.front img{aspect-ratio:1/1;object-position:36% 50%}
+ .front .say,.rain .hd,.visit .hd,.rev{grid-template-columns:1fr}
+ .front .say{padding:32px var(--pad) 60px}.front .say p,.rain .hd p,.visit .hd p,.show .t p{font-size:18px}
+ .up .in{display:flex;flex-direction:column-reverse;gap:0}
+ .up .txt{padding:36px var(--pad) 12px;gap:28px}
+ .up .signs{grid-template-columns:1fr;padding:28px 0 56px}.up .signs p{padding:0 var(--pad);max-width:none}
+ .rain{padding-top:68px}
+ .bar{display:grid;grid-template-columns:repeat(4,1fr)}.bar button{min-height:54px}
+ .rain .ft{padding-bottom:64px}
+ .made{padding-bottom:68px}
+ .made .grid{display:block}.made .crow{margin-right:calc(var(--pad)*-1)}
+ .made .crow img{aspect-ratio:1;object-fit:cover;object-position:50% 100%}
+ .made h2{padding-top:44px}.made .jobs{padding-top:14px}
+ .made .lamps{grid-template-columns:1fr;padding:56px 0 0;gap:32px}
+ .made .lamps .b{margin-left:18vw}.made .lamps .a figcaption{padding:0 var(--pad)}.made .lamps .b figcaption{padding-right:var(--pad)}
+ .show .in{display:block}.show .big{display:block;padding:0}.show .big figcaption{margin:0;padding:14px var(--pad) 0;max-width:none}
+ .show .big img{aspect-ratio:5/4}
+ .show .t{padding:44px var(--pad) 40px}
+ .show .duo{padding:0 var(--pad) 60px;gap:14px}.show .duo figure:first-child,.show .duo figure+figure{margin-top:0}
+ .rev{padding:76px var(--pad)}
+ .visit{padding:72px 0}
+ .board{--row:64px;grid-template-columns:182px 1fr;margin-top:40px}
+ .board li{flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;font-size:19px;padding-right:12px}
+ .board li span{font-size:17px}
+ .visit .do .btn{width:100%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.spool,.bar button{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero" id="top" aria-label="harry's HOUSE Gallery">
+  <canvas id="lamp" tabindex="0" role="application" aria-label="String-art lamp. Press Enter to wind the next thread, L to switch the light, left and right arrows to push the lamp."></canvas>
+  <div class="top"><p>Art gallery, vintage and gift shop<br>279 N Keswick Ave, Glenside, PA</p><a class="btn red" href="tel:+12159145367">Call (215) 914-5367</a></div>
+  <h1><span class="ha">harry's</span> <span class="ho">HOUSE</span></h1>
+  <div class="shelf">
+    <div class="spools" role="group" aria-label="Thread color"></div>
+    <p class="where">Art, vintage and gifts in Glenside, PA</p>
+    <div class="acts"><a class="btn red" id="call2" href="tel:+12159145367">Call (215) 914-5367</a><button class="btn pla" id="wind">Wind a thread</button><button class="btn line" id="light" aria-pressed="false">Light it up</button></div>
+    <p class="how" id="how">Drag from notch to notch to string your own. Push the lamp to swing the shadows.</p>
+    <span class="sr" aria-live="polite" id="live"></span>
+  </div>
+</section>
+
+<section class="front" aria-labelledby="f">
+  <div class="pic"><img data-m="parallax" src="img/night.jpg" width="1600" height="1140" loading="lazy" alt="The front of harry's HOUSE at night: string lights in the windows, a rack of shirts on the sidewalk, the door open and a chalkboard reading Open, good finds"></div>
+  <div class="say"><h2 id="f">Look for the string lights and the open door</h2><p>The windows say it plainly: Local Art, Up-Styled Clothes, Vintage. Inside there are two floors, and they are nothing alike.</p></div>
+</section>
+
+<section class="up" aria-labelledby="u">
+  <div class="in">
+    <div class="txt"><h2 id="u">Upstairs is one packed living room</h2>
+      <ul><li>Couture clothing</li><li>Art on every wall</li><li>Hand-painted signs</li><li>A seat while you look</li></ul></div>
+    <img class="room" src="img/room.jpg" width="740" height="740" loading="lazy" alt="Dark blue room with a red brocade armchair, a full clothes rack, a cowboy boot, a leather bag and shelves of old bottles">
+  </div>
+  <div class="signs"><img src="img/signs.jpg" width="860" height="178" loading="lazy" alt="Hand-painted wooden signs on a leopard rug: Just Married, The Coolest Cat, Wild Women"><p>Hand-painted signs, stacked on the leopard rug.</p></div>
+</section>
+
+<section class="rain" aria-labelledby="r">
+  <div class="hd"><h2 id="r">Downstairs, thrift is sorted by color</h2><p>That is the Rainbow Room. Start with the color you came for, then look for your size. Run along the rail to flip through it.</p></div>
+  <canvas id="rack" role="img" aria-label="Drawing of a clothes rail sorted by color. Use the color buttons below to move along it."></canvas>
+  <div class="bar" role="group" aria-label="Go to a color on the rail"></div>
+  <div class="ft"><button class="btn pla" id="send">Wind the lamp in red</button><p>This rail is a drawing. Come down the stairs for the real one.</p></div>
+</section>
+
+<section class="made" aria-labelledby="m">
+  <div class="grid">
+    <figure class="crow"><img src="img/crow.jpg" width="950" height="1220" loading="lazy" alt="Painting of a crow in profile against a pale grey sky"><figcaption>Crow, painted on canvas.</figcaption></figure>
+    <h2 id="m">Have it made, or have the room painted</h2>
+    <dl class="jobs"><dt>Custom art</dt><dd>Bring the subject, the size and the wall it is going on.</dd><dt>Color consultations</dt><dd>For when you have nine sample cards taped up and no answer.</dd><dt>House painting</dt><dd>Once the color is settled, ask about getting it on the walls.</dd></dl>
+    <div class="ask"><a class="btn ink" href="mailto:harryshousegallery@gmail.com?subject=A%20question%20about%20custom%20work">Email about a project</a></div>
+  </div>
+  <div class="lamps">
+    <figure class="a" data-m="reveal"><img src="img/lamp.jpg" width="1500" height="1500" loading="lazy" alt="A lit string-art lamp: blue notched panels wound with red thread, throwing a web of shadows on the wall"></figure>
+    <figure class="b"><img src="img/kites.jpg" width="1300" height="1300" loading="lazy" alt="Small string-art kites in blue, lime and clear plastic hanging from hooks"><figcaption>String art in two sizes. The lamp is the one you were winding at the top of this page.</figcaption></figure>
+  </div>
+</section>
+
+<section class="show" aria-labelledby="s">
+  <div class="in">
+    <figure class="big"><img src="img/players.jpg" width="1400" height="1120" loading="lazy" alt="Two guitarists playing on the sidewalk in front of the shop's open door"><figcaption>Two guitars on the sidewalk, right outside the door.</figcaption></figure>
+    <div class="t"><h2 id="s">Meet here before the Keswick show</h2><p>You can see the Keswick Theatre's backstage door from the shop. There is live music here too, and you can rent tables and space before a show.</p><a class="btn ink" href="tel:+12159145367">Call to rent a table</a></div>
+    <div class="duo"><figure><img src="img/band.jpg" width="540" height="771" loading="lazy" alt="A drummer, a trumpeter and a guitarist playing inside beside a rainbow tree"><figcaption>Drum, trumpet, guitar, rainbow tree.</figcaption></figure><figure><img src="img/tables.jpg" width="825" height="960" loading="lazy" alt="A weathered wood table and bench outside the door numbered 279"><figcaption>A table by the door at 279.</figcaption></figure></div>
+  </div>
+</section>
+
+<section class="rev" aria-label="Reviews">
+  <div><p class="n">4.9</p><p>on Google, from 30 reviews</p></div>
+  <div><ul><li>Sharisma, the artist who hosts, is the heart of the place.</li><li>The Rainbow Room downstairs is thrift sorted by color.</li><li>You get a view of the Keswick Theatre's backstage door.</li></ul><small>Google reviews, paraphrased</small></div>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="v">
+  <div class="hd"><h2 id="v">279 N Keswick Ave, Glenside</h2><p><b data-now></b><br>Thursday and Friday hours may change, so call before you drive over.</p></div>
+  <div class="board"><ul data-hours></ul><svg id="fan" aria-hidden="true"></svg></div>
+  <div class="do"><a class="btn red" href="https://www.google.com/maps/dir/?api=1&amp;destination=harry%27s+HOUSE+Gallery%2C+279+N+Keswick+Ave%2C+Glenside%2C+PA+19038">Get directions</a><a class="btn pla" href="tel:+12159145367">Call (215) 914-5367</a><a class="btn line" href="mailto:harryshousegallery@gmail.com">harryshousegallery@gmail.com</a></div>
+</section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official harry's HOUSE site yet. Photos were posted on Google Maps.</p></footer>
+
+<script>window.HOURS=[null,null,null,[[12,19]],'Call for hours','Call for hours',[[12,19]]]</script>
+<script src="hours.js"></script>
+<script>
+(function(){
+'use strict';
+var RM=matchMedia('(prefers-reduced-motion:reduce)').matches, $=function(s){return document.querySelector(s)}, TAU=Math.PI*2;
+function hex(h){return [parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)]}
+function mix(a,b,t){return [a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,a[2]+(b[2]-a[2])*t]}
+function css(c,a){return 'rgba('+(c[0]|0)+','+(c[1]|0)+','+(c[2]|0)+','+(a==null?1:a)+')'}
+function clamp(x,a,b){return x<a?a:x>b?b:x}
+var seed=7;function rnd(){seed=(seed*16807)%2147483647;return seed/2147483647}
+
+/* ================= THE LAMP =================
+   Four notched panels round a bulb, in real 3D (unit = half the lamp's width, bulb at 0,0,0).
+   Every thread is wound on all four sides. Shadows are each point pushed along its ray from the bulb to the wall. */
+var cv=$('#lamp'),cx=cv.getContext('2d'),hero=$('.hero'),LC=document.createElement('canvas'),lc=LC.getContext('2d'),wall=document.createElement('canvas');
+var W,H,DPR,R,BX,BY,WALL=-1.55,F=7,HANG=2.3,LS=.45,small;
+var P={top:[.2,-.67],cor:[1,-.29],cor2:[.985,-.2],tip:[.17,1.22],inn:[.155,1.18]};
+var OUT=[[.2,-.67],[.27,-.69],[1,-.29],[.985,-.2],[.2,1.2],[.165,1.22],[.155,1.16],[.15,-.62]];
+var NT=[],i;for(i=0;i<10;i++){var u=i/9;NT.push([.31+.63*u-.017,-.668+.345*u+.031])}for(i=0;i<20;i++){u=i/19;NT.push([.957-.704*u-.031,-.15+1.255*u-.017])}
+var N=NT.length;
+var th=.05,vth=0,ph=0,vph=0,yaw=-.2,vyaw=0,YR=-.27,L=0,Lt=.62,flick=0,full=false,ch=0,vch=0,pull=0,pullT=0;
+var threads=[],color=hex('#F0402E'),front=[],hover=null,drag=null,t0=0,now=0;
+
+/* winding order: each family of straight lines makes its own curve */
+var plan=[];(function(){var s;
+ for(s=0;s<20;s++)plan.push([10+s,29-s,0]);                 // bow between the middle panel and the long side
+ for(s=0;s<20;s++)plan.push([s,29-s,0]);                    // the same bow, higher up
+ for(s=0;s<10;s++)plan.push([19-s,s,3]);                    // amber curve under the shoulder
+ for(s=0;s<10;s++)plan.push([9-s,s,null]);
+ for(s=0;s<15;s++)plan.push([s*2,14+s,null]);
+ for(s=0;s<10;s++)plan.push([29-s*2,s,null]);
+ for(s=0;s<15;s++)plan.push([29-s,10+s,null]);
+ for(s=0;s<10;s++)plan.push([s,19-s,null]);
+ for(s=0;s<10;s++)plan.push([20+s,9-s,null]);
+})();
+var COL=[['Red','#F0402E'],['Lime','#B7F02A'],['Violet','#5B48F2'],['Amber','#FFB648'],['Plaster','#E9DFD6']],START=50,MAX=plan.length+30,step=0;
+function add(e,o,c,quiet){threads.push({e:e,o:o,c:c,g:quiet||RM?1:0,a:0,p:rnd()*6});if(threads.length>MAX)threads.splice(START,1)}
+function seedLamp(){threads=[];for(step=0;step<START;step++){var q=plan[step];add(q[0],q[1],hex(COL[q[2]||0][1]),true)}}
+seedLamp();
+
+var s1,c1,s2,c2;
+function T(x,y,z){ // swing about the ceiling hook
+  y+=HANG;var x2=x*c1+y*s1,y2=y*c1-x*s1,z2=z*c2-y2*s2;y2=z*s2+y2*c2;return [x2,y2-HANG,z2]}
+function fin(k,r,y,off){var a=k*Math.PI/2+yaw,s=Math.sin(a),c=Math.cos(a);off=off||0;return T(r*s+off*c,y,r*c-off*s)}
+function S(p){var q=F/(F-p[2]);return [BX+p[0]*q*R,BY+(p[1]+p[2]*.07)*q*R]}
+var B,Bs;
+function shadow(p){var dz=p[2]-B[2];if(dz>-.045)dz=-.045;var t=(WALL-B[2])/dz;return S([B[0]+(p[0]-B[0])*t,B[1]+(p[1]-B[1])*t,WALL]).concat(t)}
+function clipSeg(a,b){var e=B[2]-.05,A=a[2]<e,C=b[2]<e;if(!A&&!C)return null;if(A&&C)return [a,b];var t=(e-a[2])/(b[2]-a[2]),m=[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,e];return A?[a,m]:[m,b]}
+
+function size(){
+  var r=hero.getBoundingClientRect();W=r.width;H=r.height;small=W<=820;DPR=Math.max(1,Math.min(devicePixelRatio||1,small?2:1.75)*(QS||1));LS=QS<1?.34:.45;
+  cv.width=W*DPR;cv.height=H*DPR;
+  var nt=$('h1').getBoundingClientRect().top-r.top;
+  if(small){R=Math.min(W*.4,(nt-54)/2.08);BY=34+R*.7;BX=W/2}
+  else{var foot=$('.shelf').getBoundingClientRect().top-r.top;R=Math.min((foot-60)/2.72,W*.19);BY=58+R*.7;BX=W/2}
+  LC.width=W*LS;LC.height=H*LS;
+  // painted wall: roller nap, faint laps, a few filled holes
+  var w=wall.width=Math.ceil(W),h=wall.height=Math.ceil(H),g=wall.getContext('2d');seed=11;
+  g.clearRect(0,0,w,h);var n=document.createElement('canvas');n.width=n.height=220;var q=n.getContext('2d'),d=q.createImageData(220,220);
+  for(var i=0;i<d.data.length;i+=4){var v=rnd();d.data[i]=d.data[i+1]=d.data[i+2]=v>.5?255:0;d.data[i+3]=Math.abs(v-.5)*22}
+  q.putImageData(d,0,0);g.fillStyle=g.createPattern(n,'repeat');g.fillRect(0,0,w,h);
+  g.save();g.scale(2.7,3.4);g.globalAlpha=.8;g.fillRect(0,0,w,h);g.restore();
+  for(i=0;i<w;i+=70+rnd()*90){var lap=g.createLinearGradient(i,0,i+46,0);lap.addColorStop(0,'rgba(0,0,0,0)');lap.addColorStop(.5,rnd()>.5?'rgba(0,0,0,.05)':'rgba(255,255,255,.018)');lap.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=lap;g.fillRect(i,0,46,h)}
+  for(i=0;i<7;i++){var x=rnd()*w,y=rnd()*h*.7;g.fillStyle='rgba(0,0,0,.35)';g.beginPath();g.arc(x,y,1.6,0,TAU);g.fill();g.fillStyle='rgba(255,255,255,.14)';g.beginPath();g.arc(x+1,y+1.2,1,0,TAU);g.fill()}
+}
+
+function taper(g,a,b,wa,wb){var dx=b[0]-a[0],dy=b[1]-a[1],l=Math.hypot(dx,dy)||1;dx/=l;dy/=l;g.beginPath();g.moveTo(a[0]-dy*wa,a[1]+dx*wa);g.lineTo(b[0]-dy*wb,b[1]+dx*wb);g.lineTo(b[0]+dy*wb,b[1]-dx*wb);g.lineTo(a[0]+dy*wa,a[1]-dx*wa);g.fill()}
+function hull(p){p.sort(function(a,b){return a[0]-b[0]||a[1]-b[1]});function half(p){var h=[];p.forEach(function(q){while(h.length>1){var a=h[h.length-2],b=h[h.length-1];if((b[0]-a[0])*(q[1]-a[1])-(b[1]-a[1])*(q[0]-a[0])<=0)h.pop();else break}h.push(q)});h.pop();return h}return half(p).concat(half(p.slice().reverse()))}
+function poly(g,p){g.beginPath();p.forEach(function(q,i){i?g.lineTo(q[0],q[1]):g.moveTo(q[0],q[1])});g.closePath()}
+
+function drawLight(lv){
+  var g=lc;g.setTransform(1,0,0,1,0,0);g.globalCompositeOperation='source-over';g.clearRect(0,0,LC.width,LC.height);g.setTransform(LS,0,0,LS,0,0);
+  var f=S([B[0],B[1],WALL]),D=-WALL*R,gr=g.createRadialGradient(f[0],f[1],0,f[0],f[1],D*3.6),i;
+  for(i=0;i<=12;i++){var d=i/12*3.6,I=Math.pow(1/(1+d*d*.55),1.35),c=mix([98,48,78],[236,184,146],Math.pow(I,.8));gr.addColorStop(i/12,css(c,clamp(I*1.1-.03,0,1)))}
+  g.fillStyle=gr;g.fillRect(0,0,W,H);
+  g.globalCompositeOperation='destination-out';
+  // panels: clip each to the wall side of the bulb, then project both faces
+  for(var k=0;k<4;k++){
+    var pts=[],side;
+    for(side=-1;side<2;side+=2){var pr=OUT.map(function(o){return fin(k,o[0],o[1],side*.022)});
+      pr.forEach(function(a,i){var q=clipSeg(a,pr[(i+1)%pr.length]);if(q){pts.push(shadow(q[0]),shadow(q[1]))}})}
+    if(pts.length<3)continue;var hl=hull(pts);poly(g,hl);g.fillStyle='rgba(0,0,0,.62)';g.fill();g.strokeStyle='rgba(0,0,0,.16)';g.lineJoin='round';g.lineWidth=7;g.stroke();g.lineWidth=16;g.stroke();
+  }
+  // bottom plate and cap: soft pools below and above
+  [[.72,.27],[-.56,.2]].forEach(function(d){var p=[],a;for(a=0;a<16;a++){var q=T(d[1]*Math.cos(a/16*TAU),d[0],d[1]*Math.sin(a/16*TAU));if(q[2]<B[2]-.05)p.push(shadow(q))}if(p.length>2){poly(g,hull(p));g.fillStyle='rgba(0,0,0,.4)';g.fill();g.lineWidth=18;g.strokeStyle='rgba(0,0,0,.14)';g.stroke()}});
+  // threads
+  threads.forEach(function(t){for(var k=0;k<4;k++){
+    var e=k&2?2:0,o=k&1?1:3,a=fin(e,NT[t.e][0],NT[t.e][1]),b=fin(o,NT[t.o][0],NT[t.o][1]);
+    if(t.g<1)b=[a[0]+(b[0]-a[0])*t.g,a[1]+(b[1]-a[1])*t.g,a[2]+(b[2]-a[2])*t.g];
+    var q=clipSeg(a,b);if(!q)continue;var A=shadow(q[0]),C=shadow(q[1]),m=Math.min(A[2],C[2]),wa=.0036*R*Math.min(A[2],7),wb=.0036*R*Math.min(C[2],7);
+    if(t.a>.002){var v=Math.cos(now*46+t.p)*t.a*R*m,dx=C[0]-A[0],dy=C[1]-A[1],l=Math.hypot(dx,dy)||1,M=[(A[0]+C[0])/2-dy/l*v,(A[1]+C[1])/2+dx/l*v];
+      g.lineWidth=(wa+wb);g.strokeStyle='rgba(0,0,0,.4)';g.beginPath();g.moveTo(A[0],A[1]);g.quadraticCurveTo(M[0]*2-(A[0]+C[0])/2,M[1]*2-(A[1]+C[1])/2,C[0],C[1]);g.stroke();continue}
+    g.fillStyle='rgba(0,0,0,.13)';taper(g,A,C,wa*2.3,wb*2.3);g.fillStyle='rgba(0,0,0,.42)';taper(g,A,C,wa*.85,wb*.85);
+  }});
+}
+
+var WARM=[255,232,168];
+function lit(c,p){var d=Math.hypot(p[0]-B[0],p[1]-B[1],p[2]-B[2]),f=Math.exp(-d*1.9);
+  var base=mix([c[0]*.34+6,c[1]*.34+8,c[2]*.38+16],c,clamp(L*(1.35+f*.9),0,1));return mix(base,WARM,clamp(Math.pow(f,1.7)*L*1.25,0,.85))}
+function drawThread(t,k){
+  var e=k&2?2:0,o=k&1?1:3,a=fin(e,NT[t.e][0],NT[t.e][1]),b=fin(o,NT[t.o][0],NT[t.o][1]);
+  if(t.g<1)b=[a[0]+(b[0]-a[0])*t.g,a[1]+(b[1]-a[1])*t.g,a[2]+(b[2]-a[2])*t.g];
+  var A=S(a),C=S(b),g=cx,gr=g.createLinearGradient(A[0],A[1],C[0],C[1]),j,back=k&2;
+  var ns=back?2:4;for(j=0;j<=ns;j++){var u=j/ns,p=[a[0]+(b[0]-a[0])*u,a[1]+(b[1]-a[1])*u,a[2]+(b[2]-a[2])*u],c=lit(t.c,p);gr.addColorStop(u,css(back?mix(c,[40,18,40],.28):c))}
+  var mx=(A[0]+C[0])/2,my=(A[1]+C[1])/2;
+  if(t.a>.002){var dx=C[0]-A[0],dy=C[1]-A[1],l=Math.hypot(dx,dy)||1,v=2*Math.cos(now*46+t.p)*t.a*R;mx-=dy/l*v;my+=dx/l*v}
+  var w=clamp(R/210,.8,1.35);
+  if(!back){g.strokeStyle='rgba(20,4,14,.34)';g.lineWidth=2.3*w;g.beginPath();g.moveTo(A[0],A[1]+1.1);g.quadraticCurveTo(mx,my+1.1,C[0],C[1]+1.1);g.stroke();front.push([A,C,t])}
+  g.strokeStyle=gr;g.lineWidth=(back?1.05:1.35)*w;g.beginPath();g.moveTo(A[0],A[1]);g.quadraticCurveTo(mx,my,C[0],C[1]);g.stroke();
+}
+function drawFin(k){
+  var g=cx,tk=.024,a=k*Math.PI/2+yaw,near=Math.cos(a+Math.PI/2)>0?1:-1; // which face looks at us
+  var f1=OUT.map(function(o){return S(fin(k,o[0],o[1],-near*tk))}),f2=OUT.map(function(o){return S(fin(k,o[0],o[1],near*tk))}),n=OUT.length,i;
+  var glow=g.createRadialGradient(Bs[0],Bs[1],R*.08,Bs[0],Bs[1],R*1.15);
+  glow.addColorStop(0,css(mix([30,32,78],[196,160,226],L)));glow.addColorStop(.35,css(mix([27,28,72],[112,84,190],L)));glow.addColorStop(.75,css(mix([24,25,62],[52,42,130],L)));glow.addColorStop(1,css(mix([20,21,52],[32,28,88],L)));
+  // edge strip
+  for(i=0;i<n;i++){var j=(i+1)%n;g.beginPath();g.moveTo(f1[i][0],f1[i][1]);g.lineTo(f1[j][0],f1[j][1]);g.lineTo(f2[j][0],f2[j][1]);g.lineTo(f2[i][0],f2[i][1]);g.closePath();
+    g.fillStyle=css(mix(i<2?[62,66,128]:[34,37,86],i<2?[92,86,176]:[40,38,106],L));g.fill();g.strokeStyle=g.fillStyle;g.lineWidth=.6;g.stroke()}
+  if(k!==0&&k!==2||Math.abs(Math.sin(a))>.1){
+    g.beginPath();f2.forEach(function(q,i){i?g.lineTo(q[0],q[1]):g.moveTo(q[0],q[1])});g.closePath();
+    var hp=[];for(i=0;i<28;i++){var an=i/28*TAU;hp.push(S(fin(k,.57+.185*Math.cos(an),-.06+.185*Math.sin(an),near*tk)))}
+    hp.forEach(function(q,i){i?g.lineTo(q[0],q[1]):g.moveTo(q[0],q[1])});g.closePath();g.fillStyle=glow;g.fill('evenodd');
+    // cut edge of the hole catches the bulb
+    g.beginPath();hp.forEach(function(q,i){i?g.lineTo(q[0],q[1]):g.moveTo(q[0],q[1])});g.closePath();g.strokeStyle=css(mix([44,46,100],[222,190,220],L),.75);g.lineWidth=1.3;g.stroke();
+    g.beginPath();g.moveTo(f2[6][0],f2[6][1]);g.lineTo(f2[7][0],f2[7][1]);g.strokeStyle=css(mix([50,52,110],[255,226,226],L),.9);g.lineWidth=1.6;g.stroke();
+  }
+  // saw-cut notches
+  for(i=0;i<N;i++){var q=NT[i],up=i<10,ox=up?.018:.032,oy=up?-.032:.018,p1=S(fin(k,q[0],q[1],near*tk)),p2=S(fin(k,q[0]+ox,q[1]+oy,near*tk)),p3=S(fin(k,q[0]+ox,q[1]+oy,-near*tk));
+    g.strokeStyle=L>.5?'rgba(12,8,34,.85)':'rgba(6,6,20,.8)';g.lineWidth=1.5;g.beginPath();g.moveTo(p1[0],p1[1]);g.lineTo(p2[0],p2[1]);g.lineTo(p3[0],p3[1]);g.stroke()}
+}
+function disc(y,r,c1,c2){var g=cx,p=[],i;for(i=0;i<36;i++)p.push(S(T(r*Math.cos(i/36*TAU),y,r*Math.sin(i/36*TAU))));
+  g.save();g.translate(0,R*.022);poly(g,p);g.fillStyle=css(mix([18,20,48],[58,50,120],L));g.fill();g.restore();poly(g,p);var a=S(T(0,y,0)),gr=g.createRadialGradient(a[0],a[1],0,a[0],a[1],r*R);gr.addColorStop(0,css(mix([40,42,86],c1,L)));gr.addColorStop(1,css(mix([28,30,66],c2,L)));g.fillStyle=gr;g.fill()}
+var bead=[0,0];
+function chain(){var g=cx,a=S(T(.0,.74,.1)),len=(small?.62:.72)*R+pull*R*.12,an=ch,i,n=Math.round(len/5),bx=a[0]+Math.sin(an)*len,by=a[1]+Math.cos(an)*len;bead=[bx,by];
+  for(i=0;i<=n;i++){var u=i/n,x=a[0]+Math.sin(an*u*1.02)*len*u,y=a[1]+Math.cos(an*u)*len*u;g.fillStyle=i%2?'#8d6a35':'#d9b36a';g.beginPath();g.arc(x,y,1.5,0,TAU);g.fill()}
+  var r=small?7:9,gr=g.createRadialGradient(bx-r*.3,by-r*.4,1,bx,by+r*.3,r*1.5);gr.addColorStop(0,'#fff0c4');gr.addColorStop(.35,'#d9a94f');gr.addColorStop(1,'#5a3a14');g.fillStyle=gr;g.beginPath();g.moveTo(bx-2,by-r-4);g.quadraticCurveTo(bx-r,by,bx-r*.85,by+r*.6);g.quadraticCurveTo(bx,by+r*1.6,bx+r*.85,by+r*.6);g.quadraticCurveTo(bx+r,by,bx+2,by-r-4);g.fill()}
+function draw(){
+  s1=Math.sin(th);c1=Math.cos(th);s2=Math.sin(ph);c2=Math.cos(ph);B=T(0,0,0);Bs=S(B);
+  var g=cx,i;g.setTransform(DPR,0,0,DPR,0,0);g.globalCompositeOperation='source-over';g.globalAlpha=1;
+  var bg=g.createLinearGradient(0,0,0,H);bg.addColorStop(0,'#1C2430');bg.addColorStop(1,'#171e29');g.fillStyle=bg;g.fillRect(0,0,W,H);
+  var lv=clamp(L*(1-flick),0,1);if(lv>.01){drawLight();g.globalAlpha=lv;g.imageSmoothingQuality='high';g.drawImage(LC,0,0,W,H);g.globalAlpha=1}
+  g.drawImage(wall,0,0,W,H);
+  var sv=L;L=lv;
+  front=[];g.lineCap='round';g.lineJoin='round';
+  // cord
+  var a=S(T(0,-.55,0)),c=S(T(0,-HANG-.6,0));g.strokeStyle='#0b0d12';g.lineWidth=4;g.beginPath();g.moveTo(c[0],c[1]);g.lineTo(a[0],a[1]);g.stroke();g.strokeStyle='rgba(255,220,190,.16)';g.lineWidth=1;g.beginPath();g.moveTo(c[0]+1.2,c[1]);g.lineTo(a[0]+1.2,a[1]);g.stroke();
+  threads.forEach(function(t){drawThread(t,2);drawThread(t,3)});
+  drawFin(2);disc(-.56,.2,[190,150,200],[90,70,150]);drawFin(3);drawFin(1);disc(.72,.27,[238,226,250],[120,104,200]);
+  // socket and bulb
+  var s=S(T(0,-.52,0)),e=S(T(0,-.2,0));g.strokeStyle='#16181f';g.lineWidth=R*.13;g.lineCap='butt';g.beginPath();g.moveTo(s[0],s[1]);g.lineTo(e[0],e[1]);g.stroke();g.strokeStyle='rgba(255,220,190,.22)';g.lineWidth=R*.02;g.beginPath();g.moveTo(s[0]+R*.03,s[1]);g.lineTo(e[0]+R*.03,e[1]);g.stroke();
+  var bl=g.createRadialGradient(Bs[0],Bs[1]-R*.02,0,Bs[0],Bs[1],R*.15);bl.addColorStop(0,css(mix([92,98,112],[255,255,246],L)));bl.addColorStop(.7,css(mix([70,76,92],[255,247,206],L)));bl.addColorStop(1,css(mix([50,56,74],[255,214,130],L)));
+  g.fillStyle=bl;g.beginPath();g.moveTo(Bs[0]-R*.055,Bs[1]-R*.21);g.bezierCurveTo(Bs[0]-R*.06,Bs[1]-R*.12,Bs[0]-R*.135,Bs[1]-R*.09,Bs[0]-R*.135,Bs[1]+R*.02);g.bezierCurveTo(Bs[0]-R*.135,Bs[1]+R*.19,Bs[0]+R*.135,Bs[1]+R*.19,Bs[0]+R*.135,Bs[1]+R*.02);g.bezierCurveTo(Bs[0]+R*.135,Bs[1]-R*.09,Bs[0]+R*.06,Bs[1]-R*.12,Bs[0]+R*.055,Bs[1]-R*.21);g.fill();
+  if(L<.4){g.fillStyle='rgba(255,255,255,'+(.3-.7*L)+')';g.beginPath();g.ellipse(Bs[0]-R*.05,Bs[1]-R*.02,R*.018,R*.05,.4,0,TAU);g.fill()}
+  if(L>.02){g.globalCompositeOperation='lighter';var h=g.createRadialGradient(Bs[0],Bs[1],R*.05,Bs[0],Bs[1],R*.62);h.addColorStop(0,'rgba(255,214,140,'+.5*L+')');h.addColorStop(.4,'rgba(255,150,90,'+.15*L+')');h.addColorStop(1,'rgba(255,120,80,0)');g.fillStyle=h;g.beginPath();g.arc(Bs[0],Bs[1],R*.62,0,TAU);g.fill();g.globalCompositeOperation='source-over'}
+  g.lineCap='round';
+  threads.forEach(function(t){drawThread(t,0);drawThread(t,1)});
+  drawFin(0);chain();
+  L=sv;
+  // the thread in your hand
+  if(drag&&drag.kind==='thread'){var A=S(notch(drag.k,drag.i)),C=drag.to?S(notch(drag.to.k,drag.to.i)):[drag.x,drag.y];
+    g.strokeStyle='rgba(10,4,12,.5)';g.lineWidth=4;g.beginPath();g.moveTo(A[0],A[1]+2);g.lineTo(C[0],C[1]+2);g.stroke();g.strokeStyle=css(mix(color,[255,255,255],.18));g.lineWidth=2.4;g.beginPath();g.moveTo(A[0],A[1]);g.lineTo(C[0],C[1]);g.stroke();ring(A);if(drag.to)ring(C)}
+  else if(drag&&drag.kind==='armed')ring(S(notch(drag.k,drag.i)));
+  else if(hover)ring(S(notch(hover.k,hover.i)));
+}
+function ring(p){cx.strokeStyle='#fff';cx.lineWidth=2;cx.beginPath();cx.arc(p[0],p[1],small?11:9,0,TAU);cx.stroke();cx.fillStyle=css(color);cx.beginPath();cx.arc(p[0],p[1],4,0,TAU);cx.fill()}
+function notch(k,i){return fin(k,NT[i][0],NT[i][1])}
+
+/* physics */
+var raf=0,vis=true,last=0,slow=0,QS=1;
+function sim(dt){
+  now+=dt;var push=drag&&drag.kind==='push';
+  if(push){var tg=clamp((drag.x-drag.x0)/(R*2.6),-.26,.26),ty=clamp((drag.y-drag.y0)/(R*3),-.12,.12);vth+=((tg-th)*90-vth*14)*dt;vph+=((-ty-ph)*70-vph*12)*dt;vyaw+=((YR+tg*1.9-yaw)*60-vyaw*12)*dt}
+  else{var br=RM?0:1;vth+=(-6.2*th-.42*vth+br*.028*Math.sin(now*2.1))*dt;vph+=(-6.2*ph-.5*vph+br*.012*Math.sin(now*1.7+1))*dt;vyaw+=(-3.4*(yaw-YR)-.5*vyaw+br*.07*Math.sin(now*.63))*dt;
+    if(hover||drag){var hs=Math.exp(-dt*9);vth*=hs;vph*=hs;vyaw*=hs}}  // a hand on a notch steadies the lamp
+  th+=vth*dt;ph+=vph*dt;yaw+=vyaw*dt;
+  vch+=(-(ch-th*.4)*22-vch*1.1-vth*3)*dt;ch+=vch*dt;
+  pull+=(pullT-pull)*Math.min(1,dt*22);
+  L+=(Lt-L)*Math.min(1,dt*(Lt>L?7:16));flick*=Math.exp(-dt*9);
+  threads.forEach(function(t){if(t.g<1){t.g=Math.min(1,t.g+dt/.24);if(t.g===1){t.a=.05;vyaw+=.05;vth+=.006}}else t.a*=Math.exp(-dt*3.4)});
+}
+function loop(ts){raf=0;if(ts-last<90){slow=slow*.96+(ts-last)*.04;if(slow>23&&QS>.6){QS=.6;slow=0;size()}}var dt=Math.min(.04,(ts-last)/1000||.016);last=ts;for(var n=0;n<3;n++)sim(dt/3);draw();if(vis&&!document.hidden&&(!RM||awake()))kick()}
+function awake(){return drag||Math.abs(vth)+Math.abs(vyaw)+Math.abs(vph)+Math.abs(vch)>.004||Math.abs(L-Lt)>.004||threads.some(function(t){return t.a>.002})}
+function kick(){if(!raf&&vis)raf=requestAnimationFrame(loop)}
+new IntersectionObserver(function(e){vis=e[0].isIntersecting;last=performance.now();kick()}).observe(hero);
+document.addEventListener('visibilitychange',function(){last=performance.now();kick()});
+
+/* controls */
+var live=$('#live'),how=$('#how'),lightB=$('#light'),windB=$('#wind'),HOW=how.textContent;if(innerWidth<=820)how.textContent='Drag from notch to notch. Push it to swing.';
+function say(t){how.textContent=t;live.textContent=t}
+function count(){say(threads.length+' threads, each wound on all four sides.')}
+function wind(){
+  if(step>=plan.length){seedLamp();step=START;say('The frame was full, so it is back to half wound.');kick();return}
+  var q=plan[step++];add(q[0],q[1],color);if(RM)threads[threads.length-1].a=0;count();kick()}
+function light(){full=Lt<1;Lt=full?1:0;if(full&&!RM)flick=.55;lightB.textContent=full?'Turn it off':'Light it up';lightB.setAttribute('aria-pressed',full);vth+=RM?0:.04;kick()}
+lightB.onclick=light;
+var hold=0,held=false;
+windB.addEventListener('pointerdown',function(e){held=false;clearTimeout(hold);hold=setTimeout(function rep(){held=true;if(step>=plan.length)return;wind();hold=setTimeout(rep,95)},380)});
+['pointerup','pointerleave','pointercancel'].forEach(function(n){windB.addEventListener(n,function(){clearTimeout(hold)})});
+windB.addEventListener('contextmenu',function(e){e.preventDefault()});
+windB.addEventListener('click',function(){if(held){held=false;return}wind()});
+
+var sp=$('.spools');
+function spool(name,h,id){var b=document.createElement('button'),r='',y,c=hex(h),n='s'+id;for(y=15;y<42;y+=2.6)r+='<path d="M10 '+(y+1.2)+'Q23 '+(y+4)+' 36 '+(y-.6)+'" stroke="'+css(mix(c,[0,0,0],.38))+'" stroke-width=".9" fill="none"/>';
+  b.className='spool';b.setAttribute('aria-label',name+' thread');b.innerHTML='<svg viewBox="0 0 46 56" aria-hidden="true"><defs><linearGradient id="'+n+'"><stop stop-color="'+css(mix(c,[0,0,0],.55))+'"/><stop offset=".34" stop-color="'+css(mix(c,[255,255,255],.22))+'"/><stop offset=".6" stop-color="'+h+'"/><stop offset="1" stop-color="'+css(mix(c,[0,0,0],.6))+'"/></linearGradient><linearGradient id="'+n+'w"><stop stop-color="#5a3a20"/><stop offset=".35" stop-color="#d3a270"/><stop offset="1" stop-color="#4a2d17"/></linearGradient></defs><path d="M6 45h34v6a17 4 0 0 1-34 0z" fill="url(#'+n+'w)"/><ellipse cx="23" cy="45" rx="17" ry="4" fill="#a97a4c"/><path d="M10 11h26v33a13 3.2 0 0 1-26 0z" fill="url(#'+n+')"/>'+r+'<path d="M6 7h34v4a17 4 0 0 1-34 0z" fill="url(#'+n+'w)"/><ellipse cx="23" cy="7" rx="17" ry="4" fill="#c4945f"/><ellipse cx="23" cy="7" rx="5" ry="1.4" fill="#2a190c"/></svg>';
+  b.onclick=function(){pick(b,h);say(name+' thread is on. Drag from notch to notch.')};sp.appendChild(b);return b}
+function pick(b,h){[].forEach.call(sp.children,function(x){x.setAttribute('aria-pressed',x===b)});color=hex(h)}
+COL.forEach(function(c,i){spool(c[0],c[1],i)});pick(sp.children[0],COL[0][1]);
+var extra=null;
+window.sendThread=function(name,h){if(extra)extra.remove();else sp.children[4].remove();extra=spool(name,h,'x'+name);pick(extra,h);
+  hero.scrollIntoView({behavior:RM?'auto':'smooth'});var n=0;setTimeout(function go(){if(n++<12&&step<plan.length){wind();setTimeout(go,RM?0:110)}else windB.focus({preventScroll:true})},RM?0:750)};
+
+/* touch the lamp */
+function pos(e){var r=cv.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top]}
+function near(x,y,rad,not){var best=null,bd=rad;[0,1,3].forEach(function(k){if(not===k)return;for(var i=0;i<N;i++){var s=S(notch(k,i)),d=Math.hypot(s[0]-x,s[1]-y)+(k===0&&not==null?4:0);if(d<bd){bd=d;best={k:k,i:i}}}});return best}
+function onBody(x,y){return Math.abs(x-BX-th*R)<R*(y<BY?1.02:Math.max(.25,1-(y-BY)/R*.72))&&y>BY-R*.85&&y<BY+R*1.25}
+function onBead(x,y){return Math.hypot(x-bead[0],y-bead[1])<26}
+function tie(a,b){
+  if(a.k!==0&&b.k!==0){var m=Math.round((a.i+b.i)/2);add(m,a.i,color);add(m,b.i,color)}
+  else if(a.k===0)add(a.i,b.i,color);else add(b.i,a.i,color);
+  if(RM)threads[threads.length-1].g=1;count();kick()}
+cv.addEventListener('touchstart',function(e){var t=e.touches[0],p=pos(t);if(near(p[0],p[1],24)||onBead(p[0],p[1]))e.preventDefault()},{passive:false});
+cv.addEventListener('pointerdown',function(e){if(e.button)return;var p=pos(e),x=p[0],y=p[1],n=near(x,y,e.pointerType==='mouse'?15:24);
+  if(onBead(x,y)){drag={kind:'bead',y0:y};pullT=1;cv.setPointerCapture(e.pointerId);kick();return}
+  if(drag&&drag.kind==='armed'){var o=near(x,y,34,drag.k);if(o){tie(drag,o);drag=null;return}drag=null}
+  if(n){drag={kind:'thread',k:n.k,i:n.i,x:x,y:y,x0:x,y0:y,to:null};cv.setPointerCapture(e.pointerId);e.preventDefault();cv.focus({preventScroll:true})}
+  else if(onBody(x,y)){drag={kind:'push',x0:x-th*R*2.6,y0:y,x:x,y:y};cv.setPointerCapture(e.pointerId);cv.classList.add('push')}
+  kick()});
+var lp=null;
+cv.addEventListener('pointermove',function(e){var p=pos(e),x=p[0],y=p[1];
+  if(drag&&drag.kind==='bead'){pullT=clamp(1+(y-drag.y0)/40,.6,2.2)}
+  else if(drag&&drag.kind!=='armed'){drag.x=x;drag.y=y;if(drag.kind==='thread')drag.to=near(x,y,e.pointerType==='mouse'?26:36,drag.k)}
+  else{hover=e.pointerType==='mouse'?near(x,y,15):null;cv.classList.toggle('hot',!!hover);cv.classList.toggle('pull',onBead(x,y));
+    if(lp&&!RM){var s=Math.hypot(x-lp[0],y-lp[1]);if(s>1&&s<200){var hit=0;front.forEach(function(f){if(cross(lp,[x,y],f[0],f[1])){f[2].a=Math.max(f[2].a,.022);hit++}});if(hit)vyaw+=clamp((x-lp[0])*.0016,-.05,.05)}}}
+  lp=[x,y];kick()});
+function cross(a,b,c,d){function o(p,q,r){return (q[0]-p[0])*(r[1]-p[1])-(q[1]-p[1])*(r[0]-p[0])}return o(a,b,c)*o(a,b,d)<0&&o(c,d,a)*o(c,d,b)<0}
+function up(e){if(!drag)return;cv.classList.remove('push');var d=drag;
+  if(d.kind==='bead'){drag=null;pullT=0;if(e.type!=='pointercancel')light();vch+=.8}
+  else if(d.kind==='thread'){if(e.type!=='pointercancel'&&Math.hypot(d.x-d.x0,d.y-d.y0)<7){drag={kind:'armed',k:d.k,i:d.i};say('Now tap a notch on another panel.')}
+    else{drag=null;if(e.type!=='pointercancel'){if(d.to)tie(d,d.to);else say('Let go on a notch and the thread will hold.')}}}
+  else if(d.kind==='push')drag=null;
+  kick()}
+cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+cv.addEventListener('pointerleave',function(){hover=null;lp=null;kick()});
+cv.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();wind()}else if(e.key==='l'||e.key==='L')light();else if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();var d=e.key==='ArrowLeft'?-1:1;vth+=d*.5;vyaw+=d*.9;kick()}});
+function relay(){size();draw();kick()}
+var rt;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){if(Math.abs(hero.clientWidth-W)>1||Math.abs(hero.clientHeight-H)>90)relay()},80)});
+if(!RM){L=0;th=.045}else{L=Lt;th=0}
+relay();document.fonts&&document.fonts.ready.then(relay);
+window.__lamp=function(){return {n:threads.length,th:th,Lt:Lt,notch:function(k,i){return S(notch(k,i))},bead:bead,R:R,B:[BX,BY]}};
+
+/* ================= THE RAIL =================
+   One continuous rail in color order. Garments hang edge-on until your hand is near, then turn to face you. */
+(function(){
+  var c=$('#rack'),g=c.getContext('2d'),bar=$('.bar'),W2,H2,D2,items=[],f=2.4,fv=2.4,vis2=false,raf2=0,last2=0,cur=-1;
+  var C=[['Red','#D8301F','#8F1B22','#F0604A'],['Orange','#F07A22','#C4511A','#F6A04D'],['Yellow','#F5C52B','#D99A1C','#F8DE7A'],['Green','#3FA34A','#1F6B45','#A4D23C'],['Blue','#2E6FD0','#1E3C86','#6FB4E8'],['Violet','#6A3FC4','#43257F','#A987E8'],['Pink','#E8508F','#B52A66','#F5A3C2'],['Black','#30323A','#1B1C22','#565A66']],PER=6;
+  C.forEach(function(k,i){var b=document.createElement('button');b.textContent=k[0];b.style.setProperty('--c',k[1]);if(/Red|Green|Blue|Violet|Black/.test(k[0]))b.className='lt';b.onclick=function(){f=i*PER+2.5;go()};bar.appendChild(b)});
+  bar.children[3].style.setProperty('--c','#1F7A3D');bar.children[0].style.setProperty('--c','#C42B1B');
+  var GW=300,GH=520;
+  function shape(q,t){q.beginPath();var m=GW/2;
+    if(t===0){q.moveTo(m-34,34);q.quadraticCurveTo(m,62,m+34,34);q.lineTo(m+78,52);q.lineTo(m+128,142);q.lineTo(m+88,166);q.lineTo(m+72,136);q.quadraticCurveTo(m+66,230,m+76,344);q.quadraticCurveTo(m,360,m-76,344);q.quadraticCurveTo(m-66,230,m-72,136);q.lineTo(m-88,166);q.lineTo(m-128,142);q.lineTo(m-78,52)} // tee
+    if(t===1){q.moveTo(m-26,32);q.lineTo(m,92);q.lineTo(m+26,32);q.lineTo(m+74,50);q.quadraticCurveTo(m+102,150,m+112,300);q.lineTo(m+82,306);q.lineTo(m+66,150);q.lineTo(m+72,380);q.quadraticCurveTo(m,396,m-72,380);q.lineTo(m-66,150);q.lineTo(m-82,306);q.lineTo(m-112,300);q.quadraticCurveTo(m-102,150,m-74,50)} // blouse
+    if(t===2){q.moveTo(m-44,30);q.quadraticCurveTo(m-26,96,m,98);q.quadraticCurveTo(m+26,96,m+44,30);q.lineTo(m+58,34);q.quadraticCurveTo(m+50,92,m+66,118);q.quadraticCurveTo(m+44,190,m+58,236);q.quadraticCurveTo(m+92,360,m+112,492);q.quadraticCurveTo(m,514,m-112,492);q.quadraticCurveTo(m-92,360,m-58,236);q.quadraticCurveTo(m-44,190,m-66,118);q.quadraticCurveTo(m-50,92,m-58,34)} // dress
+    if(t===3){q.moveTo(m-30,30);q.lineTo(m+30,30);q.lineTo(m+84,50);q.quadraticCurveTo(m+116,170,m+116,334);q.lineTo(m+80,338);q.lineTo(m+72,170);q.lineTo(m+80,430);q.lineTo(m-80,430);q.lineTo(m-72,170);q.lineTo(m-80,338);q.lineTo(m-116,334);q.quadraticCurveTo(m-116,170,m-84,50)} // jacket
+    q.closePath()}
+  function cloth(col,t,pat,sd){var k=document.createElement('canvas'),q=k.getContext('2d'),i,m=GW/2,c=hex(col),dk=css(mix(c,[8,6,16],.62)),lt=css(mix(c,[255,250,240],.5));k.width=GW;k.height=GH;seed=sd*97+13;
+    // hanger
+    q.strokeStyle='#c9a05c';q.lineWidth=4;q.beginPath();q.moveTo(m,38);q.lineTo(m,20);q.stroke();q.strokeStyle='#9c6f41';q.lineWidth=9;q.lineCap='round';q.beginPath();q.moveTo(m-60,48);q.quadraticCurveTo(m,26,m+60,48);q.stroke();
+    q.save();shape(q,t);q.fillStyle=col;q.fill();q.clip();
+    if(pat===1)for(i=30;i<GH;i+=26){q.fillStyle=lt;q.globalAlpha=.75;q.fillRect(0,i,GW,9)}
+    if(pat===2)for(i=0;i<70;i++){var x=rnd()*GW,y=30+rnd()*GH,r=4+rnd()*4,a;q.globalAlpha=.85;q.fillStyle=lt;for(a=0;a<5;a++){q.beginPath();q.arc(x+Math.cos(a*1.256)*r,y+Math.sin(a*1.256)*r,r*.62,0,TAU);q.fill()}q.fillStyle=dk;q.beginPath();q.arc(x,y,r*.4,0,TAU);q.fill()}
+    if(pat===3)for(i=0;i<GW;i+=30){q.globalAlpha=.3;q.fillStyle=dk;q.fillRect(i,0,12,GH);q.fillStyle=lt;q.fillRect(0,i*1.75,GW,8)}
+    q.globalAlpha=1;
+    // folds: long, tapering, light on one side and dark on the other
+    for(i=0;i<9;i++){var fx=m-95+i*24+rnd()*10,w=9+rnd()*12,g2=q.createLinearGradient(fx-w,0,fx+w,0);g2.addColorStop(0,'rgba(255,255,255,0)');g2.addColorStop(.35,'rgba(255,255,255,.2)');g2.addColorStop(.52,'rgba(10,4,20,.36)');g2.addColorStop(1,'rgba(10,4,20,0)');q.fillStyle=g2;q.beginPath();var y0=110+rnd()*130;q.moveTo(fx,y0);q.quadraticCurveTo(fx+w,y0+90,fx+w*1.3,GH);q.lineTo(fx-w*1.3,GH);q.quadraticCurveTo(fx-w,y0+90,fx,y0);q.fill()}
+    var sh=q.createLinearGradient(0,0,GW,0);sh.addColorStop(.12,'rgba(8,4,18,.6)');sh.addColorStop(.36,'rgba(8,4,18,0)');sh.addColorStop(.62,'rgba(8,4,18,0)');sh.addColorStop(.88,'rgba(8,4,18,.62)');q.fillStyle=sh;q.fillRect(0,0,GW,GH);
+    sh=q.createLinearGradient(0,30,0,GH);sh.addColorStop(0,'rgba(255,240,210,.2)');sh.addColorStop(.3,'rgba(0,0,0,0)');sh.addColorStop(1,'rgba(8,4,18,.42)');q.fillStyle=sh;q.fillRect(0,0,GW,GH);
+    q.strokeStyle=dk;q.lineWidth=2;
+    if(t===3){q.beginPath();q.moveTo(m,96);q.lineTo(m,430);q.stroke();q.fillStyle=dk;q.globalAlpha=.6;q.beginPath();q.moveTo(m-30,30);q.lineTo(m-44,110);q.lineTo(m,150);q.lineTo(m+44,110);q.lineTo(m+30,30);q.lineTo(m,96);q.fill();q.globalAlpha=1;q.fillStyle='#e0bd78';for(i=0;i<4;i++){q.beginPath();q.arc(m+10,176+i*58,5,0,TAU);q.fill()}}
+    if(t===2){q.beginPath();q.moveTo(m-56,232);q.quadraticCurveTo(m,246,m+56,232);q.lineWidth=5;q.stroke()}
+    q.restore();shape(q,t);q.strokeStyle=css(mix(c,[8,6,16],.5),.8);q.lineWidth=1.6;q.stroke();
+    // swing tag, like the ones on the shop's rack
+    if(sd%3===0){q.strokeStyle='#d8c6a0';q.lineWidth=1.4;q.beginPath();q.moveTo(m+62,70);q.lineTo(m+72,112);q.stroke();q.fillStyle='#e6c98c';q.beginPath();q.ellipse(m+73,130,12,17,-.15,0,TAU);q.fill();q.fillStyle='#6b4a22';q.beginPath();q.arc(m+72,118,2,0,TAU);q.fill()}
+    return k}
+  var TY=[0,2,1,3,2,0,1,2,0,3,1,2],PT=[0,2,0,0,1,3,0,0,2,0,1];
+  function build(){items=[];C.forEach(function(k,i){for(var j=0;j<PER;j++){var n=i*PER+j;items.push({k:cloth(k[1+j%3],TY[n%12],PT[n%11],n+1),x:null,v:0,s:.2,r:0})}})}
+  function size2(){W2=c.clientWidth;H2=c.clientHeight;D2=Math.min(devicePixelRatio||1,1.75);c.width=W2*D2;c.height=H2*D2}
+  function layout(dt){var n=items.length,sg=W2<700?1.0:1.25,tot=0,w=[],i,sum=0,gh=(H2-54)/GH,gw=GW*gh;
+    for(i=0;i<n;i++){var d=(i-fv)/sg,e=Math.exp(-d*d);w[i]=e;tot+=.2+3.6*e}
+    var pad=gw*.18,un=(W2-pad*2)/tot,x=pad;
+    for(i=0;i<n;i++){var it=items[i],s=(.2+3.6*w[i])*un,tx=x+s/2;x+=s;var ts=.24+.76*Math.pow(w[i],1.4);
+      if(it.x==null||RM){it.x=tx;it.s=ts;it.r=0}else{var o=it.x;it.x+=(tx-it.x)*Math.min(1,dt*13);it.s+=(ts-it.s)*Math.min(1,dt*12);var acc=(it.x-o)/(dt||.016);it.v+=(-it.r*60-it.v*5-acc*.006)*dt;it.r=clamp(it.r+it.v*dt,-.22,.22)}
+      it.w=w[i]}
+    return gh}
+  function draw2(gh){g.setTransform(D2,0,0,D2,0,0);g.clearRect(0,0,W2,H2);var y=26,i;
+    var lg=g.createRadialGradient(W2*.5,-60,40,W2*.5,60,W2*.62);lg.addColorStop(0,'rgba(255,196,107,.2)');lg.addColorStop(1,'rgba(255,196,107,0)');g.fillStyle=lg;g.fillRect(0,0,W2,H2);
+    var p=g.createLinearGradient(0,y-7,0,y+7);p.addColorStop(0,'#6d4a1e');p.addColorStop(.3,'#ffe2a0');p.addColorStop(.55,'#c08a3c');p.addColorStop(1,'#3c260c');
+    g.fillStyle='rgba(0,0,0,.3)';g.fillRect(0,y+9,W2,5);
+    items.map(function(t,i){return i}).sort(function(a,b){return items[a].s-items[b].s||a-b}).forEach(function(i){var t=items[i];g.save();g.translate(t.x,y-4);g.rotate(t.r);g.scale(t.s*gh,gh);
+      g.drawImage(t.k,-GW/2,0);g.restore();
+      g.strokeStyle='#d9b36a';g.lineWidth=2;g.beginPath();g.arc(t.x,y,8,Math.PI*.95,Math.PI*2.1);g.stroke()});
+    g.fillStyle=p;g.fillRect(0,y-6,W2,12)}
+  function loop2(ts){raf2=0;var dt=Math.min(.04,(ts-last2)/1000||.016);last2=ts;fv+=(f-fv)*(RM?1:Math.min(1,dt*9));draw2(layout(dt));
+    var k=clamp(Math.floor((f+.5)/PER),0,C.length-1);if(k!==cur){cur=k;[].forEach.call(bar.children,function(b,i){b.setAttribute('aria-pressed',i===k)});$('#send').textContent='Wind the lamp in '+C[k][0].toLowerCase()}
+    if(vis2&&(Math.abs(f-fv)>.002||items.some(function(t){return Math.abs(t.v)>.01||Math.abs(t.r)>.002})))go()}
+  function go(){if(!raf2){if(performance.now()-last2>100)last2=performance.now()-16;raf2=requestAnimationFrame(loop2)}}
+  function at(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width;f=clamp((x-.06)/.88,0,1)*(items.length-1);go()}
+  c.addEventListener('pointermove',function(e){if(e.pointerType==='mouse'||e.buttons)at(e)});c.addEventListener('pointerdown',at);
+  $('#send').onclick=function(){var k=C[cur];window.sendThread(k[0],k[0]==='Black'?'#6B7080':k[1])};
+  new IntersectionObserver(function(e){vis2=e[0].isIntersecting;if(vis2){if(!items.length){build();size2()}go()}},{rootMargin:'300px'}).observe(c);
+  addEventListener('resize',function(){if(items.length){size2();items.forEach(function(t){t.x=null});go()}});
+})();
+
+/* ================= HOURS, STRUNG =================
+   Day pins on the left, hour notches on the right. Open days fan out to every hour they are open. */
+(function(){
+  var s=$('#fan'),H=window.HOURS,ns='http://www.w3.org/2000/svg',cols=['#FF6A58','#FFC46B'];
+  function el(n,a,t){var e=document.createElementNS(ns,n);for(var k in a)e.setAttribute(k,a[k]);if(t)e.textContent=t;s.appendChild(e);return e}
+  function go(){s.innerHTML='';var w=s.clientWidth,h=s.clientHeight,row=h/7,lab=w<300?52:74,x1=w-lab,n=0,i,k,hy=function(t){return row/2+(t-12)/7*(h-row)};
+    el('path',{d:'M8 0V'+h,stroke:'#241a86','stroke-width':16});el('path',{d:'M'+x1+' 0V'+h,stroke:'#241a86','stroke-width':16});
+    for(i=1;i<8;i++){var d=H[i%7],y=row*(i-.5);
+      if(Array.isArray(d)){for(k=d[0][0];k<=d[0][1];k++){el('path',{d:'M8 '+(y+2)+'L'+x1+' '+(hy(k)+2),stroke:'#1c1270','stroke-width':2.4,opacity:.55});el('path',{d:'M8 '+y+'L'+x1+' '+hy(k),stroke:cols[n%2],'stroke-width':1.8})}n++}
+      else if(d)el('path',{d:'M8 '+y+'q14 '+row*.5+' '+Math.min(90,w*.3)+' '+row*.34,stroke:'#E9DFD6','stroke-width':1.8,fill:'none'});
+      el('circle',{cx:8,cy:y,r:5,fill:d?'#FFC46B':'#7a6fe0'})}
+    for(k=12;k<=19;k++){el('circle',{cx:x1,cy:hy(k),r:4,fill:'#E9DFD6'});el('text',{x:x1+16,y:hy(k)+6},(k>12?k-12:12)+(w<300?'':' PM'))}}
+  go();addEventListener('resize',go);document.fonts&&document.fonts.ready.then(go);
+})();
+})();
+</script>
+</body>
+</html>
