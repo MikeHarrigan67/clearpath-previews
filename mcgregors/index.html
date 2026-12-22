@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Mr. McGregor's Garden Farm Market and Deli, Jobstown NJ</title>
+<meta name="description" content="Farm market and deli on Monmouth Road in Jobstown, NJ: produce, sourdough and whiskey bread, pies, smoked brisket and ribs.">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="motion.css">
+<style>
+*{box-sizing:border-box;margin:0}
+img{display:block;max-width:100%}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3{text-wrap:balance;font-weight:400}
+:root{--yel:#f8d914;--blk:#15140f;--red:#c0201b;--grn:#4d8a2b;--dkg:#24451a;--soil:#4a2f1c;--w:#fffdf2}
+body{font:400 18px/1.55 'PT Sans',sans-serif;color:var(--blk);background:var(--w)}
+h1,h2{font-family:Bevan,serif;line-height:.98}
+:focus-visible{outline:4px solid var(--red);outline-offset:3px}
+.sign{position:relative;min-height:100svh;background:var(--yel);display:flex;flex-direction:column;overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.sign::before{content:"";position:absolute;inset:14px 14px -40px;border:4px solid var(--blk);border-radius:16px;pointer-events:none}
+.sign h1{text-align:center;padding:42px 4vw 0;position:relative}
+.sign h1 span{display:block;font:400 clamp(44px,7.3vw,124px)/1 Norican;color:var(--red)}
+.sign h1 b{display:block;font-weight:400;font-size:clamp(44px,9.4vw,164px);letter-spacing:-.01em;white-space:nowrap}
+.sign .sub{display:flex;justify-content:center;gap:14px 34px;flex-wrap:wrap;margin-top:14px;padding:0 5vw;font-size:20px;font-weight:700;position:relative}
+.yard{position:relative;flex:1;min-height:370px;margin-top:10px;cursor:pointer}
+.yard::after{content:"";position:absolute;left:0;right:0;bottom:0;height:74px;background:linear-gradient(var(--soil),#33200f);z-index:3}
+.grass{position:absolute;left:0;right:0;bottom:66px;height:34px;z-index:4;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='34'%3E%3Cpath d='M0 34V20L6 8 9 20 15 2 18 20 25 11 27 20 36 5 38 21 45 13 48 20 55 3 58 20 66 9 68 20 76 4 79 20 86 12 90 20V34Z' fill='%234d8a2b'/%3E%3C/svg%3E") repeat-x}
+.stop{position:absolute;bottom:0;width:24%;height:100%;background:none;border:0;padding:0}
+.stop span{position:absolute;left:50%;bottom:20px;translate:-50% 0;z-index:6;color:#fff;font:400 23px/1 Bevan;white-space:nowrap;padding:8px}
+.stop img{position:absolute;left:50%;bottom:78px;max-width:none;width:min(520px,34vw);height:min(380px,82%);object-fit:cover;border:7px solid var(--w);outline:3px solid var(--blk);translate:-50% 130%;rotate:var(--r);transition:translate .55s cubic-bezier(.3,1.4,.5,1);box-shadow:0 8px 14px #0004}
+.stop.on img{translate:-50% 0}
+.stop:nth-of-type(1) img{left:4vw;translate:0 130%}.stop:nth-of-type(1).on img{translate:0 0}.stop:nth-of-type(4) img{left:auto;right:4vw;translate:0 130%}.stop:nth-of-type(4).on img{translate:0 0}
+.stop.on span{color:var(--yel)}
+.front{position:absolute;inset:auto 0 0;height:74px;background:linear-gradient(var(--soil),#33200f);z-index:3}
+.stop span{z-index:7}
+#rab,#car{position:absolute;z-index:8;left:0;pointer-events:none}
+#rab{width:clamp(120px,17vw,270px);bottom:80px;color:var(--blk)}
+#car{width:clamp(64px,7.5vw,120px);bottom:150px;pointer-events:auto;cursor:grab;touch-action:none}#car:active{cursor:grabbing}
+.tip{position:absolute;top:2px;left:0;right:0;text-align:center;font:400 30px/1.1 Norican;color:var(--red);z-index:1}
+.wide{position:relative}.wide img{width:100%;height:min(49vw,780px);object-fit:cover}
+.wide h2{background:var(--grn);color:#fff;padding:.38em 4vw .46em;font-size:clamp(38px,6vw,104px)}
+.smoke{display:grid;grid-template-columns:7fr 5fr;background:var(--blk);color:var(--w)}
+.smoke img{width:100%;height:100%;max-height:860px;object-fit:cover}
+.smoke div{padding:110px 4vw;align-self:center}
+h2 i{font:400 1.05em/1 Norican;color:var(--yel);display:block}
+.smoke h2{font-size:clamp(44px,5.6vw,96px);margin-bottom:.4em}.smoke p{font-size:21px;max-width:25em}
+.bake{display:grid;grid-template-columns:5fr 6fr;gap:5vw;padding:120px 4vw 110px;align-items:center}
+.bake h2{font-size:clamp(44px,5.6vw,96px)}.bake h2 i{color:var(--red)}
+.bake ul{list-style:none;padding:0;margin:34px 0 26px}.bake li{font:400 clamp(25px,2.7vw,42px)/1.2 Bevan;padding:.22em 0;border-bottom:3px solid var(--blk)}
+.bake li:nth-child(odd){color:var(--red)}
+.bake .ph{position:relative;padding:0 0 90px 12%}.bake .ph img:first-child{width:100%;aspect-ratio:16/11;object-fit:cover}.bake .ph img+img{position:absolute;left:0;bottom:0;width:42%;aspect-ratio:3/4;object-fit:cover;border:10px solid var(--w)}
+.visit{position:relative;background:var(--grn)}
+.visit img{width:100%;height:max(720px,56vw);object-fit:cover}
+.board{position:absolute;right:4vw;bottom:60px;width:min(480px,92vw);background:var(--yel);border:4px solid var(--blk);border-radius:14px;padding:30px 32px 26px;box-shadow:0 0 0 10px var(--yel),0 26px 40px 8px #0008}
+.board h2{font-size:42px;margin-bottom:12px}.board h2 i{color:var(--red)}.board p{font-size:19px;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;border-radius:5px;margin:0 8px 8px 0}.btn:hover{background:var(--blk)}.btn.k{background:var(--blk)}.btn.k:hover{background:var(--red)}
+footer{background:var(--dkg);color:#e6efd9;padding:26px 4vw;font-size:16px}
+@media(max-width:820px){.sign{min-height:0}.yard{flex:none;height:380px}.sign::before{inset:8px 8px -40px;border-width:3px}.sign h1{padding-top:30px}.sign h1 span{font-size:12.6vw}.sign h1 b{font-size:12.4vw;white-space:normal;line-height:.95;margin-top:6px}.sign .sub{font-size:17px;gap:4px 18px}.tip{font-size:25px;padding:0 26px}.stop span{font-size:14.5px;bottom:24px;padding:8px 0}.stop img{width:84vw;height:auto;aspect-ratio:4/3;bottom:80px;translate:-50% 150%}.stop:nth-of-type(1) img{left:0;translate:7vw 150%}.stop:nth-of-type(1).on img{translate:7vw 0}.stop:nth-of-type(4) img{left:auto;right:5vw;translate:0 150%}.stop:nth-of-type(4).on img{translate:0 0}.stop:nth-of-type(2) img{left:0;translate:-18vw 150%}.stop:nth-of-type(2).on img{translate:-18vw 0}.stop:nth-of-type(3) img{left:auto;right:-18vw;translate:0 150%}.stop:nth-of-type(3).on img{translate:0 0}
+.smoke,.bake{grid-template-columns:minmax(0,1fr)}.smoke div{padding:60px 18px}.bake{padding:70px 18px;gap:40px}.wide img{height:62vw}.visit img{height:70vw}.board{position:static;width:auto;margin:0;border-radius:0;box-shadow:none;border-width:4px 0 0}}
+</style>
+</head>
+<body>
+<main>
+<section class="sign"><h1><span>Mr. McGregor's Garden</span><b>Farm Market</b></h1><p class="sub"><span>And deli, 2816 Monmouth Road, Jobstown</span><a href="tel:+16097231200">(609) 723-1200</a></p>
+<div class="yard"><p class="tip" aria-live="polite">Move the carrot and he'll show you around</p>
+<button class="stop" style="left:1%;--r:-3deg"><img src="img/p1.jpg" alt="Tomatoes, squash, onions and potatoes on the market stand"><span>Produce</span></button>
+<button class="stop" style="left:25.5%;--r:2deg"><img src="img/p4.jpg" alt="Golden loaf cakes cooling in their tins"><span>Baking</span></button>
+<button class="stop" style="left:50.5%;--r:-2deg"><img src="img/p2.jpg" alt="Dark smoked brisket and ribs on a tray"><span>Smoked</span></button>
+<button class="stop" style="left:75%;--r:3deg"><img src="img/p6.jpg" alt="Loaf cakes around a rabbit statue in front of the deli case"><span>Deli</span></button>
+<div class="grass"></div>
+<svg id="rab" viewBox="0 0 200 150" aria-hidden="true"><g><path d="M30 92C24 62 56 44 92 48 112 50 122 44 132 34 126 20 110 6 108-6 120-12 136 6 144 24 146 8 156-6 168-8 172 6 164 22 158 32 172 34 186 44 188 54 188 62 178 66 168 66 158 80 150 90 140 94L170 112C178 118 170 126 162 122L122 104C108 110 92 110 80 106L46 118 18 142C10 148 2 140 8 132L30 108C28 102 30 98 30 92Z" fill="currentColor"/><path d="M96 104 134 130C142 136 136 144 126 140L84 116Z" fill="currentColor"/><circle cx="27" cy="82" r="15" fill="#fff"/><circle cx="166" cy="47" r="3.6" fill="#f8d914"/></g></svg>
+<svg id="car" viewBox="0 0 90 60" role="img" aria-label="Carrot"><path d="M30 14C48 12 80 30 88 48 66 54 36 50 26 36 20 26 22 16 30 14Z" fill="#e8641b" stroke="#c0201b" stroke-width="2"/><path d="M42 18l-6 8M56 26l-6 8M68 36l-5 6" stroke="#c0201b" stroke-width="2.5"/><path d="M27 24C14 22 6 14 2 4 14 6 22 8 27 18 22 8 24 2 26 0 32 6 34 12 31 18Z" fill="#4d8a2b"/></svg></div></section>
+<section class="wide"><h2>Tomatoes, squash, a bucket of flowers</h2><img src="img/p1.jpg" alt="The market floor with a long stand of vegetables and vases of flowers"></section>
+<section class="smoke"><img data-m="reveal" src="img/p2.jpg" alt="A smoked brisket and racks of ribs resting on butcher paper in the kitchen"><div><h2><i>Then the smell</i> Brisket and ribs</h2><p>The deli smokes its own. The farm keeps cattle too, and the first calf just got its own announcement on the market's Facebook page.</p></div></section>
+<section class="bake"><div><h2><i>From the rack</i> Bread first, then pie</h2><ul><li>Handmade sourdough</li><li>Whiskey bread</li><li>Pies and muffins</li><li>Red velvet cupcakes</li><li>Brownies and conchas</li></ul><p>Cards are fine from $10 up, but not American Express. What's on the rack changes, so call if you want one in particular.</p></div><div class="ph"><img src="img/p4.jpg" alt="Two racks of golden loaves in foil tins"><img src="img/p6.jpg" alt="A stone rabbit in a ring of wrapped loaf cakes"></div></section>
+<section class="visit"><img src="img/p5.jpg" alt="Two road bikes parked against the yellow market sign on the grass"><div class="board"><h2><i>Stop at the</i> yellow sign</h2><p>2816 Monmouth Road, Jobstown, NJ 08041. Bikes park on the grass.</p><p>Hours change, so call before a long ride.</p><a class="btn" href="tel:+16097231200">Call (609) 723-1200</a><a class="btn k" href="https://www.google.com/maps/search/?api=1&query=Mr+McGregors+Garden+2816+Monmouth+Rd+Jobstown+NJ">Get directions</a></div></section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Mr. McGregor's Garden site yet. Photos were posted on Google Maps.</p></footer>
+<script>window.HOURS=['Call for hours','Call for hours','Call for hours','Call for hours','Call for hours','Call for hours','Call for hours'] /* Sunday first */</script>
+<script src="hours.js"></script><script src="motion.js"></script>
+<script>
+(()=>{const yard=document.querySelector('.yard'),rab=document.querySelector('#rab'),car=document.querySelector('#car'),stops=[...document.querySelectorAll('.stop')],tip=document.querySelector('.tip');
+const say=['Tomatoes, squash, onions and more','Loaf cakes, straight off the rack','Brisket and ribs, dark on the outside','He has a statue in here, you know'];
+let W=yard.clientWidth,tx=W*.4,ty=70,cx=tx,cy=ty,rx=-140,face=1,hop=0,drag=false,at=-1,touched=false;const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go=x=>{tx=Math.max(30,Math.min(W-30,x))};
+stops.forEach((s,i)=>s.onclick=e=>{touched=true;go(s.offsetLeft+s.offsetWidth/2);ty=40});
+yard.onpointermove=e=>{if(e.pointerType=='mouse'||drag){const r=yard.getBoundingClientRect();touched=true;go(e.clientX-r.left);ty=Math.max(0,Math.min(r.height-190,r.bottom-e.clientY-150))}};
+car.onpointerdown=e=>{drag=true;car.setPointerCapture(e.pointerId);e.preventDefault()};car.onpointerup=car.onpointercancel=()=>drag=false;
+new ResizeObserver(()=>{W=yard.clientWidth;go(tx)}).observe(yard);
+let vis=true;new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis)requestAnimationFrame(step)}).observe(yard);
+function step(){if(!vis)return;cx+=(tx-cx)*.16;cy+=(ty-cy)*.16;const rw=rab.clientWidth,cw=car.clientWidth,gap=rw*.55+cw*.3;
+ if(Math.abs(cx-rx)>gap*.6)face=cx>rx?1:-1;const goal=Math.max(rw*.5,Math.min(W-rw*.5,cx-face*gap)),d=goal-rx,v=Math.max(-9,Math.min(9,d*.07));rx+=calm?d:v;
+ hop=Math.abs(v)>.8?hop+.17:(Math.sin(hop)>.08?hop+.17:0);const y=Math.abs(Math.sin(hop))*Math.min(56,Math.abs(v)*9+14)*(hop?1:0),tilt=Math.cos(hop)*(hop?-9:0)*(Math.sin(hop)<0?-1:1);
+ rab.style.transform=`translate(${rx-rw/2}px,${-y}px) scaleX(${face}) rotate(${tilt}deg)`;car.style.transform=`translate(${cx-cw/2}px,${-cy}px) scaleX(${-face}) rotate(${Math.sin(performance.now()/260)*5}deg)`;
+ const i=Math.max(0,Math.min(3,Math.floor(cx/W*4)));if(i!=at&&Math.abs(d)<W*.12){at=i;stops.forEach((s,k)=>s.classList.toggle('on',k==i));if(touched)tip.textContent=say[i]}
+ requestAnimationFrame(step)}
+})();
+</script>
+</body>
+</html>
