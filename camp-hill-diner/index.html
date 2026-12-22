@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Camp Hill Diner, Camp Hill PA</title>
+<meta name="description" content="Breakfast all day, burgers, sandwiches and dinner at 3608 Market St, Camp Hill, PA.">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="motion.css">
+<style>
+*{box-sizing:border-box;margin:0}
+img{display:block;max-width:100%}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3{text-wrap:balance;font-weight:400}
+:root{--red:#c8202c;--roof:#a81a25;--navy:#27406b;--cream:#fbf1dc;--teal:#33616a}
+body{font:400 19px/1.45 Rokkitt,serif;color:#2b1d17;background:var(--cream);overflow-x:hidden}
+h1,h2{font-family:Yellowtail,cursive;line-height:1}
+.dusk{position:relative;height:min(40svh,480px);overflow:hidden}
+.dusk img{width:100%;height:100%;object-fit:cover;object-position:60% 7%}
+.counter{position:relative;background:var(--red);color:#fff;padding:0 clamp(16px,4vw,56px) 46px}
+.counter:before{content:"";position:absolute;left:0;right:0;top:0;height:14px;background:repeating-linear-gradient(#f4f4f4 0 2px,#9aa0a3 3px 4px)}
+.line{display:grid;grid-template-columns:minmax(0,1fr) min(440px,40vw) minmax(0,1fr);gap:clamp(14px,3vw,44px);align-items:start;max-width:1380px;margin:auto}
+.line h1{font-size:clamp(3.4rem,6.6vw,6.6rem);padding-top:42px;transform:rotate(-4deg);text-shadow:3px 4px 0 #7d0f18}
+.line header p{margin-top:16px;font-size:1.3rem;max-width:17em}
+.pan{margin-top:-150px;position:relative;z-index:2;filter:drop-shadow(0 22px 14px #0006)}
+.pan svg{display:block;width:100%;overflow:visible}
+#eggs{transition:transform .7s cubic-bezier(.5,0,.2,1);transform-origin:200px 200px}
+.pan .half{transition:transform .6s cubic-bezier(.5,0,.3,1);transform-origin:200px 200px}
+.pan.fold .half{transform:scaleY(-1)}.pan.fold #tops{opacity:0;transition:opacity .2s .3s}.pan.fold #eggs{transform:translateY(-52px)}
+.ticket{background:#fffef4;color:#26425e;margin-top:30px;padding:18px 18px 26px;box-shadow:0 10px 18px #0005;transform:rotate(1.6deg);clip-path:polygon(0 0,100% 0,100% 96%,94% 100%,88% 96%,82% 100%,76% 96%,70% 100%,64% 96%,58% 100%,52% 96%,46% 100%,40% 96%,34% 100%,28% 96%,22% 100%,16% 96%,10% 100%,4% 96%,0 100%)}
+.ticket b{display:block;font:400 2.3rem/1 Yellowtail,cursive;color:var(--red);margin:6px 0}
+.ticket p{border-top:1px solid #b9cadb;padding:7px 0;min-height:2em}
+.ticket button{background:var(--navy);color:#fff;border:0;padding:9px 16px;font-weight:700;margin:6px 8px 0 0;border-radius:3px}
+.ticket button+button{background:none;color:var(--navy);text-decoration:underline;padding-left:4px}
+.bins{grid-column:1/-1;margin:4px auto 0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.bins button{border:0;background:linear-gradient(#e9ecee,#aab2b6);color:#241a15;border-radius:6px;padding:9px 13px;min-height:42px;font-size:1.06rem;font-weight:700;box-shadow:inset 0 3px 4px #fff,0 4px 0 #7a0d16;transition:transform .12s}
+.bins button:active{transform:translateY(3px)}.bins button[aria-pressed=true]{background:#ffd75e}
+a:focus-visible,button:focus-visible{outline:3px solid #ffd75e;outline-offset:2px}
+.book{max-width:1120px;margin:clamp(50px,7vw,100px) auto;padding:0 16px}
+.tabs{display:flex;flex-wrap:wrap;gap:4px;padding-left:34px}
+.tabs button{border:0;background:var(--navy);color:#fff;padding:10px 18px;border-radius:10px 10px 0 0;font-weight:700}
+.tabs button[aria-selected=true]{background:#fff;color:var(--red)}
+.page{background:#fff;padding:34px clamp(18px,4vw,56px) 40px 64px;position:relative;box-shadow:0 24px 40px #5b3a2540;border-radius:3px 14px 14px 3px}
+.page:before{content:"";position:absolute;left:14px;top:18px;bottom:18px;width:26px;background:radial-gradient(circle at 60% 50%,#2b1d17 0 5px,#0000 5.5px) 0 0/26px 26px}
+.page:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,#fff0 40%,#dfe9f01c 48%,#fff0 60%);pointer-events:none}
+.page h2{font-size:clamp(2.4rem,5vw,3.8rem);color:var(--red)}
+.page>p{color:var(--navy);font-weight:700;margin:6px 0 16px}
+.page ul{list-style:none;padding:0;columns:2;column-gap:50px}
+.page li{break-inside:avoid;padding:6px 0;display:flex;flex-wrap:wrap;align-items:baseline}
+.page li b{color:var(--navy)}.page li i{flex:1;border-bottom:2px dotted #b7a792;margin:0 8px;min-width:14px}.page li small{flex-basis:100%;font-size:.95rem;color:#5c4a40}
+.door{background:var(--teal);color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,80px);padding:clamp(40px,6vw,86px) clamp(18px,6vw,100px)}
+.door h2{font-size:clamp(3rem,7vw,6rem)}.door a{color:#fff;font-weight:700}
+.door .tel{font-size:clamp(2rem,4.4vw,3.4rem);text-decoration:none;display:block;margin:14px 0;white-space:nowrap}
+.door ul{list-style:none;padding:0;font-size:1.2rem}.door li{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid #fff5}.door li.today{color:#ffe28a;font-weight:700}
+footer{padding:20px 18px 34px;text-align:center;background:#2b1d17;color:#f0dfc5;font-size:.95rem}
+@media(min-width:821px) and (max-width:1100px){.dusk{height:32svh}.line{grid-template-columns:minmax(0,1fr) 300px minmax(0,1fr)}.line h1{font-size:3.6rem;padding-top:26px}.pan{margin-top:-110px}.line header p{font-size:1.1rem}.ticket{padding:12px 14px 20px;margin-top:18px}}@media(max-width:820px){.dusk{height:30svh}.dusk img{object-position:78% 40%}.line{display:flex;flex-direction:column;align-items:stretch;gap:0}.line h1{padding-top:26px;font-size:3.7rem}.line header p{font-size:1.15rem;margin-top:8px;max-width:none}.pan{margin:6px auto 0;width:min(290px,74vw)}.ticket{margin-top:20px;order:4}.bins{order:3;margin:14px -16px 0;padding:0 16px 8px;display:grid;grid-template-rows:auto auto;grid-auto-flow:column;grid-auto-columns:max-content;justify-content:start;overflow-x:auto}.page{padding-left:50px}.page ul{columns:1}.door{grid-template-columns:1fr}.tabs{padding-left:6px}.tabs button{padding:9px 8px;font-size:.95rem}}
+@media(prefers-reduced-motion:reduce){#eggs,.pan .half{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<div class="dusk"><img src="img/p1.jpg" alt="Camp Hill Diner at sunset, red roof, stone pillars and its big roadside sign"></div>
+<section class="counter"><div class="line">
+<header><h1>Camp Hill Diner</h1><p>Breakfast is served all day at 3608 Market Street. The pan's hot, so what goes in your omelette?</p></header>
+<div class="pan" id="pan"><svg viewBox="0 0 400 400" role="img" aria-label="An omelette cooking in a pan"><path d="M352 300l70 62" stroke="#1c1c1e" stroke-width="36" stroke-linecap="round"/><circle cx="200" cy="200" r="190" fill="#2d2d30"/><circle cx="200" cy="200" r="172" fill="#444449"/><circle cx="200" cy="200" r="160" fill="#38383c"/><g id="eggs"><path d="M54 200a146 146 0 0 0 292 0Z" fill="#f2c02f"/><path d="M66 206a134 130 0 0 0 268 0Z" fill="#fbd75c"/><g id="tops"></g><g class="half"><path d="M54 200a146 146 0 0 1 292 0Z" fill="#f2c02f"/><path d="M66 194a134 130 0 0 1 268 0Z" fill="#fbd75c"/><g id="tops2"></g><path id="brown" d="M80 120q60-60 130-50M240 90q50 14 76 62M110 160q50-34 100-20" stroke="#c98a1c" stroke-width="10" stroke-linecap="round" fill="none" opacity="0"/></g></g></svg></div>
+<div class="ticket" aria-live="polite"><span>Order up</span><b id="nm">Plain omelette</b><p id="pr">6.99 on the menu we saw</p><p id="hint">With home fries or grits, buttered toast and jelly.</p><button id="fold">Fold it over</button><button id="clr">Start again</button></div>
+<div class="bins" id="bins"></div></div></section>
+<section class="book"><div class="tabs" role="tablist" id="tabs"></div><div class="page" id="page"></div><p style="margin-top:16px">Prices come from a photo of the menu and may have changed.</p></section>
+<section class="door"><div><h2>Grab a booth</h2><a class="tel" href="tel:+17178360453">717-836-0453</a><p>3608 Market St, Camp Hill, PA 17011</p><p><a href="https://www.google.com/maps/search/?api=1&query=Camp+Hill+Diner+3608+Market+St+Camp+Hill+PA">Get directions</a></p><p style="margin-top:14px">Rated 4.6 out of 5 from 179 Google reviews.</p></div><div><p data-now style="font-size:1.4rem;font-weight:700;margin-bottom:10px"></p><ul data-hours></ul></div></section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Camp Hill Diner site yet. Photos were posted on Google Maps.</p></footer>
+<script>window.HOURS=[[[7,19]],[[7,20]],[[7,20]],[[7,20]],[[7,20]],[[7,20]],[[7,20]]] /* Sunday first */</script>
+<script src="hours.js"></script><script src="motion.js"></script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},I={Ham:'#ef9a9a',Bacon:'#a63a26',Sausage:'#7a4527','Corned beef hash':'#b5543c',Steak:'#5d3a28',Crab:'#ffc9a8',Peppers:'#3f9a45',Onions:'#f3eefc',Tomatoes:'#e0382b','Jalapeños':'#2f6e2c',Mushrooms:'#cdb79a',Spinach:'#256b34',Cheddar:'#ff9d1e',Swiss:'#fff0b0',Feta:'#ffffff',Mozzarella:'#fdf8e4',Provolone:'#ffe9a0'};
+var M=[['Western','10.50','Ham,Peppers,Onions,Cheddar'],['Mexican','10.50','Jalapeños,Tomatoes,Onions,Cheddar'],['Mushroom & Swiss','9.99','Mushrooms,Swiss'],['Veggie','9.99','Spinach,Tomatoes,Onions,Peppers,Mushrooms'],['Irish','9.99','Corned beef hash,Cheddar'],['Florentine','9.99','Spinach,Feta'],['Crab & Cheddar','12.99','Crab,Cheddar'],["Meat Lover's",'10.50','Bacon,Ham,Sausage,Cheddar'],['Italian','10.50','Sausage,Tomatoes,Mozzarella'],['Philly Steak','10.50','Steak,Onions,Provolone'],['Ham & Cheese','9.99','Ham,Cheddar'],['Bacon & Cheese','9.99','Bacon,Cheddar'],['Sausage & Cheese','9.99','Sausage,Cheddar'],['Cheese','7.99','Cheddar'],['Cheese','7.99','Swiss'],['Cheese','7.99','Provolone'],['Cheese','7.99','Mozzarella']];
+var on=[];Object.keys(I).forEach(function(k){var b=document.createElement('button');b.textContent=k;b.setAttribute('aria-pressed','false');b.onclick=function(){$('pan').classList.remove('fold');$('fold').textContent='Fold it over';var i=on.indexOf(k);i<0?on.push(k):on.splice(i,1);b.setAttribute('aria-pressed',i<0);draw()};$('bins').appendChild(b)});
+function shape(k,x,y,r){var c=I[k],t='<g transform="translate('+x+' '+y+') rotate('+r+')">';
+if(k=='Onions'||k=='Peppers'||k=='Jalapeños')return t+'<circle r="10" fill="none" stroke="'+c+'" stroke-width="6"/></g>';
+if(k=='Mushrooms')return t+'<path d="M-13 0a13 12 0 0 1 26 0h-8v11h-10v-11Z" fill="'+c+'" stroke="#8b6f51" stroke-width="2"/></g>';
+if(k=='Spinach')return t+'<path d="M0-17Q16-4 0 17Q-16-4 0-17" fill="'+c+'"/><path d="M0-13V15" stroke="#7db56b" stroke-width="2"/></g>';
+if(k=='Bacon')return t+'<path d="M-20-5q7-7 13 0t13 0 13 0v11q-6 7-13 0t-13 0-13 0Z" fill="'+c+'"/><path d="M-20 0q7-7 13 0t13 0 13 0" stroke="#f0b58e" stroke-width="3" fill="none"/></g>';
+if(/Cheddar|Mozz|Prov|Swiss/.test(k))return t+'<path d="M-15-3H15M-9 5H18M-17 10H6" stroke="'+c+'" stroke-width="5" stroke-linecap="round"/></g>';
+return t+'<rect x="-10" y="-8" width="20" height="16" rx="'+(k=='Sausage'?8:3)+'" fill="'+c+'" stroke="#0002" stroke-width="2"/></g>'}
+function rnd(s){var x=Math.sin(s*99.7)*43758.5;return x-Math.floor(x)}
+function draw(){var h=['',''];on.forEach(function(k){var s=Object.keys(I).indexOf(k)+1;for(var i=0;i<12;i++){var a=rnd(s*13+i)*3.14159,r=26+rnd(s*7+i*3)*92,u=i%2;h[u]+=shape(k,(200+Math.cos(a)*r).toFixed(0),(200+(u?-1:1)*(14+Math.sin(a)*r*.86)).toFixed(0),rnd(s+i)*360)}});$('tops').innerHTML=h[0];$('tops2').innerHTML=h[1];$('brown').setAttribute('opacity',0);
+var set=on.slice().sort().join(),hit=M.find(function(m){return m[2].split(',').sort().join()==set}),best=null;
+if(!on.length){$('nm').textContent='Plain omelette';$('pr').textContent='6.99 on the menu we saw';$('hint').textContent='With home fries or grits, buttered toast and jelly.'}
+else if(hit){$('nm').textContent=hit[0]+' omelette';$('pr').textContent=hit[1]+' on the menu we saw';$('hint').textContent='That one is on the menu. Fold it over.'}
+else{M.forEach(function(m){var w=m[2].split(','),miss=w.filter(function(x){return on.indexOf(x)<0}),ex=on.filter(function(x){return w.indexOf(x)<0}).length;if(!ex&&(!best||miss.length<best[1].length))best=[m,miss]});$('nm').textContent='Your own mix';$('pr').textContent='Ask at the counter for the price';$('hint').textContent=best?'Add '+best[1].join(' and ').toLowerCase()+' and it\'s the '+best[0][0]+'.':'Not on the menu as it stands. Take something out, or tell the kitchen.'}}
+$('fold').onclick=function(){var f=$('pan').classList.toggle('fold');setTimeout(function(){$('brown').setAttribute('opacity',f?.8:0)},f?300:0);this.textContent=f?'Open it up':'Fold it over';if(f)$('hint').textContent='Folded and ready for the plate. Home fries or grits?';else draw();var q=$('pan').getBoundingClientRect();if(q.top<0)scrollBy({top:q.top-20,behavior:'smooth'})};
+$('clr').onclick=function(){on=[];$('pan').classList.remove('fold');$('fold').textContent='Fold it over';[].forEach.call($('bins').children,function(b){b.setAttribute('aria-pressed',false)});draw()};
+var P={'Griddle':['From the griddle','Three to a full stack',[['Golden brown pancakes','8.99'],['Short stack','7.99'],['Chocolate chip pancakes','9.99'],['Fresh blueberry pancakes','9.99'],['Golden brown French toast','8.99'],['Stuffed strawberry French toast (2)','8.99'],['Belgian waffle','8.50'],['Belgian waffle with ice cream','10.99','Fruit topping and whipped cream']]],
+'Benedicts':['Benedicts','Two poached eggs, hollandaise and home fries',[['Eggs Benedict','9.99','Canadian bacon on an English muffin'],['Crab Benedict','11.99','With crab cake'],['Florentine Benedict','10.50','Canadian bacon and sautéed spinach'],['Country Benedict','10.50','Sausage patty, sausage gravy'],['Irish Benedict','10.99','Corned beef hash']]],
+'Sandwiches':['Special sandwiches','With French fries',[['Monte Cristo','12.50','French toast, turkey, ham, Swiss'],['Classic Reuben','12.50','On grilled rye'],['Turkey Rachel','12.50','Swiss, cole slaw, Thousand Island'],['Patty melt','12.50','Fried onions on grilled rye'],['Gyro','12.50','Greek style or chicken, on pita'],['Crab Swiss melt','13.50','Tomato on grilled rye']]],
+'Burgers':['8 oz. burgers','With chips. Cole slaw and pickle if you ask',[['Cheeseburger','7.99'],['Bacon cheeseburger','8.99'],['Mushroom Swiss burger','8.99'],['Black Forest burger','8.99','Ham and Swiss'],['Smoke House burger','8.99','Bacon, cheddar, BBQ sauce'],['Chesapeake burger','11.99','Crabmeat and cheddar'],['Hungry Man burger','12.99','Double, with bacon, fried egg and cheese']]]};
+Object.keys(P).forEach(function(k,i){var b=document.createElement('button');b.textContent=k;b.setAttribute('role','tab');b.onclick=function(){[].forEach.call($('tabs').children,function(x){x.setAttribute('aria-selected',x==b)});var p=P[k];$('page').innerHTML='<h2>'+p[0]+'</h2><p>'+p[1]+'</p><ul>'+p[2].map(function(m){return '<li><b>'+m[0]+'</b><i></i><span>'+m[1]+'</span>'+(m[2]?'<small>'+m[2]+'</small>':'')+'</li>'}).join('')+'</ul>'};$('tabs').appendChild(b);if(!i)b.click()});
+['Ham','Peppers','Onions','Cheddar'].forEach(function(k){on.push(k)});[].forEach.call($('bins').children,function(b){if(on.indexOf(b.textContent)>=0)b.setAttribute('aria-pressed',true)});draw();
+})();
+</script>
+</body>
+</html>
