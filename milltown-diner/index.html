@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Milltown Diner, Milltown NJ</title>
+<meta name="description" content="A small-town diner on North Main Street in Milltown, NJ, with pierogi, kielbasa and potato pancakes next to the omelets. Hot dog board Tuesday and Thursday.">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="motion.css">
+<style>
+*{box-sizing:border-box;margin:0}
+img{display:block;max-width:100%}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3{text-wrap:balance;font-weight:400}
+:root{--blue:#1c3fae;--deep:#142c7d;--coral:#e8604f;--gold:#f2b035;--ink:#1d1c22;--milk:#fffaf0}
+body{font:400 19px/1.55 Cabin,sans-serif;color:var(--ink);background:var(--milk)}
+h1,h2{font-family:'Bowlby One',sans-serif;line-height:.98;text-transform:uppercase}
+:focus-visible{outline:4px solid var(--gold);outline-offset:3px}
+.awn{position:relative;z-index:3;background:linear-gradient(#1c3fae 60%,#193799);color:#fff;padding:18px 4vw 26px;filter:drop-shadow(0 12px 12px #0008)}
+.awn::after{content:"";position:absolute;left:0;right:0;top:100%;height:26px;background:radial-gradient(circle at 50% 0,var(--deep) 25px,#0000 26px) 0 0/54px 26px repeat-x}
+.awn div{display:flex;justify-content:space-between;gap:20px;font-weight:700}
+h1{font-size:9.35vw;white-space:nowrap;letter-spacing:-.01em;padding-top:.1em}
+.grid{position:relative;min-height:max(430px,calc(100svh - 9.4vw - 100px));background:#3a3b40 repeating-linear-gradient(91deg,#fff1 0 1px,#0000 1px 5px);display:grid;grid-template-columns:1fr minmax(300px,32vw);overflow:hidden}
+.grid::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 36% 60%,#6b5a4a99,#0000 70%),radial-gradient(40% 40% at 20% 30%,#ffffff26,#0000)}
+.hot{position:relative;display:flex;align-items:center;justify-content:center;gap:1vw;padding:70px 2vw 100px 4vw}
+.pk{position:relative;flex:1;max-width:300px;aspect-ratio:1;border:0;background:none;padding:0;transition:translate .3s;touch-action:manipulation}
+.pk canvas{width:100%;height:100%;display:block;filter:drop-shadow(0 5px 5px #000a)}
+.pk:hover{translate:0 -4px}
+.pk b{position:absolute;left:50%;top:100%;translate:-50% 2px;white-space:nowrap;font-size:18px;color:#ffe9bf}
+.pk.flip canvas{animation:fl .62s cubic-bezier(.35,0,.4,1)}
+@keyframes fl{45%{transform:translateY(-90px) scale(1.12,.08) rotate(6deg)}55%{transform:translateY(-90px) scale(1.12,.08)}}
+.pk.gone{transition:none;visibility:hidden}
+.fly{position:fixed;z-index:9;pointer-events:none;transition:transform .8s cubic-bezier(.4,-.3,.4,1)}
+.side{position:relative;background:linear-gradient(90deg,#8d5d37,#b67d4e 12px,#c68f5e);display:grid;place-items:center;align-content:center;padding:56px 24px 30px;box-shadow:-10px 0 24px #0007}
+.plate{position:relative;width:min(100%,370px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fffdf8 0 55%,#e6ddd0 56% 57%,var(--coral) 58% 86%,#7fa780 87% 90%,#f7f0e6 91%);box-shadow:0 14px 26px #0007,inset 0 3px 5px #fff8}
+.plate canvas{position:absolute;width:52%;filter:drop-shadow(0 4px 3px #0006)}
+.plate canvas:nth-of-type(1){left:10%;top:34%}.plate canvas:nth-of-type(2){left:40%;top:18%}.plate canvas:nth-of-type(3){left:36%;top:44%}
+.plate i{position:absolute;left:39%;top:40%;width:24%;aspect-ratio:1;border-radius:46% 54% 50% 50%;background:radial-gradient(circle at 38% 30%,#fff,#efe8da);box-shadow:0 5px 8px #0005;scale:0;transition:scale .5s cubic-bezier(.3,1.7,.5,1)}
+.done .plate i{scale:1}
+.say{margin-top:18px;min-height:3.1em;text-align:center;font-weight:700;font-size:20px;color:#24130a;max-width:18em}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;font-weight:700;text-decoration:none;border:0;background:var(--blue);color:#fff;border-radius:5px}.btn:hover{background:var(--deep)}
+.btn.b2{background:none;box-shadow:inset 0 0 0 2px currentColor;color:var(--ink)}.btn.b2:hover{background:var(--ink);color:#fff}
+.east{display:grid;grid-template-columns:5fr 7fr;align-items:end;background:var(--coral)}
+.east div{padding:110px 4vw 80px;color:#1d0f0c}
+h2{font-size:clamp(38px,5vw,78px);margin-bottom:.35em}
+.east p{font-size:22px;max-width:25em}
+.east img{width:100%;height:min(58vw,820px);object-fit:cover;clip-path:polygon(9% 0,100% 0,100% 100%,0 100%)}
+.dogs{padding:120px 4vw 100px;background:var(--gold)}
+.dogs ul{list-style:none;padding:0;border-top:5px solid var(--ink)}
+.dogs li{display:flex;justify-content:space-between;align-items:baseline;font:400 clamp(21px,3.5vw,52px)/1.12 'Bowlby One';text-transform:uppercase;border-bottom:3px solid var(--ink);padding:.24em 0;gap:20px;position:relative}
+.dogs li::before{content:"";position:absolute;inset:0;background:var(--coral);transform-origin:0 50%;scale:0 1;transition:scale .35s cubic-bezier(.2,.8,.2,1);z-index:0}.dogs li:hover::before{scale:1 1}
+.dogs li *{position:relative}
+.dogs .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:26px}.dogs h2{margin:0}.dogs .top p{font-size:22px;font-weight:700;max-width:20em}
+.dogs small{display:block;font-size:17px;margin-top:20px}
+.three{display:grid;grid-template-columns:4fr 5fr 4fr;background:var(--milk)}
+.three figure{position:relative;margin:0}.three img{width:100%;height:min(46vw,640px);object-fit:cover}
+figcaption{padding:14px 4vw 14px 18px;font-weight:700}
+.room{position:relative}
+.room>img{width:100%;height:max(760px,56vw);object-fit:cover;object-position:60% 50%}
+.wb{position:absolute;left:4vw;bottom:60px;width:min(500px,92vw);background:#fbfcfd;border:12px solid #b9bec4;border-radius:6px;padding:30px 30px 34px;box-shadow:0 22px 44px #0009}
+.wb h2{font-size:38px;color:var(--blue)}
+.wb ul{list-style:none;padding:0;margin:14px 0 18px}.wb li{display:flex;justify-content:space-between;padding:5px 0;border-bottom:2px dashed #cfd6de}.wb li.today{color:#c22a1c;font-weight:700}
+.wb p{margin-bottom:18px}.wb .btn{margin:0 8px 8px 0}
+footer{background:var(--deep);color:#dfe6ff;padding:26px 4vw;font-size:16px}
+@media(max-height:760px) and (min-width:761px){.plate{max-width:280px}}
+@media(max-width:760px){
+.awn{padding:14px 18px 18px}.grid{grid-template-columns:1fr}.hot{padding:64px 12px 54px;gap:4px}.pk b{font-size:15px}
+.hot{flex-wrap:wrap;row-gap:34px}.pk{flex:0 0 47%}.side{padding:28px 18px;grid-template-columns:150px 1fr;gap:18px;box-shadow:0 -8px 20px #0007}.say{margin:0;text-align:left;font-size:18px}
+.east{grid-template-columns:1fr}.east div{padding:70px 18px 40px}.east img{height:auto;clip-path:none}
+.dogs{padding:70px 18px}.three{grid-template-columns:1fr 1fr}.three figure:nth-child(2){grid-column:1/3;grid-row:1}.three img{height:64vw}figcaption{font-size:16px;padding:10px 12px 18px}
+.room>img{height:64vw}.wb{position:static;width:100%;box-shadow:none;border-radius:0}}
+</style>
+</head>
+<body>
+<main>
+<header class="awn"><div><span>30 North Main Street</span><a href="tel:+17322463119">(732) 246-3119</a></div><h1>Milltown Diner</h1></header>
+<section class="grid" id="grill" aria-label="Flip the potato pancakes">
+<div class="hot"></div>
+<div class="side"><div class="plate"><i></i></div><p class="say" aria-live="polite">Three potato pancakes on the griddle. Watch the edges: tap one when they turn golden.</p></div>
+</section>
+<section class="east"><div><h2>Eggs, and then pierogi</h2><p>It's a regular American diner that also cooks Eastern European plates: pierogi, kielbasa and potato pancakes. Stuffed peppers have turned up as a Friday dinner special, the one night the kitchen stays on until 7.</p></div>
+<div style="padding:0"><img src="img/p5.jpg" alt="Scrambled eggs with two crisp potato pancakes on a coral-rimmed plate"></div></section>
+<section class="dogs"><div class="top"><h2>Hot dog days</h2><p>Tuesday and Thursday, 11 to 2</p></div>
+<ul><li><span>Classic chili dog</span><b>3.50</b></li><li><span>Chili and cheese</span><b>3.50</b></li><li><span>Spicy dog</span><b>3.00</b></li><li><span>Cheese dog</span><b>3.00</b></li><li><span>Mustard and relish</span><b>3.00</b></li><li><span>Kraut and mustard</span><b>3.00</b></li><li><span>Plain</span><b>2.50</b></li><li><span>Italian hot dog</span><b>7.95</b></li><li><span>Any two with fries</span><b>9.95</b></li></ul>
+<small>Read from a photo of the diner's hot dog board. Prices may have changed.</small></section>
+<section class="three"><figure><img src="img/p2.jpg" alt="Omelet beside a dark, crisp potato pancake"><figcaption>Omelet with a potato pancake</figcaption></figure><figure><img src="img/p1.jpg" alt="Grilled sandwich cut in half and stacked, with melted cheese"><figcaption>Grilled, stacked and melted</figcaption></figure><figure><img src="img/p6.jpg" alt="Pancakes covered in strawberries and banana"><figcaption>Strawberry banana pancakes</figcaption></figure></section>
+<section class="room"><img src="img/p4.jpg" alt="The dining room with wood tables, orange walls and a whiteboard"><div class="wb"><h2>Find a booth</h2><p data-now></p><ul data-hours></ul><p>30 N Main St, Milltown, NJ 08850. Look for the blue awning, shared with the Masonic lodge.</p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Milltown+Diner+30+N+Main+St+Milltown+NJ">Get directions</a><a class="btn b2" href="tel:+17322463119">Call (732) 246-3119</a></div></section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Milltown Diner site yet. Photos were posted on Google Maps.</p></footer>
+<script>window.HOURS=[[[7,14]],null,[[7,14]],[[7,14]],[[7,14]],[[7,19]],[[7,14]]] /* Sunday first */</script>
+<script src="hours.js"></script><script src="motion.js"></script>
+<script>
+(()=>{
+const hot=document.querySelector('.hot'),plate=document.querySelector('.plate'),say=document.querySelector('.say'),grid=document.querySelector('.grid');
+const mix=(a,b,t)=>a.map((v,i)=>v+(b[i]-v)*t), rgb=c=>`rgb(${c.map(Math.round)})`;
+const stops=[[0,[236,220,170]],[.55,[226,170,80]],[1,[206,128,46]],[1.6,[120,62,24]]];
+const tone=d=>{for(let i=1;i<stops.length;i++)if(d<=stops[i][0]){const[a,x]=stops[i-1],[b,y]=stops[i];return mix(x,y,(d-a)/(b-a))}return stops[3][1]};
+function rnd(s){return()=>(s=Math.imul(s^s>>>15,2246822519)+0x9e3779b9|0,((s^s>>>13)>>>0)/4294967296)}
+function make(seed){const r=rnd(seed),n=22,edge=[...Array(n)].map((_,i)=>150+r()*20+8*Math.sin(i*1.3+seed)),st=[];
+ for(let i=0;i<900;i++){const a=r()*7,d=Math.sqrt(r()),R=edge[Math.floor(a/6.2832*n)%n];st.push([200+Math.cos(a)*d*R,200+Math.sin(a)*d*R,r()*6.3,12+r()*26,r()*2-1,d,r()])}
+ return{edge,st,sides:[0,0],up:0,seen:-1}}
+function draw(p,c){const g=c.getContext('2d'),d=p.sides[p.up],u=p.sides[1-p.up],n=p.edge.length;g.clearRect(0,0,400,400);
+ g.beginPath();for(let i=0;i<=n;i++){const a=(i+.5)/n*6.2832,x=200+Math.cos(a)*p.edge[i%n],y=200+Math.sin(a)*p.edge[i%n],a2=(i)/n*6.2832,q=p.edge[i%n]+9;i?g.quadraticCurveTo(200+Math.cos(a2)*q,200+Math.sin(a2)*q,x,y):g.moveTo(x,y)}
+ g.fillStyle=rgb(tone(d*.9+.12));g.fill();g.lineCap='round';
+ for(const[x,y,a,l,k,e,v]of p.st){let t=Math.max(0,d*(.72+e*e*.4)+(v-.5)*.35*Math.min(1,d+.25));if(e>.9)t=Math.max(t,u*(e-.9)*10*(.7+v*.4));g.strokeStyle=rgb(tone(t));g.lineWidth=5+v*3;const dx=Math.cos(a)*l,dy=Math.sin(a)*l;
+  g.beginPath();g.moveTo(x-dx,y-dy);g.quadraticCurveTo(x+dy*k,y-dx*k,x+dx,y+dy);g.stroke();
+  if(v>.6){g.strokeStyle=`rgba(255,240,195,${.34-.12*d})`;g.lineWidth=1.6;g.beginPath();g.moveTo(x-dx,y-dy-2);g.quadraticCurveTo(x+dy*k,y-dx*k-2,x+dx,y+dy-2);g.stroke()}}}
+const P=[7,31,58].map((s,i)=>{const p=make(s),b=document.createElement('button'),c=document.createElement('canvas'),t=document.createElement('b');b.className='pk';c.width=c.height=400;b.append(c,t);hot.append(b);
+ p.sides=[.16,[.45,.6,.2][i]];p.flips=0;if(!i){p.flips=1;p.sides=[.85,.2];p.up=0}Object.assign(p,{b,c,t});draw(p,c);b.onclick=()=>tap(p);return p});
+let plated=0;
+function label(p){const under=p.sides[1-p.up];p.t.textContent=p.flips?(under<.8?'Second side':under<1.25?'Plate it':'Extra crispy, plate it'):(under<.62?'Not yet':under<1.25?'Flip it':'Flip it, quick');p.b.setAttribute('aria-label','Potato pancake, '+p.t.textContent)}
+function tap(p){if(p.busy||p.out)return;const under=p.sides[1-p.up];
+ if(!p.flips){if(under<.5){say.textContent='Give that one a few more seconds. Flip too early and it falls apart.';return}
+  p.busy=1;p.b.classList.add('flip');setTimeout(()=>{p.up=1-p.up;p.sides[1-p.up]=Math.max(.2,p.sides[1-p.up]);draw(p,p.c)},300);setTimeout(()=>{p.b.classList.remove('flip');p.busy=0;p.flips=1;say.textContent=under>1.25?'A little dark. Some people ask for it that way.':'Golden. Now the other side.'},640);return}
+ if(under<.7){say.textContent='The other side still needs a moment.';return}
+ p.out=1;const f=p.c.cloneNode(),a=p.c.getBoundingClientRect(),q=plate.getBoundingClientRect();draw(p,f);
+ const land=()=>{f.className='';f.style='';plate.insertBefore(f,plate.querySelector('i'));plated++;if(plated==3){grid.classList.add('done');say.innerHTML='Sour cream on top. Breakfast starts at 7, closed Mondays.'}else say.textContent=plated==1?'One plated. Two to go.':'Two plated. One to go.'};
+ p.b.classList.add('gone');f.className='fly';f.style.cssText=`left:${a.left}px;top:${a.top}px;width:${a.width}px`;document.body.append(f);f.getBoundingClientRect();f.style.transform=`translate(${q.left+q.width*.3-a.left}px,${q.top+q.height*.3-a.top}px) scale(${q.width*.52/a.width}) rotate(25deg)`;setTimeout(land,800)}
+let last=0,vis=true;new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(grid);
+setInterval(()=>{if(!vis||document.hidden)return;for(const p of P){if(p.out||p.busy)continue;const u=1-p.up;p.sides[u]=Math.min(1.45,p.sides[u]+(p.sides[u]<.95?.011:.004));label(p);if(p.sides[u]<1.45&&(p.n=(p.n||0)+1)%6==0)draw(p,p.c);
+ }},120);P.forEach(label);
+})();
+</script>
+</body>
+</html>
