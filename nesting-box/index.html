@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Nesting Box Creamery, New Tripoli PA</title>
+<meta name="description" content="Small-batch ice cream and a farm market on Route 309 in New Tripoli, PA. Build a flight of twelve mini scoops.">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="motion.css">
+<style>
+*{box-sizing:border-box;margin:0}
+img{display:block;max-width:100%}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3{text-wrap:balance;font-weight:400}
+:root{--sky:#c5dcea;--ink:#17191c;--straw:#e5b64d;--pulp:#8fa3a8;--white:#fbfdfe;--red:#b7202c}
+body{font:400 18px/1.55 Outfit,sans-serif;color:var(--ink);background:var(--white)}
+h1,h2{font-family:'Libre Caslon Display',serif;line-height:.9;letter-spacing:-.02em}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.barn{position:relative;min-height:100svh;padding:20px 4vw 40px;background:repeating-linear-gradient(90deg,#0000 0 76px,#8fb1c666 77px 78px,#ffffff90 79px 80px),linear-gradient(#cfe3ee,#b9d3e3);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);grid-template-rows:auto 1fr;column-gap:4vw}
+.barn header{grid-column:1/3;display:flex;align-items:end;justify-content:space-between;gap:3vw}
+h1{font-size:9.1vw;white-space:nowrap}
+.hen{width:15vw;max-width:230px;flex:none;margin-bottom:.6vw}
+.tray{position:relative;align-self:center;background:linear-gradient(#a7b9bd,#83979c);border-radius:26px;padding:26px 24px 22px;box-shadow:0 26px 40px #35596f80,inset 0 4px 0 #cbd8da,inset 0 -8px 0 #6d8287}
+.cups{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.cup{position:relative;aspect-ratio:1;border:0;border-radius:50%;padding:0;background:radial-gradient(circle at 50% 38%,#566a70 0 30%,#74898f 62%,#9db0b5 72%);box-shadow:inset 0 9px 14px #2c3d44aa,0 2px 0 #c4d2d5}
+.cup canvas{position:absolute;inset:3%;width:94%;height:94%;animation:drop .5s cubic-bezier(.3,1.5,.5,1)}
+@keyframes drop{from{transform:translateY(-70px) scale(1.1);opacity:0}}
+.pick{align-self:center;padding:14px 0}
+.pick>p{font-size:22px;max-width:22em;margin-bottom:16px}
+.fl{display:flex;flex-wrap:wrap;gap:0 4px;list-style:none;padding:0;margin:0 -10px}
+.fl button{display:flex;align-items:center;gap:9px;min-height:44px;border:0;background:none;padding:4px 10px;font-weight:600;font-size:18px}
+.fl button i{width:26px;height:26px;border-radius:50%;box-shadow:inset -3px -4px 6px #0003,0 0 0 2px #fff;transition:scale .25s}.fl button:hover{text-decoration:underline;text-underline-offset:5px}.fl button:hover i{scale:1.35}
+.bot{display:flex;gap:10px 20px;align-items:center;flex-wrap:wrap;margin-top:18px}
+.bot b{font:400 44px/1 'Libre Caslon Display'}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--ink);color:#fff;border:0;text-decoration:none;font-weight:600}.btn:hover{background:var(--red)}
+.btn.l{background:none;color:inherit;box-shadow:inset 0 0 0 2px var(--ink)}.btn.l:hover{background:var(--ink);color:#fff}
+.sm{font-size:16px;margin-top:12px}
+.split{position:relative;background:var(--ink);color:#fff;display:grid;grid-template-columns:8fr 5fr}
+.split>img{width:100%;height:min(60vw,860px);object-fit:cover}
+.split{grid-template-rows:auto 1fr}.split>img:first-child{grid-row:1/3;height:min(66vw,960px)}.split div{padding:64px 4vw 50px}
+h2{font-size:clamp(54px,7.6vw,128px);margin-bottom:.3em}
+.split p,.mk p{font-size:21px;max-width:26em}
+.split .sw{height:0;min-height:100%}
+.mk{display:grid;grid-template-columns:repeat(12,1fr);padding:130px 4vw 110px;background:var(--straw)}
+.mk div{grid-column:1/7;padding:0 3vw 40px 0}.mk img{width:100%;height:100%;object-fit:cover}
+.mk .a{grid-column:7/13;grid-row:1/3;aspect-ratio:4/5}.mk .b{grid-column:2/6;aspect-ratio:3/4;margin-top:60px;align-self:end}
+.drive{position:relative;overflow:hidden}
+.drive>img{width:100%;height:max(660px,54vw);object-fit:cover;object-position:50% 60%}
+.post{position:absolute;right:7vw;top:12%;width:min(440px,90vw);background:var(--white);border:3px solid var(--ink);padding:26px 30px 28px;box-shadow:0 20px 40px #0006}
+.post::before,.post::after{content:"";position:absolute;top:100%;width:16px;height:60vh;max-height:240px;background:var(--ink)}.post::before{left:40px}.post::after{right:40px}
+.post svg{width:92px;position:absolute;right:22px;bottom:calc(100% + 1px)}
+.post h2{font-size:50px}
+.post ul{list-style:none;padding:0;margin:14px 0}.post li{display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid #b9c6ce}.post li.today{font-weight:600;color:var(--red)}
+.post p{margin-bottom:14px}.post .btn{margin:0 8px 8px 0}
+footer{background:var(--ink);color:#cdd6db;padding:26px 4vw;font-size:16px;position:relative}
+@media(max-width:820px){.barn{grid-template-columns:minmax(0,1fr);padding:14px 16px 40px}.barn header{grid-column:1}.barn header{position:relative}.tray{order:1}.pick{order:2}h1{font-size:19.6vw;white-space:normal}.hen{position:absolute;right:0;bottom:4px;width:19vw;margin:0}.tray{padding:16px 14px;border-radius:20px;margin-top:24px}.cups{gap:6px;grid-template-columns:repeat(6,1fr)}.pick>p{font-size:18px;margin-bottom:8px}.fl button{font-size:16px;padding:4px 8px}
+.split{grid-template-columns:minmax(0,1fr)}.split>img:first-child{height:80vw;grid-row:auto}.split div{padding:50px 18px 60px}.split .sw{height:90vw}
+.mk{padding:70px 18px;display:flex;flex-direction:column;gap:18px}.mk div{padding:0}.drive>img{height:60vw}.post{position:static;width:100%;border:0;box-shadow:none;padding:50px 18px}.post::before,.post::after,.post svg{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="hen" viewBox="0 0 220 170"><path d="M34 46C18 52 8 40 12 26c8 8 16 6 20 0-6-14 6-24 18-18 0 10 6 12 14 14 14-10 24 2 22 14 10 22 32 26 56 24 10-22 22-38 38-42-2-10 8-12 10-4 8-4 12 2 8 8 8 2 14 8 22 14-6 6-12 6-16 6 2 40-22 78-66 84H92C52 122 34 84 34 46Z"/><path d="M8 150Q110 132 212 150M22 162Q110 144 198 162M40 140L60 166M160 166 184 140" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><ellipse cx="80" cy="138" rx="17" ry="13" fill="#fff" stroke="currentColor" stroke-width="4"/><ellipse cx="112" cy="136" rx="17" ry="13" fill="#fff" stroke="currentColor" stroke-width="4"/><ellipse cx="144" cy="138" rx="17" ry="13" fill="#fff" stroke="currentColor" stroke-width="4"/></symbol></svg>
+<main>
+<section class="barn"><header><h1>Nesting Box Creamery</h1><svg class="hen" viewBox="0 0 220 170" aria-hidden="true"><use href="#hen"/></svg></header>
+<div class="pick"><p>A flight is twelve mini scoops. Fill the carton with the flavors you'd order.</p><ul class="fl"></ul><div class="bot"><b aria-live="polite" id="n"></b><button class="btn" id="rnd">Fill it for me</button><button class="btn l" id="clr">Empty it</button></div><p class="sm" id="msg">Flights were $14 on the menu we saw. Flavors and prices change.</p></div>
+<div class="tray"><div class="cups"></div></div></section>
+<section class="split"><img src="img/p1.jpg" alt="Banana split with whipped cream, chopped nuts and three cherries"><div><h2>Or go the whole banana</h2><p>Splits, ice cream cakes, crocks for a party and sandwiches rolled in sprinkles, all from small batches.</p></div><img class="sw" src="img/p4.jpg" alt="Three ice cream sandwiches, one rolled in rainbow sprinkles"></section>
+<section class="mk"><div><h2>Milk, eggs and a tower of jam</h2><p>The farm market shares the roof. Come for a cone and leave with apples, jam and whatever produce is in.</p></div><img class="a" src="img/p5.jpg" alt="Jars of jam stacked in tiers around a barn-wood table"><img class="b" src="img/p6.jpg" alt="Apples in blue baskets with jars of salsa and jam on a wooden ladder shelf"></section>
+<section class="drive"><img src="img/p3.jpg" alt="Green farm fields under a blue sky across the road from the creamery"><div class="post"><svg viewBox="0 0 220 170" aria-hidden="true"><use href="#hen"/></svg><h2>This is the view</h2><p data-now></p><ul data-hours></ul><p>6299 Route 309, New Tripoli, PA 18066</p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Nesting+Box+Creamery+6299+PA-309+New+Tripoli+PA">Get directions</a><a class="btn l" href="tel:+17609819518">Call (760) 981-9518</a></div></section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Nesting Box Creamery site yet. Photos were posted on Google Maps.</p></footer>
+<script>window.HOURS=[[[13,20]],null,null,[[15,20]],[[15,20]],[[15,20]],[[13,20]]] /* Sunday first */</script>
+<script src="hours.js"></script><script src="motion.js"></script>
+<script>
+(()=>{const F={Vanilla:['#fbf0d2'],Chocolate:['#6b4028'],Strawberry:['#f3a9b4','#d14b5f'],'Black raspberry':['#8d5a93','#4d2453'],Teaberry:['#f08aa8','#e2557f'],'Lemon Oreo':['#f7e680','#2b211e'],'Cookies n cream':['#eee7dc','#2b211e'],'Mint chocolate crunch':['#b4e0c0','#4a2b1c'],'Mocha chip':['#a97b56','#3a2114'],'Butter brickle':['#f0cf8e','#b9772a'],'Caramel Heath bar':['#dda55c','#6f3b18'],'Peanut butter swirl':['#e9c993','#a8682c'],'Cookie dough crunch':['#f2dfb8','#a8733f'],'Chocolate marshmallow':['#7b4c33','#fff']};
+const cups=document.querySelector('.cups'),fl=document.querySelector('.fl'),n=document.querySelector('#n'),slots=Array(12).fill(null);
+function scoop(c,[a,b],swirl){const g=c.getContext('2d');c.width=c.height=200;const R=Math.random;g.save();g.beginPath();for(let i=0;i<=40;i++){const t=i/40*6.2832,r=88+Math.sin(t*7+R())*3+R()*4;g.lineTo(100+Math.cos(t)*r,100+Math.sin(t)*r)}g.closePath();g.fillStyle=a;g.fill();g.clip();
+ g.lineWidth=3;for(let i=0;i<26;i++){const y=20+i*7;g.strokeStyle=i%2?'#ffffff30':'#00000010';g.beginPath();g.moveTo(0,y+R()*8);g.bezierCurveTo(60,y-22-R()*8,130,y-18+R()*10,200,y+R()*10);g.stroke()}
+ if(b&&swirl){g.strokeStyle=b;g.lineWidth=11;g.lineCap='round';for(let i=0;i<4;i++){g.beginPath();g.moveTo(10,40+i*40);g.bezierCurveTo(70,i*40-10,120,90+i*36,190,30+i*44);g.stroke()}}
+ else if(b)for(let i=0;i<30;i++){g.save();g.translate(R()*200,R()*200);g.rotate(R()*6);g.fillStyle=b;const s=5+R()*11;g.beginPath();g.moveTo(-s,-s*.5);g.lineTo(s*.8,-s*.7);g.lineTo(s,s*.4);g.lineTo(-s*.5,s*.7);g.fill();g.restore()}
+ const s=g.createRadialGradient(70,56,8,100,100,100);s.addColorStop(0,'#ffffff80');s.addColorStop(.4,'#ffffff00');s.addColorStop(.75,'#00000012');s.addColorStop(1,'#0000005c');g.fillStyle=s;g.fillRect(0,0,200,200);g.restore()}
+const count=()=>{const k=slots.filter(Boolean).length;n.textContent=k+' of 12';if(k==12)document.querySelector('#msg').textContent='Full carton. Bring a friend, or don\'t. Flights were $14 on the menu we saw.'};
+function put(i,f){const c=document.createElement('canvas');scoop(c,F[f],/raspberry|swirl|marsh|Straw/i.test(f));cups.children[i].replaceChildren(c);cups.children[i].setAttribute('aria-label',f+', tap to remove');slots[i]=f;count()}
+for(let i=0;i<12;i++){const b=document.createElement('button');b.className='cup';b.setAttribute('aria-label','Empty cup');b.onclick=()=>{if(slots[i]){slots[i]=null;b.replaceChildren();b.setAttribute('aria-label','Empty cup');count()}else put(i,Object.keys(F)[Math.random()*14|0])};cups.append(b)}
+for(const f in F){const li=document.createElement('li'),b=document.createElement('button');b.innerHTML=`<i style="background:${F[f][0]}"></i>${f}`;b.onclick=()=>{let i=slots.indexOf(null);if(i<0)i=Math.random()*12|0;put(i,f)};li.append(b);fl.append(li)}
+document.querySelector('#rnd').onclick=()=>{const k=Object.keys(F).sort(()=>Math.random()-.5);let j=0;slots.forEach((s,i)=>s||setTimeout(()=>slots[i]||put(i,k[i%14]),70*j++))};
+document.querySelector('#clr').onclick=()=>{slots.fill(null);[...cups.children].forEach(b=>{b.replaceChildren();b.setAttribute('aria-label','Empty cup')});count()};
+['Strawberry','Mint chocolate crunch','Black raspberry','Vanilla','Cookies n cream','Chocolate','Lemon Oreo'].forEach((f,i)=>put([0,1,2,3,4,5,6][i],f));count()})();
+</script>
+</body>
+</html>
