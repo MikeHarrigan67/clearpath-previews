@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Rusty Gold Antiques, Wernersville, PA</title>
+<meta name="description" content="Antiques, primitives and handmade things at 203 W Penn Ave, Wernersville. Paint your own barn quilt block, then come see the real ones.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+/* Everything is cut on the grid of a painted barn quilt block, in the colours of the blocks on their shelf. */
+:root{--green:#1f4036;--red:#8e2f2b;--gold:#d9a93b;--navy:#26345c;--cream:#eee3c8;--black:#1b1a18;--board:#33302b;
+  --sign:"Holtwood One SC",Georgia,serif;--pad:clamp(20px,4.4vw,76px)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;background:var(--black)}
+body{font:400 18px/1.55 Cabin,sans-serif;color:var(--cream);background:var(--black);overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:2px}
+h1,h2{font:400 1em/1 var(--sign);text-wrap:balance}button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.grain{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='240'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.006 .34' numOctaves='4' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .7 -.22'/%3E%3C/filter%3E%3Crect width='600' height='240' filter='url(%23g)'/%3E%3C/svg%3E")}
+
+/* first screen: the block itself, hung on a green wall */
+.hero{position:relative;min-height:100svh;background-color:var(--green);display:grid;grid-template-columns:minmax(0,1fr) min(92svh,54vw);align-items:center;gap:clamp(24px,3vw,60px);padding:clamp(20px,3svh,36px) var(--pad)}
+.say{display:flex;flex-direction:column;justify-content:space-between;align-self:stretch;gap:24px;padding:6px 0}
+.top{display:flex;flex-wrap:wrap;gap:6px 20px;font-weight:700;font-size:16px}
+h1{font-size:clamp(58px,8.7vw,168px);line-height:.88;color:var(--gold);text-shadow:0 .03em 0 #6d4b10,0 .07em .1em #0006}
+h1 small{display:block;font-size:.392em;color:var(--cream);margin-top:.42em;line-height:1.08;text-shadow:0 .04em .06em #0007}
+.paint h2{font-size:clamp(19px,1.7vw,28px);margin-bottom:6px}.paint p{max-width:27em}
+.pots{display:flex;gap:10px;margin:16px 0 14px;padding:0;list-style:none}
+.pot{width:clamp(44px,4.1vw,62px);aspect-ratio:1;border-radius:50%;border:0;cursor:pointer;background:radial-gradient(circle at 38% 32%,#fff5,transparent 34%),radial-gradient(circle,var(--c) 62%,#0004 63% 66%,#b9b5ac 67%,#77736b 100%);box-shadow:0 7px 12px #0006;transition:transform .18s cubic-bezier(.23,1,.32,1)}
+.pot[aria-checked=true]{transform:translateY(-7px) scale(1.12)}.pot:active{transform:scale(.95)}
+.tools{display:flex;flex-wrap:wrap;gap:10px}
+.tools button{border:2px solid var(--cream);background:none;padding:9px 16px;font-weight:700;cursor:pointer;min-height:44px;transition:background .15s,color .15s,transform .15s}
+.tools button:active{transform:scale(.97)}
+@media(hover:hover){.tools button:hover{background:var(--cream);color:var(--green)}}
+.block{width:100%;aspect-ratio:1;transform:rotate(-1.3deg);filter:drop-shadow(0 26px 24px #0008)}
+.block svg{display:block;width:100%;height:100%;touch-action:manipulation}
+.pc{cursor:pointer;transition:fill .28s;stroke:#0005;stroke-width:.35;stroke-linejoin:round}
+.pc:focus{outline:none}.pc:focus-visible{stroke:#fff;stroke-width:1.2}
+@media(hover:hover){.pc:hover{filter:brightness(1.14)}}
+
+/* wide room */
+.room{position:relative}.room img{height:min(86vh,48.6vw)}
+.strip{height:clamp(34px,4.6vw,74px);background:
+  conic-gradient(from 45deg at 50% 50%,var(--red) 90deg,var(--cream) 0 180deg,var(--navy) 0 270deg,var(--gold) 0) 0 0/clamp(34px,4.6vw,74px) 100%}
+.inside{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,6vw,120px);align-items:end;padding:clamp(54px,8vw,130px) var(--pad);background:var(--red)}
+.inside h2{font-size:clamp(38px,5.4vw,104px)}.inside p{max-width:31em}.inside p+p{margin-top:1em}
+
+/* photo quilt: squares and half squares */
+.patch{display:grid;grid-auto-flow:dense;grid-template-columns:repeat(4,1fr);background:var(--cream);color:var(--black)}
+.patch>*{aspect-ratio:1;position:relative;overflow:hidden}.patch .big{grid-column:span 2;grid-row:span 2}
+.tri{background:linear-gradient(var(--d),var(--a) 50%,var(--b) 50.1%)}
+.word{display:flex;align-items:flex-end;padding:clamp(14px,1.7vw,30px);font-weight:700;font-size:clamp(16px,1.35vw,23px);line-height:1.3;background:var(--navy);color:var(--cream)}
+.word.g{background:var(--gold);color:var(--black)}.word.k{background:var(--green)}
+
+/* their black diamond sign */
+.sign{background-color:#d8d3c6;color:var(--black);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;overflow:hidden}
+.sign figure{height:100%;min-height:80vh}.sign figure img{object-position:50% 30%}
+.dia{position:relative;width:min(74%,560px);aspect-ratio:1;margin:14% auto;display:grid;place-items:center;text-align:center;color:#f5f0e2}
+.dia:before{content:"";position:absolute;inset:14.6%;background:#211f1c;transform:rotate(45deg);box-shadow:0 0 0 clamp(5px,.6vw,10px) #f5f0e2,0 0 0 clamp(8px,1vw,17px) #211f1c,18px 18px 44px #0005}
+.dia div{position:relative;font:400 clamp(12px,1.32vw,23px)/1.42 var(--sign)}.dia h2{font-size:clamp(28px,3.5vw,62px);margin:.14em 0 .18em}
+
+/* the week is one last row of the quilt */
+.visit{background-color:var(--navy);padding:clamp(50px,7vw,110px) 0 0}
+.visit .in{padding:0 var(--pad) clamp(34px,4vw,64px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:26px 60px}
+.visit h2{font-size:clamp(34px,4.6vw,86px);max-width:9.500em}.visit address{font-style:normal;font-size:20px;line-height:1.7}
+.week{list-style:none;padding:0;display:grid;grid-template-columns:repeat(7,1fr)}
+.week li{aspect-ratio:1/1.12;padding:clamp(8px,1.1vw,20px);display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(135deg,var(--gold) 50%,var(--cream) 50.1%);color:var(--black);font-size:clamp(14px,1.15vw,19px)}
+.week li:nth-child(even){background:linear-gradient(135deg,var(--cream) 50%,var(--gold) 50.1%)}
+.week li span{align-self:flex-end;font-weight:700;text-align:right}.week b{font:400 1.12em/1.1 var(--sign)}
+.week li.off{background:linear-gradient(135deg,#1b1a18 50%,#2f2c28 50.1%);color:#d5cdb8}.week li.today{box-shadow:inset 0 0 0 5px var(--red)}
+.week li.off.today{box-shadow:inset 0 0 0 5px var(--gold)}
+footer{padding:22px var(--pad);font-size:14px;color:#c9c0a9;background:var(--black)}
+@media(max-width:800px){
+  .hero{grid-template-columns:minmax(0,1fr);min-height:0;padding:16px 16px 34px;gap:16px}
+  .say{display:contents}.top{order:0;justify-content:space-between;font-size:16px}.top [data-now]{display:none}
+  h1{order:1;font-size:20.4vw}.block{order:2;width:100%;margin:4px 0}.paint{order:3}
+  .pots{justify-content:space-between;margin-top:12px}.pot{width:50px}
+  .room img{height:74vw;object-position:44% 50%}.inside,.sign{grid-template-columns:minmax(0,1fr)}
+  .inside h2{font-size:10.6vw}.patch{grid-template-columns:repeat(2,1fr)}.word{font-size:16px;line-height:1.25;padding:13px}
+  .sign figure{min-height:0;height:112vw}.dia{width:96%;margin:4% auto}.dia div{font-size:4vw}.dia h2{font-size:9vw}
+  .visit h2{font-size:10.2vw}.week{grid-template-columns:repeat(2,1fr)}.week li{aspect-ratio:1.7;font-size:16px}.week li:last-child{grid-column:span 2;aspect-ratio:3.4}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero grain">
+  <div class="say">
+    <nav class="top" aria-label="Contact"><span data-now></span><a href="#visit">Hours and address</a><a href="tel:+14847555284">(484) 755-5284</a></nav>
+    <h1>Rusty Gold <small>Antiques, Wernersville</small></h1>
+    <div class="paint">
+      <h2>Paint a barn quilt block</h2>
+      <p id="tip">Pick a pot, then touch the block. The matching pieces change with it.</p>
+      <div class="pots" id="pots" role="radiogroup" aria-label="Paint color"></div>
+      <div class="tools"><button type="button" id="next">Another pattern</button><button type="button" id="save">Save the picture</button></div>
+    </div>
+  </div>
+  <div class="block"><svg id="q" viewBox="-2 -2 104 104" role="group" aria-label="Barn quilt block"></svg></div>
+</section>
+
+<section class="room"><img src="img/room.jpg" width="1600" height="778" alt="The showroom: a green painted cupboard, red bread box, baskets, chairs and stoneware on red carpet"></section>
+<section class="inside grain"><h2 data-m="rise">Look under everything</h2><div><p>Several sellers share the floor here. You'll find primitives, industrial pieces, furniture, quilts, jewelry and things made by hand, and a new seller has just brought in signs and license plates.</p><p>The shop has 4.4 out of 5 from 62 Google reviews.</p></div></section>
+<div class="strip" aria-hidden="true"></div>
+
+<section class="patch" aria-label="Pieces photographed in the shop">
+  <div class="big"><img src="img/quilts.jpg" width="1200" height="1600" alt="Painted barn quilt boards in navy, red, gold, green and black stacked on a wooden shelf" loading="lazy"></div>
+  <div class="tri" style="--d:45deg;--a:var(--red);--b:var(--cream)"></div>
+  <div class="word">Painted barn quilt boards, ready to hang</div>
+  <div class="word g">A stoneware cooler with a couple in blue brushwork</div>
+  <div class="tri" style="--d:45deg;--a:var(--green);--b:var(--gold)"></div>
+  <div class="tri" style="--d:135deg;--a:var(--navy);--b:var(--cream)"></div>
+  <div class="word k">Two caned chairs with a small painted table</div>
+  <div class="big"><img src="img/cooler.jpg" width="1200" height="1600" alt="Barrel-shaped stoneware cooler painted with a man and woman in blue" loading="lazy" style="object-position:50% 45%"></div>
+  <div class="word" style="background:var(--red)">A mirrored cabinet on a glass table, with baskets behind</div>
+  <div class="tri" style="--d:45deg;--a:var(--gold);--b:var(--navy)"></div>
+  <div class="big"><img src="img/chairs.jpg" width="1200" height="1600" alt="Two caned chairs on either side of a small wooden table with jars on it" loading="lazy" style="object-position:50% 72%"></div>
+  <div class="big"><img src="img/furniture.jpg" width="1200" height="1600" alt="Wooden cabinet with a mirrored door on a glass table, baskets behind it" loading="lazy" style="object-position:40% 60%"></div>
+</section>
+
+<section class="sign">
+  <figure><img src="img/porch.jpg" width="960" height="1280" alt="The front steps on Penn Avenue with a black diamond sign, a wagon wheel and chairs on the porch" loading="lazy"></figure>
+  <div class="dia"><div>handcrafted<br>industrial<br>steampunk<h2>Antiques</h2>repurposed<br>primitives<br>vintage</div></div>
+</section>
+
+<section class="visit grain" id="visit">
+  <div class="in"><div><h2>Up the steps on Penn&nbsp;Avenue</h2></div>
+  <address><b data-now></b><br>203 W Penn Ave, Wernersville, PA 19565<br><a href="https://www.google.com/maps/search/?api=1&query=Rusty+Gold+Antiques+203+W+Penn+Ave+Wernersville+PA+19565">Get directions</a><br><a href="tel:+14847555284">(484) 755-5284</a><br><a href="mailto:rustygoldantiqueshop@gmail.com">rustygoldantiqueshop<wbr>@gmail.com</a></address></div>
+  <ul class="week" data-hours></ul>
+</section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Rusty Gold Antiques site yet. Photos were posted on Google Maps.</p></footer>
+<script>window.HOURS=[[[11,16]],null,null,[[10,17]],'Call for hours','Call for hours',[[10,17]]] /* Sunday first */</script>
+<script src="hours.js"></script><script src="motion.js"></script>
+<script>
+// Each pattern is a list of rings; a ring is one shape turned four times, and painting one piece paints its ring.
+const C = {Navy: '#26345c', Red: '#8e2f2b', Gold: '#d9a93b', Green: '#2f5a49', Cream: '#eee3c8', Black: '#22201d'};
+const P = [
+  ['Ohio star', [['37,37 63,37 63,63 37,63', 'Red', 1], ['37,37 50,24 63,37', 'Cream'], ['37,11 63,11 50,24', 'Cream'], ['37,11 50,24 37,37', 'Navy'], ['63,11 63,37 50,24', 'Navy'], ['11,11 37,11 37,37', 'Gold'], ['11,11 37,37 11,37', 'Green']], 11],
+  ['Broken star', [['50,50 36,36 50,22', 'Red'], ['50,50 50,22 64,36', 'Gold'], ['50,22 36,36 22,22', 'Navy'], ['50,22 64,36 78,22', 'Navy'], ['50,22 22,22 36,8', 'Cream'], ['50,22 64,8 78,22', 'Cream'], ['50,22 36,8 64,8', 'Red'], ['8,8 36,8 22,22', 'Green'], ['8,8 22,22 8,36', 'Green']], 8],
+  ['Pinwheel', [['50,50 50,8 29,29', 'Gold'], ['50,8 29,29 8,8', 'Navy'], ['50,50 29,29 8,50', 'Red'], ['8,8 29,29 8,50', 'Cream']], 8]
+];
+const q = document.getElementById('q'), tip = document.getElementById('tip'), pots = document.getElementById('pots'), NS = 'http://www.w3.org/2000/svg';
+let pat = 0, pot = 'Gold', cols;
+const el = (n, a) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); return e; };
+function draw(fresh) {
+  const [name, rings, m] = P[pat]; if (fresh) cols = rings.map(r => r[1]).concat('Black'); q.replaceChildren();
+  const frame = el('rect', {x: 0, y: 0, width: 100, height: 100, fill: C[cols[rings.length]], class: 'pc', tabindex: 0, role: 'button'}); q.append(frame); bind(frame, rings.length, 'Border');
+  rings.forEach(([pts, , once], i) => { for (let k = 0; k < (once ? 1 : 4); k++) { const p = el('polygon', {points: pts, transform: `rotate(${k * 90} 50 50)`, fill: C[cols[i]], class: 'pc', 'data-r': i}); if (!k) { p.setAttribute('tabindex', 0); p.setAttribute('role', 'button'); } bind(p, i, 'Piece ' + (i + 1)); q.append(p); } });
+  // wood grain and brush marks over the paint, so it reads as a painted board
+  q.insertAdjacentHTML('beforeend', '<filter id="wood" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".9 .018" numOctaves="4" seed="8"/><feColorMatrix values="0 0 0 0 .05 0 0 0 0 .04 0 0 0 0 .02 0 0 0 .95 -.36"/></filter><rect width="100" height="100" filter="url(#wood)" opacity=".62" pointer-events="none"/><g fill="#0000" stroke="#0006" stroke-width=".3" pointer-events="none"><path d="M0 0H100V100H0Z"/></g><g fill="#8d8a84" pointer-events="none"><circle cx="3.4" cy="3.4" r="1"/><circle cx="96.600" cy="3.4" r="1"/><circle cx="3.4" cy="96.600" r="1"/><circle cx="96.600" cy="96.600" r="1"/></g>');
+}
+function bind(p, i, label) {
+  p.setAttribute('aria-label', `${label}, ${cols[i]}`);
+  const go = () => { cols[i] = pot; q.querySelectorAll(i === P[pat][1].length ? 'rect.pc' : `[data-r="${i}"]`).forEach(n => { n.setAttribute('fill', C[pot]); n.setAttribute('aria-label', `${label}, ${pot}`); }); tip.textContent = `${P[pat][0]} with ${pot.toLowerCase()} on ${i === P[pat][1].length ? 'the border' : 'that piece'}.`; };
+  p.addEventListener('click', go); p.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+}
+function setPot(n, f) { pot = n; [...pots.children].forEach(b => { const on = b.dataset.n === n; b.setAttribute('aria-checked', on); b.tabIndex = on ? 0 : -1; if (on && f) b.focus(); }); }
+Object.keys(C).forEach(n => { const b = document.createElement('button'); b.type = 'button'; b.className = 'pot'; b.dataset.n = n; b.style.setProperty('--c', C[n]); b.setAttribute('role', 'radio'); b.setAttribute('aria-label', n); b.onclick = () => setPot(n); pots.append(b); });
+pots.addEventListener('keydown', e => { const d = {ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1}[e.key]; if (!d) return; e.preventDefault(); const k = Object.keys(C); setPot(k[(k.indexOf(pot) + d + k.length) % k.length], true); });
+document.getElementById('next').onclick = () => { pat = (pat + 1) % P.length; draw(true); tip.textContent = `This one is a ${P[pat][0].toLowerCase()}. Pick a pot, then touch the block.`; };
+document.getElementById('save').onclick = () => {
+  const s = q.cloneNode(true); s.setAttribute('xmlns', NS); s.setAttribute('width', 1200); s.setAttribute('height', 1200); const i = new Image();
+  i.onload = () => { const c = document.createElement('canvas'); c.width = c.height = 1200; c.getContext('2d').drawImage(i, 0, 0, 1200, 1200); const a = document.createElement('a'); a.download = 'barn-quilt-block.png'; a.href = c.toDataURL('image/png'); a.click(); tip.textContent = 'Saved. Bring it in and compare it with the boards on the shelf.'; };
+  i.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(new XMLSerializer().serializeToString(s));
+};
+setPot('Gold'); draw(true);
+</script>
+</body>
+</html>
