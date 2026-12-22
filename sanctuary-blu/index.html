@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sanctuary Blu, art, jewelry, gifts and clothing in Conshohocken, PA</title>
+<meta name="description" content="Art, jewelry and gifts from around the world downstairs, women's clothing upstairs. 322 Fayette St, Conshohocken. Open the blue door and look in.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+:root{--blue:#2d6480;--indigo:#1d2a6b;--night:#10163a;--stone:#8a7f76;--dark:#3a3533;--ink:#1c1715;--red:#a5342c;--mari:#e0a02c;--lamp:#ffe3ad;--out:cubic-bezier(.23,1,.32,1)}
+*{box-sizing:border-box;margin:0}
+html{background:var(--ink);-webkit-text-size-adjust:100%}
+body{font:400 18px/1.6 Mulish,sans-serif;color:var(--lamp);background:var(--ink);overflow-x:clip}
+h1,h2,.big{font-family:"El Messiri",serif;font-weight:600;line-height:1.06;letter-spacing:-.012em;text-wrap:balance}
+h2{font-size:clamp(42px,6.4vw,100px)}
+p{max-width:58ch;text-wrap:pretty}
+img{display:block;max-width:100%}
+a{color:inherit}
+ul{list-style:none;padding:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:4px 24px 0;border:0;border-radius:3px;font:600 20px/1.1 "El Messiri",serif;text-decoration:none;cursor:pointer;color:#24170a;background:linear-gradient(#f0bd5a,#cf8f25);box-shadow:inset 0 1px 0 #ffe9b6,inset 0 -2px 0 #8d5d13,0 6px 14px -6px #000c;transition:transform .16s var(--out),filter .2s}
+.btn.alt{color:var(--lamp);background:linear-gradient(#35718f,#24536b);box-shadow:inset 0 1px 0 #7fb2c8,inset 0 -2px 0 #14364a,0 6px 14px -6px #000c}
+.btn:active{transform:scale(.97)}
+:focus-visible{outline:3px solid var(--mari);outline-offset:4px}
+@media(hover:hover) and (pointer:fine){.btn:hover{filter:brightness(1.1)}}
+.skip{position:absolute;left:-999px;top:8px;z-index:60}.skip:focus{left:12px}
+.m-progress{background:var(--mari)}
+
+/* the porch. --u is one drawing unit; every piece of the doorway is placed in units */
+.porch{--u:min(calc(100svh/900),calc(100vw/1200));--cx:60vw;position:relative;height:100svh;min-height:600px;overflow:hidden;background:#0d0a0a;isolation:isolate}
+.art{position:absolute;left:var(--cx);top:0;width:0;height:0}
+.art>*{position:absolute}
+.stones{left:calc(-1440*var(--u));top:0;width:calc(2400*var(--u));height:calc(1100*var(--u));max-width:none}
+.spill{left:calc(-480*var(--u));top:0;width:calc(960*var(--u));height:calc(872*var(--u));max-width:none;mix-blend-mode:screen;opacity:.3;-webkit-mask:linear-gradient(90deg,#0000,#000 40%);mask:linear-gradient(90deg,#0000,#000 40%)}
+#floor{left:calc(-600*var(--u));top:calc(836*var(--u));width:calc(1200*var(--u));height:calc(69*var(--u));mix-blend-mode:screen}
+.room{left:calc(-163*var(--u));top:calc(207*var(--u));width:calc(326*var(--u));height:calc(633.5*var(--u));border-radius:calc(163*var(--u)) calc(163*var(--u)) 0 0;overflow:hidden;background:#1a100a}
+.room img{position:absolute;top:calc(-24*var(--u));height:calc(690*var(--u));width:calc(1226.7*var(--u));max-width:none;transition:opacity .5s var(--out);will-change:transform}
+.room img[hidden]{display:block;opacity:0}
+.room .r0{left:calc(-664*var(--u))}.room .r1{left:calc(-486*var(--u))}
+.room::after{content:"";position:absolute;inset:0;background:radial-gradient(80% 52% at 50% 46%,#ffc87a00 40%,#2a1206b0 100%),#ff9d3a24;box-shadow:inset 0 0 calc(34*var(--u)) #1a0a04cc,inset calc(-10*var(--u)) 0 calc(12*var(--u)) #1a0a0480;border-radius:inherit}
+.cast{left:calc(162*var(--u));top:calc(300*var(--u));width:calc(120*var(--u));height:calc(541*var(--u));background:linear-gradient(90deg,#000d,#0007 45%,#0000);-webkit-mask:linear-gradient(#0000,#000 34%);mask:linear-gradient(#0000,#000 34%);opacity:0}
+.hang{left:calc(-162*var(--u));top:calc(208*var(--u));width:calc(324*var(--u));height:calc(632*var(--u));perspective:calc(2000*var(--u));perspective-origin:50% calc(352*var(--u))}
+.leaf{position:absolute;inset:0;transform-style:preserve-3d;transform-origin:100% 50%;transform:rotateY(35deg);will-change:transform}
+.leaf>*{position:absolute;inset:0;width:100%;height:100%;backface-visibility:visible}
+.leaf .front,.leaf .lev{backface-visibility:hidden}
+.leaf .bk{backface-visibility:hidden;transform:translateZ(calc(-26*var(--u))) rotateY(180deg)}
+.leaf .side{inset:auto;left:0;top:calc(160*var(--u));width:calc(26*var(--u));height:calc(472*var(--u));transform-origin:0 50%;transform:rotateY(90deg);background:linear-gradient(#1a3342,#1a334200 26%),linear-gradient(90deg,#1d4256,#2a5c74 14%,#23516a 80%,#4f5442);box-shadow:inset 0 calc(-30*var(--u)) calc(40*var(--u)) #0a1a22aa}
+.leaf .side::after{content:"";position:absolute;left:28%;top:49%;width:44%;height:14%;background:linear-gradient(#e2b35c,#8d6422);border-radius:1px;box-shadow:inset 0 0 0 1px #0005}
+.leaf .lev{inset:auto;left:calc(19*var(--u));top:calc(422*var(--u));width:calc(100*var(--u));height:calc(56*var(--u));transform:translateZ(calc(1*var(--u)))}
+.lev img{position:absolute;inset:0;width:100%;height:100%;transform-origin:16% 35.7%}
+.lev .sh{filter:brightness(0) blur(calc(2.4*var(--u)));opacity:.5}
+.lamp{left:calc(-52*var(--u));top:calc(-12*var(--u));width:calc(104*var(--u));height:calc(179.6*var(--u));max-width:none}
+.grab{left:calc(-170*var(--u));top:calc(200*var(--u));width:calc(440*var(--u));height:calc(650*var(--u));background:none;border:0;padding:0;cursor:grab;touch-action:pan-y;border-radius:calc(163*var(--u)) calc(163*var(--u)) 0 0;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+.grab.on{cursor:grabbing}
+.grab:focus-visible{outline:0}.grab:focus-visible::after{content:"";position:absolute;left:0;top:0;bottom:0;width:calc(340*var(--u));border:3px solid var(--mari);border-radius:inherit}
+.sign{position:absolute;inset:0;pointer-events:none;z-index:2}
+.sign>*{pointer-events:auto}
+.sign h1{pointer-events:none;font-size:calc(112*var(--u));line-height:1;color:var(--lamp);text-shadow:0 2px 0 #0008,0 6px 22px #000b}
+.sign h1 span{position:absolute;top:calc(404*var(--u))}
+.sign h1 .a{right:calc(100vw - var(--cx) + 312*var(--u))}
+.sign h1 .b{left:calc(var(--cx) + 312*var(--u))}
+.left{position:absolute;right:calc(100vw - var(--cx) + 312*var(--u));top:calc(536*var(--u));width:min(calc(480*var(--u)),calc(60vw - 312*var(--u) - 32px));text-shadow:0 1px 8px #000d}
+.left p{font-size:max(17px,calc(21*var(--u)));line-height:1.45}
+.acts{display:flex;gap:12px;margin:calc(22*var(--u)) 0 12px}
+#next{transition:opacity .25s var(--out),transform .16s var(--out)}
+#next.off{opacity:0;visibility:hidden}
+.left .say{font-size:17px;min-height:2.9em}
+.ph{display:none}.right{position:absolute;left:calc(var(--cx) + 312*var(--u) + 6px);top:calc(536*var(--u));text-shadow:0 1px 8px #000d;font-size:max(17px,calc(20*var(--u)));line-height:1.45}
+.right a{display:inline-flex;min-height:44px;align-items:center}
+@media(max-width:900px),(max-aspect-ratio:1/1){
+ .porch{--u:min(calc(100vw/560),calc(100svh/1200));--cx:50vw;min-height:760px}
+ .porch{--u:min(calc(100vw/560),calc(max(100svh,760px)/1200))}
+ .stones{left:calc(-380*var(--u));width:calc(760*var(--u))}
+ .porch::after{content:"";position:absolute;left:0;right:0;top:calc(872*var(--u));bottom:0;background:linear-gradient(#0d0a0a00,#0d0a0ae8 34px,#0d0a0a)}
+ .sign{top:calc(900*var(--u));padding:0 20px;display:flex;flex-direction:column;align-items:center;text-align:center;z-index:3}
+ .sign h1{font-size:min(54px,13.6vw)}.sign h1 span{position:static}
+ .left{position:static;width:auto;max-width:420px}.left p{font-size:17px;line-height:1.35;text-wrap:balance}
+ .acts{justify-content:center;margin:10px 0 6px}#next.off{display:none}.btn{padding-inline:18px}
+ .left .say{min-height:1.4em}
+ .right{display:none}.ph{display:inline}
+}
+@media(min-width:901px) and (max-width:1100px) and (min-aspect-ratio:1/1){.left .acts{flex-wrap:wrap}}
+
+/* downstairs */
+.down{background:#221a16;padding:clamp(80px,11vw,170px) 0 0}
+.down header{padding:0 clamp(20px,5vw,80px);display:grid;grid-template-columns:1.5fr 1fr;gap:24px 60px;align-items:end;margin-bottom:clamp(32px,4vw,64px)}
+.look{position:relative;overflow:hidden;height:min(56.25vw,76svh);background:#000}
+.look .pan{position:absolute;left:0;top:calc((min(56.25vw,76svh) - 56.25vw)/2);width:100%;aspect-ratio:16/9;transition:transform .9s var(--out)}
+.look .pan img{width:100%;height:100%;object-fit:cover}
+.spot{position:absolute;left:50%;top:50%;width:260%;aspect-ratio:1;margin:-130% 0 0 -130%;background:radial-gradient(circle,#0c060300 5.5%,#0c060366 8%,#0c0603bd 13%);opacity:0;transition:opacity .4s var(--out),transform .9s var(--out)}
+.finds{padding:14px clamp(20px,5vw,80px) clamp(80px,10vw,150px);display:flex;flex-wrap:wrap;column-gap:clamp(20px,3vw,48px)}
+.finds button{background:none;border:0;color:var(--lamp);font:500 clamp(22px,2.3vw,36px)/1.2 "El Messiri",serif;padding:14px 0 6px;min-height:52px;cursor:pointer;text-align:left;border-bottom:2px solid #8a7f7666;transition:color .2s,border-color .2s}
+.finds button[aria-pressed=true]{color:var(--mari);border-color:var(--mari)}
+@media(hover:hover) and (pointer:fine){.finds button:hover{border-color:var(--mari)}}
+
+/* the rug */
+.ask{background:#17110f;padding:clamp(56px,7vw,110px) clamp(14px,5vw,80px)}
+.rug{position:relative;border:clamp(66px,11vw,168px) solid var(--red);border-image:url(img/rug.webp) 240 round;background:url(img/field.webp) center/420px padding-box;padding:clamp(28px,5vw,84px) clamp(16px,5vw,90px);box-shadow:0 30px 50px -20px #000}
+.rug::before,.rug::after{content:"";position:absolute;left:calc(-1*clamp(66px,11vw,168px));right:calc(-1*clamp(66px,11vw,168px));height:26px;background:repeating-linear-gradient(91deg,#cdb88e 0 2px,#8d7a58 2px 3px,#0000 3px 6px,#b9a57c 6px 8px,#0000 8px 11px)}
+.rug::before{bottom:calc(100% + clamp(66px,11vw,168px) - 1px)}.rug::after{top:calc(100% + clamp(66px,11vw,168px) - 1px)}
+.rug h2{font-size:clamp(31px,4.7vw,76px);line-height:1.14;color:#fff0d0;text-shadow:0 2px 0 #4b100c}
+.rug p{margin-top:clamp(22px,2.6vw,40px);color:#fff0d0;font-size:clamp(17px,1.5vw,21px);text-shadow:0 1px 0 #4b100c}
+
+/* the stairs */
+.climb{--st:44%;position:relative;background:var(--night)}
+.well{position:relative;height:150svh;overflow:hidden}
+.flight{position:absolute;left:0;right:0;bottom:0;height:150svh;background:linear-gradient(90deg,#0b0f2a,#1a2560 40%,#151d4e)}
+.steps{position:absolute;right:7vw;bottom:0;width:min(46vw,760px);height:var(--st);background:url(img/stairs.webp) center top/100% auto;box-shadow:0 0 0 14px #1a130f,0 0 0 16px #5b4431,-30px 0 60px 10px #0009}
+.steps::before{content:"";position:absolute;inset:0;background:linear-gradient(#0000 20%,#07091ccc)}
+.steps::after{content:"";position:absolute;left:-30px;right:-30px;bottom:100%;height:30px;background:linear-gradient(#9a6237,#5f391e 55%,#24140b);box-shadow:0 14px 24px #000a}
+.beam{position:absolute;right:calc(7vw + min(23vw,380px));bottom:var(--st);width:0;height:0}
+.beam img{position:absolute;max-width:none}
+.beam .petals{width:min(86svh,60vw);left:calc(min(86svh,60vw)/-2);bottom:calc(46svh - min(86svh,60vw)/2);mix-blend-mode:screen}
+.beam .hung{height:52svh;width:auto;left:calc(52svh*-.2778);bottom:22svh}
+.t1,.t2,.t3{position:absolute;left:clamp(20px,5vw,80px);width:min(38vw,620px)}
+.t1{bottom:46svh}.t2{bottom:39svh}.t3{bottom:calc(var(--st) + 20svh)}
+.t2{font-size:clamp(20px,1.7vw,26px)}
+.t3 h2{margin-bottom:.35em;font-size:clamp(42px,5.1vw,84px)}.t3 p{max-width:38ch;text-wrap:balance}.hall{position:absolute;left:clamp(20px,5vw,80px);bottom:88svh;width:min(35vw,540px);border:14px solid #3a2518;outline:2px solid #b07b2e;outline-offset:-15px;box-shadow:inset 0 0 0 2px #000,0 22px 30px -8px #000c;background:#efe3c8;padding:clamp(8px,1.6vw,24px)}.hall img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}.t3 p{margin-bottom:26px}
+.climb:not(.live) :is(.t1,.t2,.hall){display:none}
+.climb:not(.live) .t3{bottom:auto;top:16svh}
+.climb.live{--st:62%;height:290svh}
+.climb.live .well{position:sticky;top:0;height:100svh}
+.climb.live .flight{height:225svh;will-change:transform}
+@media(max-width:760px){
+ .t1,.t2,.t3{width:56vw}.steps{right:-24vw;width:58vw}
+ .t3{width:auto;right:20px;bottom:calc(var(--st) + 6svh)}
+ .beam{right:26vw}.beam .hung{height:37svh;left:calc(37svh*-.2778);bottom:50svh}.beam .petals{width:74svh;left:-37svh;bottom:32svh;-webkit-mask:linear-gradient(#000 45%,#0000 66%);mask:linear-gradient(#000 45%,#0000 66%)}.hall{width:56vw;border-width:9px;outline-offset:-10px}.hall img{aspect-ratio:3/4;object-position:22% 50%}
+ .t3 h2{font-size:min(46px,11.6vw)}.climb:not(.live) .t3{top:auto;bottom:calc(var(--st) + 5svh)}.climb:not(.live) .well,.climb:not(.live) .flight{height:150svh}
+}
+
+/* birds */
+.birds{background:var(--lamp);color:#2a1a10;display:grid;grid-template-columns:repeat(12,1fr);padding-bottom:clamp(70px,9vw,140px)}
+.birds .b1{grid-column:1/9;grid-row:1}
+.birds .b1 img{width:100%;height:auto}
+.birds .b2{grid-column:8/12;grid-row:2;margin-top:clamp(-150px,-10vw,-60px);border:12px solid var(--lamp)}
+.birds .b2 img{width:100%;height:auto;aspect-ratio:1/1.1;object-fit:cover;object-position:50% 62%}
+.birds h2{grid-column:9/13;grid-row:1;align-self:center;padding:0 24px 0 clamp(20px,3vw,56px);font-size:clamp(42px,5.4vw,88px);color:var(--indigo)}
+.birds p{text-wrap:balance;grid-column:2/7;grid-row:2;align-self:center;font-size:clamp(19px,1.7vw,25px);line-height:1.5;padding-top:40px}
+@media(max-width:760px){.birds{display:block}.birds h2{padding:44px 20px 0}.birds p{text-wrap:balance;padding:18px 20px 30px}.birds .b2{margin:0 0 0 22vw;border:0}}
+
+/* the front */
+.front-door{background:#2b2522}
+.front-door figure{overflow:hidden;height:min(100svh,62vw)}
+.front-door figure img{width:100%;height:100%;object-fit:cover;object-position:60% 62%}
+.front-door div{padding:clamp(36px,5vw,72px) clamp(20px,5vw,80px) clamp(70px,8vw,120px);display:grid;grid-template-columns:1.7fr 1fr;gap:20px 70px;align-items:end}
+
+/* the lit window: hours */
+.visit{position:relative;background:#141012 url(img/stones.webp) center/1100px;padding:clamp(80px,9vw,140px) clamp(16px,5vw,80px);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(40px,6vw,110px);align-items:end;isolation:isolate}
+.visit::before{content:"";position:absolute;inset:0;background:#0f0b0ca0;z-index:-1}
+.win{position:relative;width:100%;max-width:760px;margin:auto;padding:clamp(12px,1.6vw,22px);background:linear-gradient(100deg,#3c7590,#285a73 40%,#1f485d);border-radius:50% 50% 0 0/33% 33% 0 0;box-shadow:inset 0 2px 1px #8dbccf,inset 0 -3px 2px #0007,0 24px 50px -10px #000}
+.win{border-radius:999px 999px 0 0}
+.win::after{content:"";position:absolute;left:-3.5%;right:-3.5%;bottom:-22px;height:26px;background:linear-gradient(#4a87a2,#234f65 60%,#132f3e);border-radius:2px;box-shadow:0 14px 24px #000b}
+.fan{position:relative;aspect-ratio:2/1;background:#17130f;border-radius:999px 999px 0 0;overflow:hidden}
+.fan svg{position:absolute;inset:0;width:100%;height:100%}
+.fan p{position:absolute;left:24%;right:24%;bottom:7%;text-align:center;color:#2a1708;font:600 clamp(19px,2.5vw,34px)/1.12 "El Messiri",serif}
+.win ul{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;padding:5px 0 0;background:#17130f}
+.win li{position:relative;min-height:clamp(104px,10.5vw,158px);padding:14px 8px 8px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#2a1708;font-size:17px;line-height:1.25;background:radial-gradient(120% 90% at 30% 20%,#fff3cf66,#0000 60%),repeating-linear-gradient(97deg,#fff2 0 3px,#0000 3px 11px),linear-gradient(160deg,#efb95d,#d99a3a);box-shadow:inset 0 0 0 1px #5a3a12,inset 0 0 18px #8a4d1066}
+.win li:nth-child(3n+2){background-position:40px 0,9px 0,0 0}
+.win li b{font:600 clamp(19px,1.9vw,26px)/1.2 "El Messiri",serif}
+.win li.today{background-color:#fff;background-image:radial-gradient(120% 100% at 40% 30%,#fffbe9,#ffe3ad 70%,#f7c978);box-shadow:inset 0 0 0 4px #a5342c}
+.win li.note{color:#f4e7cf;background:repeating-linear-gradient(97deg,#fff1 0 3px,#0000 3px 11px),linear-gradient(160deg,#2f3f94,#1d2a6b)}
+.come h2{font-size:clamp(44px,5.6vw,92px);margin-bottom:.3em}
+.come p{margin-bottom:28px;font-size:20px}
+.come .row{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:18px}
+.come .mail{display:inline-flex;min-height:44px;align-items:center}
+@media(max-width:900px){.down header,.front-door div,.visit{grid-template-columns:minmax(0,1fr)}
+ .look{height:62svh}.look .pan{top:0;width:max(100%,calc(62svh*16/9))}
+ .win ul{grid-template-columns:1fr 1fr}.win li{min-height:92px}.front-door figure{height:88vw}.front-door figure img{object-position:88% 50%}
+ .come{padding-top:20px}}
+footer{padding:26px 20px;text-align:center;font-size:15px;color:#cfc3b5;background:#0f0b0c}
+footer p{max-width:none}
+@media(prefers-reduced-motion:reduce){*{transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<a class="skip btn" href="#downstairs">Skip to the shop</a>
+<div class="m-progress" aria-hidden="true"></div>
+<main>
+<section class="porch" aria-label="The front door">
+  <div class="art">
+    <picture><source media="(max-width:900px),(max-aspect-ratio:1/1)" srcset="img/wall-m.webp"><img class="stones" src="img/wall.webp" alt="" style="position:absolute"></picture>
+    <img class="spill" id="spill" src="img/spill.webp" alt="">
+    <canvas id="floor" width="1200" height="69" aria-hidden="true"></canvas>
+    <div class="room" id="room">
+      <img class="r0" src="img/p9.jpg" width="1600" height="900" alt="Inside the shop: red woven rugs on a rack, an indigo pierced-metal lantern in an arch, colored glass candlesticks on a wood table">
+      <img class="r1" src="img/p1.jpg" width="1600" height="900" alt="" hidden>
+    </div>
+    <div class="cast" id="cast"></div>
+    <div class="hang" aria-hidden="true"><div class="leaf" id="leaf">
+      <img class="bk" src="img/back.webp" alt="">
+      <img class="cr" src="img/core.webp" alt="" style="transform:translateZ(calc(-25.5*var(--u)))"><img src="img/core.webp" alt="" style="transform:translateZ(calc(-21*var(--u)))"><img src="img/core.webp" alt="" style="transform:translateZ(calc(-16*var(--u)))"><img src="img/core.webp" alt="" style="transform:translateZ(calc(-11*var(--u)))"><img src="img/core.webp" alt="" style="transform:translateZ(calc(-5*var(--u)))">
+      <img src="img/core.webp" alt="" style="transform:translateZ(calc(-.6*var(--u)))"><i class="side"></i>
+      <img class="front" id="front" src="img/door.webp" alt="">
+      <div class="lev"><img class="sh" id="levs" src="img/lever.webp" alt=""><img id="lev" src="img/lever.webp" alt=""></div>
+    </div></div>
+    <img class="lamp" src="img/lantern.webp" alt="">
+    <button class="grab" id="grab" type="button" aria-label="The blue shop door. Drag it to the right, or press Enter, to open it."></button>
+  </div>
+  <div class="sign">
+    <h1><span class="a">Sanctuary</span> <span class="b">Blu</span></h1>
+    <div class="left">
+      <p>Art, jewelry and gifts from around the world. Women’s clothing upstairs<span class="ph"> at 322&nbsp;Fayette&nbsp;St, Conshohocken</span>.</p>
+      <div class="acts"><button class="btn" id="open" type="button">Open the door</button><button class="btn alt off" id="next" type="button">Next room</button></div>
+      <p class="say" id="say" aria-live="polite">Or pull the handle to the right.</p>
+    </div>
+    <p class="right">322 Fayette St<br>Conshohocken, PA<br><a href="tel:+14843683805">(484) 368-3805</a></p>
+  </div>
+</section>
+
+<section class="down" id="downstairs">
+  <header><h2>Downstairs, it comes from all over</h2><p>Exotic art, jewelry and gifts from around the world fill the ground floor. Pick something below to find it in the room.</p></header>
+  <div class="look" id="look"><div class="pan" id="pan"><img src="img/p1.jpg" width="1600" height="900" alt="A downstairs room with indigo and brass pierced lanterns hanging over a window, a wooden chair carved like a hand, patterned cushions, a leather pouf and stacks of woven throws"><div class="spot" id="spot"></div></div></div>
+  <div class="finds" id="finds" role="group" aria-label="Find it in the photo">
+    <button type="button" aria-pressed="false" data-x="52" data-y="17" data-s="1.35">Pierced-metal lanterns</button>
+    <button type="button" aria-pressed="false" data-x="21.5" data-y="62" data-s=".9">A chair carved like a hand</button>
+    <button type="button" aria-pressed="false" data-x="56" data-y="54" data-s=".95">Patterned cushions</button>
+    <button type="button" aria-pressed="false" data-x="53.7" data-y="82" data-s=".8">A leather pouf</button>
+    <button type="button" aria-pressed="false" data-x="94" data-y="58" data-s="1.1">Woven throws</button>
+    <button type="button" aria-pressed="false" data-x="30" data-y="44" data-s=".6">Necklaces</button>
+    <button type="button" aria-pressed="false" data-x="12.8" data-y="27" data-s=".9">The Doors of Conshohocken print</button>
+  </div>
+</section>
+
+<section class="ask"><div class="rug">
+  <h2 data-m="words">Pick something up and ask Natalie about it. She owns the shop, and she knows the maker’s story behind many of the pieces.</h2>
+  <p>Rated 5.0 on Google from 27 reviews.</p>
+</div></section>
+
+<section class="climb" id="upstairs" aria-label="Upstairs">
+  <div class="well"><div class="flight" id="flight">
+    <div class="steps" aria-hidden="true"></div>
+    <div class="beam" aria-hidden="true"><img class="petals" src="img/cast.webp" alt=""><img class="hung" src="img/pierced.webp" alt=""></div>
+    <div class="t1"><p class="big" style="font-size:clamp(42px,6.4vw,100px)">Now take the stairs</p></div>
+    <p class="t2">Keep scrolling. The clothes are at the top.</p>
+    <figure class="hall"><img src="img/p9.jpg" width="1600" height="900" alt="Red woven rugs hung on a rack, a long wood table with candlesticks, and an indigo lantern in an archway"></figure>
+    <div class="t3"><h2>Upstairs is women’s clothing</h2><p>A boutique of its own, one floor above the art and jewelry. Call to ask about sizes before you drive over.</p><a class="btn" href="tel:+14843683805">Call (484) 368-3805</a></div>
+  </div></div>
+</section>
+
+<section class="birds">
+  <figure class="b1" data-m="reveal"><img src="img/p4.jpg" width="1600" height="1200" alt="A plaid beaded clutch with a beaded eagle across the flap, and a small green beaded pouch with an eagle"></figure>
+  <h2>Pieces for bird people</h2>
+  <p>An eagle worked in beads across a plaid clutch, another on a small green pouch, and a fuzzy brown cap. Look for green and white pieces made for Philly fans, too.</p>
+  <figure class="b2"><img src="img/p2.jpg" width="1200" height="1600" alt="A fuzzy brown cap with the word Birds stitched in white" loading="lazy"></figure>
+</section>
+
+<section class="front-door">
+  <figure><img src="img/p0.jpg" width="1600" height="1200" alt="The real shop front: brown and grey stone, an arched blue door numbered 322, a lit lantern and a white bench" loading="lazy"></figure>
+  <div><h2>Look for the blue door</h2><p>This is the real one. Stone front, lantern overhead, 322 in brass, and a white bench under the window.</p></div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="win"><div class="fan"><svg viewBox="0 0 800 400" preserveAspectRatio="none" aria-hidden="true" id="fan"></svg><p data-now></p></div><ul data-hours aria-label="Opening hours"></ul></div>
+  <div class="come"><h2>322 Fayette&nbsp;St</h2><p>Conshohocken, PA 19428</p>
+    <div class="row"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sanctuary+Blu+322+Fayette+St+Conshohocken+PA+19428">Get directions</a><a class="btn alt" href="tel:+14843683805">Call (484) 368-3805</a></div>
+    <a class="mail" href="mailto:sanctuaryblu@gmail.com">sanctuaryblu@gmail.com</a></div>
+</section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Sanctuary Blu site yet. Photos were posted on Google Maps.</p></footer>
+<script>window.HOURS=[[[10,15]],[[11,18]],[[11,18]],[[11,18]],[[11,18]],'Call for hours',[[10,17]]]</script>
+<script src="hours.js"></script>
+<script src="motion.js"></script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* ---- the door ---- */
+var leaf=$('leaf'),front=$('front'),lev=$('lev'),levs=$('levs'),spill=$('spill'),cast=$('cast'),grab=$('grab'),openB=$('open'),next=$('next'),say=$('say'),rooms=$('room').querySelectorAll('img'),
+    cv=$('floor'),cx=cv.getContext('2d'),lit=new Image(),RAD=Math.PI/180,W=324,D=2000,AJAR=35,OPEN=97,MAX=101;
+var th=still?AJAR:9,v=0,mode='ajar',turn=0,tv=0,turnTo=0,dragging=false,want=0,room=0,swap=false,px=0,py=0,mx=0,my=0,last=0,raf=0,seen=true,t0=0,wait=0,lf=-9,lb='';
+lit.onload=function(){lf=-9;draw()};lit.src='img/floorlit.webp';
+function edge(a){a*=RAD;return (162-W*Math.cos(a))*D/(D-W*Math.sin(a))}           // where the free edge appears, in units
+function angleAt(x){var lo=0,hi=MAX;for(var i=0;i<16;i++){var m=(lo+hi)/2;if(edge(m)<x)lo=m;else hi=m}return lo}
+function proj(x,z){z=Math.min(z,1500);var s=D/(D-z);return [600+x*s,560+280*s-836]}
+function floor(){                                                                  // lamplight that gets past the door, soft edged
+  cx.globalCompositeOperation='source-over';cx.clearRect(0,0,1200,69);
+  var a=th*RAD,ex=162-W*Math.cos(a),ez=W*Math.sin(a);cx.globalCompositeOperation='lighter';
+  for(var i=0;i<9;i++){var sx=-130+i*32,sz=-250,far=900,k=function(x,z){return (x-sx)/(z-sz)},l=k(-162,0),r=Math.min(k(ex,ez),k(162,0));
+    if(r<=l)continue;var at=function(m,z){return proj(sx+m*(z-sz),z)},pts=[proj(-162,-14),at(l,far),at(r,far),r<k(162,0)?proj(ex,ez):proj(162,0),proj(162,-14)];
+    cx.fillStyle='rgba(255,255,255,.125)';cx.beginPath();pts.forEach(function(p,j){j?cx.lineTo(p[0],p[1]):cx.moveTo(p[0],p[1])});cx.fill()}
+  cx.globalCompositeOperation='source-in';if(lit.complete&&lit.naturalWidth)cx.drawImage(lit,0,0,1200,69);
+}
+function draw(){
+  leaf.style.transform='rotateY('+th.toFixed(2)+'deg)';
+  var o=Math.min(1,Math.sin(Math.min(th,90)*RAD));
+  var br='brightness('+(1.04-.5*o).toFixed(2)+')';if(br!==lb)front.style.filter=lb=br;
+  spill.style.opacity=(o*.95).toFixed(3);cast.style.opacity=(o*.8).toFixed(3);
+  lev.style.transform='rotate('+turn.toFixed(1)+'deg)';levs.style.transform='translate(3%,12%) rotate('+turn.toFixed(1)+'deg)';
+  var u=grab.offsetWidth/440,s=1.05+.05*o;
+  for(var i=0;i<2;i++)rooms[i].style.transform='translate('+((-mx*26+(1-o)*22)*u).toFixed(1)+'px,'+(-my*9*u).toFixed(1)+'px) scale('+s.toFixed(3)+')';
+  if(Math.abs(th-lf)>.12){lf=th;floor()}
+}
+function setRoom(n){room=n;rooms[0].hidden=n!==0;rooms[1].hidden=n!==1}
+function tell(){var o=mode==='open';openB.textContent=o?'Close the door':'Open the door';next.classList.toggle('off',!o);
+  say.textContent=o?(room?'More of the downstairs. Scroll to go in.':'This is downstairs. Scroll to go in.'):'Or pull the handle to the right.'}
+function go(m){if(m!==mode){mode=m;if(m==='shut')swap=true;tell()}if(still){if(m==='shut'){setRoom(1-room);mode='ajar'}th=mode==='open'?OPEN:AJAR;tell();draw()}else kick()}
+function kick(){if(!raf&&seen){last=0;raf=requestAnimationFrame(tick)}}
+function tick(t){raf=0;if(!last){last=t;t0=t0||t}var dt=Math.max(.001,Math.min(.032,(t-last)/1000));last=t;
+  for(var n=0;n<4;n++){var h=dt/4,k,c,to;
+    if(dragging){to=want;k=150;c=21}
+    else if(mode==='open'){if(wait>0){wait-=h;to=th;k=0;c=4}else{to=OPEN;k=17;c=5.2}}
+    else if(mode==='shut'){to=-4;k=17;c=5.5}
+    else{to=AJAR+1.3*Math.sin((t-t0)/1500);k=9;c=4.2}
+    v+=(k*(to-th)-c*v)*h;th+=v*h;
+    if(th>MAX){th=MAX;v*=-.28}if(th<0){th=0;v*=-.18}
+    tv+=(420*(turnTo-turn)-26*tv)*h;turn+=tv*h}
+  if(mode==='shut'&&th<1&&!dragging){if(swap){swap=false;setRoom(1-room)}mode='ajar';v=0}
+  if(!dragging&&turnTo>10&&wait<=0&&mode!=='ajar')turnTo=0;
+  mx+=(px-mx)*.07;my+=(py-my)*.07;draw();
+  if(seen)raf=requestAnimationFrame(tick)}
+function toggle(){if(mode==='open')go('shut');else{turnTo=34;wait=.17;go('open')}}
+openB.onclick=toggle;
+next.onclick=function(){setRoom(1-room);tell();if(still)draw()};
+var gx=0,ge=0,moved=0,u=1;
+grab.addEventListener('pointerdown',function(e){if(e.button)return;u=grab.offsetWidth/440;gx=e.clientX;ge=edge(th);want=th;moved=0;dragging=true;turnTo=34;grab.classList.add('on');grab.setPointerCapture(e.pointerId);kick()});
+grab.addEventListener('pointermove',function(e){if(!dragging)return;var d=e.clientX-gx;moved=Math.max(moved,Math.abs(d));want=angleAt(ge+d/u);if(still){th=want;draw()}});
+function drop(e){if(!dragging)return;dragging=false;turnTo=0;grab.classList.remove('on');
+  if(moved<6){if(e.type==='pointerup')toggle();return}
+  var f=th+v*.22;go(f>(mode==='open'?72:50)?'open':mode==='open'?'shut':'ajar')}
+grab.addEventListener('pointerup',drop);grab.addEventListener('pointercancel',drop);
+grab.addEventListener('click',function(e){if(e.detail===0)toggle()});
+grab.addEventListener('keydown',function(e){if(e.key==='ArrowRight'&&mode!=='open'){e.preventDefault();toggle()}if(e.key==='ArrowLeft'&&mode==='open'){e.preventDefault();toggle()}});
+grab.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse'&&!dragging&&mode==='ajar')turnTo=9});
+grab.addEventListener('pointerleave',function(){if(!dragging&&wait<=0)turnTo=0});
+if(matchMedia('(hover:hover)').matches&&!still)document.querySelector('.porch').addEventListener('pointermove',function(e){px=e.clientX/innerWidth*2-1.2;py=e.clientY/innerHeight*2-1});
+draw();
+if(!still){new IntersectionObserver(function(e){seen=e[0].isIntersecting;if(seen)kick();else{cancelAnimationFrame(raf);raf=0}}).observe(document.querySelector('.porch'));
+  document.addEventListener('visibilitychange',function(){last=0});kick()}
+
+/* ---- find it in the room ---- */
+var look=$('look'),pan=$('pan'),spot=$('spot'),fb=[].slice.call($('finds').children),cur=null;
+function aim(){var W=pan.offsetWidth,H=pan.offsetHeight,V=look.offsetWidth;if(!cur){spot.style.opacity=0;pan.style.transform='translateX('+(-(W-V)*.52)+'px)';return}
+  var x=cur.dataset.x/100*W,y=cur.dataset.y/100*H;spot.style.opacity=1;spot.style.transform='translate('+(x-W/2)+'px,'+(y-H/2)+'px) scale('+cur.dataset.s+')';
+  pan.style.transform='translateX('+(-Math.max(0,Math.min(W-V,x-V/2)))+'px)'}
+fb.forEach(function(b){b.onclick=function(){cur=cur===b?null:b;fb.forEach(function(o){o.setAttribute('aria-pressed',o===cur)});aim();
+  var r=look.getBoundingClientRect();if(cur&&(r.top<-r.height*.35||r.bottom>innerHeight+r.height*.5))look.scrollIntoView({behavior:still?'auto':'smooth',block:'center'})}});
+addEventListener('resize',aim);aim();
+
+/* ---- climbing: the page scrolls down, the building moves down past you ---- */
+var climb=$('upstairs'),flight=$('flight'),busy=0;
+if(!still){climb.classList.add('live');
+  var up=function(){busy=0;var r=climb.getBoundingClientRect(),g=r.height-innerHeight,p=Math.max(0,Math.min(1,-r.top/g/.9));flight.style.transform='translate3d(0,'+(p*(flight.offsetHeight-innerHeight)).toFixed(1)+'px,0)'};
+  addEventListener('scroll',function(){if(!busy)busy=requestAnimationFrame(up)},{passive:true});addEventListener('resize',up);up()}
+
+/* ---- lit window ---- */
+var li=document.createElement('li');li.className='note';li.textContent='Ask about Friday when you call';document.querySelector('[data-hours]').appendChild(li);
+var s='',cols=['#b4483c','#e0a02c','#2f6f8e','#efc071','#33439c','#e0a02c','#b4483c'],P=function(r,a){return (400-r*Math.cos(a)).toFixed(1)+' '+(400-r*Math.sin(a)).toFixed(1)};
+cols.forEach(function(c,i){var a=i*Math.PI/7+.006,b=(i+1)*Math.PI/7-.006;s+='<path fill="'+c+'" d="M'+P(292,a)+'L'+P(398,a)+'A398 398 0 0 1 '+P(398,b)+'L'+P(292,b)+'A292 292 0 0 0 '+P(292,a)+'"/>'});
+$('fan').innerHTML='<defs><radialGradient id="g" cx=".5" cy="1" r="1"><stop offset="0" stop-color="#fff1c9"/><stop offset=".7" stop-color="#f6cd84"/><stop offset="1" stop-color="#dba046"/></radialGradient><radialGradient id="k" gradientUnits="userSpaceOnUse" cx="400" cy="400" r="400"><stop offset=".7" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#1a0a04" stop-opacity=".45"/></radialGradient></defs>'+s+'<path fill="url(#k)" d="M0 400A400 400 0 0 1 800 400z" opacity=".8"/><path stroke="#17130f" stroke-width="6" fill="url(#g)" d="M115 401A285 285 0 0 1 685 401z"/>';
+})();
+</script>
+</body>
+</html>
