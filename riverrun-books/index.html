@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Riverrun Books and Prints, Greensboro PA</title>
+<meta name="description" content="More than 20,000 used and out-of-print books, prints and vinyl in Greensboro, PA. Open Saturday and Sunday.">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="motion.css">
+<style>
+*{box-sizing:border-box;margin:0}
+img{display:block;max-width:100%}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3{text-wrap:balance;font-weight:400}
+:root{--violet:#3a2f8f;--wood:#8a5226;--dark:#1b1420;--paper:#f0e7d2;--ink:#241a1c;--neon:#7fc4ff}
+body{font:400 20px/1.5 "IM Fell English",serif;color:var(--ink);background:var(--dark);overflow-x:hidden}
+h1{font-family:"Tilt Neon",sans-serif;font-size:clamp(3.3rem,9vw,8.4rem);line-height:.92;color:#e8f5ff;text-align:center;text-shadow:0 0 5px #fff,0 0 18px var(--neon),0 0 60px #2f6bff}
+.top{background:radial-gradient(ellipse 60% 90% at 50% 0,#5a4bd6,#352a86 45%,#1d1638 85%);padding:clamp(20px,4svh,44px) 0 0;min-height:100svh}
+.top>p{text-align:center;color:#dcd8ff;margin:12px auto 0;padding:0 18px;max-width:34em}
+.shelf{display:flex;align-items:flex-end;height:min(35svh,340px);margin-top:4px;overflow:hidden;padding:26px 0 0;background:linear-gradient(#0000,#0e0a16aa)}
+.shelf>*{flex:none;border:0;padding:0;position:relative;border-radius:3px 3px 0 0;background:var(--c);height:var(--h);width:var(--w);box-shadow:inset 5px 0 6px #0005,inset -4px 0 5px #0004,inset 2px 0 0 #fff2;transition:transform .35s cubic-bezier(.2,1.2,.4,1)}
+.shelf>i:before,.shelf>i:after{content:"";position:absolute;left:12%;right:12%;height:var(--b);top:14%;background:var(--g);opacity:.7}.shelf>i:after{top:auto;bottom:12%}
+.shelf>i:hover{transform:translateY(-10px)}
+.shelf button{color:var(--t);font:400 clamp(1.12rem,1.7vw,1.5rem)/1 "IM Fell English",serif;writing-mode:vertical-rl;text-align:center;letter-spacing:.01em}
+.shelf button:before,.shelf button:after{content:"";position:absolute;left:0;right:0;height:5px;top:16px;border-block:2px solid var(--g)}.shelf button:after{top:auto;bottom:16px}
+.shelf button:hover{transform:translateY(-14px)}.shelf button[aria-pressed=true]{transform:translateY(-24px);box-shadow:inset 5px 0 6px #0005,0 0 26px #9db8ff}
+a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.board{height:26px;background:linear-gradient(#b87437,#7a451e 60%,#4d2a12);box-shadow:0 18px 26px #0009;position:relative}
+.spread{position:relative;max-width:1120px;margin:34px auto 0;display:grid;grid-template-columns:1fr 1fr;background:var(--paper);box-shadow:0 0 0 7px #5c2a22,0 30px 60px #000a;min-height:440px;transform-origin:50% 0}
+.spread:after{content:"";position:absolute;top:0;bottom:0;left:calc(50% - 40px);width:80px;background:linear-gradient(90deg,#0000,#3a231855 48%,#3a231866 52%,#0000);pointer-events:none}
+.spread img{width:100%;height:100%;object-fit:cover;max-height:560px;padding:26px 34px 26px 26px}
+.spread>div{padding:clamp(26px,4vw,52px) clamp(20px,4vw,50px) 30px clamp(28px,5vw,64px);display:flex;flex-direction:column}
+.spread h2{font:italic 400 clamp(2.1rem,3.6vw,3.3rem)/1.05 "IM Fell English",serif;margin-bottom:.5em}
+.spread p+p{margin-top:.8em}.spread .turn{margin-top:auto;padding-top:22px;display:flex;justify-content:space-between}
+.turn button{border:0;background:none;font:italic 400 1.1rem "IM Fell English",serif;text-decoration:underline;text-underline-offset:4px;min-height:40px;color:#7a2417}
+.spread ul{list-style:none;padding:0;width:100%}.spread li{display:flex;justify-content:space-between;padding:3px 0}.spread li.off{color:#766558}.spread li.today{font-weight:700;color:#7a2417}
+.flip{animation:fl .5s cubic-bezier(.2,.8,.3,1)}@keyframes fl{from{transform:perspective(1600px) rotateX(-24deg);opacity:.3}}
+.up{padding:clamp(60px,9vw,130px) 0 0;color:#efe9ff}
+.up div{max-width:1120px;margin:auto;padding:0 20px 34px}
+.up h2{font:400 clamp(2.4rem,6.4vw,5.6rem)/1.02 "IM Fell English",serif;max-width:12em}.up p{max-width:32em;margin-top:16px}
+.up img{width:100%;height:min(92vh,70vw);object-fit:cover}
+.end{background:var(--paper);display:grid;grid-template-columns:1fr 1.1fr}
+.end img{width:100%;height:100%;object-fit:cover;max-height:760px}
+.end div{padding:clamp(36px,6vw,96px) clamp(20px,5vw,80px);align-self:center}
+.end h2{font:400 clamp(2.2rem,4.6vw,4.2rem)/1.04 "IM Fell English",serif}.end p{margin-top:16px}.end a{color:#7a2417}
+.end .tel{font-size:clamp(2rem,4.4vw,3.6rem);text-decoration:none;white-space:nowrap}
+footer{padding:22px 18px 34px;text-align:center;color:#cfc6da;font-size:.92rem}
+@media(max-width:760px){.shelf{height:236px;overflow-x:auto;scrollbar-width:none;touch-action:pan-x pan-y}.shelf button{width:48px!important}.top>p{font-size:1.05rem}.spread{margin:24px 14px 0;grid-template-columns:1fr;min-height:0}.spread:after{display:none}.spread img{height:62vw;padding:14px 14px 0;object-position:50% 40%}.spread>div{padding:20px 20px 14px}.spread .turn{padding-top:12px}.up{padding-top:70px}.up img{height:110vw}.end{grid-template-columns:1fr}.end img{height:90vw}}
+@media(prefers-reduced-motion:reduce){.flip{animation:none}}
+</style>
+</head>
+<body>
+<main>
+<section class="top"><h1>riverrun books</h1><p>Used and out-of-print books, prints and vinyl in Greensboro, Pennsylvania. Pull one off the shelf.</p>
+<div class="shelf" id="sh"></div><div class="board"></div>
+<div class="spread" id="sp" aria-live="polite"></div></section>
+<section class="up"><div><h2>Halfway back, look up.</h2><p>There's an opening in the ceiling with a railing around it, so you can see the second floor from the stacks. Wire shapes hang in it. The books keep going on both sides, off the shelves and onto the floor.</p></div><img src="img/p1.jpg" alt="Looking up through the railed opening in the bookshop ceiling, with full shelves on both sides"></section>
+<section class="end"><img src="img/p7.jpg" alt="The white wooden storefront with tall arched windows in a red brick building"><div><h2>Open Saturday and Sunday, 11 to 5</h2><p data-now></p><p><a class="tel" href="tel:+17249434406">724-943-4406</a></p><p><b>Riverrun Books and Prints</b><br>106 County St, Greensboro, PA 15338<br><a href="https://www.google.com/maps/search/?api=1&query=Riverrun+Books+106+County+St+Greensboro+PA">Get directions</a></p><p><a href="mailto:monongahela@windstream.net">Email about a title</a></p><p>4.7 out of 5 from 25 Google reviews.</p></div></section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Riverrun Books and Prints site yet. Photos were posted on Google Maps.</p></footer>
+<script>window.HOURS=[[[11,17]],null,null,null,null,null,[[11,17]]] /* Sunday first */</script>
+<script src="hours.js"></script><script src="motion.js"></script>
+<script>
+(function(){
+var B=[['Twenty Thousand Books','p4','The full wall of books, with more stacked along the floor','<p>The shop stocks more than 20,000, used and out of print, and has been selling them since 1984.</p><p>They fill the shelves and carry on along the floor. Give yourself time to look.</p>','#7a2417','#f3dfb0'],
+['Saturday & Sunday','p3','The riverrun books storefront with its neon sign over the door','<ul data-h></ul><p>Coming from far away? Call first and make sure the lights are on.</p>','#1f4a52','#e9e2c4'],
+['Prints & Vinyl','p6','Crates of prints in old fruit boxes under a glass lamp','<p>Prints stand in old fruit crates, sorted the way records are. There are records too.</p><p>One visitor says the record shop in the building next door is worth a look while you\'re here.</p>','#d0a23c','#2a1a12'],
+['How to Find Greensboro','p7','The storefront from the street','<p>It\'s a small town by the Monongahela River, 16 miles north of Morgantown, West Virginia.</p><p>People drive out over the back roads and call it worth the trip. Set your map to 106 County Street.</p>','#2d2350','#d9d0ff'],
+['Ask the Bookseller','p5','The front counter with a record and a pair of scissors on it','<p>Looking for one particular book? Ask at the counter. They have been booksellers since 1984, so they have been asked harder ones.</p><p><a href="tel:+17249434406">724-943-4406</a></p>','#efe3c8','#5a1f14'],
+['A Plant in American History','p2','A big leafy plant on a table of American history books','<p>Yes, that is a very large plant in the middle of the aisle. American history sits right in front of it.</p><p>Look for more greenery between the shelves.</p>','#3e6a3a','#f0e9c9']];
+var C=['#5b2a20','#8c6a3f','#2b3f52','#c9b48c','#40352e','#7b7a4a','#a3492d','#223a30','#d8cbb0','#54294a','#8d8f92','#b8863a'],G=['#e7c877','#f2e8d0','#00000055'],sh=document.getElementById('sh'),sp=document.getElementById('sp'),now=0,H=window.HOURS,mob=innerWidth<760;
+function r(n){var x=Math.sin(n*127.1)*43758.5;return x-Math.floor(x)}
+function dec(n,o){for(var i=0;i<n;i++){var e=document.createElement('i'),k=o*17+i;e.style.cssText='--w:'+(16+r(k)*24|0)+'px;--h:'+(66+r(k+3)*30|0)+'%;--c:'+C[r(k+5)*12|0]+';--g:'+G[r(k+7)*3|0]+';--b:'+(3+r(k+9)*16|0)+'px';if(r(k+11)>.9)e.style.transform='rotate(-5deg)',e.style.marginRight='9px';sh.appendChild(e)}}
+var fill=mob?2:Math.max(2,Math.floor((innerWidth-6*62)/7/32)),bt=[];
+B.forEach(function(b,i){dec(fill+(i%2),i+1);var e=document.createElement('button');e.textContent=b[0];e.style.cssText='--w:62px;--h:'+[96,88,92,98,86,97][i]+'%;--c:'+b[4]+';--t:'+b[5]+';--g:'+b[5]+(b[0].length>22&&!mob?';font-size:1.18rem':'');e.onclick=function(){show(i,1)};bt.push(e);sh.appendChild(e)});dec(fill+16,9);
+function show(i,u){now=(i+6)%6;var b=B[now];bt.forEach(function(e,j){e.setAttribute('aria-pressed',j==now)});
+sp.innerHTML='<img src="img/'+b[1]+'.jpg" alt="'+b[2]+'"><div><h2>'+b[0]+'</h2>'+b[3]+'<div class="turn"><button>Page back</button><button>Next page</button></div></div>';
+var ul=sp.querySelector('[data-h]');if(ul){var d=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];d.forEach(function(n,k){var o=k>4;ul.innerHTML+='<li class="'+(o?'':'off')+'"><b>'+n+'</b><span>'+(o?'11 AM to 5 PM':'Closed')+'</span></li>'})}
+var t=sp.querySelectorAll('.turn button');t[0].onclick=function(){show(now-1,1)};t[1].onclick=function(){show(now+1,1)};
+if(u){sp.classList.remove('flip');void sp.offsetWidth;sp.classList.add('flip');var e=bt[now],x=e.offsetLeft-sh.offsetLeft-sh.clientWidth/2;if(sh.scrollWidth>sh.clientWidth+4&&mob)sh.scrollTo({left:x,behavior:'smooth'});var q=sp.getBoundingClientRect();if(q.top>innerHeight*.72)scrollBy({top:q.top-innerHeight*.45,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}}
+show(0);
+})();
+</script>
+</body>
+</html>
