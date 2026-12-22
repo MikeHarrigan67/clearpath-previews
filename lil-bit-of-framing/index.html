@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>A Lil&#39; Bit of Framing, Landenberg PA</title>
+<meta name="description" content="Custom framing by Gayle Mowrer in a home workshop in Landenberg, PA: shadow boxes, restoration and museum glass. Evenings by appointment.">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="motion.css">
+<style>
+*{box-sizing:border-box;margin:0}
+img{display:block;max-width:100%}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3{text-wrap:balance;font-weight:400}
+:root{--wall:#5f6f63;--dk:#1d211e;--oak:#b98c55;--mat:#f4f2ea;--lt:#dfe3dc}
+body{font:400 18px/1.6 'Instrument Sans',sans-serif;color:var(--dk);background:var(--mat)}
+h1,h2{font-family:'Young Serif',serif;line-height:1}
+:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 6px var(--dk)}
+.shop{position:relative;min-height:100svh;background:radial-gradient(60% 75% at 66% 38%,#8d9d8f 0,#64756800 100%),linear-gradient(#5a6a5e,#4d5c51);color:#fff;display:grid;grid-template-columns:31vw minmax(0,1fr);overflow:hidden}
+.sam{position:relative;background:#c9ccca;background-image:radial-gradient(#0000001a 1px,#0000 1.5px);background-size:6px 6px;display:grid;grid-template-columns:repeat(4,1fr);align-content:start;overflow:hidden;padding:0 8px;box-shadow:inset -12px 0 20px #0003}
+.sam button{border:0;background:none;padding:0;height:calc(100svh/1);max-height:none;position:relative;overflow:hidden}
+.sam canvas{width:100%;height:100%;display:block;transition:translate .35s cubic-bezier(.2,.8,.2,1)}
+.sam button:hover canvas{translate:0 -14px}.sam button[aria-pressed=true]::after{content:"";position:absolute;left:14%;right:14%;bottom:14px;height:6px;background:var(--dk)}
+.sam button:focus-visible{outline-offset:-5px}
+.room{position:relative;padding:34px 4vw 28px;display:flex;flex-direction:column}
+h1{font-size:clamp(44px,5.5vw,96px)}
+.pic{flex:1;min-height:300px;display:grid;place-items:center;padding:20px 0}
+.pic canvas{max-width:100%;max-height:min(58svh,640px);filter:drop-shadow(0 20px 16px #0007) drop-shadow(0 3px 3px #0008)}
+.ctl{display:flex;flex-wrap:wrap;gap:14px 30px;align-items:center}
+.ctl fieldset{border:0;padding:0;display:flex;align-items:center;gap:8px}.ctl legend{float:left;font-weight:600;margin-right:4px;padding:0}
+.mats button{width:36px;height:36px;border:0;box-shadow:0 0 0 2px #fff8;border-radius:0}.mats button[aria-pressed=true]{box-shadow:0 0 0 3px var(--dk),0 0 0 6px #fff}
+input[type=range]{width:130px;height:34px;accent-color:#fff}
+.btn,.up{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;background:#fff;color:var(--dk);font-weight:600;text-decoration:none;border:0;cursor:pointer}.btn:hover,.up:hover{background:var(--oak)}
+.up input{position:absolute;opacity:0;width:1px;height:1px}.up:focus-within{outline:3px solid #fff;outline-offset:3px}
+.gl{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}.gl:hover{background:#fff;color:var(--dk)}
+.ask{margin-top:14px;font-size:17px}
+.box{background:var(--mat)}
+.box div{padding:90px 4vw 60px;display:grid;grid-template-columns:7fr 5fr;gap:4vw;align-items:end}.box h2{margin:0}h2{font-size:clamp(42px,5.4vw,92px);margin-bottom:.4em}.box p,.gay p{font-size:21px;max-width:27em}
+.box img{width:100%;height:auto}
+.duo{display:grid;grid-template-columns:6fr 5fr;gap:0;background:#54433a;color:#fff}
+.duo>img{width:100%;height:min(66vw,920px);object-fit:cover}
+.gay{padding:110px 4vw 80px;display:flex;flex-direction:column;justify-content:space-between;gap:60px}
+.gay ul{list-style:none;padding:0;font:400 clamp(26px,2.9vw,46px)/1.15 'Young Serif'}.gay li{padding:.35em 0;border-bottom:2px solid #ffffff44}
+.home{position:relative;display:grid;grid-template-columns:7fr 5fr;background:var(--lt)}
+.home>img{width:100%;height:100%;min-height:680px;object-fit:cover}
+.card{padding:100px 4vw 90px}
+.label{background:#fff;padding:26px 30px;max-width:460px;margin:8px 0 28px;box-shadow:0 2px 0 #b5bcb4,0 14px 24px #1d211e26}
+.label ul{list-style:none;padding:0;margin:12px 0}.label li{display:flex;justify-content:space-between;padding:4px 0}.label li.today{font-weight:600;color:#7a4c12}
+.card .btn{background:var(--dk);color:#fff;margin:0 8px 8px 0}.card .btn:hover{background:#7a4c12}.card .btn.l{background:none;color:var(--dk);box-shadow:inset 0 0 0 2px var(--dk)}.card .btn.l:hover{background:var(--dk);color:#fff}
+footer{background:var(--dk);color:#d3d9d2;padding:26px 4vw;font-size:16px}
+@media(max-width:860px){.shop{grid-template-columns:minmax(0,1fr)}.room{padding:20px 16px}h1{font-size:12.2vw}.pic{padding:18px 0;min-height:0}.pic canvas{max-height:46svh}.sam{grid-template-columns:repeat(4,1fr)}.sam button{height:104px}.ctl{gap:12px 14px}.duo,.home,.box div{grid-template-columns:minmax(0,1fr)}.box div,.gay,.card{padding:64px 18px}.box img{height:62vw;object-fit:cover;object-position:0 50%}.duo>img{height:112vw}.home>img{min-height:0;height:70vw}}
+</style>
+</head>
+<body>
+<main>
+<section class="shop"><div class="sam" role="group" aria-label="Frame samples"></div>
+<div class="room"><h1>A Lil' Bit of Framing</h1><div class="pic"><canvas width="1300" height="1000" role="img" aria-label="A picture in the frame and mat you picked"></canvas></div>
+<div class="ctl"><fieldset class="mats"><legend>Mat</legend></fieldset><label style="display:flex;align-items:center;gap:8px"><b>Width</b> <input type="range" min="0" max="170" value="96" aria-label="Mat width"></label><button class="btn gl" aria-pressed="true">Museum glass: on</button><label class="up">Try your own picture<input type="file" accept="image/*"></label></div>
+<p class="ask">Pick a corner off the wall to change the frame. Your picture stays on your phone or computer.</p></div></section>
+<section class="box"><div><h2>Things with some depth to them</h2><p>A shadow box holds what won't lie flat. This one keeps a garter, a sash, a flag and shells from one beach wedding.</p></div><img data-m="reveal" src="img/p3.jpg" alt="Lower half of a wedding shadow box with starfish, lace, a flag, a garter and a blue sash"></section>
+<section class="duo"><img src="img/p4.jpg" alt="Black frame and wide white mat around a black and white print, hung on brick"><div class="gay"><div><h2>A second-generation framer</h2><p>Gayle Mowrer does the framing in her own workshop. Reviewers say she has a good eye for what suits a piece.</p></div><ul><li>Custom frames</li><li>Shadow boxes</li><li>Restoration</li><li>Museum glass</li></ul></div></section>
+<section class="home"><img src="img/p1.jpg" alt="Hundreds of real frame corners hung in rows on the workshop wall beside a cutting table"><div class="card"><h2>Come after work</h2><div class="label"><p data-now></p><ul data-hours></ul><p>By appointment, so call first.</p></div><p style="margin-bottom:22px">601 Gypsy Hill Road<br>Landenberg, PA 19350</p><a class="btn" href="tel:+16108425747">Call (610) 842-5747</a><a class="btn l" href="https://www.google.com/maps/search/?api=1&query=A+Lil+Bit+of+Framing+601+Gypsy+Hill+Rd+Landenberg+PA">Get directions</a></div></section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official A Lil&#39; Bit of Framing site yet. Photos were posted on Google Maps.</p></footer>
+<script>window.HOURS=[null,[[16.5,21]],[[16.5,21]],[[16.5,21]],[[16.5,21]],[[16.5,21]],[[16.5,21]]] /* Sunday first */</script>
+<script src="hours.js"></script><script src="motion.js"></script>
+<script>
+(()=>{
+// moulding profiles, outside edge to inside edge
+const FR=[['Dark walnut',86,['#1c0f09','#5a3423','#8a5638','#4a2918','#6d4129','#2a160d','#a8774f']],['Black and silver',62,['#08090a','#3a3d40','#121314','#0a0a0b','#54585c','#dfe3e6','#8d9296']],['Old gold',96,['#5b3d0d','#d9ab4d','#fbe6a2','#a8761f','#e8c468','#7c5415','#fff0b8']],['Gray barn wood',78,['#4d4a45','#8f8a82','#a9a49b','#77726b','#b8b3aa','#6a655e','#d5d0c6']]];
+const MT=[['White','#f7f6f1'],['Oatmeal','#d9ccb2'],['Sage','#8fa08c'],['Navy','#26344f'],['Black','#1b1b1c']];
+let f=0,m=0,w=96,museum=true,gx=.3,img=new Image(),ready=false;
+const cv=document.querySelector('.pic canvas'),g=cv.getContext('2d');
+const rn=s=>()=>(s=(s*16807)%2147483647)/2147483647;
+const tex=[];function band(i){if(tex[i])return tex[i];const c=document.createElement('canvas'),[,W,col]=FR[i],r=rn(91+i*7);c.width=1400;c.height=W;const q=c.getContext('2d'),l=q.createLinearGradient(0,0,0,W);col.forEach((k,j)=>l.addColorStop(j/(col.length-1),k));q.fillStyle=l;q.fillRect(0,0,1400,W);
+ for(let k=0;k<(i==1?50:420);k++){q.strokeStyle=r()>.5?`rgba(0,0,0,${r()*.16})`:`rgba(255,240,210,${r()*.13})`;q.lineWidth=.6+r()*1.6;const y=r()*W,x=r()*1400,n=60+r()*260;q.beginPath();q.moveTo(x,y);q.bezierCurveTo(x+n*.3,y+r()*4-2,x+n*.6,y+r()*4-2,x+n,y+r()*2-1);q.stroke()}
+ return tex[i]=c}
+function side(q,i,len,W,a,x,y,sh){q.save();q.translate(x,y);q.rotate(a);q.beginPath();q.moveTo(0,0);q.lineTo(len,0);q.lineTo(len-W,W);q.lineTo(W,W);q.closePath();q.clip();q.drawImage(band(i),0,0,len,FR[i][1],0,0,len,W);q.fillStyle=sh;q.fillRect(0,0,len,W);q.strokeStyle='#0008';q.lineWidth=1.5;q.beginPath();q.moveTo(0,0);q.lineTo(W,W);q.moveTo(len,0);q.lineTo(len-W,W);q.stroke();q.restore()}
+function draw(){if(!ready)return;const W=FR[f][1],ar=img.naturalWidth/img.naturalHeight,ph=ar>1?Math.min(560,760/ar):600,pw=ph*ar,o=W+w,X=cv.width=Math.round(pw+o*2),Y=cv.height=Math.round(ph+o*2);
+ g.fillStyle=MT[m][1];g.fillRect(0,0,X,Y);if(w>8){g.fillStyle='#fffdf6';g.fillRect(o-5,o-5,pw+10,ph+10);g.strokeStyle='#0003';g.lineWidth=1;g.strokeRect(o-5,o-5,pw+10,ph+10)}
+ g.drawImage(img,o,o,pw,ph);g.fillStyle='#0003';g.fillRect(o,o,pw,4);g.fillRect(o,o,4,ph);
+ if(!museum){g.save();g.beginPath();g.rect(W,W,X-2*W,Y-2*W);g.clip();g.fillStyle='#e9f1f52e';g.fillRect(0,0,X,Y);const c=X*(gx*1.3-.2);g.transform(1,0,-.35,1,0,0);for(const[a,b,d]of[[0,150,.5],[176,150,.5],[380,46,.28]]){const l=g.createLinearGradient(c+a,0,c+a+b,0);l.addColorStop(0,`rgba(255,255,255,${d*.6})`);l.addColorStop(1,`rgba(255,255,255,${d})`);g.fillStyle=l;g.fillRect(c+a+Y*.17,W+Y*.08,b,Y*.34);g.fillRect(c+a+Y*.17,W+Y*.45,b,Y*.34)}g.restore()}
+ const s=g.createLinearGradient(0,W,0,W+26);s.addColorStop(0,'#0006');s.addColorStop(1,'#0000');g.fillStyle=s;g.fillRect(W,W,X-2*W,26);const s2=g.createLinearGradient(W,0,W+18,0);s2.addColorStop(0,'#0004');s2.addColorStop(1,'#0000');g.fillStyle=s2;g.fillRect(W,W,18,Y-2*W);
+ side(g,f,X,W,0,0,0,'#fff1');side(g,f,Y,W,Math.PI/2,X,0,'#0002');side(g,f,X,W,Math.PI,X,Y,'#0004');side(g,f,Y,W,-Math.PI/2,0,Y,'#0001')}
+const sam=document.querySelector('.sam');
+FR.forEach((a,i)=>{const b=document.createElement('button'),c=document.createElement('canvas');b.setAttribute('aria-label',a[0]+' frame');b.append(c);sam.append(b);const paint=()=>{const D=2,cw=b.clientWidth*D,ch=b.clientHeight*D;if(!cw)return;c.width=cw;c.height=ch;const q=c.getContext('2d'),W=cw*.2,step=W*1.62,L=cw/2/Math.SQRT1_2;
+  for(let y=ch+cw;y>-cw;y-=step){for(const d of[1,-1]){q.save();q.translate(cw/2,y);q.scale(d,1);q.rotate(Math.PI/4);q.beginPath();q.moveTo(0,0);q.lineTo(L-cw*.05,0);q.lineTo(L-cw*.05,W);q.lineTo(W,W);q.closePath();q.shadowColor='#0009';q.shadowBlur=8;q.shadowOffsetY=6;q.fillStyle='#222';q.fill();q.shadowColor='transparent';q.clip();q.drawImage(band(i),0,0,700,a[1],0,0,L,W);if(d<0){q.fillStyle='#0003';q.fillRect(0,0,L,W)}q.restore()}}};
+ paint();new ResizeObserver(paint).observe(b);b.onclick=()=>{f=i;sync();draw()}});
+const mats=document.querySelector('.mats');MT.forEach((a,i)=>{const b=document.createElement('button');b.type='button';b.style.background=a[1];b.setAttribute('aria-label',a[0]+' mat');b.onclick=()=>{m=i;sync();draw()};mats.append(b)});
+const sync=()=>{[...sam.children].forEach((b,i)=>b.setAttribute('aria-pressed',i==f));[...mats.querySelectorAll('button')].forEach((b,i)=>b.setAttribute('aria-pressed',i==m))};
+document.querySelector('input[type=range]').oninput=e=>{w=+e.target.value;draw()};
+const gl=document.querySelector('.gl');gl.onclick=()=>{museum=!museum;gl.textContent='Museum glass: '+(museum?'on':'off');gl.setAttribute('aria-pressed',museum);draw()};
+document.querySelector('.room').onpointermove=e=>{if(!museum){gx=e.clientX/innerWidth;draw()}};
+document.querySelector('.up input').onchange=e=>{const F=e.target.files[0];if(F)img.src=URL.createObjectURL(F)};
+img.onload=()=>{ready=true;draw()};img.src='img/art.jpg';f=2;sync()})();
+</script>
+</body>
+</html>
