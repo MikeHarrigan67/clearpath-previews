@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>JMZ Comics &amp; Collectibles, Pen Argyl</title>
+<meta name="description" content="Comics, a big dollar section, action figures and trade-ins at 12 E Pennsylvania Ave, Pen Argyl.">
+<link rel="stylesheet" href="fonts.css">
+<style>
+/* A comic page: white gutters, black rules, process inks, yellow caption boxes */
+:root{
+  --ink:#141014;
+  --paper:#fffdf4;
+  --yellow:#ffd91a;
+  --red:#e5252a;
+  --blue:#1f8fd6;
+  --green:#3fae49;
+  --gut:clamp(12px,1.5vw,24px);
+  --rule:5px solid var(--ink);
+  --show:"Bangers",Impact,sans-serif;
+  --text:"Comic Neue","Comic Sans MS",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:700 clamp(19px,1.45vw,23px)/1.4 var(--text)}
+main{overflow-x:clip;padding:var(--gut);display:grid;gap:var(--gut)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,p,ul{margin:0}
+h1,h2{font-family:var(--show);font-weight:400;letter-spacing:.01em}
+h2{font-size:clamp(50px,6.6vw,118px);line-height:.92}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:3px}
+:focus-visible{outline:5px solid var(--blue);outline-offset:3px}
+.panel{position:relative;border:var(--rule);overflow:hidden;background:#fff}
+.cap{background:var(--yellow);border:4px solid var(--ink);padding:.5em .8em;box-shadow:6px 6px 0 rgba(20,16,20,.9)}
+
+/* ---------- 1. the dollar box ---------- */
+.hero{height:calc(100svh - var(--gut)*2);min-height:590px;max-height:1060px;display:flex;flex-direction:column;background:var(--yellow);user-select:none;-webkit-user-select:none}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at center,#f2820c 32%,transparent 34%) 0 0/15px 15px;-webkit-mask:linear-gradient(118deg,transparent 22%,#000 105%);mask:linear-gradient(118deg,transparent 22%,#000 105%)}
+.hero h1{position:absolute;z-index:5;left:clamp(16px,3vw,56px);top:clamp(34px,6vh,64px);line-height:.78;font-size:min(24vw,39vh,440px);color:var(--red);-webkit-text-stroke:.035em var(--ink);paint-order:stroke fill;text-shadow:.03em .035em 0 var(--ink);transform:rotate(-4deg);transform-origin:0 0;transition:transform .6s cubic-bezier(.3,.8,.3,1);pointer-events:none}
+.hero h1 small{display:block;font-size:.223em;line-height:.95;color:#fff;-webkit-text-stroke:.14em var(--ink);margin:.5em 0 0 .12em;letter-spacing:.02em}
+.top{position:absolute;z-index:6;left:clamp(16px,3vw,56px);right:clamp(16px,3vw,56px);top:14px;display:flex;justify-content:flex-end;gap:24px}
+.stage{position:absolute;z-index:2;right:0;top:0;bottom:0;width:56%;perspective:1500px;touch-action:none;cursor:grab}
+.stage:focus-visible{outline-offset:-10px}
+.stage.is-held{cursor:grabbing}
+.box{position:absolute;left:50%;top:0;transform-style:preserve-3d;width:0;height:0}
+.book{position:absolute;left:calc(var(--cw)*-.5);top:calc(var(--ch)*-1);width:var(--cw);height:var(--ch);transform-origin:50% 100%;transform-style:preserve-3d;will-change:transform}
+.face{position:absolute;inset:0;backface-visibility:hidden;border:2px solid var(--ink);background:#fff;font-family:var(--show)}
+.face svg{display:block;width:100%;height:100%}
+.face::after,.card::after{content:"";position:absolute;inset:0;background:linear-gradient(112deg,rgba(255,255,255,.42) 0 9%,rgba(255,255,255,0) 22% 62%,rgba(255,255,255,.2) 72%,rgba(255,255,255,0) 82%)}
+.wall{position:absolute;background:linear-gradient(#fdfbf5,#d9d4c8);border:3px solid var(--ink)}
+.wall b{position:absolute;inset:0;display:grid;place-items:center;font:400 calc(var(--cw)*.24)/1 var(--show);color:var(--red)}
+.tag{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.slots{position:absolute;z-index:4;left:clamp(16px,3vw,56px);bottom:22px;display:flex;gap:9px;padding:0;list-style:none}
+.slots li{width:var(--sw);aspect-ratio:300/460;border:3px dashed rgba(20,16,20,.55);background:rgba(255,255,255,.28)}
+.card{position:absolute;z-index:4;left:0;top:0;width:var(--cw);height:var(--ch);transform-origin:0 0;border:2px solid var(--ink);background:#fff;font-family:var(--show);box-shadow:5px 7px 0 rgba(20,16,20,.55);pointer-events:none}
+.card svg{display:block;width:100%;height:100%}
+.hero .field{position:relative;flex:1;min-height:0;transition:opacity .4s}
+.stage,.slots{transition:opacity .45s,translate .6s cubic-bezier(.6,0,.8,.4)}
+.hero.done .stage{opacity:0;translate:0 40%;pointer-events:none}.hero.done .slots{opacity:0}.hero.done h1{transform:rotate(-4deg) scale(.72)}
+.desk{position:relative;z-index:6;background:var(--ink);color:#fff;display:flex;align-items:center;gap:12px 18px;padding:13px clamp(16px,3vw,56px);flex-wrap:wrap}
+.desk p{flex:1 1 300px;font-size:clamp(22px,1.9vw,30px);line-height:1.15}
+.btn{display:inline-block;border:4px solid var(--ink);background:var(--yellow);color:var(--ink);font:400 25px/1 var(--show);letter-spacing:.03em;padding:13px 21px 11px;text-decoration:none;cursor:pointer;transition:transform .14s cubic-bezier(.2,.8,.3,1)}
+.btn:active{transform:translate(3px,3px)}
+.btn.alt{background:#fff}
+.plain{background:none;border:0;color:inherit;font:700 18px/1 var(--text);text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:2px;padding:12px 2px;cursor:pointer}
+[hidden]{display:none!important}
+
+/* ---------- 2. panels ---------- */
+.page{display:grid;gap:var(--gut);grid-template-columns:1.15fr 1fr .82fr;grid-template-rows:auto auto}
+.page img{width:100%;height:100%;object-fit:cover}
+.page .cap{position:absolute;max-width:88%}
+.p-a{grid-row:span 2;min-height:640px}.p-a .cap{left:-5px;top:-5px}.p-a .cap+.cap{top:auto;left:auto;right:-5px;bottom:-5px;background:#fff}
+.p-b{grid-column:span 2;background:var(--blue);color:#fff;padding:clamp(30px,4vw,70px)}
+.p-b::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,#0b5e97 30%,transparent 32%) 0 0/13px 13px;-webkit-mask:linear-gradient(300deg,#000,transparent 70%);mask:linear-gradient(300deg,#000,transparent 70%)}
+.p-b>*{position:relative}.p-b h2{-webkit-text-stroke:.09em var(--ink);paint-order:stroke fill;margin-bottom:.3em}.p-b p{max-width:36ch;background:var(--ink);padding:.7em .9em}
+.p-c{grid-column:span 2;height:clamp(320px,36vw,620px)}.p-c .cap{right:-5px;bottom:-5px}.page .clang{left:4%;top:9%;right:auto;bottom:auto;font:400 clamp(44px,5vw,90px)/1 var(--show);background:var(--red);color:#fff;-webkit-text-stroke:.1em var(--ink);paint-order:stroke fill;rotate:-8deg}
+.p-c img{object-position:50% 22%}
+
+/* ---------- 3. trade-ins ---------- */
+.trade{background:var(--green);padding:clamp(40px,5.4vw,90px) clamp(18px,5vw,90px) clamp(80px,8vw,130px);display:grid;place-items:center}
+.trade::before{content:"";position:absolute;inset:-60%;background:repeating-conic-gradient(from 0deg at 50% 60%,#2f8f3b 0 6deg,transparent 6deg 12deg)}
+.say{position:relative;background:#fff;border:var(--rule);border-radius:50%/46%;padding:clamp(44px,5vw,84px) clamp(34px,9vw,170px);text-align:center;max-width:1080px}
+.say::after{content:"";position:absolute;left:24%;bottom:-62px;width:74px;height:70px;background:var(--ink);clip-path:polygon(0 0,100% 0,8% 100%)}
+.say::before{content:"";position:absolute;z-index:1;left:calc(24% + 7px);bottom:-46px;width:58px;height:58px;background:#fff;clip-path:polygon(0 0,100% 0,8% 100%)}
+.say p{max-width:40ch;margin:18px auto 0}
+
+/* ---------- 4. hours, a seven panel strip ---------- */
+.visit{display:grid;grid-template-columns:1.25fr 1fr;gap:var(--gut)}
+.front{min-height:440px;position:relative}.front img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 72%}
+.where{background:var(--red);color:#fff;padding:clamp(28px,3.6vw,64px)}
+.where h2{-webkit-text-stroke:.09em var(--ink);paint-order:stroke fill}
+.where p{margin:18px 0}.where .cap{color:var(--ink);display:inline-block;margin:22px 0 4px}
+.where .btn{margin-right:16px}
+.week{grid-column:1/-1;list-style:none;padding:0;display:grid;grid-template-columns:repeat(7,1fr);gap:var(--gut)}
+.week li{position:relative;border:var(--rule);background:var(--yellow);min-height:200px;padding:14px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;font-size:clamp(16px,1.25vw,20px);line-height:1.2}
+.week li::after{content:"Open!";position:absolute;left:50%;top:51%;translate:-50% -50%;rotate:-9deg;font:400 clamp(38px,4vw,66px)/1 var(--show);color:#fff;-webkit-text-stroke:.12em var(--ink);paint-order:stroke fill}
+.week b{position:relative;z-index:1;font:400 1.5em/1 var(--show);letter-spacing:.02em}.week span{position:relative;z-index:1}
+.week li.off{background:#33456e;color:#fff}.week li.off::after{content:"Zzz";color:#a9c7ff}
+.week li.ask{background:#fff}.week li.ask::after{content:"Ring!";color:var(--blue)}
+.week li.today{background:#ff8a1f;outline:6px solid var(--ink)}
+footer{padding:8px var(--gut) 26px;font-size:16px;font-weight:400}
+
+@media (max-width:1000px){.week{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:860px){
+  .hero{height:auto;min-height:0;max-height:none}
+  .field{flex:none!important;height:clamp(470px,75svh,680px)}
+  .top{justify-content:space-between}
+  .hero h1{font-size:min(29vw,190px);top:52px}.hero h1 small{font-size:.21em;margin-top:.35em}
+  .stage{width:100%;top:150px}
+  .slots{left:12px;bottom:12px;gap:5px}.slots li{border-width:2px}
+  .desk{gap:10px 12px;padding:13px 16px 15px}.desk p{flex:1 1 100%;font-size:21px;min-height:2.3em}.btn{font-size:22px;padding:12px 15px 10px}
+  .page,.visit{grid-template-columns:1fr}.p-b{grid-column:auto}.p-a{min-height:0;height:540px;grid-row:auto}.p-c{height:400px;grid-column:auto}
+  .say{border-radius:38px;padding:34px 22px}
+  .week{grid-template-columns:1fr 1fr}.week li{min-height:158px;font-size:18px}
+}
+@media (max-width:350px){.top{font-size:16px}.btn{font-size:19px;padding:12px 11px 10px}}
+@media (min-width:560px) and (max-width:860px){.hero h1{font-size:150px}.stage{left:20%;width:80%;top:40px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.stage,.slots{transition:none}}
+.week li.today,.week li.today.off{color:var(--ink)}
+</style>
+</head>
+<body>
+<main>
+<section class="panel hero" id="hero">
+  <div class="field" id="field"><h1>JMZ<small>Comics &amp; Collectibles</small></h1>
+    <div class="stage" id="stage" data-game tabindex="0" role="group" aria-label="A long box of made-up comics. Arrow keys flip through it, Enter pulls the one in front."><div class="box" id="box"></div></div>
+    <ul class="slots" id="slots" aria-hidden="true"><li></li><li></li><li></li><li></li><li></li></ul><p class="tag" id="tag" aria-live="polite"></p></div>
+  <div class="top"><a href="#visit">Hours and address</a><a href="tel:+16108814149">(610) 881-4149</a></div>
+  <div class="desk"><p id="say" aria-live="polite">Dig through the dollar box. Drag down to flip, tap to pull</p><button class="btn alt" id="flip" type="button">Flip</button><button class="btn" id="pull" type="button">Pull this one</button><button class="plain" id="help" type="button">Pick for me</button><a class="btn" id="go" href="#visit" hidden>See the hours</a><button class="plain" id="again" type="button" hidden>Dig again</button><button class="plain" id="mute" type="button"></button></div>
+</section>
+
+<section class="page">
+  <div class="panel p-a"><img src="img/p2.jpg" width="1200" height="1600" alt="Rows of comics in long boxes in front of a wall of bagged comics at JMZ" loading="lazy"><p class="cap">Meanwhile, in Pen Argyl...</p><p class="cap">Modern comics, with some gold and silver age</p></div>
+  <div class="panel p-b"><h2>The dollar section is a big&nbsp;one</h2><p>The comics in the box up there are made up. The dollar section at the shop is real, so bring a list or just start flipping.</p></div>
+  <div class="panel p-c"><img src="img/p4.jpg" width="1200" height="1600" alt="A large black and blue robot figure standing on the glass counter, comics on the wall behind" loading="lazy"><p class="cap clang">Clang!</p><p class="cap">Action figures, Funko Pops and Pokemon</p></div>
+</section>
+
+<section class="panel trade"><div class="say"><h2>Got a box in the attic?</h2><p>They buy as well as sell, and they take trade-ins. Reviewers say Jeremy, the owner, trades fair. The shop has 4.7 on Google from 53 reviews.</p></div></section>
+
+<section class="visit" id="visit">
+  <div class="panel front"><img src="img/p1.jpg" width="1000" height="1000" alt="The JMZ front window, full of comic posters, with a yellow parking meter out front" loading="lazy"></div>
+  <div class="panel where"><h2>12 East Pennsylvania</h2><p class="cap" data-now></p><p>12 E Pennsylvania Ave, Pen Argyl, PA 18072. Call ahead around the holidays.</p><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=JMZ+Comics+and+Collectibles+12+E+Pennsylvania+Ave+Pen+Argyl+PA">Get directions</a><a href="tel:+16108814149">(610) 881-4149</a></div>
+  <ul class="week" data-hours></ul>
+</section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official JMZ Comics &amp; Collectibles site yet. Photos were posted on Google Maps. The comics in the box are invented and drawn for this page.</p></footer>
+<script>window.HOURS=[[[10,18]],null,null,[[12,18]],'Call for hours','Call for hours',[[12,20]]] /* Sunday first */</script>
+<script src="hours.js"></script>
+<script>for (const li of document.querySelectorAll('.week li')) if (/^Call/.test(li.lastChild.textContent)) li.classList.add('ask')</script>
+<script src="play.js"></script>
+<script src="covers.js"></script>
+<script>
+/* A long box you can riffle. pos is how far through the box you are; every comic works out its own lean from that. */
+(() => {
+const {spring, loop, drag, sound, calm, clamp, lerp, rand, buzz} = Play, $ = id => document.getElementById(id), stage = $('stage'), box = $('box'), field = $('field'), hero = $('hero'), slots = [...$('slots').children];
+const say = t => $('say').textContent = t, NS = 24, WANT = 5;
+let cw = 240, ch = 368, gap = 15, row = [], picked = [], pos = 0, vel = 0, goal = null, held = false, from = 0, shown = -1, auto = null, done = false, world;
+
+/* the books, shuffled so the two issues of a title never touch */
+const deal = () => { const mix = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; }; const one = mix([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]), two = mix([...one]); while (two[0] === one[11]) mix(two); return [...one.map((n, i) => COVERS[n * 2 + i % 2]), ...two.map(n => COVERS[n * 2 + (one.indexOf(n) + 1) % 2])]; };
+const books = COVERS.map((c, i) => { const el = document.createElement('div'); el.className = 'book'; el.innerHTML = `<div class="face">${c.svg}</div>`; return {c, el, at: 0, wob: rand(-1.2, 1.2), side: rand(-3, 3)}; });
+const walls = ['front', 'left', 'right', 'back'].map(n => { const w = document.createElement('div'); w.className = 'wall'; if (n === 'front') w.innerHTML = '<b>$1 each</b>'; box.append(w); return w; });
+function fill() { const order = deal(); row = order.map(c => books.find(b => b.c === c)); row.forEach((b, i) => { b.at = i; box.append(b.el); b.el.hidden = false; }); pos = vel = 0; goal = null; shown = -1; }
+
+/* ---- where each comic sits ---- */
+function place() {
+  const lip = ch * .27, depth = gap * NS + ch * .1; box.style.transform = `translateY(${floor}px) rotateX(-24deg)`;
+  row.forEach(b => {
+    const k = b.at - pos; let y = 0, z, a, cut = 0; const t = clamp(-k, 0, 1);
+    if (k >= 0) { z = -k * gap - Math.min(1, k) * gap * .9; a = 7 + b.wob + Math.min(k, 1) * 2; y = -ch * .1 * Math.max(0, 1 - k); }
+    else { /* a flipped one tips toward you, then drops down behind the front of the box so only its top edge shows */
+      const d = Math.min(9, Math.max(0, -k - 1)), e = t * t * (3 - 2 * t), sink = lerp(0, .715 + d * .004, e); a = lerp(7 + b.wob, 3, e) - Math.sin(Math.PI * t) * 30; y = lerp(-ch * .1, 0, e) + ch * sink; z = gap * (.5 + Math.min(1, t * 2) * .6) + d * .5; cut = sink * 100; }
+    b.el.style.clipPath = cut ? `inset(-20% -20% ${cut}% -20%)` : '';
+    const off = k < -9 || k > NS; if (b.off !== off) { b.off = off; b.el.style.visibility = off ? 'hidden' : ''; }
+    b.el.style.transform = `translate3d(${b.side}px,${y}px,${z}px) rotateX(${-a * -1}deg)`; b.el.style.filter = k > 0 && k < 5 ? `brightness(${1 - Math.min(k, 4) * .06})` : '';
+  });
+  const w = cw * 1.12, [f, l, r, k] = walls, set = (el, W, H, tr) => Object.assign(el.style, {width: W + 'px', height: H + 'px', left: -W / 2 + 'px', top: -H + 'px', transformOrigin: '50% 100%', transform: tr}); const zf = gap * 1.8, zb = -depth;
+  set(f, w, lip, `translateZ(${zf}px)`); set(k, w, lip, `translateZ(${zb}px)`); set(l, zf - zb, lip, `translate3d(${-w / 2}px,0,${(zf + zb) / 2}px) rotateY(-90deg)`); set(r, zf - zb, lip, `translate3d(${w / 2}px,0,${(zf + zb) / 2}px) rotateY(90deg)`);
+  const n = clamp(Math.round(pos), 0, row.length - 1); if (n !== shown) { shown = n; const c = row[n]; if (c) $('tag').textContent = c.c.name; }
+}
+let floor = 500;
+function step(dt) {
+  let live = false; const was = pos;
+  if (held) live = true;
+  else if (goal !== null) { vel += ((goal - pos) * 190 - vel * 21) * dt; pos += vel * dt; live = true; if (Math.abs(goal - pos) < .002 && Math.abs(vel) < .02) { pos = goal; vel = 0; goal = null; live = false; } }
+  else if (Math.abs(vel) > .01) { pos += vel * dt; vel *= Math.exp(-2.6 * dt); live = true; if (Math.abs(vel) < 2.2) goal = clamp(Math.round(pos + vel * .22), 0, row.length - 1); }
+  if (!held && (pos < -.12 || pos > row.length - .88) && goal === null) goal = clamp(Math.round(pos), 0, row.length - 1);
+  if (Math.floor(was + .5) !== Math.floor(pos + .5)) { sound.slice(rand(1.2, 1.6)); sound.tick(.5); }
+  row.forEach((b, i) => { const d = i - b.at; if (Math.abs(d) > .002) { b.at += d * (1 - Math.exp(-13 * dt)); live = true; } else b.at = i; });
+  if (auto) { auto.t += dt; live = true; if (auto.t > auto.wait && goal === null) { if (auto.flips > 0) { auto.flips--; flip(1); auto.t = 0; auto.wait = .1; } else { pull(); auto = picked.length < WANT ? {t: 0, wait: .45, flips: 1 + (Math.random() * 3 | 0)} : null; } } }
+  return live;
+}
+world = loop(stage, step, place);
+const flip = d => { const now = goal === null ? Math.round(pos) : goal; goal = now + d > row.length - 1 ? 0 : clamp(now + d, 0, row.length - 1); vel += d * 2; world.wake(); };
+
+/* ---- pulling one out ---- */
+const LINES = ['Good eye. Four more', 'Three more', 'Nice pull. Two more', 'One more. Make it a weird one'];
+const slotAt = i => { const a = slots[i].getBoundingClientRect(), b = field.getBoundingClientRect(); return {x: a.left - b.left, y: a.top - b.top, s: a.width / cw, r: 0}; };
+const fan = i => { const W = field.clientWidth, H = field.clientHeight, small = innerWidth < 861, k = i - 2, room = small ? W * .96 : W * .56, s = small ? Math.min(W * .37 / cw, H * .5 / ch) : Math.min(room * .34 / cw, H * .7 / ch), cx = small ? W * .5 : W * .69, cy = small ? H * .6 : H * .53, x = cx + k * room * (small ? .125 : .16), y = cy + k * k * (small ? 9 : 15), r = k * 8, a = r * Math.PI / 180, w = cw * s / 2, h = ch * s / 2; return {x: x - w * Math.cos(a) + h * Math.sin(a), y: y - w * Math.sin(a) - h * Math.cos(a), s, r}; };
+const css = p => `translate(${p.x}px,${p.y}px) rotate(${p.r}deg) scale(${p.s})`;
+function fly(c, to, ms, lift = 0) { const a = c.p; c.p = to; c.el.style.transform = css(to); if (!calm) c.el.animate([{transform: css(a), easing: 'cubic-bezier(.3,.7,.4,1)'}, ...(lift ? [{transform: css({...a, y: a.y - lift, s: a.s * 1.08, r: -4}), offset: .4, easing: 'cubic-bezier(.6,0,.3,1)'}] : []), {transform: css(to)}], {duration: ms}); }
+function pull() {
+  if (done || picked.length >= WANT || !row.length) return; const i = clamp(goal === null ? Math.round(pos) : goal, 0, row.length - 1), b = row[i], f = b.el.firstChild.getBoundingClientRect(), q = field.getBoundingClientRect(), el = document.createElement('div');
+  el.className = 'card'; el.innerHTML = b.c.svg.replaceAll('id="h', 'id="c').replaceAll('url(#h', 'url(#c'); field.append(el); const c = {el, b, p: {x: f.left - q.left, y: f.top - q.top, s: f.width / cw, r: 0}}; picked.push(c); fly(c, slotAt(picked.length - 1), 720, ch * .3);
+  row.splice(i, 1); b.el.hidden = true; b.el.remove(); if (i > row.length - 1) goal = row.length - 1; else { goal = null; pos = i; vel = 0; } shown = -1; sound.slice(.8); setTimeout(() => sound.tap(.8), calm ? 0 : 560); buzz(12);
+  if (picked.length === WANT) { auto = null; for (const k of ['flip', 'pull', 'help']) $(k).disabled = true; say('That\'s five'); setTimeout(end, calm ? 0 : 950); } else say(LINES[picked.length - 1]); world.wake();
+}
+function end() {
+  done = true; const had = [document.body, stage, $('pull'), $('flip'), $('help')].includes(document.activeElement); hero.classList.add('done'); stage.tabIndex = -1; picked.forEach((c, i) => setTimeout(() => { fly(c, fan(i), 620); sound.tap(.8 + i * .12); }, calm ? 0 : i * 90)); setTimeout(() => sound.win(), calm ? 0 : 520);
+  say('Five from the dollar box, five dollars. The real box is in Pen Argyl'); for (const k of ['flip', 'pull', 'help']) $(k).hidden = true; $('go').hidden = $('again').hidden = false; if (had) $('go').focus({preventScroll: true});
+}
+const back = () => { if (field.getBoundingClientRect().top < -80) hero.scrollIntoView({behavior: calm ? 'instant' : 'smooth', block: 'start'}); };
+$('flip').onclick = () => { auto = null; sound.unlock(); back(); flip(1); };
+$('pull').onclick = () => { auto = null; sound.unlock(); back(); pull(); };
+$('help').onclick = () => { if (auto || done) return; sound.unlock(); back(); say('Let\'s see what\'s in here'); auto = {t: 0, wait: .1, flips: 2}; world.wake(); };
+$('again').onclick = () => { picked.forEach(c => c.el.remove()); picked = []; done = false; stage.tabIndex = 0; hero.classList.remove('done'); fill(); for (const k of ['flip', 'pull', 'help']) { $(k).hidden = $(k).disabled = false; } $('go').hidden = $('again').hidden = true; $('pull').focus({preventScroll: true}); say('Reshuffled. Pull five more'); world.wake(); };
+sound.muteButton($('mute'));
+stage.addEventListener('keydown', e => { const d = {ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1}[e.key]; if (d) { e.preventDefault(); auto = null; flip(d); } else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); auto = null; pull(); } });
+drag(stage, {
+  start() { if (done || picked.length >= WANT) return false; auto = null; held = true; goal = null; vel = 0; from = pos; world.wake(); },
+  move(p) { if (!held) return; pos = clamp(from + p.dy / (ch * .2), -.35, row.length - .65); world.wake(); },
+  end(p) { if (!held) return; held = false; vel = clamp(p.vy / (ch * .2), -26, 26); if (p.cancelled) vel = 0; if (Math.abs(vel) < 2.2) goal = clamp(Math.round(pos), 0, row.length - 1); if (Math.abs(p.dy) > 30 && !picked.length) say('Tap one to pull it out'); world.wake(); },
+  tap() { goal = clamp(Math.round(pos), 0, row.length - 1); pull(); }
+});
+function fit() {
+  const w = stage.clientWidth, h = stage.clientHeight, small = innerWidth < 861; ch = Math.min(h * (small ? .6 : .64), w * (small ? .9 : .78)); cw = ch * 300 / 460; gap = ch * .036; floor = h * (small ? .79 : .9);
+  hero.style.setProperty('--cw', cw + 'px'); hero.style.setProperty('--ch', ch + 'px'); hero.style.setProperty('--sw', (small ? Math.min(46, field.clientWidth * .12) : clamp(field.clientWidth * .066, 52, 104)) + 'px'); picked.forEach((c, i) => { c.p = done ? fan(i) : slotAt(i); c.el.style.transform = css(c.p); }); place();
+}
+fill(); new ResizeObserver(fit).observe(field); fit();
+if (!calm) { pos = 3; goal = 0; } // a few settle as the page opens
+world.wake();
+})();
+</script>
+</body>
+</html>
