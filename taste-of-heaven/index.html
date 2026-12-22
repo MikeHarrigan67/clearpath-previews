@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>A Taste of Heaven Bakery, Schwenksville</title>
+<meta name="description" content="Pies, cinnamon buns, muffins and cookies baked on site at 524 Main Street, Schwenksville. Open at six, Wednesday to Saturday.">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{
+  --coal:#25262a;     /* the painted brick outside */
+  --coal2:#34353b;
+  --cream:#fbf0dc;    /* cream cheese filling */
+  --pumpkin:#e07a26;
+  --crust:#6b3414;
+  --peach:#eebd95;    /* the edge of the chalk tags */
+  --head:"Chonburi",Georgia,serif;
+  --hand:"Gochi Hand","Comic Sans MS",cursive;
+  --pad:clamp(20px,4.400vw,84px);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--coal);color:var(--cream);font:400 21px/1.500 "Mukta",system-ui,sans-serif}
+main{overflow-x:clip}
+h1,h2,p,ul{margin:0}
+h1,h2{font-family:var(--head);font-weight:400;line-height:.98;text-wrap:balance}
+h2{font-size:clamp(46px,6.200vw,112px)}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration-thickness:2px;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:4px}
+button{font:inherit;color:inherit}
+:focus-visible{outline:4px solid var(--pumpkin);outline-offset:4px;border-radius:4px}
+
+/* A chalk tag, cut like the ones in the bakery case */
+.tag{border:22px solid transparent;border-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 90 90'%3E%3Cpath d='M18 4 Q31 12 45 4 Q59 12 72 4 Q74 16 86 18 Q78 31 86 45 Q78 59 86 72 Q74 74 72 86 Q59 78 45 86 Q31 78 18 86 Q16 74 4 72 Q12 59 4 45 Q12 31 4 18 Q16 16 18 4Z' fill='%23191a1d' stroke='%23eebd95' stroke-width='3.500'/%3E%3C/svg%3E") 30 fill/30px stretch;font-family:var(--hand);color:#fff;line-height:1.050;filter:drop-shadow(0 8px 8px rgba(0,0,0,.45))}
+
+/* ---------- 1. the pumpkin roll ---------- */
+.hero{position:relative;height:100vh;height:100svh;min-height:640px;max-height:1080px;overflow:hidden;background:#25262a}
+#cv{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}
+#cv.cut{cursor:pointer}#cv.hold{cursor:grabbing}
+.top{position:absolute;z-index:3;left:var(--pad);right:var(--pad);top:22px;display:flex;justify-content:space-between;gap:20px;font-weight:700;font-size:19px}
+.top nav{display:flex;gap:28px}.top a{padding:7px 0;margin:-7px 0}
+.hero h1{position:absolute;z-index:2;pointer-events:none;left:var(--pad);top:clamp(74px,11vh,124px);font-size:min(9.600vw,17.500vh,172px);line-height:.92;text-shadow:0 5px 0 rgba(0,0,0,.35)}
+.hero h1 small{display:block;font:400 .23em/1.200 var(--head);margin:0;color:var(--peach);text-shadow:0 2px 0 rgba(0,0,0,.35)}
+@media (min-width:861px){.hero h1 small{display:inline-block;margin-left:.8em;font-size:.2em;vertical-align:.1em}}
+.act{position:absolute;z-index:3;right:var(--pad);bottom:clamp(20px,4vh,44px);display:flex;align-items:center;gap:20px}
+.act span{font-family:var(--hand);font-size:28px;line-height:1;text-align:right}
+.btn{border:0;background:var(--pumpkin);color:#22140a;font-weight:700;font-size:21px;line-height:1;padding:20px 28px 17px;border-radius:999px;cursor:pointer;box-shadow:inset 0 -5px 0 rgba(107,52,20,.45),0 10px 18px -6px rgba(0,0,0,.6);transition:translate .16s,background .16s}
+.btn:hover{background:#f08b36;translate:0 -2px}.btn:active{translate:0 2px}
+
+/* ---------- 2. the case ---------- */
+.case{position:relative;background:#dfe3e4;color:var(--coal)}
+.case>img{width:100%;height:min(54vw,980px);object-fit:cover;object-position:60% 40%}
+.case .tag{position:absolute;left:var(--pad);bottom:-54px;padding:26px 40px 34px;rotate:-3deg;width:min(700px,92vw)}
+.case .tag h2{font:400 clamp(44px,4.700vw,76px)/.95 var(--hand)}
+.case .tag p{font-size:28px;margin-top:12px;color:var(--peach)}
+.shelves{color:var(--coal);padding:clamp(104px,9vw,160px) var(--pad) clamp(50px,6vw,100px);background:linear-gradient(#eef1f1,#d3d9da)}
+.shelf{display:grid;grid-template-columns:clamp(190px,21vw,370px) minmax(0,1fr);gap:0 clamp(20px,3vw,60px);align-items:end;padding:26px 0 20px;position:relative;margin-bottom:22px}
+.shelf::after{content:"";position:absolute;left:calc(var(--pad)*-1);right:calc(var(--pad)*-1);bottom:-12px;height:16px;background:linear-gradient(#fff,#f7f9f9 45%,#a9b2b4 50%,#c8cfd0);box-shadow:0 12px 14px -6px rgba(37,38,42,.34)}
+.shelf h3{margin:0;font:400 clamp(34px,3.500vw,62px)/1 var(--head)}
+.shelf ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:4px clamp(20px,2.400vw,44px);font-family:var(--hand);font-size:clamp(27px,2.150vw,38px);line-height:1.200}
+.shelves .fine{margin-top:44px;font-size:20px;max-width:46em}
+
+/* ---------- 3. carrot muffin ---------- */
+.muf{position:relative;color:#fff}
+.muf img{width:100%;height:min(62vw,1080px);object-fit:cover;object-position:50% 62%}
+.muf div{position:absolute;left:var(--pad);bottom:clamp(30px,4vw,70px);max-width:min(44vw,700px)}
+.muf::after{content:"";position:absolute;inset:0;background:linear-gradient(64deg,rgba(32,16,4,.86),rgba(32,16,4,.5) 34%,transparent 54%)}
+.muf div{z-index:1}.muf p{margin-top:20px;font-size:23px;max-width:22em}
+
+/* ---------- 4. box to go ---------- */
+.box{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));background:var(--pumpkin);color:#22140a;align-items:center}
+.box .a{grid-column:1/6;grid-row:1;height:min(66vw,1040px);width:100%;object-fit:cover;object-position:50% 78%}
+.box .b{grid-column:6/13;grid-row:1;align-self:end;height:min(37vw,590px);width:100%;object-fit:cover;object-position:50% 60%}
+.box div{grid-column:6/13;grid-row:1;align-self:start;padding:clamp(50px,6vw,104px) var(--pad) 0 clamp(26px,4vw,76px)}
+.box p{margin-top:20px;font-size:23px;max-width:21em}
+
+/* ---------- 5. the front, and the week as a muffin tin ---------- */
+.visit{background:var(--coal);display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.180fr)}
+.visit>img{width:100%;height:100%;max-height:1100px;object-fit:cover;object-position:60% 40%}
+.visit .in{padding:clamp(56px,6vw,110px) var(--pad) clamp(50px,5vw,90px) clamp(26px,4.600vw,90px)}
+.visit .now{font:400 clamp(25px,2.200vw,38px)/1.200 var(--head);color:var(--peach);margin-top:24px}
+.visit .adr{margin-top:12px;font-size:23px}
+.visit .adr a{font-weight:700;margin-right:22px;white-space:nowrap}
+.tin{list-style:none;margin:40px 0 0;padding:clamp(14px,1.500vw,26px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1vw,18px);border-radius:26px;background:radial-gradient(120% 90% at 20% 0,rgba(255,255,255,.5),transparent 60%),linear-gradient(150deg,#b9bfc2,#7d8589 60%,#979fa3);box-shadow:inset 0 2px 0 #eef2f3,inset 0 -3px 0 #4d5458,0 26px 34px -14px rgba(0,0,0,.7)}
+.tin li{position:relative;aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#2b1406;isolation:isolate;padding:6%}
+.tin li::before{content:"";position:absolute;inset:0;z-index:-2;border-radius:50%;background:radial-gradient(circle at 50% 60%,#8d9599,#565e62 62%,#33393c 72%);box-shadow:0 0 0 3px #d4d9db,0 0 0 4px #6a7276}
+.tin li:not(.off)::after{content:"";position:absolute;inset:2.500%;z-index:-1;border-radius:47% 53% 50% 50%/52% 48% 52% 48%;background:radial-gradient(circle at 70% 26%,rgba(255,236,200,.55) 0 3%,transparent 4%),radial-gradient(circle at 24% 62%,rgba(120,56,14,.5) 0 3%,transparent 4%),radial-gradient(circle at 60% 82%,rgba(120,56,14,.5) 0 2.500%,transparent 3.500%),radial-gradient(circle at 36% 20%,rgba(120,56,14,.4) 0 2%,transparent 3%),radial-gradient(circle at 40% 32%,#f4b46b,#df8a39 48%,#a9571b 82%,#7a3a10);box-shadow:0 6px 10px rgba(0,0,0,.5),inset 0 -8px 14px rgba(90,38,6,.5)}
+.tin li:nth-child(even)::after{rotate:100deg}
+.tin b{font:400 clamp(16px,1.420vw,25px)/1.100 var(--head)}
+.tin span{font-weight:700;font-size:clamp(16px,1.150vw,20px);line-height:1.120;margin-top:5px;text-wrap:balance}
+.tin li.off{color:#fff}.tin li.today::before{box-shadow:0 0 0 3px #fff,0 0 0 8px var(--pumpkin)}
+.reg{margin-top:26px}
+
+footer{background:#17181a;color:#d9cfc0;padding:26px var(--pad);font-size:16px}
+
+@media (max-width:860px){
+  body{font-size:20px}
+  .top{left:20px;right:20px;top:14px;font-size:18px}.top [data-now]{display:none}.top nav{width:100%;justify-content:space-between}
+  .hero h1{font-size:min(14.600vw,12vh);white-space:nowrap;top:84px}.hero h1 small{font-size:.38em;margin-top:.55em;letter-spacing:.01em}.hero h1 small br{display:none}
+  .act{left:20px;right:20px;bottom:22px;justify-content:space-between}.act span{text-align:left;font-size:26px}
+  .btn{padding:19px 22px 16px;flex:none}
+  .case>img{height:92vw;object-position:74% 40%}.case .tag{left:14px;bottom:-104px;width:300px;padding:18px 24px 22px}.case .tag h2{font-size:35px}.case .tag p{font-size:25px}
+  .shelves{padding-top:134px}.shelf{grid-template-columns:minmax(0,1fr);gap:8px}.shelf ul{font-size:28px;gap:2px 22px}
+  .muf{background:#201004}.muf img{height:92vw;object-position:66% 50%}.muf::after{display:none}.muf div{position:static;max-width:none;padding:34px 20px 44px}.muf p{font-size:21px;margin-top:14px}
+  .box .a{grid-column:1/13;grid-row:1;height:118vw}.box div{grid-column:1/13;grid-row:2;padding:44px 20px 40px}.box .b{grid-column:1/13;grid-row:3;height:88vw}
+  .visit{grid-template-columns:minmax(0,1fr)}.visit>img{height:104vw}.visit .in{padding:50px 20px 54px}
+  .tin{grid-template-columns:repeat(3,minmax(0,1fr));padding:14px;gap:12px}.tin li:last-child{grid-column:2}.tin b{font-size:13.500px}.tin span{font-size:15px;max-width:5em}
+}
+</style>
+</head>
+<body>
+<main>
+<section class="hero" id="hero">
+  <canvas id="cv" aria-hidden="true"></canvas>
+  <div class="top"><span data-now></span><nav aria-label="Contact"><a href="#visit">Hours and address</a><a href="tel:+16103106011">(610) 310-6011</a></nav></div>
+  <h1>A Taste of <br>Heaven <small>Bakery, <br>Schwenksville</small></h1>
+  <div class="act"><span id="say" aria-live="polite">Drag the pumpkin roll up</span><button class="btn" id="go" type="button">Roll it up</button></div>
+</section>
+
+<section class="case" aria-labelledby="c">
+  <img src="img/case.jpg" width="1692" height="810" alt="The glass bakery case: pies, whoopie pies, cinnamon buns and trays of cookies with handwritten chalk tags" loading="lazy">
+  <div class="tag"><h2 id="c">We can warm the cinnamon buns</h2><p>Just ask.</p></div>
+</section>
+<section class="shelves" aria-label="What was in the case">
+  <div class="shelf"><h3>Pies</h3><ul><li>Pumpkin</li><li>Pecan</li><li>Pear</li><li>Coconut custard</li></ul></div>
+  <div class="shelf"><h3>Buns and muffins</h3><ul><li>Plain cinnamon bun</li><li>Raisin</li><li>Walnut</li><li>Raisin walnut</li><li>Carrot muffin</li><li>Gluten free carrot muffin</li><li>Pumpkin muffin</li><li>Banana nut muffin</li></ul></div>
+  <div class="shelf"><h3>Cookies</h3><ul><li>Chocolate chip</li><li>Sugar</li><li>Butter</li><li>Snickerdoodle</li><li>Hard tack</li><li>Peanut blossom</li><li>Shortbread</li><li>Pecan sandie</li><li>Oatmeal raisin</li><li>Oatmeal coconut</li><li>Oatmeal scotchie</li></ul></div>
+  <div class="shelf"><h3>Bars and cakes</h3><ul><li>Whoopie pie</li><li>Tandy cake</li><li>Butterscotch brownie</li><li>Seven layer bar</li><li>White chocolate raspberry bar</li><li>Peanut butter brookie</li></ul></div>
+  <p class="fine">We read these from photos of the case, and it changes daily. Call <a href="tel:+16103106011">(610) 310-6011</a> to ask what's out today and what it costs.</p>
+</section>
+
+<section class="muf">
+  <img src="img/mug.jpg" width="1600" height="1204" alt="A muffin on a white plate next to a pink cat mug of milky coffee, on a wooden table" loading="lazy">
+  <div><h2>Sit in the window a while</h2><p>There's coffee, hot cocoa and a window seat. Reviewers say to get the carrot muffin or the pumpkin roll.</p></div>
+</section>
+
+<section class="box">
+  <img class="a" src="img/box.jpg" width="900" height="1600" alt="An open bakery box with crumb-topped berry pie, a sticky bun, an iced cupcake and a slice of nut pie" loading="lazy">
+  <div><h2>Or take a box home</h2><p>It's all baked right here on Main Street. The bakery has 4.7 out of 5 from 44 Google reviews.</p></div>
+  <img class="b" src="img/muffins.jpg" width="1350" height="1134" alt="Lit shelves of iced cupcakes, carrot muffins, banana muffins and glazed scones" loading="lazy">
+</section>
+
+<section class="visit" id="visit">
+  <img src="img/front.jpg" width="1204" height="1286" alt="The charcoal brick storefront at 524 Main Street with an oval bakery sign and two potted evergreens" loading="lazy">
+  <div class="in"><h2>Up before you are</h2><p class="now" data-now></p>
+  <p class="adr">524 Main St, Schwenksville, PA 19473<br><a href="https://www.google.com/maps/search/?api=1&amp;query=A+Taste+of+Heaven+Bakery+524+Main+St+Schwenksville+PA">Get directions</a><a href="tel:+16103106011">(610) 310-6011</a></p>
+  <ul class="tin" data-hours></ul>
+  <p class="reg">Most weeks it's Wednesday to Friday 6 AM to 4:30 PM, and Saturday 6 AM to 1 PM.</p></div>
+</section>
+</main>
+<footer>
+<p>Preview concept by Clearpath Web Design. Not the official A Taste of Heaven Bakery site yet. Photos were posted on Google Maps. The pumpkin roll at the top is a drawing.</p>
+</footer>
+<script>window.HOURS=[null,null,null,[[6,16.5]],'Call for hours','Call for hours',[[6,13]]] /* Sunday first */</script>
+<script src="hours.js"></script>
+<script>
+/* A pumpkin roll: roll the sheet up from its right end, then slice it. */
+(() => {
+const $ = id => document.getElementById(id), cv = $('cv'), g = cv.getContext('2d'), calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const TAU = Math.PI * 2, clamp = (v, a, b) => Math.max(a, Math.min(b, v)), ease = t => 1 - Math.pow(1 - t, 3), CUTS = 7;
+let W, H, D, phone, L, L0, len, F, T, vx, vy, bg, crumb, sugar, faceC, R1, u = 0, want = 0, raf = 0, done = false, cuts = 0, slices = [], back = 0, grab = null;
+const rnd = (s => () => (s = (s * 16807) % 2147483647) / 2147483647)(77);
+const cvs = (w, h) => { const c = document.createElement('canvas'); c.width = Math.max(1, w * D | 0); c.height = Math.max(1, h * D | 0); const x = c.getContext('2d'); x.scale(D, D); return [c, x]; };
+
+function layout() {
+  const r = $('hero').getBoundingClientRect(); W = r.width; H = r.height; D = Math.min(2, devicePixelRatio || 1); phone = W < 861; cv.width = W * D; cv.height = H * D;
+  if (phone) { L = 14; len = W * .8; F = H * .82; T = 32; vx = W * .13; vy = -H * .3; }
+  else { L = W * .055; len = W * .72; F = H * .84; T = Math.min(W * .036, H * .064); vx = W * .13; vy = -H * .285; }
+  R1 = Math.sqrt(len * T / Math.PI); L0 = L;
+  // crumb: pumpkin cake cut open
+  let c, x; [c, x] = cvs(220, 220); x.fillStyle = '#cf6d22'; x.fillRect(0, 0, 220, 220);
+  for (let i = 0; i < 2600; i++) { const s = rnd() * 2.6 + .4; x.fillStyle = ['rgba(120,48,8,.32)', 'rgba(255,178,92,.34)', 'rgba(90,34,6,.4)', 'rgba(240,140,60,.4)'][rnd() * 4 | 0]; x.beginPath(); x.ellipse(rnd() * 220, rnd() * 220, s, s * .7, rnd() * 3, 0, 7); x.fill(); } crumb = c;
+  // powdered sugar
+  [c, x] = cvs(260, 260); for (let i = 0; i < 3400; i++) { x.fillStyle = `rgba(255,250,240,${rnd() * .75})`; const s = rnd() * rnd() * 2.3 + .35; x.beginPath(); x.arc(rnd() * 260, rnd() * 260, s, 0, 7); x.fill(); } sugar = c;
+  // the table: black brick wall above, dark board with flour below
+  [bg, x] = cvs(W, H); const hz = F + vy - H * .075; x.fillStyle = '#25262a'; x.fillRect(0, 0, W, H);
+  const bh = phone ? 34 : 46, bw = bh * 2.9; for (let r = 0, y = hz - bh; y > -bh; y -= bh, r++) for (let bx = -(r % 2) * bw / 2; bx < W; bx += bw) { const k = rnd(); x.fillStyle = `rgb(${43 + k * 9},${44 + k * 9},${50 + k * 10})`; x.beginPath(); x.roundRect(bx + 2, y + 2, bw - 4, bh - 4, 3); x.fill(); x.fillStyle = 'rgba(255,255,255,.05)'; x.fillRect(bx + 4, y + 2, bw - 8, 2); x.fillStyle = 'rgba(0,0,0,.24)'; x.fillRect(bx + 4, y + bh - 5, bw - 8, 2.5); }
+  let l = x.createRadialGradient(W * .3, hz * .3, 0, W * .3, hz * .3, W * .8); l.addColorStop(0, 'rgba(255,190,120,.14)'); l.addColorStop(1, 'rgba(0,0,0,.42)'); x.fillStyle = l; x.fillRect(0, 0, W, hz);
+  l = x.createLinearGradient(0, hz, 0, H); l.addColorStop(0, '#4a2a16'); l.addColorStop(.2, '#6d4022'); l.addColorStop(1, '#54301a'); x.fillStyle = l; x.fillRect(0, hz, W, H - hz);
+  x.save(); x.beginPath(); x.rect(0, hz, W, H); x.clip(); for (let i = 0; i < 230; i++) { const y = hz + Math.pow(rnd(), 1.2) * (H - hz), a = rnd() * W * 1.2 - W * .2, w = W * (.1 + rnd() * .5); x.strokeStyle = rnd() > .5 ? 'rgba(28,12,4,.2)' : 'rgba(210,140,86,.13)'; x.lineWidth = .6 + rnd() * 2.2; x.beginPath(); x.moveTo(a, y); x.bezierCurveTo(a + w * .3, y - 4 + rnd() * 8, a + w * .7, y - 4 + rnd() * 8, a + w, y); x.stroke(); }
+  for (let k = 1; k < 4; k++) { const y = hz + (H - hz) * k / 4 * (.8 + k * .07); x.fillStyle = 'rgba(16,6,2,.6)'; x.fillRect(0, y, W, 2.5); x.fillStyle = 'rgba(230,170,120,.14)'; x.fillRect(0, y + 2.5, W, 1.5); }
+  l = x.createLinearGradient(0, hz, 0, hz + 40); l.addColorStop(0, 'rgba(0,0,0,.6)'); l.addColorStop(1, 'rgba(0,0,0,0)'); x.fillStyle = l; x.fillRect(0, hz, W, 40); x.restore();
+  // tea towel under the cake, then loose sugar
+  const o = phone ? 12 : 30, q = [[L - o, F + o * .9], [L + len + o * 1.6, F + o * .9], [L + len + vx + o * 1.9, F + vy - o * .7], [L + vx - o * .5, F + vy - o * .7]], tow = () => { x.beginPath(); q.forEach((p, i) => i ? x.lineTo(...p) : x.moveTo(...p)); x.closePath(); };
+  x.save(); x.shadowColor = 'rgba(0,0,0,.6)'; x.shadowBlur = 24 * D; x.shadowOffsetY = 12 * D; x.fillStyle = '#e9e4d8'; tow(); x.fill(); x.restore(); x.save(); tow(); x.clip();
+  const at = (a, b) => [L - o + (len + o * 2.6) * a + (vx + o * .4) * b, F + o * .9 + (vy - o * 1.6) * b];
+  for (const [a, w] of [[.02, 9], [.036, 3], [.955, 3], [.97, 9]]) { x.strokeStyle = '#b8551d'; x.lineWidth = w * (phone ? .5 : 1); x.beginPath(); x.moveTo(...at(a, 0)); x.lineTo(...at(a, 1)); x.stroke(); }
+  x.lineWidth = 1; x.strokeStyle = 'rgba(90,80,60,.1)'; for (let y = F + o; y > F + vy - o; y -= 3) { x.beginPath(); x.moveTo(0, y); x.lineTo(W, y); x.stroke(); }
+  for (let i = 0; i < 6; i++) { const a = .1 + i * .16, [ax, ay] = at(a, 0), [bx, by] = at(a + .03, 1); l = x.createLinearGradient(ax - 16, 0, ax + 22, 0); l.addColorStop(0, 'rgba(80,66,44,0)'); l.addColorStop(.5, 'rgba(80,66,44,.16)'); l.addColorStop(1, 'rgba(255,255,255,0)'); x.strokeStyle = 'rgba(80,66,44,.1)'; x.lineWidth = 12; x.beginPath(); x.moveTo(ax, ay); x.lineTo(bx, by); x.stroke(); } x.restore();
+  for (let i = 0; i < (phone ? 260 : 700); i++) { const a = rnd() * TAU, d = Math.pow(rnd(), 1.7); x.fillStyle = `rgba(255,250,240,${.15 + rnd() * .6})`; x.beginPath(); x.arc(L + len * .55 + Math.cos(a) * d * len * .8, F - 10 + Math.sin(a) * d * H * .24 + vy * .3, rnd() * 1.8 + .3, 0, 7); x.fill(); }
+  // finished cut face, used for the slices
+  [faceC, x] = cvs(R1 * 2 + 8, R1 * 2 + 8); x.translate(R1 + 4, R1 + 4); face(x, R1, len);
+}
+
+/* the end of the roll: outside radius R, holding s of sheet. The outer end is at the bottom. */
+const slide = v => Math.pow(v, 3) * Math.max(0, R1 + (phone ? 6 : W * .02) - L0);
+function face(x, R, s) {
+  x.save(); x.beginPath(); x.arc(0, 0, R, 0, 7); x.clip(); x.fillStyle = x.createPattern(crumb, 'repeat'); x.fillRect(-R, -R, R * 2, R * 2);
+  const turns = R / T, step = .07; x.lineCap = 'round'; x.lineJoin = 'round';
+  const run = (off, w, col) => { x.beginPath(); let on = 0; for (let f = 0; f < turns * TAU; f += step) { const r = R - T * f / TAU - T * off; if (r < T * .05) break; const a = Math.PI / 2 - f, k = 1 + Math.sin(f * 5.3) * .008; on++ ? x.lineTo(Math.cos(a) * r * k, Math.sin(a) * r * k) : x.moveTo(Math.cos(a) * r, Math.sin(a) * r); } x.lineWidth = w; x.strokeStyle = col; x.stroke(); };
+  run(.84, T * .4, 'rgba(96,38,8,.5)'); run(.82, T * .32, '#fdf3df'); run(.77, T * .06, 'rgba(255,255,255,.9)'); run(.93, T * .035, 'rgba(190,150,100,.5)'); run(.02, T * .1, '#7d3b12');
+  const l = x.createRadialGradient(-R * .3, -R * .4, R * .1, 0, 0, R); l.addColorStop(0, 'rgba(255,240,210,.2)'); l.addColorStop(.6, 'rgba(0,0,0,0)'); l.addColorStop(1, 'rgba(50,16,0,.34)'); x.fillStyle = l; x.fillRect(-R, -R, R * 2, R * 2); x.restore();
+}
+function log(cx, cy, R, fx, fy, bx, by) { // body between the front face and the back face
+  const a = Math.atan2(by - fy, bx - fx), nx = Math.cos(a + Math.PI / 2) * R, ny = Math.sin(a + Math.PI / 2) * R, body = () => { g.beginPath(); g.moveTo(cx + fx + nx, cy + fy + ny); g.lineTo(cx + bx + nx, cy + by + ny); g.arc(cx + bx, cy + by, R, a + Math.PI / 2, a - Math.PI / 2, true); g.lineTo(cx + fx - nx, cy + fy - ny); g.closePath(); };
+  g.save(); g.shadowColor = 'rgba(30,10,0,.55)'; g.shadowBlur = 22 * D; g.shadowOffsetY = 9 * D; g.shadowOffsetX = 10 * D; g.fillStyle = '#8a4517'; body(); g.fill(); g.restore();
+  g.save(); body(); g.clip(); const l = g.createLinearGradient(cx + fx - nx, cy + fy - ny, cx + fx + nx, cy + fy + ny); l.addColorStop(0, '#a95a20'); l.addColorStop(.24, '#d98238'); l.addColorStop(.5, '#a85519'); l.addColorStop(1, '#4b200a'); g.fillStyle = l; g.fillRect(cx - R * 2, cy + by - R * 2, R * 4 + bx, fy - by + R * 4);
+  g.globalAlpha = .9; g.translate(cx, cy); g.fillStyle = g.createPattern(sugar, 'repeat'); g.fillRect(-R * 2, by - R * 2, R * 4 + bx, fy - by + R * 4); g.globalAlpha = 1;
+  const m = g.createLinearGradient(fx - nx, fy - ny, fx + nx, fy + ny); m.addColorStop(0, 'rgba(255,248,235,.3)'); m.addColorStop(.35, 'rgba(255,248,235,.1)'); m.addColorStop(.7, 'rgba(50,16,0,.3)'); m.addColorStop(1, 'rgba(40,12,0,.65)'); g.fillStyle = m; g.fillRect(-R * 2, by - R * 2, R * 4 + bx, fy - by + R * 4); g.restore();
+}
+function draw() {
+  g.setTransform(-D, 0, 0, D, W * D, 0); const L = L0 + slide(u); g.drawImage(bg, 0, 0, W, H);
+  const s = u * len, left = len - s, xc = L + left, R = Math.max(T * .5, Math.sqrt(s * T / Math.PI)), cake = T * .56, top = F - T;
+  if (left > 2) {
+    const e = Math.min(xc + 3, L + len);
+    g.save(); g.shadowColor = 'rgba(50,30,10,.5)'; g.shadowBlur = 16 * D; g.shadowOffsetY = 6 * D; g.fillStyle = '#f7e9cd'; g.beginPath(); g.moveTo(L, F); g.lineTo(L, top); g.lineTo(L + vx, top + vy); g.lineTo(e + vx, top + vy); g.lineTo(e, top); g.lineTo(e, F); g.closePath(); g.fill(); g.restore();
+    // cream, with the marks of the spreader
+    g.save(); g.beginPath(); g.moveTo(L, top); g.lineTo(L + vx, top + vy); g.lineTo(e + vx, top + vy); g.lineTo(e, top); g.closePath(); g.clip(); let l = g.createLinearGradient(0, top + vy, 0, top); l.addColorStop(0, '#efdcb8'); l.addColorStop(1, '#fff6e4'); g.fillStyle = l; g.fillRect(L, top + vy, len + vx, -vy);
+    const rows = 7; for (let i = 0; i < rows; i++) { const b = (i + .5) / rows, y0 = top + vy * b, x0 = L + vx * b, h = -vy / rows; for (const [dy, c, w] of [[h * .34, 'rgba(176,126,66,.26)', h * .2], [h * .1, 'rgba(255,255,255,.75)', h * .26]]) { g.beginPath(); for (let q = 0; q <= len; q += 14) { const yy = y0 + dy + Math.sin(q * .021 + i * 2.1) * h * .3 + Math.sin(q * .05 + i) * h * .08; q ? g.lineTo(x0 + q, yy) : g.moveTo(x0, yy); } g.strokeStyle = c; g.lineWidth = w; g.lineCap = 'round'; g.stroke(); } } 
+    if (s > 4) { l = g.createLinearGradient(e - R * 1.6, 0, e, 0); l.addColorStop(0, 'rgba(70,30,0,0)'); l.addColorStop(1, 'rgba(70,30,0,.42)'); g.save(); g.transform(1, 0, vx / vy, 1, -top * vx / vy, 0); g.fillStyle = l; g.fillRect(e - R * 1.6, top + vy, R * 1.6, -vy); g.restore(); } g.restore();
+    // front edge: cake below, cream above
+    g.save(); g.beginPath(); g.rect(L, F - cake, left + 2, cake); g.clip(); g.translate(L, F); g.fillStyle = g.createPattern(crumb, 'repeat'); g.fillRect(0, -cake, len, cake); g.fillStyle = '#7d3b12'; g.fillRect(0, -3, len, 3); l = g.createLinearGradient(0, -cake, 0, 0); l.addColorStop(0, 'rgba(60,20,0,.35)'); l.addColorStop(.3, 'rgba(60,20,0,0)'); g.fillStyle = l; g.fillRect(0, -cake, len, cake); g.restore();
+    g.fillStyle = '#fdf3df'; g.beginPath(); g.moveTo(L, top + 2); g.lineTo(e, top + 2); g.lineTo(e, F - cake); for (let q = left; q >= 0; q -= 12) g.lineTo(L + q, F - cake + Math.sin(q * .06) * 2); g.closePath(); g.fill(); g.fillStyle = 'rgba(150,100,50,.18)'; g.fillRect(L, F - cake - 3, left, 3);
+  }
+  if (s > 3) {
+    const cy = F - R, fx = vx * back, fy = vy * back;
+    if (back < .995) { log(xc, cy, R, fx, fy, vx, vy); g.save(); g.translate(xc + fx, cy + fy); face(g, R, s); g.restore(); }
+    if (done && cuts < CUTS) { // where the knife goes
+      const k = (cuts + 1) / CUTS, qx = xc + vx * k, qy = cy + vy * k, a = Math.atan2(vy, vx); g.save(); g.setLineDash([7, 7]); g.lineWidth = 3; g.strokeStyle = 'rgba(255,255,255,.9)'; g.beginPath(); g.arc(qx, qy, R + 1, a - Math.PI / 2, a - Math.PI * 1.02, true); g.stroke(); g.restore(); }
+  }
+  for (const c of slices) slice(c, xc, F - R, R);
+}
+/* a slice falls forward and lands face up on the towel */
+function slice(c, xc, cy, R) {
+  const t = ease(c.t), sx = xc + vx * c.from, sy = cy + vy * c.from, px = sx + (c.x - sx) * t, py = sy + (c.y - sy) * t - Math.sin(Math.PI * t) * R * .7, k = 1 - .4 * t, k2 = R * (c.k + (1 - c.k) * (1 - t)), th = R * .24 * (.4 + .6 * t);
+  g.save(); g.fillStyle = `rgba(50,24,4,${.32 * t})`; g.beginPath(); g.ellipse(px + 7, py + th + 6, k2 * 1.03, k2 * k * 1.03, 0, 0, 7); g.fill();
+  const l = g.createLinearGradient(px - k2, 0, px + k2, 0); l.addColorStop(0, '#b4621f'); l.addColorStop(.4, '#8f4715'); l.addColorStop(1, '#4b200a'); g.fillStyle = l; g.beginPath(); g.ellipse(px, py + th, k2, k2 * k, 0, 0, Math.PI); g.lineTo(px - k2, py); g.ellipse(px, py, k2, k2 * k, 0, Math.PI, 0, true); g.closePath(); g.fill();
+  g.translate(px, py); g.scale(k2 / R1, k2 * k / R1); g.rotate(c.rot * t); const q = R1 + 4; g.drawImage(faceC, -q, -q, q * 2, q * 2); g.restore();
+}
+function tick() {
+  raf = 0; let busy = false; const d = want - u; u = calm ? want : u + d * .16; if (Math.abs(want - u) < .0006) u = want; else busy = true;
+  if (!done && u > .995 && want === 1 && !grab) { done = true; words(); busy = true; }
+  const bt = cuts / CUTS; back = calm ? bt : back + (bt - back) * .2; if (Math.abs(bt - back) < .002) back = bt; else busy = true;
+  for (const c of slices) if (c.t < 1) { c.t = calm ? 1 : Math.min(1, c.t + .034); busy = true; }
+  draw(); if (busy) wake();
+}
+function wake() { if (!raf && W) raf = requestAnimationFrame(tick); }
+function words() {
+  const n = cuts; $('go').textContent = !done ? 'Roll it up' : n >= CUTS ? 'Bake another' : 'Cut a slice'; cv.classList.toggle('cut', done);
+  $('say').textContent = !done ? 'Drag the pumpkin roll up' : n >= CUTS ? 'All gone' : n ? n + (n > 1 ? ' slices' : ' slice') : 'Tap it to slice';
+}
+function cut() {
+  if (cuts >= CUTS) { cuts = 0; slices = []; back = 0; done = false; u = 0; want = .12; words(); return wake(); }
+  // each row: how many, how deep on the towel, where it starts and ends
+  const i = slices.length, X = L0 + slide(1), rows = phone ? [[2, .82, X + R1 * 2.5, L0 + len - R1 * .5], [2, .5, X + R1 * 2.3, L0 + len - R1 * .7], [3, .14, X + R1 * .7, L0 + len - R1 * .9]] : [[4, .72, X + R1 * 2.9, L0 + len + vx * .4 - R1 * .3], [3, .16, X + R1 * 2.7, L0 + len - R1 * 1.1]];
+  let j = i, q = 0; while (j >= rows[q][0]) j -= rows[q++][0]; const [n, dep, x0, x1] = rows[q];
+  slices.push({t: 0, from: cuts / CUTS, x: x0 + (x1 - x0) * j / (n - 1), y: F + vy * dep - T * .3, rot: rnd() * 5, k: phone ? .8 : .95}); cuts++; words(); wake();
+}
+const at = e => { const r = cv.getBoundingClientRect(); return [r.right - e.clientX, e.clientY - r.top]; };
+cv.addEventListener('pointerdown', e => { const [x, y] = at(e); if (y < F + vy - T * 3.4 || y > F + 40) return; if (done) { grab = {x, tap: true}; return; } const xc = L0 + slide(want) + len * (1 - want); if (x < xc - R1 * 1.4 || x > xc + R1 * 1.6 + vx) return; grab = {x, v: want}; cv.classList.add('hold'); });
+addEventListener('pointermove', e => { if (!grab) return; const [x] = at(e); if (grab.tap) { if (Math.abs(x - grab.x) > 12) grab = null; return; } want = clamp(grab.v + (grab.x - x) / (len * .92), .06, 1); wake(); });
+addEventListener('pointerup', () => { if (!grab) return; const t = grab; grab = null; cv.classList.remove('hold'); if (t.tap) return cut(); if (want > .84) want = 1; wake(); });
+addEventListener('pointercancel', () => { grab = null; cv.classList.remove('hold'); });
+$('go').onclick = () => { if (done) return cut(); want = 1; wake(); };
+layout(); draw(); let w0 = W, h0 = H;
+new ResizeObserver(() => { const r = $('hero').getBoundingClientRect(); if (Math.abs(r.width - w0) > 1 || Math.abs(r.height - h0) > 90) { w0 = r.width; h0 = r.height; const n = slices.length; layout(); slices = []; cuts = 0; for (let i = 0; i < n; i++) cut(); slices.forEach(c => c.t = 1); wake(); } }).observe($('hero'));
+setTimeout(() => { if (!want) { want = .16; wake(); } }, 500);
+})();
+</script>
+</body>
+</html>
