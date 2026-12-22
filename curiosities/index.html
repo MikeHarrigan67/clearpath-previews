@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Curiosities Coffee & Ice House | 77 Broadway, Jim Thorpe, PA</title>
+<meta name="description" content="Coffee house and ice cream parlor in a historic brick house at 77 Broadway, Jim Thorpe, PA. Espresso drinks, white chocolate raspberry, milkshakes, unusual ice cream flavors, vegan options. Call (570) 732-4590.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="motion.css">
+<style>
+:root{--violet:#6b2a86;--night:#160d1c;--gilt:#c99a3b;--leaf:#e9c877;--marble:#ece9ee;--rasp:#c81e5a;--mint:#7fb8ac;--wall:#3b3542;--ease:cubic-bezier(.23,1,.32,1);--pad:clamp(20px,5vw,84px);--disp:Metamorphous,serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--night)}
+body{font:400 19px/1.5 "Alegreya Sans",sans-serif;color:var(--marble);background:var(--night);overflow-x:clip}
+h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(2.1rem,4.9vw,4.6rem);letter-spacing:-.015em}
+p{max-width:58ch;text-wrap:pretty}img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+:focus-visible{outline:3px solid var(--rasp);outline-offset:4px;border-radius:3px}
+.btn{font:700 18px/1.1 "Alegreya Sans",sans-serif;display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:.55em 1.25em;border:0;border-radius:3px;background:var(--violet);color:#fff;text-decoration:none;cursor:pointer;box-shadow:0 1px 0 #a06dbb inset,0 -3px 0 #45165a inset,0 3px 8px #160d1c55;transition:transform .16s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn.line{background:none;color:var(--night);box-shadow:0 0 0 1.5px var(--night) inset}
+@media(hover:hover) and (pointer:fine){.btn:hover{background:#7d379b}.btn.line:hover{background:var(--night);color:var(--marble)}}
+
+/* ---- the mantel ---- */
+.hero{position:relative;height:100svh;min-height:700px;max-height:1080px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,62vw) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) clamp(104px,17svh,158px) auto;background:url(img/damask.svg) 50% 0/210px;isolation:isolate;overflow:hidden}
+.dusk{position:absolute;inset:0;z-index:0;background:radial-gradient(ellipse 46% 44% at 50% 45%,#160d1cb8,#160d1ce0 60%,#0e0713f2);transition:opacity 1.6s var(--ease)}
+.day{position:absolute;inset:0;z-index:0;opacity:0;background:linear-gradient(#160d1cc4,#160d1c99 15%,#160d1c33 32%,#160d1c11);transition:opacity 1.6s var(--ease)}
+.lit .dusk{opacity:0}.lit .day{opacity:1}
+.sign{grid-area:1/1/2/4;z-index:2;text-align:center;padding:clamp(8px,1.6svh,18px) var(--pad) clamp(8px,1.5svh,16px);pointer-events:none}
+h1{line-height:1}
+h1 img{width:min(56vw,calc(17svh*5.3125),860px);height:auto;margin:0 auto;opacity:.86;transition:opacity 1.6s var(--ease)}.lit h1 img{opacity:1}
+h1 span{display:block;font-size:clamp(1.25rem,2.1vw,2rem);color:var(--leaf);letter-spacing:.02em;text-shadow:0 2px 3px #0a0410,0 0 14px #0a0410}
+.alcove{grid-area:2/2/3/3;z-index:1;position:relative;margin-bottom:-6px;filter:drop-shadow(0 14px 16px #05010a99)}
+.room-in{position:absolute;inset:var(--fr);background:#0b0610;overflow:hidden}
+.room-in img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.room-in .on{opacity:0;transition:opacity 1.8s var(--ease)}.lit .room-in .on{opacity:1}
+.alcove{--fr:clamp(26px,4.3vw,60px)}
+.gilt{position:absolute;inset:0;border:calc(var(--fr) + 1px) solid;border-image:url(img/gilt.webp) 118 round}
+.shelf{grid-area:3/1/4/4;z-index:1;position:relative;background:linear-gradient(#0a0410a8,#0a041000 34%),url(img/marble.webp) 50% 0/max(1500px,100vw);box-shadow:0 -1px 0 #fff5 inset}
+.shelf::after{content:"";position:absolute;left:0;right:0;bottom:-20px;height:20px;background:linear-gradient(#fff 0,#f7f3f8 12%,#d3ccd8 45%,#8d839a 82%,#4d4358 100%);z-index:2}
+.fascia{grid-area:4/1/5/4;z-index:2;position:relative;color:var(--night);background:linear-gradient(#33254166,#0000 22px),url(img/marble.webp) 30% 60%/max(1700px,100vw);padding:clamp(28px,4svh,38px) var(--pad) clamp(12px,2svh,20px)}
+.veil{position:absolute;inset:0;background:#3c2650;opacity:.6;transition:opacity 1.6s var(--ease)}.lit .veil{opacity:0}
+.fascia .veil{opacity:.2}.lit .fascia .veil{opacity:0}
+.works{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 40px;align-items:center;max-width:1180px;margin:auto}
+#say{font-size:clamp(1.15rem,1.75vw,1.6rem);line-height:1.28;min-height:2.56em;max-width:44ch;display:grid;align-content:center}
+#say b{font-family:var(--disp);font-weight:400;display:block}
+#say:has(b){font-size:1.3rem;line-height:1.25;min-height:2.56em;max-width:60ch}
+.keys{display:flex;gap:10px;flex-wrap:wrap}
+#mute{background:none;box-shadow:none;color:var(--night);text-decoration:underline;text-underline-offset:.25em;padding-inline:.6em}
+#cv{grid-column:2;grid-row:2/4;z-index:3;width:100%;height:100%;pointer-events:none}
+.gripbox{grid-column:2;grid-row:2/4;z-index:4;position:relative;pointer-events:none}
+#grip{position:absolute;pointer-events:auto;touch-action:none;cursor:grab;border-radius:40px}#grip.is-held{cursor:grabbing}
+#hint{position:absolute;width:38px;height:74px;margin:-37px 0 0 -19px;opacity:1;transition:opacity .25s;pointer-events:none;filter:drop-shadow(0 2px 2px #160d1caa)}
+.played #hint{opacity:0}
+@media(prefers-reduced-motion:no-preference){#hint path{animation:lift 1.5s var(--ease) 8 both}#hint path+path{animation-delay:.12s}@keyframes lift{0%{transform:translateY(16px);opacity:0}45%,70%{transform:none;opacity:1}100%{transform:translateY(-8px);opacity:1}}}
+.plaque{grid-area:2/1/3/2;z-index:2;align-self:center;justify-self:center;width:min(86%,268px);border:28px solid;border-image:url(img/ebony.webp) 118 round;background:#1d1226;background-clip:padding-box;outline:0;color:var(--marble);font-size:1.2rem;line-height:1.36;box-shadow:0 14px 22px #05010a88}
+.plaque p{padding:16px 14px}
+.dial{grid-area:2/3/3/4;z-index:2;align-self:center;justify-self:center;width:min(82%,250px);position:relative;border-radius:50%;box-shadow:0 14px 22px #05010a88}
+.dial svg{position:absolute;inset:0;width:100%;height:100%}.dial text{font:700 19px "Alegreya Sans",sans-serif;fill:var(--night);text-anchor:middle}
+#needle{transform-origin:130px 142px;transform:rotate(-62deg)}
+#warm{stroke-dasharray:100;stroke-dashoffset:100}
+
+/* ---- hallway ---- */
+.hall{position:relative;background:var(--night)}
+.hallpic{height:min(92vh,60vw);overflow:hidden}.hallpic img{width:100%;height:100%;object-fit:cover;object-position:50% 46%}
+.hallsay{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:24px 7vw;align-items:end;padding:clamp(34px,5vw,72px) var(--pad) clamp(56px,8vw,120px)}
+.hallsay h2{font-size:clamp(2.4rem,5.5vw,5.6rem);color:var(--leaf)}
+.hallsay p:first-child{font-size:clamp(1.2rem,1.7vw,1.55rem);line-height:1.4}
+.hallsay .src{font-size:1rem;color:#c9bfd2;margin-top:.7em}
+
+/* ---- picture wall ---- */
+.salon{background:linear-gradient(#0000 70%,#160d1c55),url(img/damask.svg) 50% 0/230px;padding:clamp(56px,7vw,110px) var(--pad);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,5vw,84px);align-items:center;border-top:14px solid #4b1d14;border-image:linear-gradient(#7a3a22,#3c140d) 1;border-width:16px 0 0}
+figure{margin:0}.pic{border:var(--b,54px) solid;border-image:url(img/gilt.webp) 118 round;box-shadow:0 22px 34px #05010aaa}
+.pic.eb{border-image-source:url(img/ebony.webp)}.pic img{width:100%;height:auto}
+figcaption{display:table;margin:14px auto 0;background:linear-gradient(#e2bb63,#b5842c);color:#1d1005;padding:.3em 1em;font-size:1.05rem;border-radius:2px;box-shadow:0 2px 5px #05010a99,0 1px 0 #fff6 inset}
+.salon .note{background:var(--night);padding:clamp(22px,2.6vw,38px);margin-top:clamp(30px,4vw,56px);max-width:560px}
+.salon .note h2{font-size:clamp(1.8rem,2.9vw,2.8rem);margin-bottom:.4em}
+
+/* ---- ice cream ---- */
+.ice{background:#e6eef3 url(img/marble.webp) 50%/cover;color:var(--night);display:grid;grid-template-columns:minmax(0,43vw) minmax(0,1fr)}
+.ice>img{width:100%;height:100%;min-height:760px;object-fit:cover;object-position:50% 60%}
+.ice .in{padding:clamp(48px,6.5vw,110px) var(--pad) clamp(48px,6.5vw,110px) clamp(24px,4.5vw,76px);align-self:center}
+.tubs{list-style:none;padding:0;margin:clamp(24px,3vw,44px) 0;display:flex;flex-wrap:wrap;gap:0 .55em;font-family:var(--disp);font-size:clamp(1.55rem,2.75vw,2.75rem);line-height:1.34;letter-spacing:-.01em}
+.tubs+p{font-size:1.25rem}.tubs li{display:inline}.tubs li:nth-child(4n+1){color:var(--violet)}.tubs li:nth-child(4n+3){color:#a8134a}.tubs li:nth-child(5n+4){color:#2d655a}
+
+/* ---- baskets ---- */
+.bake{position:relative;background:var(--mint);color:var(--night);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,56vw)}
+.lace{position:absolute;left:0;right:0;top:-1px;height:46px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='46'%3E%3Cpath fill='%23e9e6ec' d='M0 0h64v14C62 34 50 44 32 45 14 44 2 34 0 14z'/%3E%3Cg fill='%237fb8ac'%3E%3Cpath d='M32 10c5 6 7 11 0 19-7-8-5-13 0-19zM20 14c3 7 6 9 9 16-8 0-13-6-9-16zM44 14c4 10-1 16-9 16 3-7 6-9 9-16z'/%3E%3Ccircle cx='32' cy='36' r='3'/%3E%3Ccircle cx='9' cy='16' r='4'/%3E%3Ccircle cx='55' cy='16' r='4'/%3E%3C/g%3E%3C/svg%3E") 50% 0/64px 46px repeat-x;z-index:2}
+.bake .in{padding:clamp(96px,11vw,180px) clamp(20px,4vw,64px) clamp(56px,7vw,110px) var(--pad);align-self:end}
+.bake .in p{margin-top:1em;font-size:1.25rem;max-width:34ch}
+.bake>img{width:100%;height:100%;min-height:620px;max-height:900px;object-fit:cover}
+
+/* ---- drinks ---- */
+.sip{background:#fdf0e4;color:var(--night)}
+.pour{height:clamp(240px,40vw,560px);overflow:hidden}.pour img{width:100%;height:100%;object-fit:cover}
+.sip .in{padding:clamp(34px,4.4vw,70px) var(--pad) clamp(60px,8vw,120px)}
+.sip h2{font-size:clamp(2.5rem,8.3vw,8.4rem);line-height:.98;color:#a8134a;letter-spacing:-.03em}
+.menu{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:0 7vw;margin-top:clamp(28px,4vw,60px)}
+.menu>p{font-size:clamp(1.25rem,1.9vw,1.7rem);line-height:1.38}
+dl{border-top:2px solid var(--night)}dl div{padding:15px 0;border-bottom:1px solid #160d1c55;display:grid;grid-template-columns:11.5em 1fr;gap:4px 20px}dt{font:400 1.2rem/1.3 var(--disp)}dd{margin:0}
+
+/* ---- door ---- */
+.door{position:relative;height:min(100vh,62vw);min-height:600px;overflow:hidden;background:var(--night)}
+.door>img{width:100%;height:100%;object-fit:cover;object-position:0 50%}
+.step{position:absolute;right:0;bottom:0;background:var(--night);padding:clamp(26px,3.2vw,50px) var(--pad) clamp(26px,3.2vw,50px) clamp(26px,3.2vw,50px);max-width:min(660px,52vw)}
+.step h2{color:var(--leaf);margin-bottom:.35em;font-size:clamp(2.4rem,4.6vw,4.4rem)}
+.step .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}.step .line{color:var(--marble);box-shadow:0 0 0 1.5px var(--marble) inset}
+
+/* ---- hours, hung like the hallway ---- */
+.hang{background:linear-gradient(#160d1ccc,#160d1c33 30%,#160d1c66),url(img/damask.svg) 50% 0/210px;padding:clamp(56px,7vw,104px) var(--pad) clamp(64px,8vw,120px)}
+.hang .top{max-width:1240px;margin:0 auto clamp(26px,3.4vw,48px);background:var(--night);padding:clamp(20px,2.4vw,34px);display:flex;flex-wrap:wrap;gap:12px 48px;align-items:end;justify-content:space-between}
+.hang .top h2{font-size:clamp(2rem,3.7vw,3.5rem)}.hang .top p{max-width:40ch}.hang .top b{color:var(--leaf);font-size:1.3rem}
+.hang .top a{padding:10px 0}
+.hang ul{list-style:none;padding:0;margin:auto;max-width:1240px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(12px,1.8vw,26px);align-items:center}
+.hang li{grid-column:span 3;border:clamp(20px,2.4vw,32px) solid;border-image:url(img/ebony.webp) 118 round;background:#efeaf0;background-clip:padding-box;color:var(--night);text-align:center;padding:clamp(14px,1.8vw,26px) 6px;box-shadow:0 16px 24px #05010a99}
+.hang li:nth-child(n+5){grid-column:span 4}
+.hang li b{display:block;font:400 clamp(1.15rem,1.75vw,1.65rem)/1.2 var(--disp)}
+.hang li:nth-child(n+6),.hang li.today{border-image-source:url(img/gilt.webp)}
+.hang li.today{background:var(--violet);background-clip:padding-box;color:#fff}
+a[href^="tel"]{white-space:nowrap}
+footer{background:#120a17;color:#cfc5d8;padding:30px var(--pad) 40px;font-size:1rem;display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between}
+
+@media(max-width:900px){
+ body{font-size:18px}
+ .hero{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) clamp(86px,13svh,112px) auto;min-height:720px;background-size:150px}
+ .sign,.shelf,.fascia{grid-column:1}.sign{padding-inline:14px}
+ h1 img{width:min(94vw,560px)}h1 span{margin-top:-2px}
+ .plaque{grid-area:1/1/2/2;display:none}
+ .alcove,#cv,.gripbox{grid-column:1}
+ .alcove{margin-inline:8px}.room-in img{object-position:20% 22%}
+ .dial{grid-area:4/1/5/2;z-index:3;align-self:start;justify-self:start;width:98px;margin:30px 0 0 18px;box-shadow:0 4px 8px #05010a66}.dial text{display:none}
+ .fascia{padding:26px 18px 14px}
+ .works{grid-template-columns:minmax(0,1fr);gap:8px}
+ #say,#say:has(b){margin-left:112px;min-height:108px;font-size:1.12rem;line-height:1.24}
+ .keys{display:grid;grid-template-columns:1fr auto;gap:8px}.keys .btn{min-height:46px;font-size:17px;padding-inline:.7em}.keys .call{grid-column:1/-1}
+ .hallpic{height:78vw}.hallsay{grid-template-columns:minmax(0,1fr)}
+ .salon{grid-template-columns:minmax(0,1fr);--b:34px;background-size:170px}
+ .ice,.bake{grid-template-columns:minmax(0,1fr)}.ice>img{min-height:0;height:112vw;object-position:50% 40%}
+ .bake>img{min-height:0;height:100vw}.bake .in{padding:88px var(--pad) 44px}
+ .menu{grid-template-columns:minmax(0,1fr);gap:28px}dl div{grid-template-columns:minmax(0,1fr)}
+ .door{height:auto;min-height:0}.door>img{height:84vw}.step{position:static;max-width:none}
+ .hang li,.hang li:nth-child(n+5){grid-column:span 6}.hang li.today{grid-column:span 12;order:-1}.hang{background-size:auto,160px}
+}
+@media(min-width:901px) and (max-width:1180px){.plaque{font-size:1rem;border-width:18px;width:88%}.plaque p{padding:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition-duration:.01s!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero" aria-label="Curiosities Coffee and Ice House">
+  <div class="dusk"></div><div class="day"></div>
+  <div class="sign"><h1><img src="img/name.webp" width="1700" height="320" alt="Curiosities"><span>Coffee &amp; Ice House, Jim Thorpe</span></h1></div>
+  <div class="plaque"><p>Espresso drinks, ice cream and baked goods in a historic brick house at 77 Broadway.</p></div>
+  <div class="alcove"><div class="room-in"><img src="img/room-dim.webp" width="1200" height="772" alt=""><img class="on" src="img/room.webp" width="1200" height="772" alt="The counter at Curiosities, with crystal chandeliers over the ice cream case"></div><div class="gilt"></div></div>
+  <div class="dial" aria-hidden="true"><img src="img/dial.webp" width="520" height="520" alt=""><svg viewBox="0 0 260 260">
+    <path d="M79 105A62 62 0 0 1 181 105" fill="none" stroke="#160d1c" stroke-width="1.5"/><path d="M115 81.600A62 62 0 0 1 145 81.600" fill="none" stroke="#2f7a6c" stroke-width="11"/>
+    <text x="77" y="92" transform="rotate(-48 77 92)">Spits</text><text x="130" y="69">Hisses</text><text x="184" y="92" transform="rotate(48 184 92)">Groans</text>
+    <path d="M82 178A60 60 0 0 0 178 178" fill="none" stroke="#160d1c33" stroke-width="7" stroke-linecap="round"/><path id="warm" pathLength="100" d="M82 178A60 60 0 0 0 178 178" fill="none" stroke="#c81e5a" stroke-width="7"/><text x="130" y="186">Warm</text>
+    <g id="needle"><path d="M126.500 150L129 76h2l2.500 74z" fill="#160d1c"/><path d="M130 76v66" stroke="#ffffff66"/></g><circle cx="130" cy="142" r="9" fill="#c99a3b" stroke="#5a3a10" stroke-width="1.500"/><circle cx="127.500" cy="139" r="2.600" fill="#fff3c9"/></svg></div>
+  <div class="shelf"><div class="veil"></div></div>
+  <canvas id="cv" aria-hidden="true"></canvas>
+  <div class="gripbox"><div id="grip" data-game tabindex="0" role="application" aria-label="Steel milk pitcher under a steam wand. Up and down arrow keys raise and lower it. Space starts, and knocks it on the counter when the milk is warm.">
+    <svg id="hint" viewBox="0 0 38 74" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 30L19 16L32 30"/><path d="M6 54L19 40L32 54"/></g></svg></div></div>
+  <div class="fascia"><div class="veil"></div><div class="works">
+    <p id="say" aria-live="polite">Lift the pitcher until the steam hisses softly.</p>
+    <div class="keys"><button class="btn" id="help">Steam it for me</button><button class="btn" id="mute"></button><a class="btn line call" href="tel:+15707324590">Call (570) 732-4590</a></div>
+  </div></div>
+</section>
+
+<section class="hall" aria-labelledby="h-hall">
+  <div class="hallpic"><img data-m="parallax" src="img/hall.webp" width="1600" height="1200" alt="A long hallway hung with old photographs in carved frames, a crystal chandelier overhead and small wooden tables"></div>
+  <div class="hallsay"><h2 id="h-hall">Like stepping into a storybook</h2><div><p>That is how reviewers describe walking in. The hallway is hung floor to ceiling with old photographs, and there is a table under the chandelier.</p><p class="src">Google reviews, paraphrased. Rated 4.2 from 263 reviews.</p></div></div>
+</section>
+
+<section class="salon" aria-labelledby="h-room">
+  <figure><div class="pic eb"><img src="img/fire.webp" width="720" height="960" alt="Marble fireplace, purple damask wallpaper, a black carved mirror and a crystal chandelier over wooden tables"></div><figcaption>The fireplace room</figcaption></figure>
+  <div><figure><div class="pic"><img src="img/neon.webp" width="1070" height="636" alt="Purple neon sign reading Bad Decisions Make Good Stories, beside a crystal chandelier"></div><figcaption>House rule, in neon</figcaption></figure>
+  <div class="note"><h2 id="h-room">Sit by the mantel</h2><p>White marble fireplace, plaster ceiling roses, gilt frames and damask on the walls. Bring your cup in here and stay a while.</p></div></div>
+</section>
+
+<section class="ice" aria-labelledby="h-ice">
+  <img src="img/case.webp" width="1104" height="1220" alt="The lit ice cream case under two chandeliers, with flavor names written on the glass" loading="lazy">
+  <div class="in"><h2 id="h-ice">The flavors get odd in here</h2>
+    <ul class="tubs"><li>Teaberry</li><li>Lavender Honey</li><li>Murphy&rsquo;s Law</li><li>Cookie Monster</li><li>Pumpkin Cheesecake</li><li>Caramel Apple</li><li>Tandy Cake</li><li>Mango Ice</li><li>Boston Cream Pie</li><li>Sweet &amp; Salty</li><li>Orange Sherbet</li><li>Cotton Candy</li><li>and plain Vanilla</li></ul>
+    <p>All of these were on the case in photos people posted. Call to hear what is in it today, vegan options included.</p></div>
+</section>
+
+<section class="bake" aria-labelledby="h-bake"><div class="lace"></div>
+  <div class="in"><h2 id="h-bake">Pistachio croissants, and baskets of cake</h2><p>Muffins, loaf cake by the slice and more baked goods, set out along the damask wall. Ask the staff for the ingredient list on anything baked.</p></div>
+  <img src="img/baskets.webp" width="1200" height="924" alt="Blueberry loaf cake, muffins and pastries in tiered verdigris wire baskets against purple damask wallpaper" loading="lazy">
+</section>
+
+<section class="sip" aria-labelledby="h-sip">
+  <div class="pour" aria-hidden="true"><img src="img/ribbons.webp" width="1600" height="1000" alt="" loading="lazy"></div>
+  <div class="in"><h2 id="h-sip">White chocolate raspberry</h2>
+  <div class="menu"><p>The one to start with, from the espresso side of the counter. If you came in for coffee and ice cream both, they will put them in the same glass.</p>
+  <dl><div><dt>Espresso affogato</dt><dd>A scoop of ice cream drowned in hot espresso</dd></div><div><dt>Soda floats</dt><dd>Ice cream with soda, or pick a coffee syrup flavor</dd></div><div><dt>Hot chocolate float</dt><dd>Hot chocolate, ice cream on top</dd></div><div><dt>Milkshakes</dt><dd>Small or large</dd></div></dl></div></div>
+</section>
+
+<section class="door" aria-labelledby="h-door">
+  <img src="img/door.webp" width="1600" height="1200" alt="The open front door of the brick house on Broadway, a chandelier glowing inside and the Curiosities sign hanging by the steps" loading="lazy">
+  <div class="step"><h2 id="h-door">Up the steps at 77 Broadway</h2><p>Jim Thorpe, PA 18229. Look for the brick house with the OPEN flag and the blue sign.</p>
+  <div class="row"><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=Curiosities+Coffee+%26+Ice+House+77+Broadway+Jim+Thorpe+PA+18229">Get directions</a><a class="btn line" href="https://www.instagram.com/curiosities_jt">See @curiosities_jt</a></div></div>
+</section>
+
+<section class="hang" aria-labelledby="h-hours">
+  <div class="top"><h2 id="h-hours">When the lights are on</h2><p><b data-now></b><br>Call ahead around the holidays: <a href="tel:+15707324590">(570) 732-4590</a>, or write to <a href="mailto:curiosities@ptd.net">curiosities@ptd.net</a>.</p></div>
+  <ul data-hours></ul>
+</section>
+</main>
+<footer><p>Curiosities Coffee &amp; Ice House, 77 Broadway, Jim Thorpe, PA 18229</p><p>Preview concept by Clearpath Web Design. Not the official Curiosities site yet. Photos were posted on Google Maps.</p></footer>
+<script>window.HOURS=[[[10,20]],[[11,18]],[[11,18]],[[11,18]],[[11,18]],[[11,18]],[[10,20]]]</script>
+<script src="hours.js"></script><script src="play.js"></script><script src="game.js"></script>
+</body>
+</html>
