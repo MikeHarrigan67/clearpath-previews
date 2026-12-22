@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Mike's Toy Chest & Comic Rack, New Egypt Flea Market</title>
+<meta name="description" content="Toys and comics from the 70s, 80s, 90s and now, bought, sold and traded at New Egypt Flea Market Village. Open Wednesday and Sunday mornings.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+/* Their purple wall and their logo: black block letters throwing an orange shadow. */
+:root{--wall:#7c67b2;--dark:#43326f;--or:#ff9d0a;--ink:#100d16;--paper:#fffdf5;--gn:#3f8f3c;--h:"Rubik Mono One",Impact,sans-serif;--pad:clamp(18px,4.8vw,84px)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;background:var(--ink)}
+body{font:500 17px/1.6 "Sometype Mono",ui-monospace,monospace;color:var(--ink);background:var(--paper);overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}a{color:inherit;text-underline-offset:.22em}button{font:inherit;color:inherit;cursor:pointer}
+h1,h2{font:400 1em/.94 var(--h);letter-spacing:-.045em;text-transform:uppercase}:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.lg{color:var(--ink);text-shadow:1px 1px 0 var(--or),2px 2px 0 var(--or),3px 3px 0 var(--or),4px 4px 0 var(--or),5px 5px 0 var(--or),6px 6px 0 #e07a00,7px 7px 0 #e07a00}
+.play{position:relative;height:100svh;min-height:640px;max-height:1000px;overflow:hidden;background:radial-gradient(circle at 70% 20%,#8f7cc4,var(--wall) 45%,#5d4990)}
+.play:before{content:"";position:absolute;inset:0;background:radial-gradient(circle,#2c1f4e88 0 3px,#0000 4px) 0 0/46px 46px;-webkit-mask:linear-gradient(90deg,#000,#0005 70%);mask:linear-gradient(90deg,#000,#0005 70%)}
+h1{position:absolute;z-index:2;left:var(--pad);top:clamp(24px,5vh,54px);font-size:clamp(50px,min(7.700vw,14.500svh),150px);line-height:.86}h1 span{display:block}h1 span:nth-child(1){font-size:.56em}h1 span:nth-child(2){margin-left:.5em;transform:rotate(-4deg);transform-origin:0 100%;font-size:1.18em}
+.lede{position:absolute;z-index:2;right:var(--pad);top:clamp(30px,6vh,64px);width:min(330px,30vw);color:#fff}.lede p+p{margin-top:.7em}.lede a{font-weight:700}
+#g{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+.ctl{position:absolute;z-index:3;left:var(--pad);right:var(--pad);bottom:18px;display:flex;gap:14px;align-items:center;color:#fff}.ctl p{flex:1;font-weight:700;min-height:1.6em}.ctl button{min-height:48px;padding:8px 18px;border:3px solid var(--ink);background:var(--or);color:var(--ink);font-weight:700;box-shadow:4px 4px 0 var(--ink);transition:transform .1s,box-shadow .1s}.ctl button:active{transform:translate(4px,4px);box-shadow:0 0 0}.ctl button.b{background:#fff}
+
+h2{font-size:clamp(34px,5.6vw,104px);text-wrap:balance}
+.old{background:var(--or);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}.old .p{height:min(62vw,100vh)}.old .p img{object-position:60% 40%}.old div{padding:clamp(40px,5vw,90px) var(--pad);align-self:center}.old p{margin-top:1.2em;max-width:32em;font-size:18px}
+.yr{display:flex;background:var(--ink);color:#fff;font:400 clamp(30px,8.6vw,164px)/1 var(--h);letter-spacing:-.05em;padding:.18em var(--pad);justify-content:space-between}.yr b{font-weight:400;color:var(--or)}
+.co{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--dark);color:#fff}.co>img{height:58vw;max-height:980px}.co div{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(20px,5vw,90px);padding:clamp(44px,5.500vw,96px) var(--pad);align-items:end}
+.tr{position:relative;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);background:var(--paper)}.tr img{height:min(70vw,110vh)}.tr div{padding:clamp(40px,5vw,96px) var(--pad);align-self:center}.tr p{margin-top:1.2em;max-width:32em}.tr a{display:inline-block;margin-top:1.4em;background:var(--ink);color:#fff;padding:14px 22px;font-weight:700;text-decoration:none;box-shadow:5px 5px 0 var(--or);transition:transform .1s,box-shadow .1s}.tr a:active{transform:translate(5px,5px);box-shadow:0 0 0}
+.go{background:linear-gradient(var(--wall),#7763a9);padding:clamp(50px,6vw,104px) var(--pad);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:36px clamp(30px,6vw,100px)}.go address{font-style:normal;font-size:19px;line-height:1.85;margin-top:26px;color:#fff}.go .o{display:inline-block;margin-top:18px;background:var(--ink);color:var(--or);padding:8px 14px;font-weight:700}
+.hrs{list-style:none;padding:8px 22px;background:var(--paper);align-self:end;box-shadow:8px 8px 0 var(--ink)}.hrs li{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:2px dotted #100d1655}.hrs li:last-child{border:0}.hrs .today{font-weight:700}
+footer{background:var(--ink);color:#cdc6dd;padding:20px var(--pad);font-size:14px}
+@media(max-width:820px){
+  .play{height:auto;min-height:0;max-height:none;padding:22px 16px 14px;display:flex;flex-direction:column}h1{position:relative;left:auto;top:auto;font-size:16.500vw}.lede{position:relative;right:auto;top:auto;width:auto;margin-top:16px;font-size:16px}.lede p:first-child{display:none}.lede p+p{margin:0}
+  #g{position:relative;inset:auto;width:calc(100% + 32px);margin:6px -16px 0;height:104vw}.ctl{position:relative;left:auto;right:auto;bottom:auto;flex-wrap:wrap;margin-top:14px;gap:12px}.ctl p{flex-basis:100%;min-height:3.2em}.ctl button{flex:1}
+  .old,.tr,.go{grid-template-columns:minmax(0,1fr)}.old .p{height:88vw}.co div{grid-template-columns:minmax(0,1fr)}.co>img{height:64vw}.tr img{height:110vw}h2{font-size:10.4vw}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="play">
+  <h1 aria-label="Mike's Toy Chest"><span class="lg">Mike's</span><span class="lg">Toy</span><span class="lg">Chest</span></h1>
+  <div class="lede"><p>Toys and comics from the 70s, 80s, 90s and now. Buy, sell or trade.</p><p>New Egypt Flea Market Village<br><a href="#go">Wed and Sun, 8 to 2</a><br><a href="tel:+16092732125">(609) 273-2125</a></p></div>
+  <canvas id="g" role="img" aria-label="A spring-loaded toy launcher aimed at a shelf of green plastic soldiers"></canvas>
+  <div class="ctl"><p id="say" aria-live="polite">Pull the yellow missile back and let go.</p><button type="button" id="fire">Fire</button><button type="button" class="b" id="again">Stand them up</button></div>
+</section>
+<section class="old"><div class="p" data-m="reveal"><img src="img/case.jpg" width="1440" height="1439" alt="A lit glass case with rows of vintage action figures, a jet and a neon green six-wheeled vehicle"></div><div><h2>You had this one</h2><p>The case at Mike's is sorted like a museum: G.I. Joe standing shoulder to shoulder, vintage Star Wars, jets with their missiles still on.</p><p>The people who've reviewed it on Google, 7 so far, all gave it 5 stars.</p></div></section>
+<div class="yr" aria-hidden="true"><span>70s</span><b>80s</b><span>90s</span><b>Now</b></div>
+<section class="co"><img src="img/rack.jpg" width="1440" height="1439" alt="A wide white rack filled with comics against a purple wall" loading="lazy"><img src="img/bin.jpg" width="1440" height="1440" alt="A droid-shaped bin stuffed with bagged comics" loading="lazy"><div><h2>And the comic rack</h2><p>Wall books, racks to flip through and a bin that looks like a certain droid. Magic singles too.</p></div></section>
+<section class="tr"><img src="img/wall.jpg" width="1200" height="1600" alt="Rows of bagged figures hanging on a purple wall" loading="lazy"><div><h2>Bring yours</h2><p>Mike's buys and trades as well as sells. If there's a box of figures or comics in the attic, call or email about it before you haul it over.</p><a href="mailto:mikestoychest@gmail.com?subject=Toys%20or%20comics%20to%20sell">Email about a collection</a></div></section>
+<section class="go" id="go"><div><h2>Flea market mornings only</h2><p class="o" data-now></p><address>933 Monmouth Rd, Building 7E, Cream Ridge, NJ 08514<br><a href="https://www.google.com/maps/search/?api=1&query=Mike%27s+Toy+Chest+933+Monmouth+Rd+Cream+Ridge+NJ">Get directions</a><br><a href="tel:+16092732125">(609) 273-2125</a><br><a href="mailto:mikestoychest@gmail.com">mikestoychest@gmail.com</a></address></div><ul class="hrs" data-hours></ul></section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Mike's Toy Chest site yet. Photos were posted on Google Maps. The launcher and soldiers are drawings.</p></footer>
+<script>window.HOURS=[[[8,14]],null,null,[[8,14]],null,null,null] /* Sunday first */</script>
+<script src="hours.js"></script><script src="motion.js"></script>
+<script>
+const $ = i => document.getElementById(i), cv = $('g'), g = cv.getContext('2d'), T = Math.PI * 2, say = s => $('say').textContent = s;
+// World is 1000 wide. The shelf stands at y=0, up is negative. Launcher at left, two glass shelves of soldiers at right.
+let W, H, D, K, ox, oy, phone, pull = 0, aim = -.16, drag = null, shot = null, men = [], raf = 0, t0 = 0, shots = 0, rec = 0;
+const S2 = () => phone ? -330 : -230, LX = () => phone ? 74 : 60;
+// soldiers: one-piece molded plastic on an oval base, four poses
+const POSE = [
+  'M-9-4L-14-46L-12-70L-3-70L0-48L4-70L13-70L15-44L9-4ZM-13-68L-15-104L14-106L14-68ZM-14-100L-30-88L-6-78L12-84L10-94L-8-90ZM-6-90L-52-96L-52-91L-8-82Z',
+  'M-26-4L-24-22L-8-30L-14-50L12-52L16-28L30-6L18-4L4-22L-6-14L-10-4ZM-14-48L-18-82L12-84L14-50ZM-16-80L-34-66L-32-58L-8-66L10-76ZM-14-74L-60-70L-60-64L-12-64Z',
+  'M-16-4L-18-40L-10-68L2-68L-4-38L-6-4ZM2-68L14-68L24-36L34-6L22-4L10-34ZM-12-66L-14-104L14-106L16-66ZM10-104L26-128L36-140L42-132L32-120L18-92ZM-12-100L-32-88L-38-104L-44-102L-38-80L-10-86Z',
+  'M-10-4L-12-68L-2-68L0-40L4-68L14-68L12-4L2-4L0-34L-2-4ZM-14-66L-16-104L16-104L16-66ZM-15-102L-22-78L-4-70L20-94L14-100ZM-20-60L14-112L20-108L-14-56Z'].map(p => new Path2D(p));
+const HEAD = [[-1, -116], [-4, -94], [0, -116], [0, -115]];
+function man(m) { const c = m.c, k = m.p; g.save(); g.translate(m.x, m.y); g.translate(m.px, 0); g.rotate(m.a); g.translate(-m.px, 0); if (m.f) g.scale(-1, 1);
+  const G = g.createLinearGradient(-26, 0, 26, 0); G.addColorStop(0, c[1]); G.addColorStop(.42, c[0]); G.addColorStop(.62, c[2]); G.addColorStop(1, c[1]); g.fillStyle = c[1]; g.beginPath(); g.ellipse(0, -2, 34, 6, 0, 0, T); g.fill(); g.fillStyle = c[0]; g.beginPath(); g.ellipse(0, -5, 34, 5.500, 0, 0, T); g.fill();
+  g.fillStyle = G; g.strokeStyle = c[1]; g.lineWidth = 2; g.lineJoin = 'round'; g.fill(POSE[k]); g.stroke(POSE[k]); const [hx, hy] = HEAD[k]; g.beginPath(); g.arc(hx, hy + 4, 9, 0, T); g.fill(); g.beginPath(); g.moveTo(hx - 15, hy + 1); g.quadraticCurveTo(hx - 13, hy - 15, hx, hy - 15); g.quadraticCurveTo(hx + 13, hy - 15, hx + 15, hy + 1); g.quadraticCurveTo(hx, hy - 4, hx - 15, hy + 1); g.fill(); g.stroke(); g.strokeStyle = '#ffffff66'; g.lineWidth = 2; g.beginPath(); g.arc(hx, hy - 2, 10, 3.600, 4.700); g.moveTo(-4, -98 + (k === 1 ? 20 : 0)); g.lineTo(-5, -78 + (k === 1 ? 20 : 0)); g.stroke(); g.restore(); }
+const GREEN = ['#4a9a3f', '#275f25', '#7cc468'], TAN = ['#d2a864', '#90662d', '#efd09a'];
+function stand() { men = []; const sh = [[0, phone ? [470, 570, 670, 770, 870] : [540, 625, 710, 795, 880]], [S2(), phone ? [560, 690, 820] : [600, 700, 800, 890]]]; sh.forEach(([y, xs], r) => xs.forEach((x, i) => men.push({x, y, y0: y, p: (i + r * 2) % 4, c: r ? TAN : GREEN, a: 0, w: 0, px: 0, f: 0, down: 0, vx: 0, vy: 0}))); }
+const muzzle = p => ({x: LX() + 40 + Math.cos(aim) * (150 - p), y: -118 + Math.sin(aim) * (150 - p)});
+function missile(x, y, a) { g.save(); g.translate(x, y); g.rotate(a); const G = g.createLinearGradient(0, -11, 0, 11); G.addColorStop(0, '#fff3a0'); G.addColorStop(.4, '#ffd21f'); G.addColorStop(1, '#c98a00'); g.fillStyle = G; g.strokeStyle = '#7d5300'; g.lineWidth = 2; g.beginPath(); g.moveTo(58, 0); g.quadraticCurveTo(44, -11, 28, -11); g.lineTo(-52, -10); g.lineTo(-52, 10); g.lineTo(28, 11); g.quadraticCurveTo(44, 11, 58, 0); g.fill(); g.stroke(); for (const s of [-1, 1]) { g.beginPath(); g.moveTo(-28, 9 * s); g.lineTo(-58, 25 * s); g.lineTo(-62, 9 * s); g.closePath(); g.fill(); g.stroke(); } g.restore(); }
+function glass(x0, x1, y) { g.fillStyle = '#d6fff51f'; g.beginPath(); g.moveTo(x0, y); g.lineTo(x1, y); g.lineTo(x1 + 24, y + 13); g.lineTo(x0 - 24, y + 13); g.fill(); g.fillStyle = '#b8ffe9aa'; g.fillRect(x0 - 24, y + 13, x1 - x0 + 48, 7); g.fillStyle = '#ffffffb0'; g.fillRect(x0 - 24, y + 13, x1 - x0 + 48, 2); }
+function draw() { g.setTransform(D, 0, 0, D, 0, 0); g.clearRect(0, 0, W, H); const s2 = S2(), end = (W - ox) / K + 40; g.setTransform(D * K, 0, 0, D * K, ox * D, oy * D);
+  const F = g.createLinearGradient(0, 0, 0, 260); F.addColorStop(0, '#2a2034'); F.addColorStop(1, '#0d0912'); g.fillStyle = F; g.fillRect(-ox / K - 20, 6, end + ox / K + 40, 600); g.fillStyle = '#5a4a76'; g.fillRect(-ox / K - 20, 4, end + ox / K + 40, 4);
+  g.fillStyle = '#2b2138'; for (const x of [phone ? 520 : 540, 930]) g.fillRect(x, s2 + 16, 9, -s2 - 12); glass(phone ? 505 : 530, end, s2);
+  g.fillStyle = '#0005'; for (const m of men) if (!m.fall) { g.beginPath(); g.ellipse(m.x + 6, m.y0 + 1, 40, 5, 0, 0, T); g.fill(); }
+  men.forEach(man);
+  // launcher
+  const x = LX(), y = -118; g.fillStyle = '#0006'; g.beginPath(); g.ellipse(x + 40, 4, 110, 8, 0, 0, T); g.fill();
+  if (!shot) { const m = muzzle(pull); missile(m.x, m.y, aim); }
+  g.save(); g.translate(x + 40, y); g.rotate(aim); const B = g.createLinearGradient(0, -24, 0, 24); B.addColorStop(0, '#ff8a70'); B.addColorStop(.35, '#e0331a'); B.addColorStop(1, '#8a1408'); g.strokeStyle = '#570b03'; g.lineWidth = 3; g.strokeStyle = '#c9cdd6'; g.lineWidth = 4; g.beginPath(); for (let i = 0; i <= 40; i++) g.lineTo(-96 - pull * .75 + i / 40 * (60 + pull * .75), i % 2 ? -9 : 9); g.stroke(); g.fillStyle = '#ffd21f'; g.strokeStyle = '#7d5300'; g.lineWidth = 3; g.beginPath(); g.roundRect(-112 - pull * .75, -20, 18, 40, 6); g.fill(); g.stroke(); g.fillStyle = B; g.strokeStyle = '#570b03'; g.beginPath(); g.roundRect(-64, -24, 168, 48, 9); g.fill(); g.stroke(); g.fillStyle = '#fff'; g.font = '400 19px "Rubik Mono One"'; g.fillText('ZOOM', -20, 8); g.fillStyle = '#ffffff55'; g.fillRect(-56, -18, 150, 5); g.restore();
+  const Q = g.createLinearGradient(x, 0, x + 90, 0); Q.addColorStop(0, '#5d6b86'); Q.addColorStop(.5, '#38435a'); Q.addColorStop(1, '#1d2433'); g.fillStyle = Q; g.strokeStyle = '#0e121c'; g.lineWidth = 3; g.beginPath(); g.moveTo(x + 14, y + 6); g.lineTo(x + 66, y + 6); g.lineTo(x + 106, -12); g.lineTo(x + 118, 3); g.lineTo(x - 38, 3); g.lineTo(x - 26, -12); g.closePath(); g.fill(); g.stroke(); g.fillStyle = '#aeb8cc'; g.beginPath(); g.arc(x + 40, y + 12, 9, 0, T); g.fill(); g.stroke();
+  if (drag) { g.fillStyle = '#fff'; const m = muzzle(0), v = pull * 15 + 240; for (let i = 1; i < 9; i++) { const t = i * .055; g.globalAlpha = 1 - i / 9; g.beginPath(); g.arc(m.x + Math.cos(aim) * (v * t + 60), m.y + Math.sin(aim) * (v * t + 60) + 550 * t * t, 5, 0, T); g.fill(); } g.globalAlpha = 1; }
+  if (shot) missile(shot.x, shot.y, shot.a); }
+const topple = (m, w) => { if (m.down) return; m.down = 1; m.w = w; m.px = 26 * Math.sign(w); };
+function step(d) { let live = false; if (rec > 0) rec -= d;
+  if (shot) { live = true; const o = shot; o.vy += 1100 * d; o.x += o.vx * d; o.y += o.vy * d; o.a = o.hit ? o.a + o.w * d : Math.atan2(o.vy, o.vx); for (const m of men) if (!m.down && Math.abs(o.x + 40 * Math.sign(o.vx) - m.x) < 26 && o.y > m.y - 122 && o.y < m.y + 6) { const h = (m.y - o.y) / 110; topple(m, Math.max(1.200, (o.vx / 330) * (.5 + h))); m.vx = o.vx * .12; o.vx *= .62; o.hit = 1; o.w = 5; } if (o.y > -10 && o.vy > 0 && o.y < 60 && !o.gone) { o.y = -10; o.vy *= -.3; o.vx *= .55; o.hit = 1; o.w *= .3; if (Math.abs(o.vy) < 40) { o.vy = 0; o.t = (o.t || 0) + d; } } if (o.x > 1250 || o.x < -300 || o.t > .1 || (o.age = (o.age || 0) + d) > 3) { shot = null; score(); } }
+  for (const m of men) { if (!m.down || m.rest) continue; live = true; if (m.fall) { m.vy += 1300 * d; m.y += m.vy * d; m.x += m.vx * d; m.a += m.w * d; if (m.y > -4 && m.y0 < 0) { m.y = -4; m.vy *= -.25; m.w *= .4; m.vx *= .5; if (Math.abs(m.vy) < 50) { m.rest = 1; m.a = Math.PI / 2 * Math.round(m.a / (Math.PI / 2)) || Math.PI / 2; if (Math.abs(m.a % Math.PI) < .1) m.a = Math.PI / 2; m.y = -10; } } continue; } m.w += Math.sin(m.a || .02 * Math.sign(m.w)) * 11 * d; m.a += m.w * d; m.x += m.vx * d; m.vx *= Math.exp(-d * 3); const s = Math.sign(m.w); for (const q of men) if (q !== m && !q.down && q.y0 === m.y0) { const dx = (q.x - m.x) * s; if (dx > 0 && Math.sin(Math.abs(m.a)) * 112 > dx - 14) topple(q, s * Math.max(1.4, Math.abs(m.w) * .8)); } if (Math.abs(m.a) > Math.PI / 2 - .04) { m.a = s * (Math.PI / 2 - .04); if (m.y0 < 0 && (m.x < (phone ? 520 : 545))) { m.fall = 1; continue; } if (Math.abs(m.w) > 1.6) m.w *= -.22; else m.rest = 1; } }
+  return live || drag || rec > 0; }
+function score() { const d = men.filter(m => m.down).length, n = men.length; say(d === n ? `All ${n} down in ${shots} ${shots === 1 ? 'shot' : 'shots'}. Stand them up and beat it.` : d === 0 ? 'Whoosh, straight past. Aim by moving up or down.' : `${d} down, ${n - d} to go. Shot ${shots}.`); }
+const go = () => { if (!raf) { t0 = performance.now(); raf = requestAnimationFrame(f); } }; function f(t) { const d = Math.min(.04, (t - t0) / 1000); t0 = t; let a; for (let i = 0; i < 4; i++) a = step(d / 4); draw(); raf = a ? requestAnimationFrame(f) : 0; }
+function fire(p) { if (shot) return; const m = muzzle(0), v = p * 15 + 240; shot = {x: m.x, y: m.y, vx: Math.cos(aim) * v, vy: Math.sin(aim) * v, a: aim, w: 0}; shots++; pull = 0; go(); }
+const at = e => { const r = cv.getBoundingClientRect(); return {x: (e.clientX - r.left - ox) / K, y: (e.clientY - r.top - oy) / K}; };
+cv.addEventListener('pointerdown', e => { const p = at(e); if (shot || p.x > (phone ? 420 : 460)) return; drag = p; cv.setPointerCapture(e.pointerId); go(); });
+cv.addEventListener('pointermove', e => { if (!drag) return; const p = at(e); pull = Math.max(0, Math.min(90, (drag.x - p.x) * .9)); aim = Math.max(-.62, Math.min(.2, -.16 - (p.y - drag.y) / 260)); });
+const up = () => { if (!drag) return; drag = null; if (pull > 8) fire(pull); else { pull = 0; draw(); } }; cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', () => { drag = null; pull = 0; draw(); });
+$('fire').onclick = () => { const up = men.filter(m => !m.down); if (!up.length) return say('Nobody left standing. Stand them up first.'); const hi = up.filter(m => m.y0 < 0).length && shots % 2 === 1 || !up.some(m => m.y0 === 0); aim = hi ? (phone ? -.6 : -.36) : -.05; fire(82); };
+$('again').onclick = () => { stand(); shots = 0; shot = null; say('Back in formation. Pull the missile and let go.'); draw(); };
+function size() { W = cv.clientWidth; H = cv.clientHeight; D = Math.min(2, devicePixelRatio || 1); cv.width = W * D; cv.height = H * D; const was = phone; phone = innerWidth <= 820; K = phone ? W / 965 : Math.min(W / 1060, H / 640); ox = phone ? 14 : W - 1000 * K - 10; if (!phone) ox = Math.max(ox * .5, 0) + 30; oy = phone ? H - 26 : H - 104; if (was !== phone || !men.length) stand(); draw(); } new ResizeObserver(size).observe(cv); size(); document.fonts.ready.then(draw);
+</script>
+</body>
+</html>
