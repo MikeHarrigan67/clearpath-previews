@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>JT Sports Cards and Collectables, Malvern</title>
+<meta name="description" content="Sports cards, Pokemon, sealed boxes, graded cards and memorabilia in a cottage at 57 Lancaster Avenue, Malvern. Buy, sell, trade.">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{
+  --siding:#d9cbac;   /* the cottage */
+  --batten:#c6b692;
+  --ink:#17181a;      /* metal roof, sign letters */
+  --paper:#f6f3ea;
+  --label:#c4202c;
+  --felt:#15573a;
+  --c1:#d3202e;--c2:#1c2f6b;
+  --head:"Squada One",Impact,sans-serif;
+  --pad:clamp(20px,4.400vw,84px);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 21px/1.480 "Sofia Sans Semi Condensed",system-ui,sans-serif}
+main{overflow-x:clip}
+h1,h2,p,ul{margin:0}
+h1,h2{font-family:var(--head);font-weight:400;line-height:.84;text-transform:uppercase;text-wrap:balance}
+h2{font-size:clamp(66px,8.800vw,164px);transform:skewX(-9deg);transform-origin:0 100%}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration-thickness:2px;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:4px}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:4px solid var(--label);outline-offset:3px}
+
+/* ---------- 1. under the eaves, with your card ---------- */
+.hero{position:relative;min-height:max(660px,min(100svh,1000px));padding:clamp(110px,15.500vh,170px) var(--pad) 34px;display:grid;grid-template-columns:minmax(0,1.150fr) minmax(0,1fr);gap:clamp(24px,4vw,80px);align-items:center;overflow:hidden;
+  background:linear-gradient(rgba(60,44,16,.34),transparent 34%),radial-gradient(60% 70% at 74% 44%,rgba(255,240,196,.75),transparent),repeating-linear-gradient(90deg,rgba(80,62,28,.34) 0 2px,var(--batten) 2px 5px,#e6dabd 5px 17px,rgba(80,62,28,.3) 17px 20px,transparent 20px 118px),var(--siding)}
+.roof{position:absolute;left:-4%;right:-4%;top:0;height:clamp(76px,11vh,108px);background:repeating-linear-gradient(90deg,#0b0c0d 0 2px,#4d5054 2px 6px,#1f2124 6px 11px,transparent 11px 96px),linear-gradient(#33363a,#1a1c1e);box-shadow:0 7px 0 #f3ead2,0 11px 0 #9f9172,0 30px 28px rgba(50,36,10,.45)}
+.top{position:absolute;z-index:3;left:var(--pad);right:var(--pad);top:clamp(22px,3.400vh,34px);display:flex;justify-content:space-between;gap:20px;font-weight:800;font-size:20px;color:#fff}
+.top nav{display:flex;gap:28px}.top a{padding:7px 0;margin:-7px 0}
+.top span,.top a{background:#1f2124;box-shadow:0 0 0 8px #1f2124}
+.sign{position:relative;z-index:1;background:#fbfaf5;color:var(--ink);border:7px solid var(--ink);box-shadow:0 0 0 5px #fbfaf5,0 16px 22px rgba(50,36,10,.45);display:grid;grid-template-columns:auto 1fr;align-items:center;font-size:clamp(48px,min(6vw,11vh),108px);max-width:920px;width:max-content;white-space:nowrap}
+.sign h1{display:contents;font-size:inherit;text-wrap:nowrap}
+.sign .jt{font-size:1.720em;line-height:.74;padding:.13em .17em .1em .13em;border-right:7px solid var(--ink)}
+.sign .rest{font-size:.96em;line-height:.8;padding:.1em .2em .06em .2em}
+.sign i{font-style:normal;text-wrap:nowrap;display:inline-block;transform:skewX(-10deg)}
+.say{margin-top:34px;font-size:clamp(23px,1.750vw,29px);line-height:1.320;max-width:25em;font-weight:800}
+.make{margin-top:28px;display:grid;grid-template-columns:minmax(0,1fr) 108px;gap:12px;max-width:620px}
+.make label{font-weight:800;font-size:19px}
+.make input[type=text],.make input[type=number]{display:block;width:100%;margin-top:4px;border:3px solid var(--ink);border-radius:0;background:#fffdf6;font-weight:800;font-size:24px;line-height:1;padding:13px 14px 11px}
+.sport{grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap}
+.sport button,.pic{flex:1 1 auto;border:3px solid var(--ink);background:transparent;font-weight:800;font-size:19px;line-height:1;padding:14px 14px 12px;cursor:pointer;transition:background .14s,color .14s,translate .14s;text-align:center}
+.sport button:hover,.pic:hover{background:#fffdf6;translate:0 -2px}.sport button[aria-pressed=true]{background:var(--ink);color:#fff}
+.pic{position:relative;border-style:dashed}.pic input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}.pic:focus-within{outline:4px solid var(--label);outline-offset:3px}
+
+/* the slab */
+.stage{perspective:1300px;display:grid;justify-items:center;touch-action:pan-y;cursor:grab}
+.slab{--mx:50;--my:30;--rx:0deg;--ry:0deg;position:relative;width:min(100%,45vh,420px);aspect-ratio:.605;border-radius:16px;padding:3.200%;transform:rotateX(var(--rx)) rotateY(var(--ry)) rotate(3deg);transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.8,.3,1);background:linear-gradient(135deg,rgba(255,255,255,.86),rgba(240,240,236,.5) 40%,rgba(255,255,255,.78));box-shadow:inset 0 0 0 2px rgba(255,255,255,.95),inset 0 0 0 5px rgba(120,120,116,.35),inset 0 0 22px rgba(120,116,100,.35),0 40px 44px -12px rgba(50,36,10,.55),0 6px 10px rgba(50,36,10,.3)}
+.slab.live{transition:none}
+.lab{height:15.500%;background:#fffef9;border:5px solid var(--label);border-radius:4px;padding:0 4%;display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:800;font-size:clamp(14px,1.250vw,18px);line-height:1.120}
+.lab b{font:400 2.500em/1 var(--head);color:var(--label)}
+.lab span:first-child{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.card{position:relative;margin-top:4%;height:82%;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 0 0 3px rgba(60,60,56,.4),0 5px 12px rgba(0,0,0,.4);isolation:isolate}
+.card canvas,.card .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card .ph{inset:3.500% 4.500% 17%;width:91%;height:79.500%;display:none}.card.photo .ph{display:block}
+.foil{position:absolute;inset:0;mix-blend-mode:color-dodge;opacity:.62;background:repeating-linear-gradient(115deg,hsl(0 90% 62%/.55) 0,hsl(48 95% 60%/.55) 7%,hsl(120 80% 55%/.5) 14%,hsl(190 90% 58%/.55) 21%,hsl(250 90% 68%/.55) 28%,hsl(320 90% 64%/.55) 35%,hsl(360 90% 62%/.55) 42%);background-size:240% 240%;background-position:calc(var(--mx)*1%) calc(var(--my)*1%);-webkit-mask:repeating-conic-gradient(from calc(var(--mx)*.5deg) at 50% 42%,#000 0 5deg,rgba(0,0,0,.25) 5deg 10deg);mask:repeating-conic-gradient(from calc(var(--mx)*.5deg) at 50% 42%,#000 0 5deg,rgba(0,0,0,.25) 5deg 10deg)}
+.shine{position:absolute;inset:0;border-radius:16px;pointer-events:none;background:linear-gradient(calc(105deg + var(--mx)*.4deg),transparent calc(var(--mx)*1% - 22%),rgba(255,255,255,.5) calc(var(--mx)*1% - 6%),rgba(255,255,255,.08) calc(var(--mx)*1%),rgba(255,255,255,.34) calc(var(--mx)*1% + 5%),transparent calc(var(--mx)*1% + 16%))}
+.nm{position:absolute;left:0;right:0;bottom:0;height:19%;background:var(--ink);color:#fff;clip-path:polygon(0 24%,100% 0,100% 100%,0 100%);display:flex;align-items:flex-end;justify-content:space-between;padding:0 5% 2.500%;font-family:var(--head);text-transform:uppercase;line-height:.86;white-space:nowrap}
+.nm span:first-child{font-size:var(--fs,44px);transform:skewX(-10deg);transform-origin:0 100%}.nm span:last-child{font-size:20px;color:#ffd257;transform:skewX(-10deg);margin-left:8px}
+.no{position:absolute;right:5%;top:3%;font:400 clamp(60px,6.200vw,96px)/.8 var(--head);color:#fff;-webkit-text-stroke:9px var(--ink);paint-order:stroke fill;transform:skewX(-10deg)}
+.tilt{margin-top:26px;font-weight:800;font-size:20px}
+
+/* ---------- 2. inside ---------- */
+.in{background:var(--ink);color:#fff;display:grid;grid-template-columns:repeat(12,minmax(0,1fr))}
+.in .a{grid-column:6/13;grid-row:1;width:100%;height:min(82vw,1300px);object-fit:cover;object-position:50% 30%}
+.in .n{grid-column:1/6;grid-row:1;align-self:start;width:100%;height:min(47vw,760px);object-fit:cover;object-position:40% 40%}
+.in div{grid-column:1/8;grid-row:1;align-self:end;padding:0 0 clamp(50px,6vw,100px) var(--pad);z-index:1}
+.in h2{font-size:clamp(72px,9.500vw,190px);text-shadow:0 4px 30px rgba(0,0,0,.6)}
+.in p{margin-top:26px;font-size:24px;max-width:19em}
+.beth{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);background:var(--label);color:#fff;align-items:center}
+.beth img{width:100%;height:min(56vw,900px);object-fit:cover;object-position:50% 60%}
+.beth div{padding:50px var(--pad) 50px clamp(26px,5vw,90px)}
+.beth p{margin-top:24px;font-size:24px;max-width:23em}
+
+/* ---------- 3. the painted window ---------- */
+.win{position:relative;background:#cdbf9d;padding:clamp(36px,4vw,70px) var(--pad)}
+.glass{position:relative;border:14px solid #b8a985;outline:4px solid #857755;background:linear-gradient(118deg,transparent 30%,rgba(255,255,255,.1) 30% 42%,transparent 42% 50%,rgba(255,255,255,.07) 50% 55%,transparent 55%),linear-gradient(#2a2f35,#14171a);color:#fff;display:grid;grid-template-columns:minmax(0,1.200fr) minmax(0,1fr);gap:30px clamp(30px,5vw,90px);align-items:end;padding:clamp(34px,4.500vw,80px) clamp(24px,4.500vw,80px)}
+.glass h2{font-size:clamp(100px,15.500vw,280px);line-height:.78}.glass h2 span{display:block}
+.glass p{font-size:24px;margin-bottom:22px}
+.btn{display:inline-block;background:#fff;color:var(--ink);font-weight:800;font-size:22px;line-height:1;padding:19px 24px 16px;text-decoration:none;transition:background .15s,translate .15s}.btn:hover{background:#ffd257;translate:0 -2px}
+
+/* ---------- 4. the week in a binder page ---------- */
+.visit{background:var(--felt);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.050fr);gap:clamp(30px,5vw,90px);padding:clamp(60px,7vw,120px) var(--pad);align-items:start}
+.visit .now{font-weight:800;font-size:clamp(25px,2vw,34px);line-height:1.200;color:#ffd257;margin-top:32px}
+.visit .adr{margin:10px 0 30px;font-size:23px}.visit .adr a{font-weight:800;margin-right:22px;white-space:nowrap}
+.visit img{width:100%;height:auto}
+.page{list-style:none;padding:26px 22px 22px 62px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;border-radius:10px;background:radial-gradient(circle at 28px 14%,var(--felt) 0 13px,transparent 14px),radial-gradient(circle at 28px 50%,var(--felt) 0 13px,transparent 14px),radial-gradient(circle at 28px 86%,var(--felt) 0 13px,transparent 14px),linear-gradient(120deg,rgba(255,255,255,.34),rgba(255,255,255,.14) 50%,rgba(255,255,255,.3));box-shadow:inset 0 0 0 2px rgba(255,255,255,.4),0 20px 26px -8px rgba(0,0,0,.45)}
+.page li{position:relative;aspect-ratio:.74;background:var(--paper);color:var(--ink);border:8px solid #fff;border-radius:6px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;box-shadow:0 0 0 3px rgba(255,255,255,.34),0 3px 8px rgba(0,0,0,.35);transition:translate .2s cubic-bezier(.2,1.400,.4,1)}
+.page li:hover{translate:0 -12px}
+.page li::after{content:"";position:absolute;inset:34% -8px -8px;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.4) 46% 52%,transparent 58%);pointer-events:none}
+.page b{font:400 clamp(26px,2.350vw,44px)/.84 var(--head);text-transform:uppercase;transform:skewX(-9deg);padding:10px 6px 0 9px;transform-origin:0 0}
+.page span{font-weight:800;font-size:clamp(17px,1.400vw,22px);line-height:1.120;background:var(--c1);color:#fff;padding:10px 9px 8px;min-height:3.300em;display:flex;align-items:center}
+.page li:nth-child(even) span{background:var(--c2)}.page li.off{background:#e4e3df;color:#5f5f5c}.page li.off span{background:#77776f}
+.page li.today{box-shadow:0 0 0 6px #ffd257}
+.page li.x{background:var(--ink);color:#fff;border-color:#2b2d30}.page li.x span{background:none}
+footer{background:var(--ink);color:#cfcac0;padding:26px var(--pad);font-size:16px}
+
+@media (max-width:860px){
+  .top{left:20px;right:20px;top:20px;font-size:18px}.top [data-now]{display:none}.top nav{width:100%;justify-content:space-between}
+  .hero{grid-template-columns:minmax(0,1fr);padding:104px 18px 44px;gap:26px}.roof{height:70px}
+  .hero .txt{display:contents}.sign{font-size:11.500vw;width:auto;border-width:5px}.sign .jt{border-width:5px}.stage{order:2}.say{order:4;margin:0;font-size:22px}.make{order:3;margin:0}
+  .slab{width:min(66vw,280px)}.tilt{margin-top:20px}.nm span:last-child{font-size:16px}.no{font-size:62px}.lab{font-size:13.500px;border-width:4px}
+  .in .a{grid-column:1/13;height:118vw}.in .n{grid-column:1/13;grid-row:2;height:78vw}.in .a{grid-row:1}.in div{grid-column:1/13;grid-row:3;padding:0 20px 50px}.in h2{margin-top:44px;font-size:21vw}.in p{font-size:22px}
+  .beth{grid-template-columns:minmax(0,1fr)}.beth img{height:100vw}.beth div{padding:40px 20px 50px}.beth p{font-size:22px}
+  .win{padding:20px 14px}.glass{grid-template-columns:minmax(0,1fr);border-width:10px;padding:34px 22px 38px}.glass h2{font-size:31vw}
+  .visit{grid-template-columns:minmax(0,1fr);padding:54px 14px 40px}.visit .t{padding:0 6px}.page{padding:16px 12px 14px 44px;gap:9px;background-position:-8px 0}.page li{border-width:5px}.page b{font-size:18.500px;padding:8px 2px 0 6px}.page span{font-size:16px;padding:7px 6px 5px}
+}
+[data-hours] li{text-wrap:balance}
+</style>
+</head>
+<body>
+<main>
+<section class="hero">
+  <div class="roof"></div>
+  <div class="top"><span data-now></span><nav aria-label="Contact"><a href="#visit">Hours and address</a><a href="tel:+14843632429">(484) 363-2429</a></nav></div>
+  <div class="txt">
+    <div class="sign"><h1 aria-label="JT Sports Cards and Collectables"><span class="jt" aria-hidden="true"><i>JT</i></span><span class="rest" aria-hidden="true"><i>Sports Cards<br>&amp; Collectables</i></span></h1></div>
+    <p class="say">Sports cards, Pokemon, sealed boxes and graded cards in a cottage on Lancaster Avenue, Malvern. Make your rookie card while you're here.</p>
+    <form class="make" id="make" autocomplete="off">
+      <label>Your name<input type="text" id="name" maxlength="18" placeholder="Type your name"></label>
+      <label>Number<input type="number" id="num" min="0" max="99" value="57" inputmode="numeric"></label>
+      <div class="sport" id="sport" role="group" aria-label="Sport"><button type="button" aria-pressed="true">Baseball</button><button type="button" aria-pressed="false">Football</button><button type="button" aria-pressed="false">Basketball</button><button type="button" aria-pressed="false">Hockey</button><label class="pic"><span id="pt">Add your photo</span><input type="file" id="file" accept="image/*" aria-label="Add your photo. It stays on your device."></label></div>
+    </form>
+  </div>
+  <div class="stage" id="stage">
+    <div class="slab" id="slab" tabindex="0" role="img" aria-label="Your rookie card in a clear case">
+      <div class="lab"><span><span id="ln">Your name</span><br>2026 Malvern</span><b>RC</b></div>
+      <div class="card" id="card"><canvas id="art" width="640" height="900"></canvas><img class="ph" id="ph" alt=""><div class="foil"></div><div class="no" id="no">57</div><div class="nm"><span id="cn">Your name</span><span id="cs">Baseball</span></div></div>
+      <div class="shine"></div>
+    </div>
+    <p class="tilt">Tilt it to see the foil move</p>
+  </div>
+</section>
+
+<section class="in">
+  <img class="a" src="img/inside.jpg" width="1200" height="1600" alt="Inside the cottage: a beamed wood ceiling over walls of cards, sealed boxes and a long lit case" loading="lazy">
+  <img class="n" src="img/night.jpg" width="744" height="643" alt="The cottage lit up at night, with Buy Sell Trade painted on the window" loading="lazy">
+  <div><h2>Bigger inside</h2><p>From the road it's a tiny cream cottage with a cupola. Step in and there are cards up to the beams: sealed boxes, singles, graded slabs, Pokemon and memorabilia.</p></div>
+</section>
+<section class="beth">
+  <img src="img/shelves.jpg" width="1200" height="1600" alt="Black shelves packed with sealed boxes and packs beside a lit glass case" loading="lazy">
+  <div><h2>Ask Beth</h2><p>Reviewers say Beth greets everyone who walks in and will haggle with you. If it isn't on the wall, ask about a special order. The shop is family run and has 4.9 out of 5 from 301 Google reviews.</p></div>
+</section>
+<section class="win"><div class="glass"><h2><span>Buy</span><span>Sell</span><span>Trade</span></h2><div><p>It's painted on the front window. Got a box of cards in the closet? Give them a call.</p><a class="btn" href="tel:+14843632429">Call (484) 363-2429</a></div></div></section>
+
+<section class="visit" id="visit">
+  <div class="t"><h2>Look for the cottage</h2><p class="now" data-now></p><p class="adr">57 Lancaster Ave, Malvern, PA 19355<br><a href="https://www.google.com/maps/search/?api=1&amp;query=JT+Sports+Cards+and+Collectables+57+Lancaster+Ave+Malvern+PA">Get directions</a><a href="https://www.instagram.com/jtsportscardsandcollectables/">Instagram</a></p><img src="img/cottage.jpg" width="1600" height="1200" alt="The cream board and batten cottage with its black metal roof and white JT sign" loading="lazy"></div>
+  <ul class="page" id="page" data-hours></ul>
+</section>
+</main>
+<footer>
+<p>Preview concept by Clearpath Web Design. Not the official JT Sports Cards and Collectables site yet. Photos were posted on Google Maps. A photo you add to the card stays on your device.</p>
+</footer>
+<script>window.HOURS=[[[10,15]],null,[[11,18]],[[12,18]],'Call for hours','Call for hours',[[10,18]]] /* Sunday first */</script>
+<script src="hours.js"></script>
+<script>
+/* Your rookie card in a case. Tilting it moves the foil. */
+(() => {
+const $ = id => document.getElementById(id), slab = $('slab'), x = $('art').getContext('2d'), calm = matchMedia('(prefers-reduced-motion:reduce)').matches, TAU = Math.PI * 2, W = 640, H = 900;
+const SPORT = {Baseball: ['#d3202e', '#1c2f6b'], Football: ['#0f6b45', '#101c17'], Basketball: ['#5a2c96', '#f08a1c'], Hockey: ['#0d86c4', '#0b1f33']};
+let sport = 'Baseball';
+const rnd = (s => () => (s = (s * 16807) % 2147483647) / 2147483647)(19);
+
+function ball() {
+  const cx = 320, cy = 385, R = 205; x.save(); x.translate(cx, cy); x.shadowColor = 'rgba(0,0,0,.55)'; x.shadowBlur = 40; x.shadowOffsetY = 24;
+  const shade = (a, b, c) => { const l = x.createRadialGradient(-R * .35, -R * .45, R * .1, 0, 0, R * 1.05); l.addColorStop(0, a); l.addColorStop(.6, b); l.addColorStop(1, c); return l; }, disc = f => { x.beginPath(); x.arc(0, 0, R, 0, 7); x.fillStyle = f; x.fill(); x.shadowColor = 'transparent'; };
+  if (sport === 'Baseball') {
+    disc(shade('#fffefa', '#efe8d8', '#a89c84')); x.beginPath(); x.arc(0, 0, R, 0, 7); x.clip(); x.rotate(-.35);
+    for (const s of [-1, 1]) { const ox = s * R * 1.24, r = R * .86; x.strokeStyle = 'rgba(90,70,50,.35)'; x.lineWidth = 3; x.beginPath(); x.arc(ox, 0, r, 0, 7); x.stroke(); x.strokeStyle = '#c4202c'; x.lineWidth = 7; x.lineCap = 'round'; for (let i = -13; i <= 13; i++) { const a = (s > 0 ? Math.PI : 0) + i * .083, px = ox + Math.cos(a) * r, py = Math.sin(a) * r; for (const k of [-1, 1]) { x.beginPath(); x.moveTo(px, py); x.lineTo(px + Math.cos(a) * 19 * k, py + Math.sin(a) * 19 * k - 11); x.stroke(); } } }
+  } else if (sport === 'Basketball') {
+    disc(shade('#ffab55', '#df6d1b', '#7e2f08')); x.beginPath(); x.arc(0, 0, R, 0, 7); x.clip(); for (let i = 0; i < 2600; i++) { x.fillStyle = `rgba(70,20,0,${rnd() * .3})`; x.fillRect((rnd() - .5) * R * 2, (rnd() - .5) * R * 2, 2.5, 2.5); }
+    x.rotate(-.4); x.strokeStyle = '#1b0f0a'; x.lineWidth = 9; x.beginPath(); x.moveTo(-R, 0); x.quadraticCurveTo(0, 36, R, 0); x.moveTo(0, -R); x.quadraticCurveTo(-34, 0, 0, R); x.stroke(); for (const s of [-1, 1]) { x.beginPath(); x.ellipse(s * R * 1.08, 0, R * .66, R * .92, 0, 0, 7); x.stroke(); }
+  } else if (sport === 'Football') {
+    x.rotate(-.62); const b = () => { x.beginPath(); x.moveTo(-R * 1.24, 0); x.quadraticCurveTo(-R * .5, -R * .82, 0, -R * .8); x.quadraticCurveTo(R * .5, -R * .82, R * 1.24, 0); x.quadraticCurveTo(R * .5, R * .82, 0, R * .8); x.quadraticCurveTo(-R * .5, R * .82, -R * 1.24, 0); }; const l = x.createLinearGradient(0, -R * .8, 0, R * .8); l.addColorStop(0, '#c67a48'); l.addColorStop(.35, '#8c451e'); l.addColorStop(1, '#3a1607'); b(); x.fillStyle = l; x.fill(); x.shadowColor = 'transparent'; b(); x.clip();
+    for (let i = 0; i < 2600; i++) { x.fillStyle = `rgba(40,12,0,${rnd() * .3})`; x.fillRect((rnd() - .5) * R * 2.6, (rnd() - .5) * R * 1.7, 2.5, 2.5); } x.strokeStyle = '#f6f1e4'; x.lineWidth = 17; for (const s of [-1, 1]) { x.beginPath(); x.ellipse(s * R * .52, 0, R * .16, R * .8, 0, s > 0 ? -1.6 : 1.55, s > 0 ? 1.6 : 4.75); x.stroke(); }
+    x.lineCap = 'round'; x.lineWidth = 9; x.beginPath(); x.moveTo(-R * .32, -R * .3); x.lineTo(R * .32, -R * .3); x.stroke(); x.lineWidth = 11; for (let i = -3; i <= 3; i++) { x.beginPath(); x.moveTo(i * 20, -R * .42); x.lineTo(i * 20, -R * .18); x.stroke(); }
+  } else {
+    x.rotate(-.28); const h = 104, e = .4; let l = x.createLinearGradient(-R * 1.15, 0, R * 1.15, 0); l.addColorStop(0, '#0c0d0f'); l.addColorStop(.3, '#53575d'); l.addColorStop(.55, '#1c1e21'); l.addColorStop(1, '#050506'); x.fillStyle = l; x.beginPath(); x.ellipse(0, h / 2, R * 1.15, R * 1.15 * e, 0, 0, Math.PI); x.lineTo(-R * 1.15, -h / 2); x.ellipse(0, -h / 2, R * 1.15, R * 1.15 * e, 0, Math.PI, 0, true); x.fill(); x.shadowColor = 'transparent';
+    x.save(); x.beginPath(); x.rect(-R * 1.2, -h * .3, R * 2.4, h * 2); x.clip(); x.strokeStyle = 'rgba(255,255,255,.13)'; x.lineWidth = 2; for (let i = 0; i < 70; i++) { const a = i / 70 * Math.PI, px = Math.cos(a) * R * 1.15, py = Math.sin(a) * R * 1.15 * e; x.beginPath(); x.moveTo(px, py - h * .26); x.lineTo(px + 10, py + h * .3); x.moveTo(px + 10, py - h * .26); x.lineTo(px, py + h * .3); x.stroke(); } x.restore();
+    l = x.createRadialGradient(-R * .4, -h, 10, 0, -h / 2, R * 1.2); l.addColorStop(0, '#6a6f76'); l.addColorStop(.5, '#2b2e32'); l.addColorStop(1, '#131416'); x.fillStyle = l; x.beginPath(); x.ellipse(0, -h / 2, R * 1.15, R * 1.15 * e, 0, 0, 7); x.fill(); x.strokeStyle = 'rgba(255,255,255,.22)'; x.lineWidth = 3; x.stroke(); x.beginPath(); x.ellipse(0, -h / 2, R * .82, R * .82 * e, 0, 0, 7); x.stroke();
+  }
+  x.restore();
+}
+function art() {
+  const [a, b] = SPORT[sport]; x.setTransform(1, 0, 0, 1, 0, 0); x.fillStyle = '#fff'; x.fillRect(0, 0, W, H); x.save(); x.beginPath(); x.rect(26, 28, W - 52, H - 56); x.clip(); const l = x.createLinearGradient(0, 0, W * .6, H); l.addColorStop(0, a); l.addColorStop(1, b); x.fillStyle = l; x.fillRect(0, 0, W, H);
+  // burst behind the ball
+  x.translate(320, 385); for (let i = 0; i < 36; i++) { x.fillStyle = i % 2 ? 'rgba(255,255,255,.17)' : 'rgba(0,0,0,.1)'; const t = i / 36 * TAU; x.beginPath(); x.moveTo(0, 0); x.lineTo(Math.cos(t) * 900, Math.sin(t) * 900); x.lineTo(Math.cos(t + .087) * 900, Math.sin(t + .087) * 900); x.fill(); }
+  x.rotate(-.35); for (let i = 0; i < 70; i++) { const d = 200 + rnd() * 420, y = (rnd() - .5) * 700; x.fillStyle = `rgba(255,255,255,${.08 + rnd() * .3})`; x.beginPath(); const w = 30 + rnd() * 130; x.moveTo(-d, y); x.lineTo(-d + w, y - 3 - rnd() * 5); x.lineTo(-d + w, y + 3 + rnd() * 5); x.fill(); } x.restore(); ball();
+}
+function words() {
+  const n = $('name').value.trim() || 'Your name'; $('cn').textContent = $('ln').textContent = n; $('cs').textContent = sport; const v = $('num').value; $('no').textContent = v === '' ? '' : Math.max(0, Math.min(99, Math.round(+v)));
+  const box = $('card').clientWidth * .9 - $('cs').offsetWidth - 12, c = $('cn'); c.style.setProperty('--fs', '40px'); c.style.fontSize = '40px'; c.style.fontSize = Math.min($('card').clientWidth * .145, 40 * box / c.scrollWidth) + 'px'; slab.setAttribute('aria-label', `${n}, number ${$('no').textContent}, ${sport.toLowerCase()} rookie card in a clear case`);
+}
+$('name').oninput = $('num').oninput = words; $('make').onsubmit = e => { e.preventDefault(); document.activeElement.blur(); };
+const bs = [...$('sport').querySelectorAll('button')]; bs.forEach(b => b.onclick = () => { sport = b.textContent; bs.forEach(o => o.setAttribute('aria-pressed', o === b)); art(); words(); wink(); });
+$('file').onchange = e => { const f = e.target.files[0]; if (!f) return; const u = URL.createObjectURL(f); $('ph').onload = () => { $('card').classList.add('photo'); $('pt').textContent = 'Change photo'; wink(); }; $('ph').onerror = () => { $('card').classList.remove('photo'); $('pt').textContent = 'That file didn\'t open'; }; $('ph').src = u; };
+
+let mx = 50, my = 30, tx = 50, ty = 30, raf = 0, rest = 0;
+function tick() { raf = 0; mx += (tx - mx) * .16; my += (ty - my) * .16; slab.style.setProperty('--mx', mx.toFixed(2)); slab.style.setProperty('--my', my.toFixed(2)); slab.style.setProperty('--ry', ((mx - 50) * .52).toFixed(2) + 'deg'); slab.style.setProperty('--rx', ((50 - my) * .3 - 4).toFixed(2) + 'deg'); if (Math.abs(tx - mx) + Math.abs(ty - my) > .1) go(); else slab.classList.remove('live'); }
+const go = () => { slab.classList.add('live'); if (!raf) raf = requestAnimationFrame(tick); }, to = (a, b) => { tx = Math.max(0, Math.min(100, a)); ty = Math.max(0, Math.min(100, b)); go(); };
+const stage = $('stage'); stage.addEventListener('pointermove', e => { const r = stage.getBoundingClientRect(); to((e.clientX - r.left) / r.width * 100, (e.clientY - r.top) / r.height * 100); clearTimeout(rest); }); stage.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') rest = setTimeout(() => to(38, 40), 300); });
+slab.addEventListener('keydown', e => { const d = {ArrowLeft: [-14, 0], ArrowRight: [14, 0], ArrowUp: [0, -14], ArrowDown: [0, 14]}[e.key]; if (d) { e.preventDefault(); to(tx + d[0], ty + d[1]); } });
+$('num').onchange = () => { $('num').value = $('no').textContent; };
+stage.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') { const r = stage.getBoundingClientRect(); to((e.clientX - r.left) / r.width * 100, (e.clientY - r.top) / r.height * 100); } });
+function wink() { if (calm) return; to(96, 20); setTimeout(() => to(8, 60), 330); setTimeout(() => to(38, 40), 760); }
+// two spare pockets in the binder page
+const li = (b, s) => { const l = document.createElement('li'); l.className = 'x'; l.innerHTML = `<b>${b}</b><span>${s}</span>`; $('page').append(l); }; li('57', 'Lancaster Ave, Malvern'); li('JT', 'Christmas week can change, so call');
+art(); document.fonts.ready.then(() => { words(); setTimeout(wink, 700); }); new ResizeObserver(words).observe($('card')); to(38, 40);
+})();
+</script>
+</body>
+</html>
