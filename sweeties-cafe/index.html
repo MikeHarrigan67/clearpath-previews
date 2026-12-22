@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Sweetie's Back Porch Cafe, Oley</title>
+<meta name="description" content="Coffee, breakfast, lunch and house baking, around the back of 1064 Memorial Hwy in Oley.">
+<link rel="stylesheet" href="fonts.css">
+<style>
+/* Colours come from the room: a terracotta wall, sage tables, icing, cinnamon */
+:root{
+  --wall:#b85a3a;
+  --wall-deep:#8f3f25;
+  --sage:#8ba792;
+  --icing:#fff8e8;
+  --cinnamon:#4a2110;
+  --plate:#f0895f;
+  --pad:clamp(20px,4.5vw,84px);
+  --show:"Gluten",system-ui,sans-serif;
+  --text:"Figtree",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--icing);color:var(--cinnamon);font:400 clamp(18px,1.3vw,21px)/1.5 var(--text)}
+main{overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,p,ul{margin:0}
+h2{font:700 clamp(44px,6.4vw,108px)/.98 var(--show);letter-spacing:-.02em}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:2px}
+:focus-visible{outline:4px solid var(--cinnamon);outline-offset:3px;border-radius:6px}
+
+/* ---------- 1. the trays ---------- */
+.hero{position:relative;height:100svh;min-height:600px;max-height:1080px;display:flex;flex-direction:column;background:var(--wall);color:var(--icing);user-select:none;-webkit-user-select:none}
+.room{position:relative;flex:1;min-height:0}
+.room canvas{position:absolute;inset:0;width:100%;height:100%}
+.touch{position:absolute;left:0;right:0;bottom:0;touch-action:none;cursor:none}
+.touch.done{touch-action:auto;cursor:auto}
+#cv.hand{outline:none}
+#cv:focus-visible{outline-color:var(--icing);outline-offset:-8px}
+.hero h1{position:absolute;z-index:1;left:var(--pad);top:clamp(10px,2.4vh,30px);font:700 min(14.6vw,25vh,260px)/.86 var(--show);letter-spacing:-.045em;color:var(--icing);pointer-events:none;
+  text-shadow:0 .012em 0 #f1dfbd,0 .024em 0 #ead3a9,0 .036em 0 #dfc395,0 .048em 0 #cfae7e,0 .085em .05em rgba(74,20,4,.55)}
+.hero h1 small{display:block;font-size:.27em;line-height:1.1;letter-spacing:-.01em;font-weight:500;margin:.18em 0 0 .16em;text-shadow:0 .05em .1em rgba(74,20,4,.6)}
+.hero h1 i{display:block;font:700 max(18px,.42em)/1.3 var(--text);letter-spacing:0;margin-top:.35em}
+.top{position:absolute;z-index:3;right:var(--pad);top:22px;display:flex;gap:22px;font-weight:700}
+.desk{position:relative;z-index:3;background:var(--cinnamon);display:flex;align-items:center;gap:14px 26px;padding:15px var(--pad);flex-wrap:wrap}
+.desk p{flex:1 1 300px;font:700 clamp(23px,2.1vw,33px)/1.15 var(--show)}
+.count{font:700 26px/1 var(--show);white-space:nowrap}
+.btn{display:inline-block;border:0;border-radius:99px;background:var(--icing);color:var(--cinnamon);font:700 19px/1 var(--text);padding:16px 25px;text-decoration:none;cursor:pointer;box-shadow:inset 0 -4px 0 #e9d5ae;transition:transform .16s cubic-bezier(.2,.8,.3,1)}
+.btn:active{transform:scale(.96)}
+.plain{background:none;border:0;color:inherit;font:700 18px/1 var(--text);text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:2px;padding:12px 2px;cursor:pointer}
+.desk :focus-visible,.top :focus-visible{outline-color:var(--plate)}
+[hidden]{display:none!important}
+
+/* ---------- 2. breakfast ---------- */
+.eat{background:var(--sage);display:grid;grid-template-columns:1.12fr 1fr;align-items:stretch;color:#14261c}
+.eat>img{width:100%;height:100%;object-fit:cover;min-height:560px}
+.eat>div{padding:clamp(56px,8vw,130px) var(--pad) clamp(56px,7vw,110px)}
+.eat ul{list-style:none;padding:0;margin:34px 0 26px}
+.eat li{padding:13px 0;border-top:3px solid rgba(20,38,28,.24)}
+.eat li b{display:block;font:700 clamp(25px,2.2vw,36px)/1.1 var(--show)}
+
+/* ---------- 3. the room ---------- */
+.sit{position:relative;background:var(--wall);color:var(--icing);padding:clamp(70px,9vw,150px) var(--pad);display:grid;grid-template-columns:1.25fr 1fr .68fr;gap:clamp(26px,4vw,70px);align-items:end}
+.sit>div{align-self:center}
+.sit h2{font-size:clamp(42px,5.2vw,92px);margin-bottom:26px}
+.sit p+p{margin-top:1em}
+.sit img{border-radius:24px;box-shadow:0 26px 50px -18px rgba(50,12,0,.6);width:100%}
+.sit .big{aspect-ratio:4/5;object-fit:cover;object-position:50% 80%}
+.sit .over{aspect-ratio:3/4;object-fit:cover;object-position:50% 40%;margin-bottom:clamp(-190px,-12vw,-90px);z-index:2;position:relative;outline:10px solid var(--icing)}
+
+/* ---------- 4. around back: seven cafe tables seen from above ---------- */
+.visit{padding:clamp(80px,10vw,160px) var(--pad) clamp(70px,8vw,120px)}
+.visit h2{font-size:clamp(58px,11.6vw,214px);color:var(--wall);letter-spacing:-.045em;line-height:.86}
+.where{display:flex;flex-wrap:wrap;gap:18px 60px;align-items:center;margin:34px 0 54px}
+.where p{max-width:34ch}
+.where .btn{background:var(--wall);color:var(--icing);box-shadow:inset 0 -4px 0 var(--wall-deep)}
+.where a+a{margin-left:18px;font-weight:700}
+.now{font:700 clamp(25px,2.3vw,37px)/1.15 var(--show)}
+.week{list-style:none;padding:0;display:grid;grid-template-columns:repeat(7,1fr);gap:clamp(8px,1.2vw,22px)}
+.week li{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 36% 26%,#a7c0ac,var(--sage) 55%,#769480);box-shadow:0 .5em 0 #57705f,0 1.7em 1.6em -.6em rgba(60,30,10,.5);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#14261c;font-size:clamp(14px,1.18vw,20px);line-height:1.25;padding:9%}
+.week b{font:700 1.45em/1.1 var(--show)}
+.week li.today{background:radial-gradient(circle at 36% 26%,#ffb491,var(--plate) 55%,#d96f47);box-shadow:0 .5em 0 #a54c2b,0 1.7em 1.6em -.6em rgba(60,30,10,.5)}
+.week li.off{background:none;box-shadow:none;border:4px dashed #b4a386;color:var(--cinnamon)}
+footer{background:var(--cinnamon);color:#f2dfc6;padding:26px var(--pad);font-size:16px}
+
+@media (min-width:861px) and (max-height:760px){.hero h1{font-size:min(12vw,20vh)}.hero h1 small{margin-top:.1em}}
+@media (min-width:861px) and (max-width:1100px){.hero h1{font-size:min(9.6vw,20vh)}.hero h1 small{font-size:.34em}.week{grid-template-columns:repeat(4,1fr);max-width:820px}.week li{font-size:18px}.sit{grid-template-columns:1fr 1fr}.sit .over{display:none}}
+@media (max-width:860px){
+  .hero{height:auto;min-height:0;max-height:none}
+  .room{flex:none;height:var(--room,560px)}
+  .top{position:relative;right:auto;top:auto;justify-content:space-between;padding:13px var(--pad);background:var(--cinnamon);order:-1;font-size:17px}
+  .hero h1{top:14px;font-size:min(18.8vw,150px)}
+  .hero h1 small{font-size:.33em}
+  .desk{gap:10px 16px;padding:14px var(--pad) 18px}
+  .desk p{flex:1 1 0;font-size:24px;min-height:2.3em}
+  .btn{margin-right:auto;order:2}.plain{order:2}
+  .btn{font-size:18px;padding:15px 20px}
+  .count{align-self:flex-start;font-size:24px;line-height:1.15}.desk::after{content:'';flex:0 0 100%;order:1}
+  .eat{grid-template-columns:1fr}.eat>img{min-height:0;aspect-ratio:5/4}
+  .sit{grid-template-columns:1fr}.sit>div{align-self:auto}
+  .sit .over{width:62%;margin:-90px 0 -110px auto}
+  .visit{padding-top:150px}
+  .week{grid-template-columns:repeat(2,1fr);gap:26px 16px;max-width:520px}.week li{font-size:17px;padding:4%}
+}
+@media (max-width:350px){.top{font-size:15px}.desk p,.count{font-size:21px}.week li{font-size:15px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero" id="hero">
+  <div class="room" id="room"><canvas id="cv" data-game tabindex="0" role="img" aria-label="Two trays of fifteen cinnamon rolls. Press space to ice the next one."></canvas><h1>Sweetie's<small>Back Porch Cafe <i>Coffee, breakfast and lunch in Oley</i></small></h1><div class="touch" id="touch"></div></div>
+  <div class="top"><a href="#visit">Hours and address</a><a href="tel:+14844911031">(484) 491-1031</a></div>
+  <div class="desk"><p id="say" aria-live="polite">Hold over a roll and squeeze</p><span class="count" id="count">0 of 15</span><button class="btn" id="help" type="button">Ice the rest for me</button><a class="btn" id="go" href="#visit" hidden>See the hours</a><button class="plain" id="again" type="button" hidden>Fresh trays</button><button class="plain" id="mute" type="button"></button></div>
+</section>
+
+<section class="eat">
+  <img src="img/p3.jpg" width="1600" height="1200" alt="Bacon and melted cheese spilling out of a croissant on a wooden leaf plate" loading="lazy">
+  <div><h2>Off the chalkboard</h2>
+  <ul>
+    <li><b>Breakfast sandwich</b>Bacon, sausage, pork roll or turkey bacon, on a bagel or a croissant</li>
+    <li><b>Avocado toast</b>Tomato, balsamic, feta and everything sprinkle</li>
+    <li><b>Acai bowls</b>Half or full, with three toppings</li>
+    <li><b>Half grilled cheese</b>Basil pesto, tomato, Swiss and Cooper</li>
+    <li><b>More for lunch</b>BLT, pulled pork, chicken salad on a croissant, turkey honey harvest</li>
+    <li><b>Smoothies</b>Mango, strawberry, organic berry kale, chocolate berry espresso</li>
+  </ul>
+  <p>That's part of the chalkboard. It can change, so check it when you're in.</p></div>
+</section>
+
+<section class="sit">
+  <div><h2>Stay for the second cup</h2><p>Woven chairs, sage tables and one very orange wall. Reviewers give it 5.0 on Google, across 116 reviews.</p><p>They host bridal and baby showers here too, for about 20 guests. Call and ask about a date.</p></div>
+  <img class="big" src="img/p1.jpg" width="1204" height="1600" alt="Round sage green tables, woven chairs and a terracotta wall inside the cafe" loading="lazy">
+  <img class="over" src="img/p6.jpg" width="1200" height="1600" alt="Avocado toast with tomatoes, balsamic and feta on seeded bread" loading="lazy">
+</section>
+
+<section class="visit" id="visit">
+  <h2>Find us<br>around back</h2>
+  <div class="where"><p class="now" data-now></p><p>1064 Memorial Hwy, Oley, PA 19547. The cafe is at the back of the building, so keep going past the front.</p><p><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Sweetie%27s+Back+Porch+Cafe+1064+Memorial+Hwy+Oley+PA">Get directions</a><a href="tel:+14844911031">(484) 491-1031</a></p></div>
+  <ul class="week" data-hours></ul>
+</section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Sweetie's Back Porch Cafe site yet. Photos were posted on Google Maps. The trays and the plate are cut from them, and the icing on the trays is drawn.</p></footer>
+<script>window.HOURS=[null,[[6.5,15]],[[6.5,15]],[[6.5,15]],'Call for hours','Call for hours','From 7 AM. Call for closing time'] /* Sunday first */</script>
+<script src="hours.js"></script>
+<script src="play.js"></script>
+<script>
+/* Fifteen real rolls and a bag of icing. Each roll has a small grid of icing heights that slumps into the swirl and drips down the side. */
+(() => {
+const {spring, loop, sound, calm, clamp, lerp, rand, buzz} = Play, $ = id => document.getElementById(id), cv = $('cv'), touch = $('touch');
+const say = t => $('say').textContent = t;
+/* tops of the rolls in photo pixels: x, y, half width, half height. The first eight are on the left tray */
+const TOPS = [[325, 265, 118, 60], [700, 202, 100, 43], [492, 325, 102, 60], [745, 330, 122, 66], [240, 452, 136, 74], [556, 532, 146, 94], [860, 592, 178, 122], [240, 742, 180, 98], [1050, 140, 92, 38], [1245, 140, 92, 42], [1062, 235, 92, 52], [1375, 240, 106, 54], [1250, 325, 104, 56], [1190, 440, 122, 70], [1550, 360, 124, 62]];
+const N = 60, UP = 4, NEAR = [[1, 1], [N, 1], [N + 1, 1.414], [N - 1, 1.414]], trays = [{x: 0, y: 94, w: 1183, h: 696}, {x: 862, y: 65, w: 896, h: 571}];
+let g, W, H, scene, small, wide, count = 0, over = false, ended = false, queue = [], auto = null, clock = 0, tick = 0, world;
+
+/* ---- one roll of icing ---- */
+const weights = [...Array(UP)].map((_, i) => { const f = (i + .5) / UP - .5, s = Math.floor(f), t = f - s; return [s, (1 - t) ** 3 / 6, (3 * t ** 3 - 6 * t * t + 4) / 6, (-3 * t ** 3 + 3 * t * t + 3 * t + 1) / 6, t ** 3 / 6]; });
+class Roll {
+  constructor([x, y, rx, ry], i) {
+    Object.assign(this, {i, x, y, rx, ry, t: i < 8 ? 0 : 1, cell: rx * 2.7 / N}); this.x0 = x - rx * 1.35; this.y0 = y - ry * 1.3; this.M = Math.ceil((ry * 2.3 + rx * .75) / this.cell);
+    const n = N * this.M; this.h = new Float32Array(n); this.b = new Float32Array(n); this.block = new Uint8Array(n); this.top = []; this.cv = document.createElement('canvas'); this.cv.width = N * UP; this.cv.height = this.M * UP; this.pop = spring({stiff: 300, damp: 11}); this.live = this.vol = 0; this.full = false;
+    const r = [...Array(N)].map(() => Math.random()), lump = c => { const k = c / 5, a = Math.floor(k), f = k - a; return lerp(r[a % N], r[(a + 1) % N], f * f * (3 - 2 * f)); };
+    for (let j = 0; j < this.M; j++) for (let c = 0; c < N; c++) {
+      const q = j * N + c, X = this.x0 + (c + .5) * this.cell, Y = this.y0 + (j + .5) * this.cell, u = (X - x) / rx, v = (Y - y) / ry, d = Math.hypot(u, v);
+      if (d < 1) { this.b[q] = 5 - d ** 3 * 1.9; this.top.push(q); }
+      else if (v < 0) this.b[q] = 3.4 + (d - 1) * 34; // the back edge stands up
+      else { const down = (Y - y - ry * Math.sqrt(Math.max(0, 1 - u * u))) / this.cell; this.b[q] = 3.4 - Math.max(0, down) * (.16 + lump(c) * .5) - Math.max(0, Math.abs(u) - 1) * 9; if (down > rx * .62 / this.cell || Math.abs(u) > 1.16) this.block[q] = 1; }
+      TOPS.forEach(([a, b, e, f], o) => { if (o !== i && b > y && (o < 8) === (i < 8) && 1) { const k = Math.hypot((X - a) / (e * 1.16), (Y - b) / (f * 1.2)); if (k < 1) this.b[q] = Math.max(this.b[q], 0) + (1 - k) * 60; } }); // the roll in front is in the way
+      if (c === 0 || c === N - 1 || j === 0 || j === this.M - 1) this.block[q] = 1;
+    }
+    this.need = this.top.length;
+  }
+  hit(px, py) { return Math.hypot((px - this.x) / this.rx, (py - this.y) / this.ry) < 1.12; }
+  add(px, py, amount) {
+    if (this.vol > this.need * 2.5) return;
+    const c = (px - this.x0) / this.cell, j = (py - this.y0) / this.cell, R = 6.5, put = []; let s = 0;
+    for (let y = Math.max(1, Math.floor(j - R)); y < Math.min(this.M - 1, j + R); y++) for (let x = Math.max(1, Math.floor(c - R)); x < Math.min(N - 1, c + R); x++) { const d = Math.hypot(x - c, (y - j) * 1.5) / R, q = y * N + x; if (d < 1 && !this.block[q]) { const w = (1 - d * d) ** 2; put.push([q, w]); s += w; } }
+    if (!s) return; for (const [q, w] of put) this.h[q] += amount * w / s; this.vol += amount; this.live = 1.6; this.age = 0;
+  }
+  flow() {
+    const {h, b, block, M} = this; let moved = 0;
+    for (let k = 0; k < 2; k++) for (let j = 1; j < M - 1; j++) for (let c = 1; c < N - 1; c++) {
+      const q = j * N + c; if (block[q]) continue;
+      for (const [o, far] of NEAR) { const p = q + o; if (block[p]) continue; const d = b[q] + h[q] - b[p] - h[p], from = d > 0 ? q : p, e = Math.abs(d) / far - .17; if (h[from] < .06 || e <= 0) continue; const f = Math.min(h[from] * .12, e * .1) / far * Math.min(1, h[from] * .55); h[from] -= f; h[d > 0 ? p : q] += f; moved += f; }
+    }
+    return moved;
+  }
+  covered() { let n = 0; for (const q of this.top) if (this.h[q] > .35) n++; return n / this.need; }
+  /* light the icing: smooth the grid, scale it up, then shade by slope */
+  paint() {
+    const {M, h, lum} = this, w = N * UP, m = M * UP, tmp = this.a || (this.a = new Float32Array(w * M)), Z = this.z || (this.z = new Float32Array(w * m)), at = (j, c) => Math.min(4.2, h[j * N + clamp(c, 0, N - 1)]);
+    for (let j = 0; j < M; j++) for (let x = 0; x < w; x++) { const k = weights[x % UP], s = ((x / UP) | 0) + k[0]; tmp[j * w + x] = at(j, s - 1) * k[1] + at(j, s) * k[2] + at(j, s + 1) * k[3] + at(j, s + 2) * k[4]; }
+    for (let y = 0; y < m; y++) { const k = weights[y % UP], s = ((y / UP) | 0) + k[0], r = i => clamp(i, 0, M - 1) * w, a = r(s - 1), b = r(s), d = r(s + 1), e = r(s + 2); for (let x = 0; x < w; x++) Z[y * w + x] = Math.sqrt(Math.max(0, tmp[a + x] * k[1] + tmp[b + x] * k[2] + tmp[d + x] * k[3] + tmp[e + x] * k[4] - .12)) * 7.5; }
+    const x2 = this.cv.getContext('2d'), im = this.im || (this.im = x2.createImageData(w, m)), D = im.data;
+    for (let y = 2; y < m - 2; y++) for (let x = 2; x < w - 2; x++) {
+      const i = y * w + x, z = Z[i], o = i * 4;
+      if (z < .9) { const s = y > 6 && x > 4 ? Z[i - 5 * w - 3] : 0; D[o] = 60; D[o + 1] = 24; D[o + 2] = 6; D[o + 3] = s > 2 ? Math.min(105, s * 13) : 0; continue; } // its shadow on the bun
+      let dx = (Z[i + 2] - Z[i - 2]) * .25, dy = (Z[i + 2 * w] - Z[i - 2 * w]) * .25; if (lum) { dx += (lum[i + 2] - lum[i - 2]) * .8; dy += (lum[i + 2 * w] - lum[i - 2 * w]) * .8; }
+      const l = 1 / Math.sqrt(dx * dx + dy * dy + .42), nx = -dx * l, ny = -dy * l, nz = .65 * l, lit = clamp(nx * -.42 + ny * -.62 + nz * .66, 0, 1), sp = Math.max(0, nx * -.24 + ny * -.4 + nz * .884) ** 46, rim = clamp(z / 6, 0, 1), sh = .5 + lit * .56;
+      const k = clamp(sh * 1.06 - .06, 0, 1); D[o] = 212 + 43 * k + sp * 60; D[o + 1] = 180 + 69 * k + rim * 2 + sp * 70; D[o + 2] = 130 + 101 * k + rim * 4 + sp * 90; D[o + 3] = clamp((z - .9) * 150, 0, 255);
+    }
+    x2.putImageData(im, 0, 0);
+  }
+  clear() { this.h.fill(0); this.vol = this.live = this.more = 0; this.full = false; this.cv.getContext('2d').clearRect(0, 0, this.cv.width, this.cv.height); }
+}
+const rolls = TOPS.map((t, i) => new Roll(t, i)), order = [...rolls].sort((a, b) => b.t - a.t || a.y - b.y);
+const load = n => { const i = new Image(); i.onload = () => { ground(); scene = null; world && world.wake(); }; i.src = `img/${n}.webp`; return i; };
+const LEFT = load('left'), RIGHT = load('right'), PLATE = load('plate');
+const bag = {x: 0, y: 0, on: false, seen: false, pour: null, squeeze: spring({stiff: 240, damp: 15}), lean: spring({stiff: 130, damp: 13})}, plate = spring({x: 1, stiff: 70, damp: 13}), squish = sound.rub(300, 1.3);
+
+/* the photo's own light and dark tells the icing where the swirl is */
+function ground() {
+  if (ground.done || !LEFT.naturalWidth || !RIGHT.naturalWidth) return; ground.done = true;
+  try { for (const r of rolls) {
+    const c = document.createElement('canvas'), t = trays[r.t], w = N * UP, L = new Float32Array(N * r.M); c.width = N; c.height = r.M; const x = c.getContext('2d', {willReadFrequently: true}); x.filter = 'blur(.8px)'; x.drawImage(r.t ? RIGHT : LEFT, (t.x - r.x0) / r.cell, (t.y - r.y0) / r.cell, t.w / r.cell, t.h / r.cell);
+    const d = x.getImageData(0, 0, N, r.M).data; let m = 0; for (let i = 0; i < L.length; i++) { L[i] = (d[i * 4] + d[i * 4 + 1] * 1.6) / 663; m += L[i]; } m /= L.length; for (let i = 0; i < L.length; i++) r.b[i] += clamp((L[i] - m) * 7, -1.8, 1.2);
+    r.lum = new Float32Array(w * r.M * UP); for (let y = 0; y < r.M * UP; y++) for (let X = 0; X < w; X++) { const fx = clamp((X + .5) / UP - .5, 0, N - 1.01), fy = clamp((y + .5) / UP - .5, 0, r.M - 1.01), a = fx | 0, b = fy | 0, q = b * N + a; r.lum[y * w + X] = (lerp(lerp(L[q], L[q + 1], fx - a), lerp(L[q + N], L[q + N + 1], fx - a), fy - b) - m) * 7; }
+  } } catch { /* opened from disk: flat icing is fine */ }
+}
+
+/* ---- the picture ---- */
+const at = t => !small ? wide : t ? {s: W * .9 / 938, x: W - 1790 * W * .9 / 938, y: small.right} : {s: W / 1170, x: 0, y: small.left};
+function build() {
+  const d = Math.min(2, devicePixelRatio || 1); scene = document.createElement('canvas'); scene.width = W * d; scene.height = H * d; const c = scene.getContext('2d'); c.scale(d, d);
+  let l = c.createRadialGradient(W * .3, H * .05, 10, W * .4, H * .2, W * .9); l.addColorStop(0, '#d27a55'); l.addColorStop(.5, '#bd6040'); l.addColorStop(1, '#94452a'); c.fillStyle = l; c.fillRect(0, 0, W, H);
+  const ty = small ? small.right + 40 : wide.y + 190 * wide.s, bow = W * .05, top = o => { c.beginPath(); c.moveTo(-60, ty + bow + o); c.quadraticCurveTo(W * .5, ty - bow + o, W + 60, ty + bow + o); c.lineTo(W + 60, H + 60); c.lineTo(-60, H + 60); c.fill(); };
+  c.save(); c.shadowColor = 'rgba(50,14,2,.55)'; c.shadowBlur = 40; c.shadowOffsetY = -6; c.fillStyle = '#5f7a68'; top(12); c.restore(); l = c.createLinearGradient(0, ty, W * .3, H); l.addColorStop(0, '#a9c2ae'); l.addColorStop(.45, '#8ba792'); l.addColorStop(1, '#6d8a77'); c.fillStyle = l; top(0);
+  for (const t of [1, 0]) { const p = at(t), b = trays[t]; c.save(); c.shadowColor = 'rgba(22,30,18,.6)'; c.shadowBlur = 26 * d; c.shadowOffsetX = 8 * d; c.shadowOffsetY = 14 * d; c.drawImage(t ? RIGHT : LEFT, p.x + b.x * p.s, p.y + b.y * p.s, b.w * p.s, b.h * p.s); c.restore(); }
+}
+function draw() {
+  if (!g || !LEFT.naturalWidth || !RIGHT.naturalWidth) return; if (!scene) build(); g.drawImage(scene, 0, 0, W, H);
+  for (const r of order) { if (!r.vol) continue; const p = at(r.t), cx = p.x + r.x * p.s, cy = p.y + (r.y + r.ry) * p.s; g.save(); g.translate(cx, cy); g.scale(1 + r.pop.x * .03, 1 + r.pop.x * .05); g.drawImage(r.cv, p.x + r.x0 * p.s - cx, p.y + r.y0 * p.s - cy, N * r.cell * p.s, r.M * r.cell * p.s); g.restore(); }
+  if (!count && !bag.seen) { const r = rolls[5], p = at(0), k = calm ? .5 : clock * .7 % 1, e = p.s * (.5 + k * .55); g.strokeStyle = `rgba(255,248,232,${1 - k * .9})`; g.lineWidth = 5; g.beginPath(); g.ellipse(p.x + r.x * p.s, p.y + r.y * p.s, r.rx * e, r.ry * e, 0, 0, 7); g.stroke(); }
+  if (plate.x < .995 && PLATE.naturalWidth) { const w = small ? W * .46 : Math.min(W * .3, H * .56), h = w * PLATE.naturalHeight / PLATE.naturalWidth; g.save(); g.translate(W - w + plate.x * w * 1.2, H - h + Math.max(0, plate.x) * 40); g.shadowColor = 'rgba(22,30,18,.6)'; g.shadowBlur = 40; g.shadowOffsetX = -10; g.shadowOffsetY = 8; g.drawImage(PLATE, 0, 0, w * 1.05, h * 1.05); g.restore(); }
+  if (!ended) pipe();
+}
+/* cloth bag, steel tip and a rope of icing down to the roll */
+function pipe() {
+  const u = small ? Math.min(1, W / 400) : clamp(wide.s * 1.3, .7, 1.4), q = bag.squeeze.x; if (!bag.seen) { const r = rolls[5], p = at(0); bag.x = p.x + r.x * p.s; bag.y = p.y + r.y * p.s - 26 * u; }
+  const x = bag.x, y = bag.y - 34 * u; let l;
+  if (q > .15 && bag.pour) { g.lineCap = 'round'; for (const [c, k, o] of [['#cdb489', 1.15, 1], ['#fff6e3', 1, 0], ['#ffffff', .3, -2]]) { g.strokeStyle = c; g.lineWidth = 9 * u * Math.min(1, q) * k; g.beginPath(); g.moveTo(x + o, y); g.quadraticCurveTo(x + Math.sin(clock * 9) * 4 + o, bag.y - 14 * u, bag.x + Math.sin(clock * 7) * 3 + o, bag.y); g.stroke(); } }
+  g.save(); g.translate(x, y); g.rotate(.42 + clamp(bag.lean.x, -.35, .35)); g.scale(u, u); g.shadowColor = 'rgba(40,14,2,.45)'; g.shadowBlur = 18; g.shadowOffsetX = -10; g.shadowOffsetY = 20;
+  const f = 44 + q * 7, t = -168 + q * 14; l = g.createLinearGradient(-f, 0, f, 0); l.addColorStop(0, '#cbbfa8'); l.addColorStop(.3, '#fffaf0'); l.addColorStop(.62, '#f2e7d2'); l.addColorStop(1, '#ad9d80'); g.fillStyle = l;
+  g.beginPath(); g.moveTo(-9, -24); g.bezierCurveTo(-20, -60, -f - 8, -90, -f, t + 26); g.quadraticCurveTo(-f * .7, t + 2, -13, t - 6); g.lineTo(13, t - 6); g.quadraticCurveTo(f * .7, t + 2, f, t + 26); g.bezierCurveTo(f + 8, -90, 20, -60, 9, -24); g.closePath(); g.fill(); g.shadowColor = 'transparent';
+  g.beginPath(); g.moveTo(-13, t - 4); g.bezierCurveTo(-8, t - 20, -34, t - 40, -26, t - 58); g.quadraticCurveTo(0, t - 44, 24, t - 60); g.bezierCurveTo(34, t - 38, 9, t - 20, 13, t - 4); g.fill();
+  g.strokeStyle = 'rgba(120,95,60,.5)'; g.lineWidth = 2; for (const [m, e] of [[-10, -30], [2, 4], [12, 30]]) { g.beginPath(); g.moveTo(m * .6, t - 2); g.quadraticCurveTo(e * .8, t + 34, e, t + 62 + q * 12); g.stroke(); }
+  g.fillStyle = '#c8714f'; g.beginPath(); g.ellipse(0, t - 5, 15, 6, 0, 0, 7); g.fill();
+  l = g.createLinearGradient(-11, 0, 11, 0); l.addColorStop(0, '#6f757a'); l.addColorStop(.35, '#f4f7f8'); l.addColorStop(.6, '#a7aeb2'); l.addColorStop(1, '#565c60'); g.fillStyle = l; g.beginPath(); g.moveTo(-11, -30); g.lineTo(11, -30); g.lineTo(5, 0); g.lineTo(3, -4); g.lineTo(0, 0); g.lineTo(-3, -4); g.lineTo(-5, 0); g.fill(); g.restore();
+}
+
+/* ---- playing ---- */
+const under = (sx, sy) => { for (const t of [0, 1]) { const p = at(t), px = (sx - p.x) / p.s, py = (sy - p.y) / p.s, r = rolls.filter(r => r.t === t && r.hit(px, py)).sort((a, b) => b.y - a.y)[0]; if (r) return {r, px, py}; } };
+const LINES = ['There\'s one', 'Right into the swirl', 'Over the side is allowed', 'Next', 'Keep going', 'That one\'s generous', 'Halfway there', 'Past halfway', 'Swirl looks good', 'Ten', 'Eleven', 'Three to go', 'Two to go', 'Last one'];
+function finish(r) { r.full = true; r.more = Math.max(0, r.need * 1.15 - r.vol); count++; r.pop.kick(7); sound.pop(.7 + count * .05); buzz(10); $('count').textContent = `${count} of 15`; if (count === 15) { over = true; bag.on = false; $('help').hidden = true; setTimeout(end, calm ? 0 : 900); } else if (!queue.length) say(LINES[count - 1]); }
+function end() { if (!over || ended) return; ended = true; plate.to = 0; if (calm) plate.snap(0); touch.classList.add('done'); say('That\'s fifteen. The real ones are around back'); sound.win(); const had = [document.body, cv].includes(document.activeElement); $('go').hidden = $('again').hidden = false; if (had) $('go').focus({preventScroll: true}); world.wake(); }
+const next = () => { let r; while ((r = queue.shift()) && r.full); if (r) auto = {r, t: 0}; };
+function step(dt) {
+  clock += dt; tick += dt; let live = bag.squeeze.step(dt); live = bag.lean.step(dt) || live; live = plate.step(dt) || live; bag.squeeze.to = bag.on || auto ? 1 : 0; bag.pour = null;
+  if (auto) { // a quick spiral from the outside in
+    live = bag.seen = true; auto.t += dt; const {r, t} = auto, p = at(r.t), a = t * 11, k = clamp(.62 - t * .55, 0, .62), X = r.x + Math.cos(a) * r.rx * k, Y = r.y + Math.sin(a) * r.ry * k, sx = p.x + X * p.s, sy = p.y + Y * p.s, e = 1 - Math.exp(-dt * 26);
+    bag.lean.to = clamp((sx - bag.x) / 300, -.3, .3); bag.x += (sx - bag.x) * e; bag.y += (sy - bag.y) * e; if (t > .13) { bag.pour = r; r.add(X, Y, r.need * 1.7 * dt); }
+    if (t > .78) { if (!r.full) finish(r); auto = null; bag.lean.to = 0; next(); }
+  } else if (bag.on) { live = true; const u = under(bag.x, bag.y); if (u) { bag.pour = u.r; u.r.add(u.px, u.py, u.r.need * 2.7 * dt); } }
+  squish.set(bag.pour ? .5 : 0, .8 + bag.squeeze.x * .4 + Math.sin(clock * 13) * .12);
+  if (tick > 1 / 45) { tick = 0; for (const r of rolls) if (r.live > 0) { if (r.more > 0) { const m = Math.min(r.more, r.need * .05); r.more -= m; const a = clock * 9; r.add(r.x + Math.cos(a) * r.rx * .3, r.y + Math.sin(a) * r.ry * .3, m); } if (r.flow() > .5 && (r.age += 1 / 45) < 3.5) r.live = Math.max(r.live, .3); r.live -= 1 / 45; r.redo = true; if (!r.full && r.vol > r.need * .5 && r.covered() > .45) finish(r); } }
+  for (const r of rolls) live = r.pop.step(dt) || r.live > 0 || live;
+  return live || (!count && !bag.seen && !calm && clock < 9);
+}
+world = loop(cv, step, () => { for (const r of rolls) if (r.redo) { r.redo = false; r.paint(); } draw(); });
+const pos = e => { const b = cv.getBoundingClientRect(); return [e.clientX - b.left, e.clientY - b.top]; };
+touch.addEventListener('pointerdown', e => { if (over || e.button > 0) return; e.preventDefault(); cv.classList.add('hand'); cv.focus({preventScroll: true}); touch.setPointerCapture(e.pointerId); sound.unlock(); queue = []; auto = null; [bag.x, bag.y] = pos(e); bag.seen = bag.on = true; if (!count) say('Keep squeezing'); world.wake(); });
+touch.addEventListener('pointermove', e => { if (over || auto || (!bag.on && e.pointerType !== 'mouse')) return; const [x, y] = pos(e); bag.lean.v += clamp((x - bag.x) * .05, -1.5, 1.5); bag.x = x; bag.y = y; bag.seen = true; world.wake(); });
+for (const n of ['pointerup', 'pointercancel']) touch.addEventListener(n, () => { if (!bag.on) return; bag.on = false; if (!count) say('Hold it a bit longer'); world.wake(); });
+$('help').onclick = () => { if (over || queue.length) return; sound.unlock(); if (cv.getBoundingClientRect().top < -120) $('hero').scrollIntoView({behavior: calm ? 'instant' : 'smooth', block: 'start'}); bag.on = false; queue = rolls.filter(r => !r.full && !(auto && auto.r === r)).sort((a, b) => a.t - b.t || a.y - b.y); say('Down the trays we go'); if (!auto) next(); world.wake(); };
+sound.muteButton($('mute'));
+cv.addEventListener('blur', () => cv.classList.remove('hand'));
+cv.addEventListener('keydown', e => { cv.classList.remove('hand'); if (e.key !== ' ' && e.key !== 'Enter') return; e.preventDefault(); if (ended) return $('again').click(); if (over || auto) return; sound.unlock(); queue = rolls.filter(r => !r.full).slice(0, 1); next(); world.wake(); });
+$('again').onclick = () => { rolls.forEach(r => r.clear()); count = 0; over = ended = false; queue = []; auto = null; plate.to = 1; if (calm) plate.snap(1); touch.classList.remove('done'); $('count').textContent = '0 of 15'; $('go').hidden = $('again').hidden = true; $('help').hidden = false; $('help').focus({preventScroll: true}); say('Fifteen more to do'); world.wake(); };
+const fit = () => { const w = $('room').clientWidth; if (innerWidth >= 600) return $('room').style.setProperty('--room', Math.round(w * .64 + 90) + 'px'); $('room').style.setProperty('--room', Math.round(Math.min(w, 640) * .37 + w * .275 + w * 790 / 1170) + 'px'); };
+addEventListener('resize', fit); fit();
+Play.canvas(cv, (c, w, h) => {
+  g = c; W = w; H = h; scene = small = null;
+  if (innerWidth < 600) { const left = h - 790 * w / 1170; small = {left, right: left - w * .275}; touch.style.top = small.right + w * .09 + 'px'; }
+  else { const s = Math.min(w / 1800, h * .82 / 790); wide = {s, x: 0, y: h - 790 * s}; touch.style.top = wide.y + 70 * s + 'px'; }
+  draw(); world.wake();
+});
+})();
+</script>
+</body>
+</html>
