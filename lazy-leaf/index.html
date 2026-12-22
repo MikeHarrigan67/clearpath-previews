@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lazy Leaf Pottery, Kutztown PA: dishes pressed from real leaves</title>
+<meta name="description" content="Lazy Leaf Pottery is a women-owned home studio at 122 Grim Rd, Kutztown, PA. Leaf dishes, bowls, mugs, goblets, planters and teapots. By appointment, (610) 428-1908.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+:root{--aub:#3b1f45;--deep:#27122f;--org:#f26a1b;--yel:#ffc22e;--cel:#8fc79a;--clay:#b9a596;--kiln:#f1efec;--ease:cubic-bezier(.23,1,.32,1);--osb:none;--slab:none;--pad:clamp(20px,5vw,84px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 18px/1.55 "Nunito Sans",system-ui,sans-serif;color:var(--aub);background:var(--aub);overflow-x:hidden}
+h1,h2,h3{font-family:"Bagel Fat One","Nunito Sans",sans-serif;font-weight:400;text-wrap:balance}
+h2{font-size:clamp(42px,6.2vw,96px);line-height:.96;letter-spacing:-.012em}
+p{max-width:34em;text-wrap:pretty}img{display:block;width:100%;height:auto}a{color:inherit}
+:focus-visible{outline:3px solid var(--aub);outline-offset:3px}
+.dark :focus-visible,.dark:focus-visible{outline-color:var(--yel)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border:0;border-radius:26px 22px 28px 21px;font:700 18px/1.1 "Nunito Sans",sans-serif;color:var(--aub);background:var(--org);text-decoration:none;cursor:pointer;white-space:nowrap;touch-action:manipulation;transition:transform .16s var(--ease),background-color .16s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn.ink{background:var(--aub);color:var(--kiln)}
+.txtb{min-height:52px;padding:0 10px;border:0;background:none;font:700 17px/1.1 "Nunito Sans",sans-serif;color:inherit;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px;cursor:pointer;white-space:nowrap;touch-action:manipulation}
+@media(hover:hover) and (pointer:fine){.btn:hover{background:#ff8238}.btn.ink:hover{background:#55305f}.txtb:hover,.lnk:hover{text-decoration-thickness:4px}}
+
+/* first screen: one slab of clay */
+.slab{position:relative;height:100svh;min-height:640px;max-height:1100px;background:var(--aub);overflow:hidden}
+#cv{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;outline-offset:-8px;cursor:grab}#cv.is-held{cursor:grabbing}
+.lock{position:absolute;left:clamp(56px,5.4vw,96px);top:clamp(26px,4.2vh,50px);width:min(36vw,56vh,540px);pointer-events:none}
+h1{color:transparent;line-height:.86;user-select:none}h1 span{display:block;white-space:nowrap;width:max-content;font-size:16vw}
+.nogl h1{color:var(--aub)}.nogl .slab{background:var(--clay)}.nogl #cv{display:none}
+.lede{margin-top:clamp(18px,3.8vh,40px);font-size:clamp(18px,1.4vw,21px);line-height:1.45;max-width:23em}
+.lock .btn{margin-top:clamp(14px,2.4vh,26px);pointer-events:auto}
+.play{position:absolute;right:clamp(40px,4.6vw,84px);bottom:clamp(38px,5vh,58px);width:min(47vw,680px);display:flex;flex-direction:column;align-items:center;text-align:center;pointer-events:none}
+.play button,.play a{pointer-events:auto}
+#say{font-weight:700;font-size:clamp(18px,1.45vw,21px);line-height:1.35;min-height:2.7em;display:flex;align-items:flex-end;justify-content:center;max-width:32em;text-wrap:balance}
+#say a{margin-left:.3em}
+.row{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:10px}
+.glz{display:flex;gap:6px;border:0;padding:0}.glz[hidden]{display:none}
+.glz button{width:52px;height:52px;border-radius:50% 46% 52% 48%;border:5px solid #efe7df;cursor:pointer;touch-action:manipulation;box-shadow:0 2px 0 #7f6b60,0 5px 9px rgba(40,20,30,.35);transition:transform .16s var(--ease);background:radial-gradient(circle at 34% 28%,#fff 0 6%,transparent 13%),var(--g)}
+.glz button:active{transform:scale(.94)}.glz button[aria-checked=true]{outline:4px solid var(--aub);outline-offset:2px}
+.hint{position:absolute;left:0;top:0;width:96px;height:48px;pointer-events:none;color:#fff;opacity:0;transition:opacity .25s var(--ease)}
+.hint svg{display:block;width:100%;filter:drop-shadow(0 2px 1px rgba(30,30,10,.7));animation:nudge 1.5s var(--ease) 6}.hint.on{opacity:1}
+@keyframes nudge{0%,100%{transform:translateX(-7px)}50%{transform:translateX(12px)}}
+
+/* the real dishes */
+.real{background:var(--yel);display:grid;grid-template-columns:minmax(0,55fr) minmax(0,45fr);position:relative}
+.real .a{overflow:hidden;height:min(66vw,980px)}.real .a img{height:100%;object-fit:cover;object-position:50% 18%}
+.real .t{padding:clamp(48px,7vw,120px) var(--pad) 0 clamp(28px,4.5vw,76px)}
+.real h2{font-size:clamp(46px,6.6vw,108px)}
+.real .t p{margin-top:26px;font-size:clamp(18px,1.4vw,21px)}
+.real .b{position:absolute;right:var(--pad);bottom:-90px;width:min(41vw,600px);transform:rotate(-2deg);box-shadow:0 2px 3px rgba(39,18,47,.4),0 24px 40px -14px rgba(39,18,47,.6)}
+figcaption{font-size:16px;line-height:1.4}
+
+/* glaze test tiles on the purple wall */
+.wall{background:var(--aub) var(--osb);background-size:512px;color:var(--kiln);padding:clamp(170px,17vw,240px) 0 clamp(80px,9vw,140px)}
+.wall .head{display:grid;grid-template-columns:7fr 5fr;gap:24px 6vw;align-items:end;padding:0 var(--pad)}
+.wall h2{color:var(--yel)}
+.tiles{list-style:none;padding:0;margin:clamp(50px,6vw,84px) auto 0;display:flex;justify-content:space-between;gap:clamp(12px,1.7vw,28px);padding:0 var(--pad)}
+.tiles li{flex:1 1 0;min-width:0}.tiles li:nth-child(2){margin-top:44px}.tiles li:nth-child(3){margin-top:12px}.tiles li:nth-child(4){margin-top:62px}.tiles li:nth-child(5){margin-top:22px}.tiles li:nth-child(6){margin-top:50px}
+.tile{position:relative;display:block;width:100%;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;touch-action:pan-y;transform-origin:50% 22px}
+.tile i{display:block;position:relative;aspect-ratio:.742;border-radius:15px 13px 10px 12px;overflow:hidden;background:var(--clay);box-shadow:inset 0 0 0 1px rgba(255,255,255,.35),0 5px 0 -1px #cbb9ab,0 7px 0 -1px #8d7768,0 20px 22px -4px rgba(12,3,18,.75)}
+.tile img{height:100%;object-fit:cover}
+.tile i:before{content:"";position:absolute;z-index:1;left:50%;top:12px;width:19px;height:19px;margin-left:-9.5px;border-radius:50%;background:radial-gradient(circle at 50% 34%,#d9d6d2 0 3px,#6d6870 4px,#1d0d24 5.5px);box-shadow:0 0 0 4px #cbb9ab,0 1px 0 5px rgba(255,255,255,.4)}
+.tile span{display:block;padding:18px 2px 0;font-weight:700;font-size:17px;line-height:1.25}
+.said{margin-top:clamp(48px,5vw,72px);padding:0 var(--pad);display:flex;gap:18px 40px;align-items:baseline;flex-wrap:wrap}
+.said b{font:400 clamp(30px,3.3vw,48px)/1.1 "Bagel Fat One",sans-serif;color:var(--kiln)}.said p{max-width:44em}
+
+/* teapot and planter */
+.shelf{background:var(--cel);padding:clamp(72px,9vw,140px) 0 0;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:start}
+.shelf .tea{grid-column:1/7;grid-row:1/3}
+.shelf .t{grid-column:7/13;padding:0 var(--pad) clamp(40px,5vw,80px) clamp(28px,4.5vw,76px)}
+.shelf .t p{margin-top:22px}
+.shelf .pot{grid-column:8/13;grid-row:2;margin-bottom:-70px;z-index:1;position:relative}
+.shelf figcaption{padding:14px 20px 0 var(--pad)}.shelf .pot figcaption{position:absolute;right:100%;bottom:86px;width:11em;text-align:right;padding:0 20px 0 0}
+
+/* the kiln */
+.kiln{background-color:var(--kiln);padding:clamp(130px,14vw,210px) var(--pad) clamp(80px,9vw,140px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px 6vw;align-items:center;position:relative}
+.kiln:before{content:"";position:absolute;inset:0 0 0 50%;background:var(--brick) 0 0}
+.kiln .t,.kiln .p{position:relative}
+.kiln p{margin-top:22px}
+.kiln .p{clip-path:polygon(26% 0,74% 0,100% 26%,100% 74%,74% 100%,26% 100%,0 74%,0 26%);aspect-ratio:1;max-width:640px;justify-self:end;width:100%}
+.kiln .p img{height:100%;object-fit:cover;object-position:44% 50%}
+
+/* studio */
+.home{background:var(--org);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
+.home .t{padding:clamp(56px,7vw,110px) clamp(28px,4.5vw,76px) clamp(56px,7vw,110px) var(--pad);align-self:center}
+.home p{margin-top:22px;font-size:20px}
+.home img{height:100%;object-fit:cover;min-height:420px;max-height:720px}
+
+/* the foot of a pot, where the potter signs */
+.foot{background:var(--deep) var(--osb);background-size:512px;padding:clamp(56px,7vw,110px) 20px clamp(64px,7vw,110px);display:grid;place-items:center}
+.plate{position:relative;width:min(840px,100%);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 50% 50%,transparent 0 63.4%,rgba(20,4,20,.55) 66%,transparent 70%),radial-gradient(circle at 32% 20%,rgba(255,255,255,.5),transparent 17%),radial-gradient(circle at 74% 84%,rgba(255,170,110,.34),transparent 24%),radial-gradient(circle at 50% 50%,#6d1d2f 0 60%,#7d2536 80%,#4d1223 92%,#a08b7b 98%);box-shadow:0 3px 5px rgba(0,0,0,.5),0 40px 60px -10px rgba(8,0,12,.85)}
+.ring{position:absolute;inset:16.5%;border-radius:50%;background:var(--clay) var(--mud);box-shadow:0 0 0 1px #6f5a4e,0 5px 9px rgba(20,4,10,.6),inset 0 0 0 calc(.022*min(840px,100vw)) #cdbbad,inset 0 0 0 calc(.0235*min(840px,100vw)) #8b7565,inset 7px 10px 22px 14px rgba(60,35,30,.42)}
+.plate svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.sign{position:relative;width:56%;text-align:center}
+.sign h2{font-size:clamp(34px,4.6vw,58px);text-shadow:0 1.5px 0 rgba(255,255,255,.38)}
+.sign p{margin:10px auto 0}.sign address{font-style:normal;margin-top:14px;font-size:20px;line-height:1.4;font-weight:700}
+.sign .go{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+.lnk{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:19px;text-underline-offset:5px;text-decoration-thickness:2px}
+footer{background:var(--deep);color:#d9cddd;padding:26px var(--pad) 34px;font-size:16px}footer p{max-width:none}
+
+@media(max-width:820px){
+ .slab{min-height:760px;max-height:940px}
+ .lock{left:26px;right:26px;width:auto;top:26px;bottom:24px;display:flex;flex-direction:column}
+ h1{line-height:.9}h1 .j{display:inline}h1 span{font-size:80px}
+ .lede{margin-top:auto;font-size:17px;line-height:1.38;max-width:none}.lock .btn{margin-top:12px;width:100%}
+ .play{left:14px;right:14px;width:auto;bottom:174px}
+ #say{font-size:17.5px;min-height:2.7em}.row{gap:6px;margin-top:8px}.row .btn{padding:0 18px;font-size:17px}.glz{gap:3px}.glz button{width:44px;height:44px}.glz:not([hidden])~.btn{padding:0 11px;font-size:16px}.glz:not([hidden])~.txtb{padding:0 4px;font-size:16px}
+ .real{display:block;padding-bottom:0}.real .a{height:112vw}.real .t{padding:44px 22px 34px}.real .b{position:relative;right:auto;bottom:-50px;width:calc(100% - 44px);margin:-10px 22px 0}
+ .wall{padding-top:120px}.wall .head{grid-template-columns:1fr}
+ .tiles{flex-wrap:wrap;gap:26px 14px}.tiles li,.tiles li:nth-child(n){flex:0 0 calc(50% - 7px);margin-top:0}.tiles li:nth-child(even){margin-top:34px;margin-bottom:-34px}.said{margin-top:84px}
+ .shelf{display:block}.shelf .t{padding:0 22px 36px}.shelf .pot{margin:40px 0 -50px 22px}.shelf .pot figcaption{position:static;width:auto;text-align:left;padding:0 22px 14px 0}.shelf figcaption{padding-left:22px}.shelf .pot{display:flex;flex-direction:column-reverse}
+ .kiln{grid-template-columns:1fr;padding:120px 22px 72px}.kiln:before{inset:auto 0 0;height:75vw}
+ .home{grid-template-columns:1fr}.home .t{padding:56px 22px}.home img{min-height:0}
+ .foot{padding:56px 0;overflow:hidden}.plate{width:158vw;margin:0 -29vw}.ring{inset:15%}.ring{box-shadow:0 0 0 1px #6f5a4e,0 5px 9px rgba(20,4,10,.6),inset 0 0 0 12px #cdbbad,inset 0 0 0 13px #8b7565,inset 5px 8px 18px 10px rgba(60,35,30,.4)}.sign{width:78vw}.sign .btn{padding:0 20px}.sign h2{font-size:clamp(34px,9.6vw,42px)}
+}
+@media(max-width:380px){.lede{font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hint svg{animation:none}}
+.wall .head p{text-wrap:balance}@media(max-width:820px){.shelf .tea{margin-bottom:44px}.shelf .pot{margin-top:28px}}
+</style>
+</head>
+<body>
+<div class="m-progress" aria-hidden="true" style="background:var(--org)"></div>
+<main>
+<section class="slab" id="top" aria-label="Lazy Leaf Pottery">
+  <canvas id="cv" data-game tabindex="0" role="application" aria-label="A leaf on wet clay under a rolling pin. Left and right arrows roll the pin. Space peels the leaf, then pours the glaze. Keys 1, 2 and 3 choose a glaze."></canvas>
+  <div class="hint" id="hint" aria-hidden="true"><svg viewBox="0 0 96 48" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 28C28 20 52 20 84 26M68 11c6 6 11 10 16 15-7 3-13 7-18 13"/></svg></div>
+  <div class="lock">
+    <h1 aria-label="Lazy Leaf Pottery"><span data-t="Lazy">Lazy</span><span data-t="Leaf">Leaf</span><span data-t="Pottery">Pottery</span></h1>
+    <p class="lede">Dishes pressed from real leaves, plus bowls, mugs and teapots, from a home studio in Kutztown, Pennsylvania.</p>
+    <a class="btn ink" href="tel:+16104281908">Call (610) 428-1908</a>
+  </div>
+  <div class="play">
+    <p id="say" aria-live="polite">Roll the pin back and forth until the leaf sinks into the clay.</p>
+    <div class="row">
+      <div class="glz" id="glz" role="radiogroup" aria-label="Glaze color" hidden>
+        <button role="radio" aria-checked="true" aria-label="Maple orange" style="--g:radial-gradient(circle,#d8430f 20%,#f26a1b 45%,#ffc22e 75%)"></button>
+        <button role="radio" aria-checked="false" aria-label="Leaf green" style="--g:radial-gradient(circle,#6f9a35 20%,#8fcf6a 70%)"></button>
+        <button role="radio" aria-checked="false" aria-label="Plum" style="--g:radial-gradient(circle,#4a1230 30%,#7a2347 60%,#8fa6bd 76%)"></button>
+      </div>
+      <button class="btn" id="help">Roll it for me</button>
+      <button class="txtb" id="mute"></button>
+    </div>
+  </div>
+</section>
+
+<section class="real" id="dishes">
+  <div class="a" data-m="reveal"><img src="img/p0.jpg" width="1200" height="1600" alt="A maple leaf dish glazed red and orange at the center, fading to yellow at the points, on a wood table"></div>
+  <div class="t">
+    <h2>One leaf, one dish</h2>
+    <p>Every vein in these came off a real leaf. Glaze pools in the grooves, so the veins come out darker than the rest of the dish.</p>
+    <p>No two leaves have the same edge. Neither do the dishes.</p>
+  </div>
+  <img class="b" src="img/p1.jpg" width="960" height="720" alt="A green leaf dish with a pale clay rim and curled edges">
+</section>
+
+<section class="wall dark" aria-labelledby="wh">
+  <div class="head"><h2 id="wh">Colors to pick up and turn in the light</h2><p>Six glazes, close up, each from a finished piece. Give a tile a push.</p></div>
+  <ul class="tiles" id="tiles">
+    <li><button class="tile"><i><img src="img/t-maple.jpg" width="340" height="458" alt="Red and orange glaze with fine veins"></i><span>Maple leaf dish</span></button></li>
+    <li><button class="tile"><i><img src="img/t-teapot.jpg" width="340" height="458" alt="Speckled blue-green glaze"></i><span>Teapot</span></button></li>
+    <li><button class="tile"><i><img src="img/t-spatter.jpg" width="340" height="458" alt="Plum glaze with pale blue edges running over brown"></i><span>Planter</span></button></li>
+    <li><button class="tile"><i><img src="img/t-green.jpg" width="340" height="458" alt="Glossy leaf green glaze"></i><span>Green leaf dish</span></button></li>
+    <li><button class="tile"><i><img src="img/t-splash.jpg" width="340" height="458" alt="Dark plum splashed over pale blue"></i><span>Crimped dish</span></button></li>
+    <li><button class="tile"><i><img src="img/t-cream.jpg" width="340" height="458" alt="Cream glaze over deep maroon"></i><span>Goblet</span></button></li>
+  </ul>
+  <div class="said"><b>5.0 from 4 reviews</b><p>Customers bring up the colors first, and say the prices are kind. Google reviews, paraphrased.</p></div>
+</section>
+
+<section class="shelf" aria-labelledby="sh">
+  <figure class="tea"><img src="img/p5.jpg" width="960" height="720" loading="lazy" alt="A round teapot in speckled blue-green glaze with a twisted handle on the lid, on a pine shelf"><figcaption>Teapot, bare clay at the foot</figcaption></figure>
+  <div class="t"><h2 id="sh">Not only leaves</h2><p>Teapots with a twisted loop on the lid. Planters with drain holes and a saucer to match. Mugs, goblets, bowls and plates.</p></div>
+  <figure class="pot"><img src="img/p4.jpg" width="960" height="720" loading="lazy" alt="A plum and brown planter with a matching saucer against a purple wall"><figcaption>Planter and saucer</figcaption></figure>
+</section>
+
+<section class="kiln" aria-labelledby="kh">
+  <div class="t"><h2 id="kh">Look inside the kiln</h2><p>Bowls, plates and dishes on the kiln shelf. Look for the crimped rims, and the spots where one glaze ran into another.</p></div>
+  <div class="p"><img src="img/p2.jpg" width="960" height="720" loading="lazy" alt="Looking down into a brick kiln at plum and blue bowls, plates and a crimped dish"></div>
+</section>
+
+<section class="home" aria-labelledby="hh">
+  <div class="t"><h2 id="hh">It’s a home studio, so call before you drive</h2><p>Lazy Leaf is women-owned and open by appointment. Say what you are after, a leaf dish, a planter, a pair of goblets, and set a time to come see it.</p></div>
+  <img src="img/p3.jpg" width="960" height="720" loading="lazy" alt="Three stacked-ring goblets in maroon, cream and gray on the studio workbench, with a window behind">
+</section>
+
+<section class="foot" id="visit" aria-labelledby="vh">
+  <div class="plate">
+    <svg viewBox="0 0 900 900" aria-hidden="true"><defs><path id="arc" d="M94 450a356 356 0 0 1 712 0"/><path id="arb" d="M66 450a384 384 0 0 0 768 0"/></defs><g fill="#f3dccb" font-family="Bagel Fat One" font-size="43" letter-spacing="2" text-anchor="middle"><text><textPath href="#arc" startOffset="50%">Lazy Leaf Pottery</textPath></text><text><textPath href="#arb" startOffset="50%">Kutztown, Pennsylvania</textPath></text></g></svg>
+    <div class="ring"></div>
+    <div class="sign">
+      <h2 id="vh">By appointment</h2>
+      <p>Call or email first.</p>
+      <address>122 Grim Rd<br>Kutztown, PA 19530</address>
+      <div class="go"><a class="btn ink" href="tel:+16104281908">Call (610) 428-1908</a><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=122+Grim+Rd,+Kutztown,+PA+19530">Get directions</a></div>
+      <a class="lnk" href="mailto:lazyleaf2@gmail.com">lazyleaf2@gmail.com</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="dark"><p>Preview concept by Clearpath Web Design. Not the official Lazy Leaf Pottery site yet. Photos were posted on Google Maps.</p></footer>
+<script src="play.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
