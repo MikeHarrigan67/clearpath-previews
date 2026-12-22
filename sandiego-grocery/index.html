@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>San Diego Mexican Grocery, Hatfield PA</title>
+<meta name="description" content="Mexican and Latin grocery at 36 E Lincoln Ave, Hatfield, PA. Tortillas, fresh Mexican bread, spices, produce and painted pottery. Open every day until 11 PM. (215) 361-8628.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+:root{--cob:#1836a8;--cobd:#0f2272;--red:#d8232a;--redd:#a3141b;--maize:#ffb81c;--pink:#ec2f86;--lime:#7fb536;--lava:#2b2d30;--ink:#1d1a17;--iron:#1c1c1f;--out:cubic-bezier(.23,1,.32,1);--pad:clamp(20px,4vw,60px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 18px/1.55 Rubik,system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:clip;font-synthesis:none}
+img{display:block;max-width:100%}
+h1,h2,h3,.big{font-family:Ranchers,Impact,sans-serif;font-weight:400;line-height:.95;text-wrap:balance}
+p{text-wrap:pretty;max-width:60ch}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 3px var(--ink)}
+.skip{position:absolute;left:-999px;top:0;z-index:9;background:#fff;padding:12px 18px}.skip:focus{left:8px;top:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 22px 11px;border:0;border-radius:6px;font:500 18px/1.2 Rubik,sans-serif;text-decoration:none;background:var(--red);color:#fff;box-shadow:0 4px 0 var(--redd);transition:transform .16s var(--out),box-shadow .16s var(--out),background-color .16s}
+.btn:active{transform:translateY(3px) scale(.985);box-shadow:0 1px 0 var(--redd)}
+.btn.blue{background:var(--cob);box-shadow:0 4px 0 var(--cobd)}.btn.blue:active{box-shadow:0 1px 0 var(--cobd)}
+.btn.sun{background:var(--maize);color:var(--ink);box-shadow:0 4px 0 #b97700}.btn.sun:active{box-shadow:0 1px 0 #b97700}
+@media(hover:hover) and (pointer:fine){.btn:hover{background:#bf1a21}.btn.blue:hover{background:#23449f}.btn.sun:hover{background:#ffc84c}.txt:hover{text-decoration-thickness:3px}}
+.txt{background:none;border:0;padding:0 4px;min-height:46px;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1.5px}
+
+/* hero: a painted shop wall over a painted table */
+.hero{position:relative;height:100svh;min-height:680px;max-height:1100px;overflow:hidden;background:#f7a912 url(img/table.webp) 50% 100%/max(100%,1300px) 56%;isolation:isolate;--hz:50%}
+.wall{position:absolute;inset:0 0 calc(100% - var(--hz)) 0;background:var(--cob) url(img/wall.webp) 50% 50%/cover;z-index:-1}
+.wall::after{content:"";position:absolute;left:0;right:0;bottom:0;height:30px;background:linear-gradient(#fff 0 5px,var(--red) 5px 100%)}
+.wall::before{content:"";position:absolute;left:0;right:0;top:100%;height:46px;background:linear-gradient(rgba(70,30,0,.5),rgba(70,30,0,0))}
+#cv{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.bar{position:absolute;z-index:4;left:var(--pad);right:var(--pad);top:18px;display:flex;justify-content:space-between;align-items:center;color:#fff}
+.lang{display:flex;gap:2px;margin-left:-12px}
+.lang button{background:none;border:0;min-height:46px;padding:0 12px;color:#fff;font-size:17px}
+.lang button span{padding-bottom:3px;border-bottom:3px solid transparent}
+.lang button[aria-pressed=true] span{border-color:var(--maize)}
+h1{color:#fff}
+h1 span{position:absolute;z-index:0;display:block;white-space:nowrap}
+h1 i{font-style:normal;display:block;white-space:nowrap}
+.n1{left:var(--pad);top:clamp(70px,9.6vh,96px);font-size:min(11.5vw,19vh);line-height:.88;text-shadow:.012em .012em 0 var(--red),.024em .024em 0 var(--red),.036em .036em 0 var(--red),.048em .048em 0 var(--red),.06em .06em 0 var(--red)}
+.n2{right:var(--pad);top:clamp(70px,9.6vh,96px);font-size:min(8.8vw,14.4vh);line-height:.9;color:var(--maize);text-shadow:.014em .014em 0 var(--red),.028em .028em 0 var(--red),.042em .042em 0 var(--red),.056em .056em 0 var(--red),.07em .07em 0 var(--red)}
+.where{position:absolute;z-index:2;right:var(--pad);top:calc(clamp(70px,9.6vh,96px) + min(18vw,28.8vh));width:min(27vw,390px);color:#fff;font-size:clamp(16px,1.3vw,19px);line-height:1.42}
+.where b{font-weight:500}
+
+.panel{position:absolute;z-index:3;left:var(--pad);bottom:clamp(26px,5vh,54px);width:min(25vw,370px)}
+#say{font-family:Ranchers,Impact,sans-serif;font-size:clamp(25px,2.35vw,36px);line-height:1.06;min-height:3.2em;display:flex;flex-direction:column;justify-content:flex-end;color:var(--ink);text-wrap:balance}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin-top:16px}
+#hand{margin-top:10px;font-size:17px;line-height:1.42}
+#hand a{font-weight:500;text-underline-offset:4px;display:inline-block;padding:8px 0}
+#hand[hidden]{display:none}
+#zone{position:absolute;z-index:2;touch-action:none;cursor:grab;border-radius:50%;outline-offset:-4px}
+#zone.is-held{cursor:grabbing}
+.ing{position:absolute;z-index:2;background:none;border:0;padding:0;touch-action:none;cursor:grab;display:flex;align-items:flex-end;justify-content:center;transform:translate(-50%,-50%);border-radius:14px;transition:opacity .2s}
+.ing span{font:500 17px/1 Rubik;white-space:nowrap;transform:translateY(100%);padding-top:4px}
+.ing.gone{opacity:0;pointer-events:none;visibility:hidden}
+.ing.is-held{cursor:grabbing}.ing.is-held span{opacity:0}
+
+/* pottery */
+.pots{background:var(--iron);color:#fff;position:relative}
+.pots .pic{overflow:hidden;height:clamp(270px,34vw,560px)}
+.pots img{width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+.pots .lip{border-top:3px solid #35353a;padding:clamp(30px,4.4vw,66px) var(--pad) clamp(44px,6vw,90px);display:grid;grid-template-columns:1.5fr 1fr;gap:20px 7vw;align-items:end}
+.pots h2{font-size:clamp(46px,7.2vw,112px)}
+/* cookware shelves run out of the photo */
+.ware{display:grid;grid-template-columns:minmax(0,44vw) 1fr;background:#fff}
+.ware .pic{aspect-ratio:900/1600}
+.ware .pic img{width:100%;height:100%;object-fit:cover}
+.rows{display:grid;grid-template-rows:27.5% 18.6% 16.2% 1fr;list-style:none;padding:0}
+.rows li{display:flex;flex-direction:column;justify-content:flex-end;padding:0 var(--pad) 16px clamp(24px,4vw,64px);border-bottom:clamp(14px,1.9vw,30px) solid var(--iron)}
+.rows li:last-child{border:0;justify-content:flex-start;padding-top:clamp(28px,4vw,60px)}
+.rows h2{font-size:clamp(44px,6vw,92px);color:var(--cob);max-width:9ch}
+.rows h3{font-size:clamp(28px,3.1vw,48px)}
+.rows p{max-width:46ch;margin-top:8px}
+/* pantry, painted price wall */
+.pantry{background:var(--red);color:#fff;display:grid;grid-template-columns:1fr minmax(0,34vw);gap:0 5vw;padding-left:var(--pad)}
+.pantry .words{padding:clamp(56px,8vw,120px) 0}
+.pantry h2{font-size:clamp(28px,2.8vw,42px);margin-bottom:clamp(20px,2.4vw,34px)}
+.pantry dl>div{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 20px;border-top:3px solid #f3777b;padding:clamp(9px,.95vw,14px) 0 clamp(8px,.8vw,12px)}
+.pantry dt{font-family:Ranchers,Impact,sans-serif;font-size:clamp(34px,4.5vw,70px);line-height:1}
+.pantry dd{margin:0;font-size:clamp(17px,1.4vw,20px)}
+.pantry .pic{overflow:hidden;min-height:100%;position:relative}
+.pantry .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 50%}
+/* freezer */
+.ice{background:var(--pink);position:relative;display:grid;grid-template-columns:repeat(12,1fr);align-items:end;padding:clamp(60px,8vw,120px) 0 0}
+.ice .pic{grid-column:4/13;grid-row:1}
+.ice .pic img{width:100%;height:auto}
+.ice .tx{grid-column:1/7;grid-row:1;z-index:1;align-self:start;background:var(--pink);padding:0 4vw 34px var(--pad);width:fit-content;color:#22040f}
+.ice h2{font-size:clamp(56px,9.4vw,150px);line-height:.86;color:#fff;margin-bottom:22px}
+.ice p{max-width:32ch}
+/* window */
+.win{display:grid;grid-template-columns:1fr minmax(0,43vw);gap:0 clamp(30px,5vw,90px);padding-left:var(--pad);align-items:center}
+.win>div:first-child{padding:clamp(56px,7vw,110px) 0}
+.win .pic{align-self:stretch;overflow:hidden;min-height:54vw}
+.win .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 78%}
+.win h2{font-size:clamp(48px,7.2vw,112px);color:var(--red);max-width:9ch}
+.win p{margin-top:18px}
+.pane{margin-top:34px;background:var(--iron);color:#ffe45c;padding:clamp(24px,3vw,44px);border:9px solid #45464b;outline:2px dotted #fff;outline-offset:-6px;font-size:clamp(23px,2.35vw,34px);line-height:1.28;max-width:640px;list-style:none}
+.pane li+li{margin-top:.55em}
+.win .small{font-size:17px;color:#4b4742}
+/* visit: seven jugs, seven days */
+.visit{background:var(--cob) url(img/wall.webp) 50% 0/cover;color:#fff;padding:clamp(60px,8vw,120px) 0 0}
+.visit .in{padding:0 var(--pad)}
+.visit h2{font-size:clamp(58px,11.6vw,186px);line-height:.86;text-shadow:.012em .012em 0 var(--red),.024em .024em 0 var(--red),.036em .036em 0 var(--red),.048em .048em 0 var(--red)}
+.visit .row{display:flex;flex-wrap:wrap;gap:18px 40px;justify-content:space-between;align-items:center;margin-top:clamp(24px,3vw,40px)}
+.visit .town{font-family:Ranchers,Impact,sans-serif;font-size:clamp(28px,3.4vw,52px);line-height:1;color:var(--maize)}
+.visit .go{display:flex;flex-wrap:wrap;gap:14px}
+.now{margin-top:clamp(40px,6vw,84px);font-family:Ranchers,Impact,sans-serif;font-size:clamp(28px,3.4vw,52px);line-height:1}
+.jugs{list-style:none;padding:0;margin-top:22px;display:grid;grid-template-columns:repeat(7,1fr);position:relative}
+.jugs li{display:flex;flex-direction:column;text-align:center}
+.jugs li::before{content:"";display:block;aspect-ratio:520/470;background:url(img/jugclay.webp) 50% 100%/86% auto no-repeat;margin-bottom:-1.1vw;position:relative;z-index:1}
+.jugs li.today::before{background-image:url(img/jugpaint.webp);background-size:104% auto}
+.jugs b,.jugs span{background:var(--iron);font-weight:500;padding:0 4px;line-height:1.3}
+.jugs b{padding-top:clamp(20px,2vw,30px);font-size:clamp(14px,1.3vw,19px)}
+.jugs span{font-size:clamp(13px,1.12vw,17px);padding-bottom:20px;font-weight:400;flex:1}
+.jugs .today b,.jugs .today span{color:var(--maize)}
+.more{background:var(--iron);padding:16px var(--pad) 40px;display:flex;flex-wrap:wrap;gap:8px 44px;font-size:17px}
+.more a{display:inline-block;padding:8px 0;text-underline-offset:4px;overflow-wrap:anywhere}
+footer{background:#111113;color:#c9c7c2;padding:22px var(--pad) 26px;font-size:15px;line-height:1.5}
+footer p{max-width:none}
+
+@media(max-width:900px){
+ body{font-size:17px}
+ .hero{--hz:41.5%;min-height:700px;max-height:900px;background-size:900px 57%}
+ .wall::after{height:18px;background:linear-gradient(#fff 0 3px,var(--red) 3px 100%)}
+ .bar{top:8px}.bar .btn{padding:9px 14px 10px;font-size:16.5px;white-space:nowrap;min-height:46px}.lang button{padding:0 9px;font-size:16px}.lang{margin-left:-9px}
+ .n1{top:62px;font-size:min(22vw,104px)}
+ .n2{top:calc(62px + min(19.5vw,92px));right:auto;left:var(--pad);font-size:min(13.7vw,65px)}
+ .n1 i,.n2 i{display:inline}
+ .n1 i+i,.n2 i+i{margin-left:.2em}
+ .where{top:calc(74px + min(33.5vw,157px));left:var(--pad);right:var(--pad);width:auto;font-size:16px;line-height:1.35}
+ .panel{left:var(--pad);right:var(--pad);width:auto;bottom:14px}
+ #say{font-size:23px;min-height:2.12em}
+ .acts{margin-top:10px;gap:4px 14px}.acts .btn{min-height:48px;flex:1;max-width:420px}
+ #hand{font-size:16px;margin-top:4px}
+ .ing span{font-size:16px}
+ .pots .lip,.pantry,.win{grid-template-columns:1fr}
+ .pots .pic{height:62vw}.pots img{object-position:22% 100%}
+ .ware{grid-template-columns:1fr}
+ .ware .pic{aspect-ratio:1/1.2}.ware .pic img{object-position:50% 72%}
+ .rows{grid-template-rows:none;display:flex;flex-direction:column}
+ .rows li{padding:26px var(--pad) 18px;border-width:14px}
+ .rows li:first-child{padding-top:40px}
+ .pantry{padding:0}.pantry .words{padding:52px var(--pad) 44px}.pantry .pic{min-height:0;height:118vw;order:-1}
+ .pantry dl>div{padding:11px 0 10px}
+ .ice{display:block;padding-top:52px}.ice .tx{padding:0 var(--pad) 30px;width:auto}
+ .win{padding-left:0}.win>div:first-child{padding:48px var(--pad) 60px}.win .pic{order:-1;min-height:0;aspect-ratio:4/5}
+ .jugs{grid-template-columns:repeat(4,1fr)}
+ .jugs::after{content:"";background:var(--iron);align-self:end;height:var(--sh,88px)}
+ .jugs li::before{margin-bottom:-10px}
+ .visit .go .btn{flex:1 1 100%}
+}
+@media(max-width:389px){.bar .btn{font-size:14.5px;padding:9px 10px 10px}.lang button{padding:0 7px;font-size:15px}.lang{margin-left:-7px}}
+@media(max-width:480px){html[lang=es] .bar .btn{padding-left:9px;padding-right:9px;font-size:14.5px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+#hand span{text-wrap:balance;display:inline-block}
+</style>
+</head>
+<body>
+<a class="skip" href="#shop" data-es="Saltar a la tienda">Skip to the store</a>
+<main>
+<section class="hero" id="top" aria-label="San Diego Mexican Grocery">
+ <div class="wall"></div>
+ <div class="bar">
+  <div class="lang" role="group" aria-label="Language / Idioma"><button type="button" data-lang="en" lang="en"><span>English</span></button><button type="button" data-lang="es" lang="es"><span>Español</span></button></div>
+  <a class="btn" href="tel:+12153618628" data-es="Llamar (215) 361-8628">Call (215) 361-8628</a>
+ </div>
+ <h1><span class="n1"><i>San</i> <i>Diego</i></span> <span class="n2"><i>Mexican</i> <i>Grocery</i></span></h1>
+ <p class="where"><span data-es="Comida mexicana y latina, 36 E Lincoln Ave, Hatfield, PA.">Mexican and Latin food at 36 E Lincoln Ave, Hatfield, PA.</span> <b data-now></b></p>
+ <canvas id="cv" aria-hidden="true"></canvas>
+ <div id="zone" data-game tabindex="0" role="application" aria-label="Stone molcajete with garlic in it. Arrow keys grind, space does the next step." data-es-label="Molcajete de piedra con ajo. Las flechas muelen, la barra espaciadora hace el siguiente paso."></div>
+ <button class="ing" type="button" data-i="salt" aria-label="Add the salt" data-es-label="Echar la sal"><span data-es="Sal">Salt</span></button>
+ <button class="ing" type="button" data-i="chile" aria-label="Add the chile" data-es-label="Echar el chile"><span data-es="Chile">Chile</span></button>
+ <button class="ing" type="button" data-i="tomato" aria-label="Add the tomato" data-es-label="Echar el jitomate"><span data-es="Jitomate">Tomato</span></button>
+ <button class="ing gone" type="button" data-i="chip" aria-label="Dip the chip" data-es-label="Probar con totopo"><span data-es="Totopo">Chip</span></button>
+ <div class="panel">
+  <p id="say" aria-live="polite">Grab the stone. Grind the garlic, round and round.</p>
+  <p id="hand" hidden><span data-es="En la tienda hay molcajetes, especias y verdura fresca. Abre todos los días hasta las 11 PM.">Molcajetes, spices and fresh produce are in the store, open every day until 11 PM.</span><br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=San+Diego+Mexican+Grocery+36+E+Lincoln+Ave+Hatfield+PA+19440" data-es="Cómo llegar">Get directions</a></p>
+  <div class="acts"><button class="btn blue" type="button" id="help">Grind for me</button><button class="txt" type="button" id="mute">Sound on</button></div>
+ </div>
+</section>
+
+<section class="pots" id="shop">
+ <div class="pic"><img data-m="parallax" src="img/pots.jpg" width="1255" height="424" alt="Shelf of clay jugs: cobalt and white, black with an orange flower, blue drip glaze, and gray mugs with a matching pitcher" data-es-alt="Repisa con jarros de barro: azul cobalto y blanco, negro con flor naranja, esmalte azul y tazas grises con su jarra"></div>
+ <div class="lip"><h2 data-es="Barro pintado junto a la despensa.">Painted clay, right by the pantry.</h2><p data-es="Jarros, tazas y jarras, con esmalte de colores o de barro natural. Están junto a la comida: el regalo y la cena salen en el mismo viaje.">Jugs, mugs and pitchers, some glazed in color and some plain clay. They sit beside the food, so a gift and tonight's dinner can be one trip.</p></div>
+</section>
+
+<section class="ware">
+ <div class="pic"><img src="img/p3.jpg" width="900" height="1600" alt="Kitchen shelves with aluminum pots, stone molcajetes, painted mugs, clay bowls and wooden spoons" data-es-alt="Repisas de cocina con ollas de aluminio, molcajetes de piedra, tazas pintadas, cazuelitas de barro y cucharas de madera"></div>
+ <ul class="rows">
+  <li><h2 data-es="Lo que la cocina pide.">The pots, too.</h2><p data-es="Calderos de aluminio y ollas grandes, en la repisa de arriba.">Aluminum calderos and very big pots, up on the top shelf.</p></li>
+  <li><h3 data-es="Molcajetes">Molcajetes</h3><p data-es="El mortero de piedra del inicio de esta página. La mano se llama tejolote.">The stone mortar from the top of this page. Its pestle is called a tejolote.</p></li>
+  <li><h3 data-es="Tazas y cazuelitas">Mugs and clay bowls</h3></li>
+  <li><h3 data-es="Cucharas de madera">Wooden spoons</h3><p data-es="También hay espátulas y tazas de equipos de fútbol. Pregunte si no ve lo que busca: (215)&nbsp;361-8628.">Spatulas and soccer club mugs are down here as well. If you can't see what you came for, ask, or call (215)&nbsp;361-8628.</p></li>
+ </ul>
+</section>
+
+<section class="pantry">
+ <div class="words"><h2 data-es="En los estantes y en el refrigerador">On the shelves and in the cold case</h2>
+ <dl>
+  <div><dt>Tortillas</dt></div>
+  <div><dt data-es="Pan mexicano fresco">Fresh Mexican bread</dt><dd data-es="fresh Mexican bread" lang="es">pan mexicano fresco</dd></div>
+  <div><dt data-es="Especias">Spices</dt><dd data-es="spices" lang="es">especias</dd></div>
+  <div><dt data-es="Loroco">Loroco</dt><dd data-es="la flor para las pupusas">the flower bud that goes in pupusas</dd></div>
+  <div><dt data-es="Frutas y verduras">Fresh produce</dt><dd data-es="fresh produce" lang="es">frutas y verduras</dd></div>
+  <div><dt data-es="Todo para elotes">Elote fixings</dt><dd data-es="street corn fixings" lang="es">todo para elotes</dd></div>
+  <div><dt data-es="Maracuyá">Passion fruit</dt><dd data-es="passion fruit concentrate" lang="es">concentrado de maracuyá</dd></div>
+  <div><dt data-es="Lácteos">Dairy</dt><dd data-es="dairy" lang="es">lácteos</dd></div>
+  <div><dt data-es="Dulces">Candy</dt><dd data-es="candy" lang="es">dulces</dd></div>
+ </dl></div>
+ <div class="pic"><img src="img/p2.jpg" width="900" height="1600" alt="Long pantry aisle with coffee, hot chocolate, corn starch and jars of peppers" data-es-alt="Pasillo largo con café, chocolate, fécula de maíz y frascos de chiles"></div>
+</section>
+
+<section class="ice">
+ <div class="tx"><h2 data-es="Lo rosa está frío.">The pink one is cold.</h2><p data-es="Helados y paletas en el congelador junto a la ventana. Enfrente, pan dulce empacado, botanas y dulces.">Frozen treats are in the freezer by the window. Packaged sweet bread, snacks and candy are across from it.</p></div>
+ <div class="pic" data-m="reveal"><img src="img/p8.jpg" width="1600" height="1220" alt="Bright pink ice cream freezer by the window, with a rack of packaged sweet bread across from it" data-es-alt="Congelador de helados rosa junto a la ventana y un estante de pan dulce empacado"></div>
+</section>
+
+<section class="win">
+ <div><h2 data-es="También resuelve pendientes.">Errands on the same stop.</h2>
+ <ul class="pane"><li data-es="Envíos de dinero a México y Centroamérica">Money transfers to Mexico and Central America</li><li data-es="Recargas de teléfono">Phone top-ups</li><li data-es="Money orders">Money orders</li></ul>
+ <p data-es="Aceptamos SNAP/EBT y tarjetas.">SNAP/EBT and cards are accepted.</p>
+ <p class="small" data-es="Los servicios son los que se leen en la ventana de la foto. Llame antes para confirmar.">Services are the ones lettered on the window in this photo. Call ahead to confirm.</p></div>
+ <div class="pic"><img src="img/front.jpg" width="724" height="1340" alt="Brick storefront with the San Diego Mexican Grocery sign, lit windows and a red bench" data-es-alt="Fachada de ladrillo con el letrero de San Diego Mexican Grocery, ventanas iluminadas y una banca roja"></div>
+</section>
+
+<section class="visit" id="visit">
+ <div class="in"><h2>36 E Lincoln Ave</h2>
+ <div class="row"><p class="town">Hatfield, PA 19440</p><div class="go"><a class="btn sun" href="https://www.google.com/maps/dir/?api=1&amp;destination=San+Diego+Mexican+Grocery+36+E+Lincoln+Ave+Hatfield+PA+19440" data-es="Cómo llegar">Get directions</a><a class="btn" href="tel:+12153618628" data-es="Llamar (215) 361-8628">Call (215) 361-8628</a></div></div>
+ <p class="now" data-now></p></div>
+ <ul class="jugs" data-hours></ul>
+ <div class="more"><a href="mailto:sandiegogrocery2@hotmail.com">sandiegogrocery2@hotmail.com</a><p style="padding:8px 0" data-es="4.6 en Google, 83 reseñas">4.6 on Google from 83 reviews</p></div>
+</section>
+</main>
+<footer><p data-es="Diseño de muestra de Clearpath Web Design. Todavía no es el sitio oficial de San Diego Mexican Grocery. Las fotos se publicaron en Google Maps.">Preview concept by Clearpath Web Design. Not the official San Diego Mexican Grocery site yet. Photos were posted on Google Maps.</p></footer>
+
+<script>window.HOURS=[0,1,2,3,4,5,6].map(()=>[[7,23]])</script>
+<script src="hours.js"></script>
+<script src="play.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
