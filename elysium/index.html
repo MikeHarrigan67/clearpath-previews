@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Elysium Antiques, Somerville, NJ</title>
+<meta name="description" content="A Main Street antique store in Somerville with many booths. Turn the kaleidoscope: it's made from the shop's own shelves.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="motion.css">
+<style>
+/* Blue-black storefront glass, engraved white capitals, amber lamp light. The page keeps the circle of the eyepiece. */
+:root{--glass:#0d1a38;--deep:#070d1e;--lamp:#ffb45a;--ember:#c5431f;--ice:#dfe9f7;--paper:#e9e4da;--cut:Forum,"Times New Roman",serif;--pad:clamp(20px,4.6vw,80px)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;background:var(--deep)}
+body{font:400 19px/1.55 "Alegreya Sans",sans-serif;color:var(--ice);background:var(--deep);overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}a{color:inherit;text-underline-offset:.22em}
+h1,h2{font:400 1em/.98 var(--cut);text-wrap:balance}button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--lamp);outline-offset:4px}
+
+.hero{position:relative;height:100svh;min-height:600px;overflow:hidden;background:var(--deep)}
+#k{position:absolute;left:50%;top:50%;width:max(100vw,100svh);height:max(100vw,100svh);transform:translate(-50%,-50%);display:block;cursor:grab;touch-action:pan-y}
+#k.on{cursor:grabbing}
+.hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 50%,#070d1e00 34vmin,#070d1e70 66vmin,#070d1ee0 104vmin)}
+.hero>*:not(#k){z-index:2}
+.top{position:absolute;left:var(--pad);right:var(--pad);top:22px;display:flex;justify-content:space-between;gap:20px;font-weight:700;font-size:17px;text-shadow:0 1px 6px #000}.top nav{display:flex;gap:26px}
+h1{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;font-size:clamp(60px,15.6vw,300px);letter-spacing:.055em;text-indent:.055em;line-height:.8;color:#fff;pointer-events:none;text-shadow:0 0 .16em #040814,0 .012em .05em #040814f2,0 0 .5em #040814}
+h1:before{content:"";position:absolute;z-index:-1;left:50%;top:50%;width:6.4em;height:2.1em;transform:translate(-50%,-50%);background:radial-gradient(closest-side,#060b1ab8,#060b1a70 60%,#060b1a00)}
+h1 small{display:block;font-size:.262em;letter-spacing:.42em;text-indent:.42em;margin-top:.95em}
+.turn{position:absolute;left:0;right:0;bottom:clamp(18px,4svh,40px);display:grid;justify-items:center;gap:12px;text-align:center;text-shadow:0 1px 8px #000;pointer-events:none}
+.turn p{font-size:19px;max-width:30em;background:#0a1329d9;padding:4px 16px;border-radius:99px}.turn div{display:flex;gap:10px;pointer-events:auto;flex-wrap:wrap;justify-content:center}
+.turn button{min-height:46px;padding:8px 20px;border:1px solid #ffffffb0;background:#0a1329d9;cursor:pointer;border-radius:99px;transition:background .15s,color .15s,transform .15s}
+.turn button[aria-pressed=true]{background:var(--lamp);border-color:var(--lamp);color:#26130a;font-weight:700}.turn button:active{transform:scale(.97)}
+@media(hover:hover){.turn button:hover:not([aria-pressed=true]){background:#23386b}}
+
+/* the shelf the pieces came from, unfolded */
+.lamps{position:relative;background:#0b0b0d}.lamps img{height:min(56.25vw,92vh)}
+.lamps h2{position:absolute;left:var(--pad);bottom:clamp(20px,3.5vw,60px);font-size:clamp(40px,6vw,112px);color:#fff;text-shadow:0 2px 24px #000,0 0 4px #000}
+.pair{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);background:var(--paper);color:#17203a}
+.pair .aisle{height:min(120vh,72vw)}.pair .aisle img{object-position:50% 72%}
+.pair .txt{padding:clamp(44px,6.4vw,120px) var(--pad);align-self:center}.pair h2{font-size:clamp(42px,6vw,112px);color:#14306e}
+.pair p{max-width:33em;margin-top:1.1em}.list{font:400 clamp(24px,2.5vw,44px)/1.25 var(--cut);color:#14306e;max-width:19em!important}
+.masks{position:relative;background:#c9c4bd;color:#1c1712}.masks img{height:auto;aspect-ratio:16/9}
+.masks p{padding:20px var(--pad) 26px;font-size:20px}
+
+/* appraisal day: a lens over the glass shelves */
+.day{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,100px);align-items:center;padding:clamp(56px,8vw,140px) var(--pad);background:var(--ember);color:#fff5e8}
+.day h2{font-size:clamp(42px,6.2vw,118px)}.day p{max-width:29em;margin-top:1.2em;font-size:20px}
+.lens{aspect-ratio:1;border-radius:50%;overflow:hidden;width:min(100%,600px);justify-self:end;box-shadow:0 0 0 clamp(8px,1vw,16px) #2b1108,0 0 0 clamp(10px,1.25vw,20px) var(--lamp),0 40px 60px #0006}
+.lens img{object-position:74% 45%;transform:scale(1.5)}
+
+.visit{position:relative;background:var(--glass)}.visit .front{height:min(75vw,88vh)}.visit .front img{object-position:50% 20%}
+.door{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:30px clamp(30px,6vw,110px);padding:clamp(40px,5vw,84px) var(--pad) clamp(50px,6vw,100px)}
+.door h2{font-size:clamp(38px,5vw,92px)}.door address{font-style:normal;margin-top:22px;font-size:20px;line-height:1.75}
+/* hours engraved around an eyepiece */
+.door ul{list-style:none;padding:0;align-self:end}
+.door li{display:flex;justify-content:space-between;align-items:baseline;gap:14px;font:400 clamp(21px,2vw,34px)/1.2 var(--cut);padding:.36em 0;color:#b9c8e4}
+.door li:before{content:"";order:1;flex:1;height:1px;background:repeating-linear-gradient(90deg,#8fa8d8 0 2px,transparent 2px 9px)}.door li span{order:2}
+.door li.today{color:var(--lamp)}
+footer{padding:20px var(--pad);font-size:15px;color:#a9b7d3;background:var(--deep)}
+@media(max-width:800px){
+  .top [data-now]{display:none}.top nav{width:100%;justify-content:space-between}.top{left:18px;right:18px;top:16px}
+  #k{width:132vw;height:132vw;top:47%}.hero:after{background:radial-gradient(circle at 50% 47%,#070d1e00 34vw,#070d1e55 56vw,#070d1e 68vw)}
+  h1{top:47%;font-size:18.4vw;letter-spacing:.03em;text-indent:.03em}h1 small{font-size:.3em;letter-spacing:.3em;text-indent:.3em}
+  .turn{padding:0 16px}.turn p{font-size:17px;border-radius:14px;background:none}.turn button{padding:8px 14px}
+  .lamps img{height:82vw;object-position:52% 50%}.lamps h2{position:static;padding:22px 18px 30px;font-size:12vw}
+  .pair,.day,.door{grid-template-columns:minmax(0,1fr)}.pair .aisle{height:120vw}.pair h2,.day h2,.door h2{font-size:12.4vw}
+  .masks img{aspect-ratio:1.25;object-position:44% 50%}.lens{justify-self:center;order:-1;width:88%}.visit .front{height:84vw}.door li{font-size:23px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero">
+  <canvas id="k" tabindex="0" role="slider" aria-label="Kaleidoscope. Turn it with the arrow keys." aria-valuemin="0" aria-valuemax="359" aria-valuenow="0"></canvas>
+  <div class="top"><span data-now></span><nav aria-label="Contact"><a href="#visit">Hours and address</a><a href="tel:+19083073376">(908) 307-3376</a></nav></div>
+  <h1>Elysium<small>Antiques</small></h1>
+  <div class="turn"><p id="tip">Turn it. Every piece of it is something in the shop.</p>
+    <div role="group" aria-label="Look through"><button type="button" data-i="0" aria-pressed="true">The lamps</button><button type="button" data-i="1" aria-pressed="false">The glassware</button><button type="button" data-i="2" aria-pressed="false">The front window</button></div></div>
+</section>
+
+<section class="lamps"><img src="img/lamps.jpg" width="1600" height="900" alt="Lit globe lamps, a mushroom lamp and bronze figures on a wooden shelf against black"><h2>What you were looking at</h2></section>
+
+<section class="pair"><div class="aisle" data-m="reveal"><img src="img/aisle.jpg" width="900" height="1600" alt="A narrow aisle with guitars, a leather jacket and shelves of records and glass" loading="lazy"></div>
+  <div class="txt"><h2>Keep going to the back</h2><p class="list">Glass, crystals, jewelry, mugs, vintage clothing, records, odd dolls and masks.</p><p>It's a woman-owned store with many booths under one roof, so the next shelf rarely looks like the last. The guitars are at the far end.</p><p>Google reviewers give it 4.5 out of 5 across 74 reviews.</p></div></section>
+
+<section class="masks"><img src="img/masks.jpg" width="1600" height="900" alt="Carved wooden masks on stands inside a glass case" loading="lazy"><p>Carved masks, in the glass case.</p></section>
+
+<section class="day"><div><h2>Bring in the thing you can't identify</h2><p>The shop holds a free appraisal day. Its Facebook page lists the next one for December 11, 2027 at 1 PM.</p><p>Call before you carry anything heavy down Main Street: <a href="tel:+19083073376">(908) 307-3376</a></p></div><div class="lens"><img src="img/shelves.jpg" width="1600" height="1200" alt="Cobalt, red and green glassware on white shelves" loading="lazy"></div></section>
+
+<section class="visit" id="visit"><div class="front"><img src="img/front.jpg" width="1600" height="1200" alt="The dark blue glass storefront of Elysium Antiques with tall display windows" loading="lazy"></div>
+  <div class="door"><div><h2>Under the blue glass</h2><address><b data-now></b><br>25 W Main St, Somerville, NJ 08876<br><a href="https://www.google.com/maps/search/?api=1&query=Elysium+Antiques+25+W+Main+St+Somerville+NJ+08876">Get directions</a><br><a href="mailto:elysiumantiques@gmail.com">elysiumantiques@gmail.com</a></address></div><ul data-hours></ul></div></section>
+</main>
+<footer><p>Preview concept by Clearpath Web Design. Not the official Elysium Antiques site yet. Photos were posted on Google Maps.</p></footer>
+<script>window.HOURS=[[[11.5,17]],[[11.5,18]],[[11.5,18]],[[11.5,18]],'Call for hours','Call for hours',[[11.5,18]]] /* Sunday first */</script>
+<script src="hours.js"></script><script src="motion.js"></script>
+<script>
+// Two mirrors, one photo: a wedge of the shelf is drawn and flipped around the circle. Turning moves the wedge across the shelf.
+const cv = document.getElementById('k'), ctx = cv.getContext('2d'), tip = document.getElementById('tip'), calm = matchMedia('(prefers-reduced-motion:reduce)').matches, N = 12, WEDGE = Math.PI / N;
+// where the lens starts, how far it wanders, and how close it looks: [x, y, wander, zoom]
+const VIEW = [['img/lamps.jpg', .6, .62, .05, .74], ['img/shelves.jpg', .72, .42, .07, .7], ['img/front.jpg', .4, .34, .07, .8]];
+const im = VIEW.map(v => { const i = new Image(); i.src = v[0]; return i; });
+// brighter, richer copies: folded photos lose light
+const lit = [];
+let cur = 0, turn = 0, vel = calm ? 0 : .0016, down = null, S = 0, raf = 0, fade = 1, old = null, seen = true;
+function size() { const d = Math.min(1.75, devicePixelRatio || 1), w = Math.min(1700, Math.round(cv.clientWidth * d)); if (w && w !== S) { cv.width = cv.height = S = w; } wake(); }
+function paint(i, alpha) {
+  const img = lit[i], [, x, y, wander, zoom] = VIEW[i]; if (!img) return;
+  const R = S * .72, k = R / (img.height * .46) * zoom, cx = img.width * (x + wander * Math.sin(turn * .61)), cy = img.height * (y + wander * Math.cos(turn * .47)), h = Math.tan(WEDGE / 2) * R * 1.02;
+  ctx.globalAlpha = alpha;
+  for (let n = 0; n < N * 2; n++) { ctx.save(); ctx.translate(S / 2, S / 2); ctx.rotate(n * WEDGE + turn * .12); if (n % 2) ctx.scale(1, -1);
+    ctx.beginPath(); ctx.moveTo(-1, 0); ctx.lineTo(R, -h - 1); ctx.lineTo(R, h + 1); ctx.closePath(); ctx.clip();
+    ctx.rotate(turn); ctx.scale(k, k); ctx.translate(-cx, -cy); ctx.fillStyle = img.tile; ctx.fillRect(cx - 4000, cy - 4000, 8000, 8000); ctx.restore(); }
+  ctx.globalAlpha = 1;
+}
+function frame() { raf = 0;
+  if (!down) { turn += vel; const idle = calm ? 0 : .0016; vel += (Math.sign(vel || 1) * idle - vel) * .035; if (Math.abs(vel) < .00005) vel = 0; }
+  if (fade < 1) fade = Math.min(1, fade + (calm ? 1 : .045));
+  ctx.clearRect(0, 0, S, S); if (fade < 1 && old !== null) paint(old, 1); paint(cur, fade);
+  cv.setAttribute('aria-valuenow', Math.round(((turn * 57.3) % 360 + 360) % 360));
+  if (seen && (vel || down || fade < 1)) wake();
+}
+const wake = () => { if (!raf) raf = requestAnimationFrame(frame); };
+const ang = e => { const r = cv.getBoundingClientRect(); return Math.atan2(e.clientY - r.top - r.height / 2, e.clientX - r.left - r.width / 2); };
+cv.addEventListener('pointerdown', e => { down = {a: ang(e)}; cv.setPointerCapture(e.pointerId); cv.classList.add('on'); vel = 0; });
+cv.addEventListener('pointermove', e => { if (!down) return; let a = ang(e), d = a - down.a; if (d > Math.PI) d -= 2 * Math.PI; if (d < -Math.PI) d += 2 * Math.PI; turn += d; vel = Math.max(-.09, Math.min(.09, d)); down.a = a; tip.textContent = 'Let go and it keeps turning.'; wake(); });
+const up = () => { down = null; cv.classList.remove('on'); if (calm) vel = 0; wake(); }; cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
+cv.addEventListener('keydown', e => { const d = {ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1}[e.key]; if (!d) return; e.preventDefault(); if (calm) turn += d * .12; else vel = d * .04; wake(); });
+document.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { const i = +b.dataset.i; if (i === cur) return; old = cur; cur = i; fade = 0; document.querySelectorAll('[data-i]').forEach(x => x.setAttribute('aria-pressed', x === b)); tip.textContent = ['Bronze figures and a red glass globe.', 'Cobalt, ruby and green glass from the white shelves.', 'Somerville\'s Main Street, folded up in the front window.'][i]; wake(); });
+im.forEach((img, n) => { const go = () => { const s = innerWidth < 800 ? .6 : 1, w = Math.round(img.naturalWidth * s), t = Math.round(img.naturalHeight * s), c = document.createElement('canvas'); c.width = w * 2; c.height = t * 2; const x = c.getContext('2d'); x.filter = n ? 'saturate(1.6) contrast(1.12) brightness(1.02)' : 'saturate(1.35) contrast(1.05) brightness(1.5)';
+  // the photo mirrored on both sides, so the wedge never runs off its edge
+  for (const [i, j] of [[0, 0], [1, 0], [0, 1], [1, 1]]) { x.setTransform(i ? -1 : 1, 0, 0, j ? -1 : 1, i ? w * 2 : 0, j ? t * 2 : 0); x.drawImage(img, 0, 0, w, t); }
+  lit[n] = {width: w, height: t, tile: ctx.createPattern(c, 'repeat')}; wake(); }; img.complete && img.naturalWidth ? go() : img.addEventListener('load', go); });
+new IntersectionObserver(e => { seen = e[0].isIntersecting; if (seen) wake(); }).observe(cv); new ResizeObserver(size).observe(cv);
+</script>
+</body>
+</html>
